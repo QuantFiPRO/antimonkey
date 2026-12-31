@@ -1,6 +1,6 @@
 # Antimonkey
 
-Everything about United States Antimony (UAMY) in one place.
+From the creator of QuantFiPRO: Everything about United States Antimony (UAMY) in one place.
 Live at [antimonkey.app](https://antimonkey.app). Free, open source, zero tracking.
 
 No analytics, no cookies, no accounts, no ads. This is the code

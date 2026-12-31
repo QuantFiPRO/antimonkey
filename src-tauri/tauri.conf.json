@@ -1,0 +1,78 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "Antimonkey",
+  "version": "0.1.0",
+  "identifier": "app.antimonkey.desktop",
+  "build": {
+    "beforeDevCommand": "pnpm dev:desktop",
+    "devUrl": "http://localhost:1420",
+    "beforeBuildCommand": "pnpm build:desktop",
+    "frontendDist": "../dist"
+  },
+  "app": {
+    "windows": [
+      {
+        "title": "Antimonkey",
+        "width": 1400,
+        "height": 800,
+        "minWidth": 1000,
+        "minHeight": 600,
+        "center": true,
+        "maximized": true,
+        "focus": false,
+        "resizable": true,
+        "dragDropEnabled": false,
+        "fullscreen": false,
+        "backgroundColor": "#000000",
+        "decorations": true
+      }
+    ],
+    "security": {
+      "csp": {
+        "default-src": "'self'",
+        "script-src": ["'self'", "'wasm-unsafe-eval'"],
+        "style-src": "'self' 'unsafe-inline' 'sha256-HR6/MuuYfB8aijiNP5MPm3YOR8WqVmL7UkE3Q8OslTs='",
+        "connect-src": "'self' ipc: http://ipc.localhost https://ipc.localhost http: https: blob:",
+        "img-src": "'self' asset: http://asset.localhost https://asset.localhost http: https: data: blob:",
+        "media-src": "'self' asset: http://asset.localhost https://asset.localhost http: https: blob:",
+        "font-src": "'self' data:",
+        "worker-src": "'self' blob:",
+        "object-src": "'none'",
+        "frame-src": "'none'",
+        "base-uri": "'none'"
+      },
+      "devCsp": {
+        "default-src": "'self'",
+        "script-src": ["'self'", "'unsafe-inline'", "'wasm-unsafe-eval'"],
+        "style-src": "'self' 'unsafe-inline' 'sha256-HR6/MuuYfB8aijiNP5MPm3YOR8WqVmL7UkE3Q8OslTs='",
+        "connect-src": "'self' ipc: http://ipc.localhost https://ipc.localhost http: https: ws: wss: blob:",
+        "img-src": "'self' asset: http://asset.localhost https://asset.localhost http: https: data: blob:",
+        "media-src": "'self' asset: http://asset.localhost https://asset.localhost http: https: blob:",
+        "font-src": "'self' data:",
+        "worker-src": "'self' blob:",
+        "object-src": "'none'",
+        "frame-src": "'none'",
+        "base-uri": "'none'"
+      },
+      "assetProtocol": {
+        "enable": true,
+        "scope": [
+          "$APPDATA/content/images/**",
+          "$APPCACHE/twitter/media/**",
+          "$APPCACHE/twitter/accounts/**"
+        ]
+      }
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": "all",
+    "icon": [
+      "icons/32x32.png",
+      "icons/128x128.png",
+      "icons/128x128@2x.png",
+      "icons/icon.icns",
+      "icons/icon.ico"
+    ]
+  }
+}

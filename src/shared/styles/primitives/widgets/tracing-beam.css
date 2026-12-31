@@ -1,0 +1,50 @@
+/* ========== TRACING BEAM ==========
+   Aceternity's tracing beam, in the app's red on black. The rail hangs in the
+   gutter left of the traced content and scrolls with it; the lit beam's
+   position comes from the scroller (tracing-beam.tsx). Nothing here is
+   hit-testable or selectable, so the text keeps its own selection. */
+
+.tracing-beam { position: relative; }
+.tracing-beam-content { min-width: 0; }
+
+.tracing-beam-rail {
+  position: absolute;
+  top: 2px;
+  bottom: 0;
+  left: -44px;
+  width: 20px;
+  pointer-events: none;
+  user-select: none;
+}
+
+/* Aceternity's start marker, squared: red until the reader leaves the top. */
+.tracing-beam-marker {
+  position: absolute;
+  top: -7px;
+  left: 3px;
+  display: grid;
+  place-items: center;
+  width: 14px;
+  height: 14px;
+  border: 1px solid var(--line-strong);
+  background: var(--bg-primary, #000);
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.45);
+}
+.tracing-beam-marker > span {
+  width: 6px;
+  height: 6px;
+  border: 1px solid #ff4b3e;
+  background: var(--accent-red);
+}
+.tracing-beam-marker.is-started { box-shadow: none; }
+.tracing-beam-marker.is-started > span { border-color: #d6d6d6; background: #d6d6d6; }
+
+.tracing-beam-svg { display: block; max-height: none; overflow: visible; }
+.tracing-beam-track { fill: none; stroke: #9a9aa3; stroke-opacity: 0.16; stroke-width: 1; }
+.tracing-beam-glow { fill: none; stroke-width: 1.5; }
+
+@media (prefers-reduced-motion: reduce) {
+  .tracing-beam-glow { display: none; }
+  .tracing-beam-marker,
+  .tracing-beam-marker > span { transition: none; }
+}

@@ -1,0 +1,143 @@
+/* ========== TWITTER PAGE ==========
+   The month grid, zoom shell, month nav and image spotlight come from
+   calendar.css; modal chrome, buttons, tabs, toggles, tags and tables come
+   from primitives.css. Only what is specific to posts lives here.
+
+   Figures are set as numbers beside a caption — never a stat card or a pill.
+   The green/red tone classes close the file on purpose: they have to beat the
+   single-class colour of whatever figure they tint. */
+
+/* ─── Toolbar (the content panel's toolbar row, via <PageToolbar>) ────────── */
+/* The month's figures fill the space between the month nav and the fetch
+   button as plain metadata, one hairline between each. On a narrow window a
+   figure that does not fit drops whole instead of being cut mid-word: the row
+   wraps, and only its first line (centred in the toolbar row) is inside the
+   clip. The empty ::before anchors that line, so even the first figure can
+   drop. */
+.cal-toolbar-centered.tw-toolbar .tw-toolbar-figures {
+  right: calc(var(--ctl-h) + 12px);
+  flex-wrap: wrap;
+  align-content: flex-start;
+  align-items: center;
+  justify-content: center;
+  gap: 20px 12px;
+  padding: calc((var(--toolbar-h) - 14px) / 2) 12px 0;
+  min-width: 0;
+}
+
+.tw-toolbar .tw-toolbar-figures::before {
+  content: "";
+  height: 14px;
+  margin-right: -12px;
+}
+
+.tw-toolbar-figures > * + * {
+  padding-left: 12px;
+  border-left: 1px solid var(--line);
+}
+
+/* Fetch new posts: spins for as long as the run is out. */
+.tw-fetch-btn svg {
+  width: 13px;
+  height: 13px;
+}
+
+.tw-fetch-btn[aria-busy="true"] svg {
+  animation: tw-fetch-spin 0.9s linear infinite;
+}
+
+@keyframes tw-fetch-spin {
+  to { transform: rotate(360deg); }
+}
+
+.tw-month-posts,
+.tw-momentum {
+  font-size: var(--fs-dense);
+  line-height: 14px;
+  color: var(--text-muted);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.tw-fig {
+  font-weight: 600;
+  color: var(--text-secondary);
+}
+
+/* ─── All Months ──────────────────────────────────────────────────────────── */
+.tw-overview-header .container-source {
+  margin-right: auto;
+}
+
+.tw-empty {
+  margin: 0 8px 8px;
+  font-size: var(--fs-body);
+  color: var(--text-tertiary);
+}
+
+.tw-load-error {
+  padding: 0 24px;
+  font-size: var(--fs-body);
+  color: #ff6b6b;
+  text-align: center;
+}
+
+.tw-month-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+}
+
+.tw-month-open {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  text-align: left;
+  font: inherit;
+  cursor: pointer;
+}
+
+.tw-month-open:focus-visible { outline: 2px solid var(--text-primary); }
+
+.tw-month-title {
+  display: flex;
+  align-items: center;
+}
+
+.tw-month-stats {
+  font-size: var(--fs-meta);
+  font-weight: 400;
+  color: var(--text-muted);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+/* Impression intensity: one sky tint in three steps, never a heatmap. */
+.cal-day.tw-mini-t1 { background: rgba(56, 189, 248, 0.10); }
+.cal-day.tw-mini-t2 { background: rgba(56, 189, 248, 0.18); box-shadow: inset 0 0 0 1px rgba(56, 189, 248, 0.18); }
+.cal-day.tw-mini-t3 { background: rgba(56, 189, 248, 0.28); box-shadow: inset 0 0 0 1px rgba(56, 189, 248, 0.35); }
+.cal-day.tw-mini-t1:hover { background: rgba(56, 189, 248, 0.18); }
+.cal-day.tw-mini-t2:hover { background: rgba(56, 189, 248, 0.26); }
+.cal-day.tw-mini-t3:hover { background: rgba(56, 189, 248, 0.36); }
+
+/* ─── Shared bits ─────────────────────────────────────────────────────────── */
+/* The top-5% marker: a small amber glyph, no glow. */
+.tw-spark {
+  flex-shrink: 0;
+  font-size: 10px;
+  line-height: 1;
+  color: #fbbf24;
+  cursor: help;
+}
+
+.tw-clamp-2,
+.tw-clamp-6 {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  word-break: break-word;
+}
+
+.tw-clamp-2 { -webkit-line-clamp: 2; }
+.tw-clamp-6 { -webkit-line-clamp: 6; }

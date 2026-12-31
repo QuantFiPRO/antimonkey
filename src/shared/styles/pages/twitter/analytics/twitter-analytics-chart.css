@@ -1,0 +1,216 @@
+/* ─── Analytics modal ─────────────────────────────────────────────────────── */
+.tw-analytics-modal {
+  width: min(1120px, calc(100vw - 48px));
+}
+
+.tw-an-head {
+  gap: 10px;
+  padding: 8px 8px 8px 12px;
+}
+
+.tw-an-avatar {
+  flex-shrink: 0;
+  width: 32px;
+  height: 32px;
+  object-fit: cover;
+  background: var(--bg-secondary);
+  border: 1px solid var(--line);
+}
+
+.tw-an-avatar-empty {
+  display: inline-block;
+}
+
+.tw-an-identity {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  flex: 1;
+  min-width: 0;
+}
+
+.tw-an-title-row {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  min-width: 0;
+}
+
+.tw-an-name {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  font-size: var(--fs-title);
+  font-weight: 600;
+  color: var(--text-primary);
+  white-space: nowrap;
+}
+
+.tw-an-handle {
+  font-size: var(--fs-dense);
+  color: var(--text-muted);
+  white-space: nowrap;
+}
+
+.tw-an-counts {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  font-size: var(--fs-dense);
+  color: var(--text-muted);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.tw-an-counts b {
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.tw-an-actions {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-shrink: 0;
+}
+
+.tw-an-close {
+  font-size: 16px;
+  line-height: 1;
+}
+
+.tw-an-body {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.tw-an-chart {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.tw-an-chart-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.tw-an-chart-tools {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  min-width: 0;
+}
+
+/* The static series key reads like the toggle beside it — caps label — with
+   each swatch drawn as the series' own mark (a bar block or a line). */
+.tw-chart-legend {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.tw-chart-legend span {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: var(--ctl-h);
+  padding: 0 7px;
+  font-size: var(--fs-meta);
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  line-height: 1;
+  text-transform: uppercase;
+  color: var(--text-tertiary);
+  white-space: nowrap;
+}
+
+.tw-chart-legend i {
+  display: inline-block;
+  flex: 0 0 auto;
+  width: 10px;
+  height: 7px;
+}
+
+/* A hairline between the key and the price toggle. */
+.tw-chart-legend::after {
+  content: "";
+  width: 1px;
+  height: 14px;
+  margin: 0 4px;
+  background: var(--line);
+}
+
+.tw-price-toggle {
+  --swatch: #fbbf24;
+}
+
+.tw-range {
+  flex-shrink: 0;
+}
+
+.tw-chart-wrap {
+  position: relative;
+  width: 100%;
+}
+
+.tw-chart {
+  display: block;
+  cursor: crosshair;
+}
+
+.tw-chart-tick {
+  font-size: var(--fs-meta);
+  fill: var(--text-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.tw-chart-tick-eng { fill: rgba(34, 211, 238, 0.8); }
+.tw-chart-tick-cad { fill: rgba(245, 158, 11, 0.85); }
+.tw-chart-tick-fol { fill: rgba(168, 85, 247, 0.9); }
+
+.tw-chart-tip {
+  position: absolute;
+  top: 8px;
+  z-index: 5;
+  display: flex;
+  flex-direction: column;
+  min-width: 176px;
+  padding: 7px 10px;
+  font-size: var(--fs-dense);
+  line-height: 17px;
+  color: var(--text-primary);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+  background: var(--surface-raised);
+  border: 1px solid var(--line-strong);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.6);
+  pointer-events: none;
+}
+
+.tw-chart-tip-date {
+  margin-bottom: 2px;
+  font-size: var(--fs-body);
+  font-weight: 600;
+}
+
+.tw-chart-tip .tw-hover-k {
+  display: inline-block;
+  width: 84px;
+}
+
+.tw-an-insights {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.tw-an-window-label {
+  font-size: var(--fs-meta);
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  line-height: 1.2;
+  text-transform: uppercase;
+  color: var(--text-tertiary);
+}

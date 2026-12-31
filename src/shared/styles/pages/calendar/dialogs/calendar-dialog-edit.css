@@ -1,0 +1,92 @@
+/* ─── Day dialog: a saved event reads as text; the pencil makes it editable ─── */
+.cal-modal-tools {
+  display: flex;
+  flex: none;
+  align-items: center;
+  gap: 4px;
+}
+
+/* Read mode: pencil and trash sit in the form's top-right corner. */
+.cal-modal-form > .cal-modal-tools {
+  position: absolute;
+  top: 0;
+  right: 0;
+}
+
+.cal-modal-read {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-height: var(--ctl-h-lg);
+  padding: 4px 80px 0 0;
+}
+
+.cal-modal-read-title {
+  font-size: var(--fs-title);
+  font-weight: 600;
+  line-height: 1.35;
+  color: var(--text-primary);
+  overflow-wrap: anywhere;
+}
+
+.cal-modal-read-title em { font-weight: 400; color: var(--text-tertiary); }
+
+.cal-modal-read-text {
+  margin: 0;
+  font-size: var(--fs-body);
+  line-height: 1.5;
+  color: var(--text-secondary);
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.cal-modal-read-details { color: var(--text-tertiary); }
+
+.cal-modal-read-meta {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: var(--fs-dense);
+  color: var(--text-tertiary);
+}
+
+/* The event's images, each with an x in its top-right corner while editing. */
+.cal-modal-thumbs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.cal-modal-thumb {
+  position: relative;
+  width: 96px;
+  height: 72px;
+  flex: none;
+  overflow: hidden;
+  border: 1px solid var(--line);
+}
+
+.cal-modal-thumb img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.cal-modal-thumb-remove {
+  position: absolute;
+  top: 3px;
+  right: 3px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+  padding: 0;
+  color: var(--text-primary);
+  background: rgba(0, 0, 0, 0.72);
+  border: 1px solid var(--line-strong);
+  cursor: pointer;
+}
+
+.cal-modal-thumb-remove:hover { color: var(--accent-red); }

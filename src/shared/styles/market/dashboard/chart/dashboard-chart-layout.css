@@ -1,0 +1,216 @@
+/* Main Grid — the chart is the only dashboard container, so it fills the pane.
+   The Daily Checklist lives in the right app sidebar (see layout.css). */
+.main-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: minmax(0, 1fr);
+  gap: 16px;
+  height: 100%;
+}
+
+/* A page's structural wrapper. Flat on purpose: the page's own sections,
+   rows and hairlines carry the hierarchy, not a card drawn around all of them
+   (the Historical page set the pattern — the table is the page). A surface
+   that genuinely needs a backdrop, like the dashboard chart, adds its own. */
+.container {
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  width: 100%;
+  max-width: none;
+  overflow: hidden;
+}
+
+/* The head of a page: its title, the title's metadata, then its controls.
+   One row with one hairline under it. Text sits 8px in — the same inset every
+   list row uses — so a page's title and its rows start on one vertical line
+   while hover washes and hairlines run edge to edge. */
+.container-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 28px;
+  padding: 0 8px 10px;
+  margin-bottom: 12px;
+  border-bottom: 1px solid var(--line-soft);
+  flex-shrink: 0;
+}
+
+.container-title {
+  font-size: var(--fs-page);
+  font-weight: 600;
+  letter-spacing: 0.1px;
+  color: var(--text-primary);
+  white-space: nowrap;
+}
+
+.container-source {
+  font-size: var(--fs-dense);
+  font-weight: 400;
+  color: var(--text-muted);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.container-content {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-muted);
+  font-size: var(--fs-body);
+  overflow: hidden;
+}
+
+.placeholder-text {
+  color: var(--text-muted);
+  font-size: var(--fs-dense);
+}
+
+/* Quote shown in place of the chart while the chart has no series yet. */
+.data-display {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  width: 100%;
+}
+
+.data-value {
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--text-primary);
+  font-variant-numeric: tabular-nums;
+}
+
+.data-value.big {
+  font-size: 34px;
+  letter-spacing: -0.01em;
+}
+
+.data-value.up { color: var(--accent-green); }
+.data-value.down { color: var(--accent-red); }
+
+.data-sublabel {
+  font-size: var(--fs-body);
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+.data-sublabel.up { color: var(--accent-green); }
+.data-sublabel.down { color: var(--accent-red); }
+.data-sublabel.muted { color: var(--text-muted); font-size: var(--fs-dense); font-weight: 400; }
+
+/* ========== PRICE CHART PANE ==========
+   The dashboard's one surface. Flat and square: a darker pane than the
+   starfield so the price line reads cleanly, one hairline edge, no hover. */
+.container-chart-full {
+  position: relative;
+  grid-column: 1;
+  grid-row: 1;
+  background: var(--surface-pane);
+  backdrop-filter: blur(12px);
+  border: 1px solid var(--border-color);
+}
+
+/* Intrinsic measurements choose consolidation; only the final range row scrolls. */
+.chart-head {
+  display: grid;
+  grid-template-columns: max-content minmax(0, 1fr) max-content;
+  align-items: center;
+  column-gap: 12px;
+  min-height: 44px;
+  padding: 6px 10px 6px 14px;
+  border-bottom: 1px solid var(--line-soft);
+  flex-shrink: 0;
+  position: relative;
+}
+.chart-controls {
+  display: flex; align-items: center; gap: 6px; min-width: 0;
+  justify-content: center;
+  justify-content: safe center;
+  overflow: visible;
+}
+.chart-controls::-webkit-scrollbar { display: none; }
+.chart-controls > * { flex-shrink: 0; }
+.chart-controls-content {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  width: max-content;
+  flex: none;
+}
+.chart-controls-content > * { flex-shrink: 0; }
+.chart-head[data-toolbar-center="plot"] .chart-controls { overflow: visible; }
+.chart-head[data-toolbar-center="plot"] .chart-controls-content {
+  transform: translateX(var(--chart-toolbar-offset, 0px));
+}
+.chart-controls .chart-toolbar-left { overflow: visible; }
+.chart-settings-panel { width: 360px; max-width: calc(100vw - 32px); background: #0f0f0f; border: 1px solid var(--border-color); color: var(--text-primary); }
+.chart-settings-header { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 12px 16px; border-bottom: 1px solid var(--line-soft); }
+.chart-settings-header h2 { margin: 0; font-size: var(--fs-body); font-weight: 700; }
+.chart-settings-body { padding: 0 16px 4px; }
+.chart-settings-row { display: flex; align-items: center; justify-content: space-between; gap: 18px; padding: 12px 0; }
+.chart-settings-row + .chart-settings-row { border-top: 1px solid var(--line-soft); }
+.chart-settings-row input { width: 15px; height: 15px; accent-color: var(--accent-red); cursor: pointer; }
+.chart-settings-axis .am-tab { padding-inline: 10px; }
+.chart-settings-intensity { display: flex; align-items: center; gap: 8px; }
+.chart-settings-intensity input[type="range"] { width: 94px; height: 18px; margin: 0; }
+.chart-settings-intensity input:disabled { opacity: 0.35; cursor: default; }
+.chart-settings-intensity output { width: 4ch; text-align: right; font-size: var(--fs-meta); font-variant-numeric: tabular-nums; color: var(--text-secondary); }
+/* The slot spans the controls' own grid column (grid-column 2), so the popup
+   centres directly under the Settings / VOL / VWAP / BB / RSI buttons. The
+   slot is a click-through strip; the bordered box is the toolbar itself. */
+.chart-head .annotation-toolbar-slot {
+  position: absolute; top: 100%; left: 0; right: 0; z-index: 5;
+  pointer-events: none;
+}
+.chart-head .annotation-toolbar-slot .annotation-toolbar {
+  pointer-events: auto; padding: 6px;
+  background: var(--surface-pane); border: 1px solid var(--line-soft);
+}
+.chart-head[data-toolbar-center="plot"] .annotation-toolbar-slot {
+  transform: translateX(var(--chart-toolbar-offset, 0px));
+}
+.chart-control-part { display: inline-flex; align-items: center; flex: none; width: max-content; }
+.chart-control-part[data-hidden="true"], .chart-range-btn[data-hidden="true"] {
+  position: absolute; left: 0; top: 0; visibility: hidden; pointer-events: none;
+}
+.chart-controls .annotation-tool-buttons { display: contents; }
+.chart-consolidated-button { width: auto; min-width: 28px; padding-inline: 4px; gap: 2px; white-space: nowrap; font-size: var(--fs-caption); font-weight: 600; }
+.chart-consolidated-button.active { color: var(--text-primary); }
+.chart-consolidated-button svg:last-child:not(:first-child) { width: 7px; height: 7px; }
+.chart-drawing-item { display: flex; align-items: center; gap: 8px; min-height: 28px; padding: 4px 8px; color: var(--text-secondary); }
+.chart-drawing-item:hover, .chart-drawing-item.active { color: var(--text-primary); background: var(--wash-hover); }
+.chart-control-menu { display: flex; flex-direction: column; gap: 8px; min-width: 120px; }
+.chart-control-menu > div, .chart-control-menu .chart-overlay-btns { display: flex; align-items: center; gap: 6px; }
+.chart-control-menu > .chart-toolbar-left { flex-direction: column; align-items: flex-start; }
+.chart-control-menu .am-toggle { min-height: 28px; }
+.chart-control-menu .am-vr { display: none; }
+.chart-control-menu .chart-menu-drawings { border-top: 1px solid var(--line); padding-top: 6px; }
+.chart-download-corner { position: absolute; z-index: 3; bottom: 3px; right: 2px; }
+.chart-download-corner .chart-export-btn { width: 24px; height: 24px; opacity: 0.6; }
+.chart-download-corner .chart-export-btn:hover, .chart-download-corner .chart-export-btn:focus-visible { opacity: 1; }
+.chart-head[data-range-overflow="true"] { grid-template-columns: max-content minmax(0, 1fr); row-gap: 2px; }
+.chart-head[data-range-overflow="true"] .chart-range-btns { grid-column: 1 / -1; width: 100%; overflow-x: auto; scrollbar-width: thin; }
+
+.chart-mobile-ranges { display: none; }
+@media (max-width: 760px) {
+  /* One black: on a phone the chart sits straight on the panel, unframed. */
+  .container-chart-full { background: none; border: 0; }
+  .container-chart-full > .chart-head { order: 0; grid-template-columns: max-content minmax(0, 1fr); column-gap: 6px; padding-inline: 0; border-bottom: 0; }
+  .container-chart-full > .chart-content { order: 1; }
+  .container-chart-full > .chart-mobile-ranges { order: 2; display: flex; flex: none; min-width: 0; border-top: 1px solid var(--line-soft); }
+  /* One full-width row: every shown range gets an equal, thumb-sized cell. */
+  .chart-mobile-ranges .chart-range-btns { width: 100%; flex-wrap: nowrap; justify-content: stretch; gap: 0; }
+  .chart-mobile-ranges .chart-range-btn { flex: 1 1 0; min-width: 0; height: 40px; padding: 0; }
+  .chart-mobile-ranges .chart-range-btn[data-hidden="true"] { display: none; }
+  /* The chart takes what the phone Today panel (public dashboard) leaves. */
+  .main-grid { display: flex; flex-direction: column; gap: 16px; }
+  .main-grid > .container-chart-full { flex: 1 1 auto; min-height: 240px; }
+  .chart-head .chart-controls { justify-content: flex-end; }
+  .chart-head[data-toolbar-center="plot"] .chart-controls-content { transform: none; }
+  .chart-head .chart-header-price { gap: 4px; }
+  .chart-head .chart-header-value { font-size: 20px; }
+}

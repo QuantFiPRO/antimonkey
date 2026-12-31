@@ -1,0 +1,164 @@
+{
+ "schemaVersion": 1,
+ "edition": 2026,
+ "reviewedOn": "2026-11-13",
+ "method": "Entries were reviewed against primary sources: the SEC exhibit or filing where one exists, otherwise the company release. The grant, repurchase, DLA and Nolan Creek entries were re-reviewed on November 13, 2026 against the September 30 Form 10-Q, the November 12 results release and call; earlier entries were reviewed October 14. Qualifications and full figures stay here.",
+ "entries": [
+  {
+   "id": "radersburg-acquisition",
+   "date": "2026-01-16",
+   "dateLabel": "16 JAN",
+   "headline": "Radersburg flotation mill",
+   "printed": "Purchase closed for $4.75 million in cash.",
+   "status": "Acquisition closed",
+   "facts": [
+    "Closed January 16, 2026: property and equipment of a critical minerals flotation facility in Radersburg, Montana, between Helena and Bozeman.",
+    "Consideration $4.75 million in cash; about $2 million of further capital expenditure budgeted for improvements.",
+    "Stated purpose: to concentrate raw ore from Alaska and Montana.",
+    "The August 11, 2026 second-quarter release reports the facility commissioned."
+   ],
+   "qualification": "The 2025 Form 10-K rounds the consideration to $4.8 million. No processing capacity is disclosed.",
+   "quote": "announcing it has closed on a property acquisition of a critical minerals flotation facility on January 16, 2026.",
+   "source": { "title": "USAC Form 8-K, Exhibit 99.1, January 20, 2026", "url": "https://www.sec.gov/Archives/edgar/data/101538/000110465926004822/tm263602d1_ex99-1.htm", "accession": "0001104659-26-004822", "kind": "sec-filing", "publicationDate": "2026-01-20" }
+  },
+  {
+   "id": "bolivia-hydromet",
+   "date": "2026-01-28",
+   "dateLabel": "28 JAN",
+   "headline": "Bolivian hydromet partner",
+   "printed": "USAC reports its funding grew the plant 15× in size and output.",
+   "status": "Company statement",
+   "facts": [
+    "USAC says it funded the majority of the cost to develop and construct the new facility in Bolivia and has been involved since mid-2025.",
+    "USAC holds an exclusive licence to duplicate the process in North America and Australia and an exclusive contract to receive the antimony flake.",
+    "The September 30, 2026 release reports flake deliveries landing at Thompson Falls during the third quarter."
+   ],
+   "qualification": "The fifteenfold figure is the company's own statement with no disclosed baseline. The facility belongs to USAC's partner, which is not named.",
+   "quote": "Our financial assistance has allowed this facility to expand 15 times its original size and output.",
+   "source": { "title": "USAC Form 8-K, Exhibit 99.1, January 28, 2026", "url": "https://www.sec.gov/Archives/edgar/data/101538/000110465926007951/tm264332d1_ex99-1.htm", "accession": "0001104659-26-007951", "kind": "sec-filing", "publicationDate": "2026-01-29" }
+  },
+  {
+   "id": "americas-jv",
+   "date": "2026-02-10",
+   "dateLabel": "10 FEB",
+   "headline": "Idaho hydromet joint venture",
+   "printed": "Agreement with Americas Gold and Silver; USAC holds 49%. Not yet built.",
+   "status": "Joint venture agreement",
+   "facts": [
+    "Ownership 51% Americas Gold and Silver, 49% USAC; USAC is managing member.",
+    "The facility is to be built in Idaho on land contributed next to Americas' Galena Complex.",
+    "All permits were in place except construction permits.",
+    "At June 30, 2026 the partners' non-cash contributions had not yet been made; USAC had contributed $149,000 in cash.",
+    "Construction funding has been applied for, not awarded."
+   ],
+   "qualification": "An agreement, not a commissioned plant. No capacity, capital cost or completion date is disclosed.",
+   "quote": "The ownership of the JV is 51% Americas and 49% US Antimony, with US Antimony serving as the managing member.",
+   "source": { "title": "USAC Form 8-K, Exhibit 99.1, February 10, 2026", "url": "https://www.sec.gov/Archives/edgar/data/101538/000110465926012702/tm265766d1_ex99-1.htm", "accession": "0001104659-26-012702", "kind": "sec-filing", "publicationDate": "2026-02-10" }
+  },
+  {
+   "id": "dpa-title-iii",
+   "date": "2026-03-05",
+   "dateLabel": "5 MAR",
+   "headline": "Defense Production Act grant",
+   "printed": "$27.0 million Title III grant; $20.3 million authorized for payment.",
+   "status": "Grant awarded",
+   "facts": [
+    "Awarded in March 2026 by the U.S. Department of War under Title III of the Defense Production Act, administered through the Defense Industrial Base Consortium; announced March 5, 2026.",
+    "Purpose: expansion and modernization of domestic antimony processing and part of the Alaskan mining operations.",
+    "Milestone-based, firm fixed-price: $16.2 million obligated; $10.8 million for future phases subject to further authorization. USAC contributes about $3.9 million; performance runs to January 4, 2028.",
+    "Three milestones worth $12.8 million were approved on March 25, 2026 and collected in April, recorded as a reduction of property, plant and equipment rather than revenue. $14.2 million remained unrecognized at June 30, 2026.",
+    "During the third quarter the Department of War modified the award, raising the amount authorized for payment to $20.3 million from $16.2 million. $12.8 million had been received; a further $7.5 million is payable on achievement and formal acceptance of specified milestones."
+   ],
+   "qualification": "No Form 8-K announced the award; the announcement date is from the 2025 Form 10-K. Payments depend on approved milestones.",
+   "quote": "the Department of War modified the Company's $27.0 million Defense Production Act award, increasing the amount authorized for payment to $20.3 million from $16.2 million",
+   "source": { "title": "USAC Form 8-K, Exhibit 99.1, November 12, 2026", "url": "https://www.sec.gov/Archives/edgar/data/101538/000110465926126237/tm2629635d1_ex99-1.htm", "accession": "0001104659-26-126237", "kind": "sec-filing", "publicationDate": "2026-11-12" },
+   "additionalSources": [ { "title": "USAC Form 10-Q, June 30, 2026, Note 9 (award terms)", "url": "https://www.sec.gov/Archives/edgar/data/101538/000110465926094035/uamy-20260630x10q.htm", "accession": "0001104659-26-094035", "kind": "sec-filing", "publicationDate": "2026-08-11" }, { "title": "USAC Form 10-K, December 31, 2025 (announcement date)", "url": "https://www.sec.gov/Archives/edgar/data/101538/000110465926032049/uamy-20251231x10k.htm", "accession": "0001104659-26-032049", "kind": "sec-filing", "publicationDate": "2026-03-19" } ]
+  },
+  {
+   "id": "nyse-listing",
+   "date": "2026-03-11",
+   "dateLabel": "11 MAR",
+   "headline": "New York Stock Exchange",
+   "printed": "Common stock began trading on the NYSE.",
+   "status": "Listing transferred",
+   "facts": [
+    "The NYSE approved the transfer from NYSE American on March 6, 2026; NYSE American trading ended at the March 10 close and NYSE trading began at the March 11 open.",
+    "The Form 25 withdrawing the NYSE American listing was filed March 16, 2026.",
+    "The June 30, 2026 Form 10-Q cover lists UAMY on the NYSE and NYSE Texas."
+   ],
+   "qualification": "",
+   "quote": "On March 11, 2026, the Company's common stock began trading on the New York Stock Exchange",
+   "source": { "title": "USAC Form 8-K, Item 3.01, March 6, 2026", "url": "https://www.sec.gov/Archives/edgar/data/101538/000110465926024423/tm268147d1_8k.htm", "accession": "0001104659-26-024423", "kind": "sec-filing", "publicationDate": "2026-03-06" },
+   "additionalSources": [ { "title": "USAC Form 25, March 16, 2026", "url": "https://www.sec.gov/Archives/edgar/data/101538/000110465926028500/tm268975d1_25.htm", "accession": "0001104659-26-028500", "kind": "sec-filing", "publicationDate": "2026-03-16" } ]
+  },
+  {
+   "id": "funding-applications",
+   "date": "2026-05-14",
+   "dateLabel": "14 MAY",
+   "headline": "Government funding applications",
+   "printed": "Applications to several agencies totaling $274 million.",
+   "status": "Applications filed",
+   "facts": [
+    "First disclosed May 14, 2026 with first-quarter results; repeated in the June 30, 2026 Form 10-Q filed August 11.",
+    "The filings do not name the agencies or programs."
+   ],
+   "qualification": "Applications, not awards, and separate from the $27.0 million Defense Production Act grant. The company states there is no assurance that additional U.S. Government funding will be accessible.",
+   "quote": "The Company has made formal applications in 2026 to several governmental agencies for a total of $274 million.",
+   "source": { "title": "USAC Form 8-K, Exhibit 99.1, May 14, 2026", "url": "https://www.sec.gov/Archives/edgar/data/101538/000110465926061217/tm2614673d1_ex99-1.htm", "accession": "0001104659-26-061217", "kind": "sec-filing", "publicationDate": "2026-05-14" },
+   "additionalSources": [ { "title": "USAC Form 10-Q, June 30, 2026, Liquidity and Capital Resources", "url": "https://www.sec.gov/Archives/edgar/data/101538/000110465926094035/uamy-20260630x10q.htm", "accession": "0001104659-26-094035", "kind": "sec-filing", "publicationDate": "2026-08-11" } ]
+  },
+  {
+   "id": "repurchase-authorization",
+   "date": "2026-08-19",
+   "dateLabel": "19 AUG",
+   "headline": "Share repurchase authorization",
+   "printed": "$100 million authorized; $3.1 million bought back through October.",
+   "status": "Program authorized",
+   "facts": [
+    "Up to $100 million, with no fixed expiration, through open-market, privately negotiated or block purchases and Rule 10b5-1 plans; timing at the Finance Committee's discretion.",
+    "The program does not obligate the company to purchase any shares and may be suspended or discontinued at any time.",
+    "The September 30, 2026 Form 10-Q reports 368,640 shares repurchased under the program in the third quarter for $1.7 million ($1,698,953), held as treasury stock; about $98.3 million remained available.",
+    "A further 404,397 shares were repurchased in October 2026 for $1.4 million (10-Q Note 19, subsequent event): 773,037 shares and about $3.1 million through October.",
+    "On the November 12, 2026 results call the CFO confirmed about $3.1 million bought back through October, with $98.3 million still authorized; the 10-Q gives $98.3 million as the balance at September 30, before the October purchases."
+   ],
+   "qualification": "An authorization, not a completed repurchase: about $98.3 million remained available at September 30, 2026. Treasury shares withheld for employee equity awards are not program purchases.",
+   "quote": "The program does not obligate the Company to purchase any shares, has no fixed expiration date, and may be suspended or discontinued at any time.",
+   "source": { "title": "USAC Form 8-K, Items 7.01 and 8.01, August 19, 2026", "url": "https://www.sec.gov/Archives/edgar/data/101538/000110465926098593/tm2623553d1_ex99-1.htm", "accession": "0001104659-26-098593", "kind": "sec-filing", "publicationDate": "2026-08-19" },
+   "additionalSources": [ { "title": "USAC Form 10-Q, September 30, 2026, Note 17 and Note 19", "url": "https://www.sec.gov/Archives/edgar/data/101538/000110465926126202/uamy-20260930x10q.htm", "accession": "0001104659-26-126202", "kind": "sec-filing", "publicationDate": "2026-11-12" } ]
+  },
+  {
+   "id": "dla-deliveries",
+   "date": "2026-09-30",
+   "dateLabel": "30 SEP",
+   "headline": "Deliveries to the DLA",
+   "printed": "Four MIL-SPEC ingot loads, about 163,000 lb, delivered.",
+   "status": "Shipments reported",
+   "facts": [
+    "Third-quarter update on antimony ingot shipments to the Defense Logistics Agency under the existing sole-source supply contract.",
+    "Loads 1–4, about 163,000 lb, delivered; loads 5–7, about 113,000 lb, in transit; further lots produced and awaiting sampling. The schedule totals about 396,000 lb and $12.3 million.",
+    "Revenue is recognized on formal acceptance. The September 30, 2026 Form 10-Q and results release report loads 1–4, 162,327 lb, accepted in the third quarter for about $5.1 million; loads 5–7, about 113,000 lb and $3.6 million, were accepted and paid in October."
+   ],
+   "qualification": "A delivery schedule, not recognized revenue. The $245 million figure is the contract ceiling, not orders. A company release, not furnished on Form 8-K.",
+   "quote": "an update on the Company's Third Quarter delivery of Military Specification (MIL-SPEC) antimony ingot shipments to the Defense Logistics Agency",
+   "source": { "title": "USAC release, September 30, 2026 (ACCESS Newswire)", "url": "https://usantimony.com/wp-content/uploads/gravity_forms/2-dbc5eb4a0dee7afbc4a7138457de0fdb/2026/09/2026-09-30-DLA-Shipments-to-go-on-website.pdf", "accession": null, "kind": "company-disclosure", "publicationDate": "2026-09-30" },
+   "additionalSources": [ { "title": "USAC Form 10-Q, September 30, 2026, Note 19", "url": "https://www.sec.gov/Archives/edgar/data/101538/000110465926126202/uamy-20260930x10q.htm", "accession": "0001104659-26-126202", "kind": "sec-filing", "publicationDate": "2026-11-12" }, { "title": "USAC Form 8-K, Exhibit 99.1, November 12, 2026", "url": "https://www.sec.gov/Archives/edgar/data/101538/000110465926126237/tm2629635d1_ex99-1.htm", "accession": "0001104659-26-126237", "kind": "sec-filing", "publicationDate": "2026-11-12" } ]
+  },
+  {
+   "id": "nolan-creek-report",
+   "date": "2026-10-26",
+   "dateLabel": "26 OCT",
+   "headline": "Nolan Creek report & mining",
+   "printed": "Technical report published; 1,000-ton bulk-sample excavation began.",
+   "status": "Report and exploration mining",
+   "facts": [
+    "The company announced a technical report defining gold-antimony resources at Nolan Creek, Alaska.",
+    "The September 30, 2026 Form 10-Q (Note 19): exploration activities at the Nolan Creek property began in October 2026 with excavation of a bulk sample of approximately 1,000 tons.",
+    "The material is intended for testing at the Radersburg facility."
+   ],
+   "qualification": "The sample is exploratory; planned processing and sales are not completed production or revenue. Resource estimates are not reserves or realizable value. The book follows the 10-Q; the November 12 release says the bulk sample is still being planned subject to MSHA processes, and on the call management described awaiting MSHA approval to go underground.",
+   "quote": "Mining Operations Commenced Earlier this Month",
+   "source": { "title": "USAC Form 8-K, October 26, 2026, Exhibit 99.2", "url": "https://www.sec.gov/Archives/edgar/data/101538/000110465926118600/tm2628217d1_ex99-2.htm", "accession": "0001104659-26-118600", "kind": "sec-filing", "publicationDate": "2026-10-26" },
+   "additionalSources": [{ "title": "USAC Form 10-Q, September 30, 2026, Note 19", "url": "https://www.sec.gov/Archives/edgar/data/101538/000110465926126202/uamy-20260930x10q.htm", "accession": "0001104659-26-126202", "kind": "sec-filing", "publicationDate": "2026-11-12" }, { "title": "USAC announcement, October 26, 2026", "url": "https://www.newswire.com/news/united-states-antimony-announces-completion-of-new-technical-report-on-nolan", "accession": null, "kind": "company-disclosure", "publicationDate": "2026-10-26" }]
+  }
+ ]
+}

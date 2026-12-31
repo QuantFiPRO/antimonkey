@@ -1,0 +1,141 @@
+/* ─── Toolbar (the content panel's toolbar row, via <PageToolbar>) ───
+   Mode and All Months lead, the month nav is centred over the grid, and the
+   month's actions close the row. Controls are sized like the rest of the
+   app's toolbar controls: 24px, borderless until hovered, nothing boxed. */
+.cal-toolbar-start,
+.cal-toolbar-end {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.cal-toolbar-end {
+  margin-left: auto;
+}
+
+.cal-mode-option {
+  gap: 5px;
+  font-size: var(--fs-dense);
+  font-weight: 600;
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+.cal-mode-logo {
+  display: block;
+  flex: 0 0 auto;
+  width: 14px;
+  height: 14px;
+  object-fit: cover;
+}
+
+/* Grid-centred variant: useGridCenteredNav sets the nav's `left` (inline) to
+   the grid's centre in this toolbar's coordinates; the region right of it is
+   the remaining toolbar space. */
+.cal-toolbar-centered {
+  position: relative;
+}
+
+.cal-toolbar-centered .cal-month-nav-centered {
+  position: absolute;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  white-space: nowrap;
+}
+
+.cal-toolbar-centered .cal-toolbar-figures {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 60%;
+  right: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 0;
+  overflow: hidden;
+}
+
+.cal-back-btn {
+  display: inline-flex;
+  align-items: center;
+  height: var(--ctl-h);
+  padding: 0 8px;
+  font-size: var(--fs-dense);
+  font-weight: 600;
+  letter-spacing: 0.2px;
+  line-height: 1;
+  white-space: nowrap;
+  color: var(--text-tertiary);
+  background: transparent;
+  border: 1px solid transparent;
+  cursor: pointer;
+  transition: color 0.12s ease, background-color 0.12s ease;
+}
+
+.cal-back-btn:hover {
+  color: var(--text-primary);
+  background: var(--wash-hover);
+}
+
+.cal-back-btn:active {
+  background: var(--wash-press);
+}
+
+.cal-month-nav {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+/* Every month label is as wide as the widest one ("September 2026" is 113px
+   at 15px/600), so paging never nudges the arrows or the centring. */
+.cal-month-nav .container-title {
+  min-width: 150px;
+  text-align: center;
+}
+
+.cal-toolbar .cal-add-day.ant-select {
+  flex: none;
+  min-width: 52px;
+  height: var(--ctl-h);
+  box-sizing: border-box;
+  align-self: center;
+  display: inline-flex;
+  align-items: center;
+  color: var(--text-secondary);
+  font-size: var(--fs-dense);
+}
+.cal-add-event { height: var(--ctl-h); align-self: center; }
+
+.cal-nav-arrow {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: var(--ctl-h);
+  height: var(--ctl-h);
+  padding: 0;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1;
+  color: var(--text-muted);
+  background: transparent;
+  border: 1px solid transparent;
+  cursor: pointer;
+  transition: color 0.12s ease, background-color 0.12s ease;
+}
+
+.cal-nav-arrow:hover:not(:disabled) {
+  color: var(--text-primary);
+  background: var(--wash-hover);
+}
+
+.cal-nav-arrow:active:not(:disabled) {
+  background: var(--wash-press);
+}
+
+.cal-nav-arrow-disabled {
+  opacity: 0.3;
+  cursor: not-allowed;
+}

@@ -1,0 +1,243 @@
+/* ========== HISTORICAL PAGE ========== */
+/* No toolbar: the table's scroller runs to the panel's top edge (as it does
+   to the bottom), and starts its column heads 16px down inside it. */
+.app-panel-body:has(> .historical-page) {
+  padding-top: 0;
+}
+
+.historical-page {
+  height: 100%;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  color: var(--text-primary);
+  font-variant-numeric: tabular-nums;
+}
+
+/* The table is the page: no card, border or background of its own, only the
+   rows. It scrolls down, never across — see the column plan below. */
+.hist-table-scroll {
+  container: hist / inline-size;
+  flex: 1;
+  min-height: 0;
+  overflow-x: hidden;
+  overflow-y: auto;
+  padding-top: 16px;
+  /* Windowed rows are absolutely predictable in height; keep the browser from
+     trying to be clever about scroll anchoring while the slice swaps out. */
+  overflow-anchor: none;
+}
+
+/* The scrollbar is the shared edge bar (`am-edge-scroll`, primitives.css). */
+
+.hist-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  table-layout: fixed;
+  /* Body size (12px): with the options columns gone the table has room to read. */
+  font-size: var(--fs-body);
+}
+
+/* ---- column plan ----
+   Every width is the widest header label or value that column can hold (Segoe
+   UI metrics) at the 12px body size, plus 12px of padding. All thirteen need 1016px. Narrower than that,
+   the least decision-critical columns step out in a fixed order instead of the
+   table scrolling sideways. The 52W column absorbs spare width, keeping Date,
+   Close and Move % together instead of spreading that group across the page. */
+.hist-table th.c-date { width: 191px; }
+.hist-table th.c-move { width: 76px; }
+.hist-table th.c-close { width: 56px; }
+.hist-table th.c-cap { width: 72px; }
+.hist-table th.c-capchange { width: 72px; }
+.hist-table th.c-r52 { width: 172px; }
+.hist-table th.c-dollar { width: 53px; }
+.hist-table th.c-volume { width: 59px; }
+.hist-table th.c-rvol { width: 47px; }
+.hist-table th.c-avg5 { width: 56px; }
+.hist-table th.c-avg15 { width: 60px; }
+.hist-table th.c-range { width: 53px; }
+.hist-table th.c-sigma { width: 49px; }
+
+@container hist (width < 1016px) { .hist-table .c-capchange { display: none; } }
+@container hist (width < 944px) { .hist-table .c-cap { display: none; } }
+@container hist (width < 872px) { .hist-table .c-avg15 { display: none; } }
+@container hist (width < 812px) { .hist-table .c-avg5 { display: none; } }
+@container hist (width < 756px) { .hist-table .c-range { display: none; } }
+@container hist (width < 703px) { .hist-table .c-dollar { display: none; } }
+@container hist (width < 650px) { .hist-table .c-rvol { display: none; } }
+@container hist (width < 603px) { .hist-table .c-sigma { display: none; } }
+@container hist (width < 554px) { .hist-table .c-r52 { display: none; } }
+@container hist (width < 600px) {
+  .hist-table .today-chip, .hist-table .streak-chip { display: none; }
+  .hist-table th.c-date { width: 88px; }
+}
+/* Date, move, close and volume need 291px. Keep close on smaller phones. */
+@container hist (width < 291px) { .hist-table .c-volume { display: none; } }
+@container hist (width < 232px) {
+  .hist-table th.c-date { width: auto; }
+}
+
+/* Header: quiet caps on the page's own black (it has to be opaque to stay
+   sticky over the rows), a hairline under it and nothing boxed around it.
+   Hover lifts the ink a step and lays the neutral wash over the black; the
+   sorted column takes the primary ink. */
+.hist-table th {
+  position: sticky;
+  top: 0;
+  z-index: 3;
+  height: 28px;
+  padding: 0 6px;
+  color: var(--text-muted);
+  background: var(--bg-primary);
+  border-bottom: 1px solid var(--border-color);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.6px;
+  text-align: left;
+  text-transform: uppercase;
+  white-space: nowrap;
+  cursor: pointer;
+  user-select: none;
+  transition: color 0.12s ease;
+}
+
+.hist-table th:hover {
+  color: var(--text-secondary);
+  background-image: linear-gradient(var(--wash-hover), var(--wash-hover));
+}
+
+.hist-table th.sorted { color: var(--text-primary); }
+.hist-table th.num { text-align: right; }
+/* Leave a visible gutter before the progress bar while the other columns
+   retain their compact widths. 172px above is its minimum column budget. */
+.hist-table th.c-r52 { width: auto; text-align: center; }
+.hist-table th.c-r52, .hist-table td.c-r52 {
+  padding-left: 40px;
+  text-align: center;
+}
+/* Uppercasing σ would print Σ — a sum, not a standard deviation. */
+.hist-table th.c-sigma { text-transform: none; font-size: 11px; }
+
+.hist-table .th-label { position: relative; }
+.hist-table th i { margin-left: 5px; font-size: 7px; font-style: normal; }
+/* On a right-aligned figure column the arrow sits just left of the label, in
+   space the label is not using, so marking the sort never costs a column any
+   width. */
+.hist-table th.num i {
+  position: absolute;
+  right: calc(100% + 3px);
+  top: 50%;
+  margin-left: 0;
+  transform: translateY(-50%);
+  font-size: 6px;
+}
+
+.hist-table td {
+  height: 28px; /* ROW_HEIGHT in Historical.tsx — keep in sync */
+  padding: 0 6px;
+  color: var(--text-secondary);
+  border-bottom: 1px solid var(--line-soft);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.hist-table td.num { text-align: right; }
+.hist-table .date-cell { color: var(--text-primary); }
+
+/* The wash is a background-image, so it lays over the cells that carry their
+   own emphasis tint (background-colour) instead of replacing it: the whole
+   row lights evenly. The windowing spacers never do. */
+.hist-table tbody tr:not(.spacer):hover td {
+  background-image: linear-gradient(var(--wash-hover), var(--wash-hover));
+}
+
+/* ---- emphasis ramps ----
+   Gray is the resting state. Colour only appears when a value is genuinely
+   notable, so a scan down the table lands on the outliers, not on decoration. */
+
+.hist-table td.strong { color: var(--text-primary); }
+
+/* Reuse the spot-change pill's bevel, border and direction colours. Static
+   history keeps plain numerals instead of mounting a live quote per row. */
+.hist-move-pill {
+  border-radius: 999px;
+}
+.quote-change-pill.hist-move-pill {
+  height: 16px;
+  padding-inline: 5px;
+  font-size: 10px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+.hist-table .cap-up { color: var(--accent-green); }
+.hist-table .cap-down { color: var(--accent-red); }
+
+/* dollar volume: cyan only for a trailing 3-month / 1-year record */
+.hist-table .dollar { color: var(--text-secondary); }
+.hist-table .dollar.t1 { color: #3fa9c4; }
+.hist-table .dollar.t2 { color: #22d3ee; background-color: rgba(34, 211, 238, 0.1); }
+
+/* raw volume + its multiple: amber to hot orange as the tape heats up */
+.hist-table .vol { color: var(--text-secondary); }
+.hist-table .vmult { color: var(--text-muted); }
+.hist-table .vol.t1, .hist-table .vmult.t1 { color: #c08a3c; }
+.hist-table .vol.t2, .hist-table .vmult.t2 { color: #aa85ed; }
+.hist-table .vol.t3, .hist-table .vmult.t3 { color: #d0a2ff; background-color: rgba(168, 85, 247, 0.1); }
+
+/* rolling averages: only an expanding tape earns colour */
+.hist-table .trend { color: var(--text-muted); }
+.hist-table .trend.up { color: #d0a24f; }
+.hist-table .trend.down { color: #5f5f5f; }
+
+/* range: amber ramp for violent intraday sessions */
+.hist-table .range { color: var(--text-muted); }
+.hist-table .range.t1 { color: #a8823a; }
+.hist-table .range.t2 { color: #e0b03c; }
+.hist-table .range.t3 { color: #ffd15c; background-color: rgba(255, 209, 92, 0.09); }
+
+/* sigma: violet past 2, full purple past the 3-sigma line, brightest past 5 */
+.hist-table .sigma { color: var(--text-muted); }
+.hist-table .sigma.t1 { color: #8d6fc4; }
+.hist-table .sigma.t2 { color: #a855f7; font-weight: 700; }
+.hist-table .sigma.t3 {
+  color: #c77dff;
+  background-color: rgba(168, 85, 247, 0.14);
+  font-weight: 700;
+}
+
+.hist-table td.none { color: var(--text-faint); }
+
+/* 52-week range: a square track the width of the cell, filled from the left to
+   where the close sat between the 52-week low and high. The red → amber → green
+   ramp spans the whole track and the fill only uncovers it, so a close near the
+   low shows red alone and one at the high shows the full ramp. */
+.hist-table td.c-r52 { vertical-align: middle; }
+.hist-table .c-r52 .none { color: var(--text-faint); }
+
+/* Match the move badges while keeping both labels inside the date column. */
+.quote-change-pill.hist-move-pill.today-chip,
+.quote-change-pill.hist-move-pill.streak-chip {
+  margin-left: 3px;
+  padding-inline: 4px;
+  font-size: 9px;
+  letter-spacing: 0;
+}
+.quote-change-pill.hist-move-pill.today-chip { color: var(--text-primary); }
+
+/* spacer rows that stand in for the un-rendered slice */
+.hist-table tr.spacer td {
+  padding: 0;
+  border: 0;
+  background: transparent;
+}
+
+.hist-table tr.suspect td {
+  color: #f6bb55;
+  background-color: rgba(245, 158, 11, 0.055);
+  font-style: italic;
+}
+
+/* `.am-empty` draws the line; the page gives it the full height. */
+.hist-empty { flex: 1; }

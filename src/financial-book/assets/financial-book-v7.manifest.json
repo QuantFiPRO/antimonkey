@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "prototypeVersion": "v7",
+  "asset": "financial-book-v7.glb",
+  "bytes": 4287012,
+  "sha256": "8916f1f44115efc9d4c3eee6de3103b9d089d99ef9d9d6ccd98d67b6e8d72d1f",
+  "contentFree": true,
+  "thirdPartyPhotographs": false,
+  "compression": "EXT_meshopt_compression, lossless (no quantization or filters)",
+  "uncompressedBytes": 7439116,
+  "contentSha256": "d05fe356a8381dcefaddf0c7901d3cba958a382ebfc454d062703aa4c84e6281",
+  "geometryContractSha256": "128b050f1f250768c9debce1f1568a41fb3b21a0c91ba9cec603a0c62a2e524c",
+  "buildSourceHashes": {
+    "references/financial-book/blender-v2/scripts/make_materials.py": "0de23dcb38bb24735d8a554e581529840ffee13f214818a0e8309f0a96713280",
+    "references/financial-book/blender-v7/scripts/build_book.py": "2636bb0f92b28bd94190c71817b8aeb30cb24d46825d1c23202388c7e1b2c18b",
+    "references/financial-book/blender-v7/scripts/make_materials.py": "ddd186a97fd1c95a707315741784acf039a9d769cc779fdc245fb1ecbee943fd",
+    "scripts/financial-book/layout/write-model-layout.mjs": "c87b7004def4f6288be886b2efca4522facc1ad9f2a1aaa10680afd1f80568a1"
+  },
+  "sourceHashNormalization": "UTF-8 with CRLF normalized to LF",
+  "generatedBy": "Blender 4.5.14 LTS; Python 3.12.8; NumPy 2.2.6; Pillow 12.3.0; meshoptimizer 1.1.1",
+  "reproduction": "pnpm financial-book:model (installed tool paths documented in references/financial-book/blender-v7/HANDOFF.md)"
+}

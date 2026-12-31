@@ -1,0 +1,76 @@
+/* ---- Header search -----------------------------------------------------------
+   One icon at the right end of the column headers. Open, the field lies over the
+   whole header row. The field stays mounted (only transparent) while closed so a
+   tap can focus it and raise a phone's keyboard in the same gesture. */
+.transcripts-header-search {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.transcripts-search-toggle,
+.transcripts-search-close {
+  flex: none;
+  width: 28px;
+  height: 28px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-muted);
+}
+
+.transcripts-search-toggle {
+  pointer-events: auto;
+  position: absolute;
+  top: 50%;
+  right: 4px;
+  transform: translateY(-50%);
+}
+
+.transcripts-search-toggle:hover,
+.transcripts-search-close:hover { color: var(--text-primary); background: var(--wash-hover); }
+.transcripts-search-toggle svg { width: 14px; height: 14px; }
+.transcripts-search-close svg { width: 13px; height: 13px; }
+
+/* A query kept after the field folds away still sorts the rows; the icon says so. */
+.transcripts-header-search.has-query .transcripts-search-toggle { color: var(--accent-red); }
+
+.transcripts-search-bar {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 0 4px 0 10px;
+  background: var(--bg-primary);
+  color: var(--text-muted);
+  font-weight: 400;
+  letter-spacing: normal;
+  text-transform: none;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 120ms ease;
+}
+
+.transcripts-header-search.is-open .transcripts-search-bar { opacity: 1; pointer-events: auto; }
+.transcripts-header-search.is-open .transcripts-search-toggle { visibility: hidden; }
+.transcripts-search-bar > svg { flex: none; width: 14px; height: 14px; }
+
+.transcripts-search-summary {
+  flex: none;
+  font-size: var(--fs-dense);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+/* The word-count column's caption would sit under the icon once it narrows. */
+.transcripts-grid[data-title-fit="compact-length"] .transcript-length-heading > span { visibility: hidden; }
+
+/* iOS zooms the page into any field set below 16px when it takes focus. */
+@media (hover: none) and (pointer: coarse) {
+  .transcripts-search-bar .am-search-input { font-size: 16px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .transcripts-search-bar { transition: none; }
+}

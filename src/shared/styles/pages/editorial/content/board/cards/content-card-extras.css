@@ -1,0 +1,206 @@
+/* ─── Link chips ────────────────────────────────────────────── */
+/* A bare URL is collapsed to host + the identifying path segment; clicking hands
+   it to the OS browser, since a Tauri webview would navigate the app away. The chip
+   sits inside the line box of the prose around it rather than stretching it. */
+
+.content-link-chip {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 4px;
+  max-width: 100%;
+  padding: 0 6px;
+  border: 1px solid var(--accent-link-edge);
+  border-radius: 0;
+  background: var(--accent-link-wash);
+  color: var(--accent-link);
+  font-size: 0.94em;
+  line-height: 1.4;
+  text-decoration: none;
+  vertical-align: baseline;
+  overflow: hidden;
+}
+
+.content-link-chip-label {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.content-link-glyph {
+  width: 0.72em;
+  height: 0.72em;
+  flex-shrink: 0;
+  opacity: 0.7;
+  align-self: center;
+}
+
+a.content-link-chip-live {
+  cursor: pointer;
+  transition: border-color 0.12s ease, background-color 0.12s ease, color 0.12s ease;
+}
+
+a.content-link-chip-live:hover {
+  border-color: var(--accent-link);
+  background: var(--accent-link-glow);
+  color: var(--accent-link-hover);
+}
+
+/* ─── Card extras ───────────────────────────────────────────── */
+
+.content-card-md {
+  max-width: none;
+  margin: 0;
+  padding: 0;
+  font-size: 12px;
+  line-height: 1.52;
+  text-align: left;
+}
+
+.content-card-md .content-link-chip {
+  padding: 0 5px;
+  font-size: 0.95em;
+}
+
+.content-card-pin {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  display: flex;
+  padding: 4px;
+  border-radius: 0;
+  background: rgba(0, 0, 0, 0.55);
+  color: var(--accent-red);
+  pointer-events: none;
+}
+
+.content-card-pinned {
+  border-color: rgba(200, 0, 0, 0.4);
+}
+
+/* An antd Dropdown anchored at the pointer. The panel, its hairline and its rows come
+   from the app-wide dropdown (antd-bridge.css); these rules only fix the width the
+   anchor clamp in Content.tsx allows for and lay out the icon / hint in each row. */
+.content-card-menu .ant-dropdown-menu {
+  width: 202px;
+}
+
+.content-card-menu-item.ant-dropdown-menu-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  min-height: 26px;
+  margin: 0;
+  padding: 4px 10px;
+  color: var(--text-secondary);
+  font-size: var(--fs-body);
+  line-height: 18px;
+}
+
+.content-card-menu-item.ant-dropdown-menu-item:hover,
+.content-card-menu-item.ant-dropdown-menu-item-active {
+  background: var(--wash-hover);
+  color: var(--text-primary);
+}
+
+/* the note's current shape */
+.content-card-menu-item.ant-dropdown-menu-item.selected {
+  background: var(--wash-selected);
+  color: var(--text-primary);
+}
+
+.content-card-menu-label.ant-dropdown-menu-item {
+  min-height: 0;
+  margin: 8px 10px 4px;
+  padding: 0;
+  background: transparent;
+  color: var(--text-muted);
+  font-size: var(--fs-caption);
+  font-weight: 700;
+  letter-spacing: var(--tracking-caps);
+  line-height: 1.2;
+  text-transform: uppercase;
+  cursor: default;
+}
+
+.content-card-menu-item .ant-dropdown-menu-title-content {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+}
+
+.content-card-menu-size small {
+  margin-left: auto;
+  color: var(--text-muted);
+  font-size: var(--fs-meta);
+}
+
+.content-spotlight-meta {
+  position: absolute;
+  top: calc(100% + 10px);
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  max-width: 100%;
+  height: var(--ctl-h-lg);
+  padding: 0 10px;
+  border: 1px solid var(--line-strong);
+  border-radius: 0;
+  background: var(--surface-raised);
+  color: var(--text-muted);
+  font-size: var(--fs-dense);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.25s ease 0.12s;
+}
+
+.content-spotlight-meta.visible {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.content-meta-nav {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: var(--ctl-h-sm);
+  height: var(--ctl-h-sm);
+  color: var(--text-secondary);
+  transition: color 0.12s ease, background-color 0.12s ease;
+}
+
+.content-meta-nav:hover {
+  color: var(--text-primary);
+  background: var(--wash-hover);
+}
+
+.content-meta-count {
+  color: var(--text-secondary);
+  font-variant-numeric: tabular-nums;
+  font-weight: 600;
+}
+
+.content-meta-sep {
+  width: 3px;
+  height: 3px;
+  border-radius: 0;
+  background: currentColor;
+  opacity: 0.5;
+}
+
+/* ─── Rail states ───────────────────────────────────────────── */
+
+.content-spotlight-rail.visible .content-rail-btn.content-rail-pinned {
+  border-color: var(--accent-red);
+  color: var(--accent-red);
+}
+
+.content-spotlight-rail.visible .content-rail-btn.content-rail-armed {
+  border-color: var(--accent-link);
+  color: var(--accent-link-hover);
+}

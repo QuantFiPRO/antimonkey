@@ -1,0 +1,228 @@
+/* ========== TIMELINE ==========
+   The dp.gg serpentine, in Antimonkey's black and red. One 3px track snakes
+   down the page with square turns; cards stand on stems above it at three
+   staggered heights. Behind today everything drops to grey — the track, the
+   stems, the dots, the dates — and ahead of today it runs red, so the red
+   stretch of the snake is literally what is still to come. Square dots, square
+   cards, a square ping on the next event. */
+
+.timeline-page {
+  height: 100%;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.timeline-load-status { padding: 4px 8px; color: var(--text-muted); font-size: var(--fs-dense); }
+.timeline-transcript-card { cursor: pointer; text-align: left; font-family: inherit; }
+.timeline-transcript-card:focus-visible { outline: 1px solid #aaa; outline-offset: 2px; }
+.timeline-undated { display: flex; flex-wrap: wrap; gap: 12px; padding: 16px 8px; color: var(--text-secondary); }
+.timeline-undated > span { width: 100%; }
+.timeline-undated > button { padding: 8px; color: inherit; cursor: pointer; font-family: inherit; text-align: left; }
+
+/* No toolbar: the scroller runs to the panel's top edge, padding the inset
+   back inside so the first row starts where it did. */
+.app-panel-body:has(> .timeline-page) {
+  padding-top: 0;
+}
+
+.timeline-scroll {
+  flex: 1;
+  min-height: 0;
+  overflow-x: hidden;
+  overflow-y: auto;
+  /* The bar's room is always reserved: the board is measured once, before the
+     first paint, and must not narrow when the history overflows the panel. */
+  scrollbar-gutter: stable;
+  /* Four rows run past a 800px window: the bottom pad keeps the last row's
+     TODAY label and year ticks clear of the edge once scrolled to the end. */
+  padding: calc(8px + var(--panel-pad, 24px)) 0 14px;
+}
+
+/* The scrollbar is the shared edge bar (`am-edge-scroll`, primitives.css). */
+
+.timeline-board {
+  position: relative;
+  padding-top: 28px;
+}
+
+.timeline-brand {
+  position: absolute;
+  top: 0;
+  left: 8px;
+  z-index: 2;
+  opacity: 0.55;
+  pointer-events: none;
+  line-height: 0;
+}
+
+.timeline-row {
+  position: relative;
+}
+
+/* ---- Track ---- */
+.timeline-track,
+.timeline-connector {
+  position: absolute;
+  background: var(--accent-red);
+}
+
+.timeline-track.past,
+.timeline-connector.past {
+  background: #3a3a3a;
+}
+
+/* ---- Events ---- */
+.timeline-event {
+  --timeline-card-min-width: 92px;
+  --timeline-card-max-width: 252px;
+  position: absolute;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: max-content;
+  min-width: var(--timeline-card-min-width);
+  max-width: var(--timeline-card-max-width);
+}
+
+.timeline-event:hover {
+  z-index: 5;
+}
+
+.timeline-card {
+  flex-shrink: 0;
+  width: max-content;
+  min-width: var(--timeline-card-min-width);
+  max-width: var(--timeline-card-max-width);
+  padding: 5px 7px 0;
+  overflow: hidden;
+  background: rgba(8, 8, 8, 0.94);
+  border: 1px solid rgba(200, 0, 0, 0.55);
+  transition: border-color 0.12s ease, background-color 0.12s ease;
+}
+
+.timeline-date {
+  display: flex;
+  align-items: baseline;
+  gap: 5px;
+  line-height: 12px;
+  white-space: nowrap;
+}
+
+.timeline-date-day {
+  font-size: var(--fs-meta);
+  font-weight: 700;
+  letter-spacing: 0.07em;
+  color: var(--focus-ring);
+  font-variant-numeric: tabular-nums;
+}
+
+.timeline-date-year {
+  font-size: var(--fs-caption);
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  color: var(--text-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.timeline-certainty {
+  font-size: var(--fs-caption);
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  color: var(--text-muted);
+}
+
+.timeline-title {
+  margin-top: 3px;
+  font-size: var(--fs-dense);
+  font-weight: 600;
+  line-height: 13px;
+  color: var(--text-primary);
+  max-width: calc(var(--timeline-card-max-width) - 16px);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.timeline-event.estimated .timeline-card {
+  border-style: dashed;
+}
+
+.timeline-event.target .timeline-card {
+  border-color: var(--text-muted);
+}
+
+.timeline-stem {
+  flex-shrink: 0;
+  width: 1px;
+  background: rgba(200, 0, 0, 0.75);
+}
+
+.timeline-dot {
+  position: absolute;
+  left: calc(50% - 4.5px);
+  width: 9px;
+  height: 9px;
+  background: var(--accent-red);
+}
+
+.timeline-event:hover .timeline-card {
+  border-color: var(--text-primary);
+}
+
+/* Behind today: grey throughout, lifting back to full ink on hover. */
+.timeline-event.past .timeline-card {
+  background: rgba(8, 8, 8, 0.8);
+  border-color: var(--line);
+}
+
+.timeline-event.past .timeline-date-day {
+  color: var(--text-muted);
+}
+
+.timeline-event.past .timeline-date-year {
+  color: var(--text-faint);
+}
+
+.timeline-event.past .timeline-title {
+  color: var(--text-tertiary);
+}
+
+.timeline-event.past .timeline-stem,
+.timeline-event.past .timeline-dot {
+  background: #4a4a4a;
+}
+
+.timeline-event.past:hover .timeline-card {
+  border-color: var(--line-strong);
+}
+
+.timeline-event.past:hover .timeline-title {
+  color: var(--text-primary);
+}
+
+/* The next event (or today's): a lit card and a square ping on its dot. */
+.timeline-event.next .timeline-card {
+  border-color: var(--accent-red);
+  background: linear-gradient(var(--wash-accent), var(--wash-accent)), rgba(8, 8, 8, 0.94);
+}
+
+.timeline-event.next .timeline-dot::after {
+  content: "";
+  position: absolute;
+  inset: -1px;
+  border: 1px solid var(--focus-ring);
+  animation: timeline-ping 2s ease-out infinite;
+}
+
+@keyframes timeline-ping {
+  from {
+    transform: scale(1);
+    opacity: 0.9;
+  }
+  to {
+    transform: scale(2.8);
+    opacity: 0;
+  }
+}

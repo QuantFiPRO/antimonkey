@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#111111" />
+    <link rel="icon" type="image/x-icon" href="/brand/antimonkey.ico" />
+    <link rel="icon" type="image/png" sizes="64x64" href="/brand/antimonkey-icon.png" />
+    <link rel="preload" href="../src/assets/fonts/BlackOpsOne-Regular.ttf" as="font" type="font/ttf" crossorigin />
+    <!-- The page canvas is the shell frame's charcoal (--surface-shell), so the
+         area a phone browser paints outside the page (behind its toolbar, the
+         home indicator) continues the frame instead of ending in a black band. -->
+    <style>html, body, #root { margin: 0; width: 100%; height: 100%; background: #111111; }</style>
+    <title>Antimonkey: All the UAMY and antimony research. All the time. For free.</title>
+    <meta name="description" content="The entire US Antimony (UAMY) story in one free place: company timeline, antimony atlas, 3D smelter model, 3D financial book, transcripts and live charts." />
+    <meta property="og:site_name" content="Antimonkey" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://antimonkey.app/" />
+    <meta property="og:title" content="Antimonkey: All the UAMY and antimony research. All the time. For free." />
+    <meta property="og:description" content="The entire US Antimony (UAMY) story in one free place: company timeline, antimony atlas, 3D smelter model, 3D financial book, transcripts and live charts." />
+    <meta property="og:image" content="https://antimonkey.app/brand/social-preview.png" />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Antimonkey: the entire UAMY story in one place, with a two-year UAMY price chart." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Antimonkey: All the UAMY and antimony research. All the time. For free." />
+    <meta name="twitter:description" content="The entire US Antimony (UAMY) story in one free place: company timeline, antimony atlas, 3D smelter model, 3D financial book, transcripts and live charts." />
+    <meta name="twitter:image" content="https://antimonkey.app/brand/social-preview.png" />
+    <meta name="twitter:image:alt" content="Antimonkey: the entire UAMY story in one place, with a two-year UAMY price chart." />
+  </head>
+
+  <body>
+    <div id="root"></div>
+    <script type="module" src="./main.ts"></script>
+  </body>
+</html>

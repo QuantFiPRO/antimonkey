@@ -1,0 +1,63 @@
+/* ---- Under the track ---- */
+.timeline-today,
+.timeline-year {
+  position: absolute;
+  width: 0;
+}
+
+.timeline-today-bar {
+  position: absolute;
+  left: -1px;
+  top: 0;
+  width: 2px;
+  height: 14px;
+  background: var(--focus-ring);
+}
+
+.timeline-today-link {
+  position: absolute;
+  top: 16px;
+  height: 1px;
+  background: var(--accent-red);
+}
+
+.timeline-today-label {
+  position: absolute;
+  top: 22px;
+  padding: 2px 5px;
+  font-size: var(--fs-caption);
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  line-height: 1.2;
+  white-space: nowrap;
+  color: #ffffff;
+  background: var(--accent-red);
+}
+
+
+.timeline-year-tick {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 1px;
+  height: 7px;
+  background: var(--text-faint);
+}
+
+.timeline-year-label {
+  position: absolute;
+  top: 9px;
+  transform: translateX(-50%);
+  font-size: var(--fs-caption);
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: var(--text-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .timeline-event.next .timeline-dot::after {
+    animation: none;
+    opacity: 0;
+  }
+}

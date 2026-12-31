@@ -1,0 +1,1806 @@
+{
+  "checked": "2026-10-10",
+  "baselineCommit": "8113c1c",
+  "supersedes": "Nothing: the 2026-10-05 strategic and inventory audits remain historical artifacts. Rows revised here are checked against this file instead.",
+  "addedNodes": [
+    "american-antimony-project",
+    "stibium-creek",
+    "reelement-marion",
+    "frontier-antimony-refinery"
+  ],
+  "addedDefaultNodes": 4,
+  "revisedNodes": [
+    "thompson-falls",
+    "madero",
+    "stibnite-hill",
+    "radersburg-mill",
+    "bolivia-hydromet",
+    "antimony-jv",
+    "galena",
+    "sunshine-antimony",
+    "campine-beerse",
+    "sohar-antimony",
+    "treasure-creek"
+  ],
+  "siteCount": 4044,
+  "defaultSiteCount": 78,
+  "links": {
+    "added": [
+      "galena>teck-trail"
+    ],
+    "revised": [
+      "stibnite-hill>radersburg-mill",
+      "bolivia-hydromet>thompson-falls"
+    ],
+    "activeAfter": [
+      "stibnite-hill>radersburg-mill",
+      "radersburg-mill>thompson-falls",
+      "radersburg-mill>madero",
+      "bolivia-hydromet>thompson-falls",
+      "galena>teck-trail"
+    ]
+  },
+  "nodes": [
+    {
+      "id": "american-antimony-project",
+      "action": "ADD",
+      "operator": "Xtra Energy Corp. (American Antimony)",
+      "operatorLabel": "Xtra Energy Corp. / American Antimony Inc.",
+      "country": "US",
+      "after": {
+        "name": "American Antimony Project · Bernice Canyon",
+        "kind": "project",
+        "role": null,
+        "status": "Exploration · 2025 drilling; small-mine permitting initiated",
+        "operatingState": "exploration",
+        "activity": null,
+        "at": [
+          -117.7804,
+          39.7658
+        ],
+        "locationPrecision": "approximate",
+        "locationNote": "Claim-block centre from the July 2024 NI 43-101 report (UTM Zone 11 433161 E / 4402055 N; datum not stated). The historic Antimony King (MRDS 10148837) and Arrance (MRDS 10045383) workings lie inside the block and stay separate archival records.",
+        "capacity": null,
+        "additionalCapacities": [],
+        "products": [],
+        "strategicTier": "minor",
+        "defaultLayer": "strategic"
+      },
+      "measurementEvidence": {
+        "grade": {
+          "text": "1.46% Sb over 87 m · drill interval",
+          "basis": "intercept",
+          "source": "https://www.americanantimony.com/_files/ugd/248e86_420ed00547574dd7a26ee2c1fa34086a.pdf",
+          "asOf": "2025-10-03",
+          "note": "Company-reported RC hole BC25-03, downhole length rather than true width. Historic hand-sorted shipments and stockpile assays are not deposit grades."
+        },
+        "amount": {
+          "text": "Resource not reported",
+          "basis": "not-reported",
+          "source": "https://www.americanantimony.com/_files/ugd/28d41c_ff61014e5b404201a147b2c054fd040f.pdf",
+          "asOf": "2024-07-08",
+          "note": "The 2024 NI 43-101 report states the property hosts no mineral resources, historical or compliant. The district's ≈273 t of recorded past antimony production is not remaining resource."
+        }
+      },
+      "sources": [
+        {
+          "id": "xtpt-otc-q2-2026",
+          "title": "Xtra Energy Corp. quarterly report (OTC Disclosure), period ended Jun 30, 2026",
+          "ref": "https://www.otcmarkets.com/file/company/financial-report/594401/content",
+          "captured": "2026-08-12",
+          "checked": "2026-10-10",
+          "legacy": false
+        },
+        {
+          "id": "xtpt-technical-2024",
+          "title": "American Antimony Project NI 43-101 technical report (Nebu Consulting), Jul 8, 2024",
+          "ref": "https://www.americanantimony.com/_files/ugd/28d41c_ff61014e5b404201a147b2c054fd040f.pdf",
+          "captured": "2024-07-08",
+          "checked": "2026-10-10",
+          "legacy": false
+        },
+        {
+          "id": "xtpt-mapping-2024",
+          "title": "American Antimony Project preliminary mapping and sampling report, Sep 12, 2024",
+          "ref": "https://www.americanantimony.com/_files/ugd/28d41c_df44d8dcd661428e9a09362023c2c580.pdf",
+          "captured": "2024-09-12",
+          "checked": "2026-10-10",
+          "legacy": false
+        },
+        {
+          "id": "xtpt-drilling-2025",
+          "title": "American Antimony Phase 1 RC drilling results, Oct 3, 2025",
+          "ref": "https://www.americanantimony.com/_files/ugd/248e86_420ed00547574dd7a26ee2c1fa34086a.pdf",
+          "captured": "2025-10-03",
+          "checked": "2026-10-10",
+          "legacy": false
+        },
+        {
+          "id": "xtpt-mta-2025",
+          "title": "American Antimony Metallurgical Testing Agreement with Silver Opportunity Partners (Sunshine Silver subsidiary), Dec 8, 2025",
+          "ref": "https://www.americanantimony.com/post/american-antimony-corp-signs-metallurgical-testing-agreement-with-silver-opportunity-partners-llc",
+          "captured": "2025-12-08",
+          "checked": "2026-10-10",
+          "legacy": false
+        },
+        {
+          "id": "xtpt-metallurgy-2026",
+          "title": "American Antimony first metallurgical-test results (ALS Kamloops), Mar 9, 2026",
+          "ref": "https://www.americanantimony.com/post/american-antimony-reports-first-mta-results-30-3-sb-average-head-grade-produces-63-sb-concentrate",
+          "captured": "2026-03-09",
+          "checked": "2026-10-10",
+          "legacy": false
+        },
+        {
+          "id": "xtpt-small-mine-2026",
+          "title": "American Antimony initiates Small Mine Permit process, Apr 1, 2026",
+          "ref": "https://www.newsfilecorp.com/release/290822/",
+          "captured": "2026-04-01",
+          "checked": "2026-10-10",
+          "legacy": false
+        },
+        {
+          "id": "xtpt-arrance-2026",
+          "title": "American Antimony: Arrance resource-drilling, bulk-sampling and permitting focus, Oct 7, 2026",
+          "ref": "https://www.newsfilecorp.com/release/317830/",
+          "captured": "2026-10-07",
+          "checked": "2026-10-10",
+          "legacy": false
+        },
+        {
+          "id": "mrds-antimony-king",
+          "title": "USGS MRDS 10148837: Antimony King and Drakin locality (geography only)",
+          "ref": "https://mrdata.usgs.gov/mrds/show-mrds.php?dep_id=10148837",
+          "captured": "2026-10-10",
+          "checked": "2026-10-10",
+          "legacy": false
+        },
+        {
+          "id": "mrds-arrance",
+          "title": "USGS MRDS 10045383: Arrance Prospect locality (geography only)",
+          "ref": "https://mrdata.usgs.gov/mrds/show-mrds.php?dep_id=10045383",
+          "captured": "2026-10-10",
+          "checked": "2026-10-10",
+          "legacy": false
+        }
+      ],
+      "reason": "XTPT's flagship Nevada property was missing. Exploration stage with no mineral resource, production or offtake; pinned at the technical-report claim-block centre while the historic Antimony King / Arrance workings stay archival records."
+    },
+    {
+      "id": "stibium-creek",
+      "action": "ADD",
+      "operator": "Xtra Energy Corp. (American Antimony)",
+      "operatorLabel": "Xtra Energy Corp. / American Antimony Inc.",
+      "country": "US",
+      "after": {
+        "name": "Stibium Creek Project",
+        "kind": "project",
+        "role": null,
+        "status": "Claims acquired 2025 · no work reported",
+        "operatingState": "exploration",
+        "activity": null,
+        "at": [
+          -117.124,
+          39.305
+        ],
+        "locationPrecision": "approximate",
+        "locationNote": "Locality of the patented Bray-Beulah and Hard Luck-Pradier mines (MRDS 10222545, 10246535), which the claims surround. XTPT is not shown to own those patented mines and has not published a claim map; this is not a claim-boundary position.",
+        "capacity": null,
+        "additionalCapacities": [],
+        "products": [],
+        "strategicTier": "minor",
+        "defaultLayer": "strategic"
+      },
+      "measurementEvidence": {
+        "grade": {
+          "text": "Grade not reported",
+          "basis": "not-reported",
+          "source": "https://www.otcmarkets.com/file/company/financial-report/594401/content",
+          "note": "No elemental-antimony grade has been verified. Record-quality ratings and recovery percentages are not ore grades."
+        },
+        "amount": {
+          "text": "Resource not reported",
+          "basis": "not-reported",
+          "source": "https://www.otcmarkets.com/file/company/financial-report/594401/content",
+          "note": "No contained-antimony mineral resource has been verified; absence of a figure does not imply zero antimony."
+        }
+      },
+      "sources": [
+        {
+          "id": "xtpt-otc-q2-2026",
+          "title": "Xtra Energy Corp. quarterly report (OTC Disclosure), period ended Jun 30, 2026",
+          "ref": "https://www.otcmarkets.com/file/company/financial-report/594401/content",
+          "captured": "2026-08-12",
+          "checked": "2026-10-10",
+          "legacy": false
+        },
+        {
+          "id": "xtpt-stibium-creek",
+          "title": "Xtra Energy Stibium Creek acquisition, Lander County, Jul 21, 2025",
+          "ref": "https://www.americanantimony.com/post/xtra-energy-grows-strategic-nevada-footprint-with-1-240-acre-acquisition-in-proven-antimony-corridor",
+          "captured": "2025-07-21",
+          "checked": "2026-10-10",
+          "legacy": false
+        },
+        {
+          "id": "mrds-bray-beulah",
+          "title": "USGS MRDS 10222545: Bray-Beulah Mine locality, patented ground (geography only)",
+          "ref": "https://mrdata.usgs.gov/mrds/show-mrds.php?dep_id=10222545",
+          "captured": "2026-10-10",
+          "checked": "2026-10-10",
+          "legacy": false
+        }
+      ],
+      "reason": "XTPT's second Nevada property (60 claims, 1,240 acres). Pinned at the patented Bray-Beulah locality the claims surround and labelled as such; historic production on patented ground is not attributed to XTPT."
+    },
+    {
+      "id": "reelement-marion",
+      "action": "ADD",
+      "operator": "ReElement Technologies (American Resources affiliate)",
+      "operatorLabel": null,
+      "country": "US",
+      "after": {
+        "name": "ReElement Marion · proposed antimony circuit",
+        "kind": "processing",
+        "role": "chemical",
+        "status": "Antimony circuit proposed (2025) · pilot-scale only to date",
+        "operatingState": "planned",
+        "activity": null,
+        "at": [
+          -85.6591,
+          40.5584
+        ],
+        "locationPrecision": "approximate",
+        "locationNote": "City-level position for ReElement's Marion Advanced Technology Center (former RCA/Thomson plant); facility coordinates were not verified from a filing. The early-2025 antimony pilot ran at ReElement's Noblesville facility, which is not pinned separately.",
+        "capacity": null,
+        "additionalCapacities": [],
+        "products": [
+          "Antimony trisulfide / trioxide (pilot only)"
+        ],
+        "strategicTier": "minor",
+        "defaultLayer": "strategic"
+      },
+      "measurementEvidence": {
+        "grade": {
+          "text": "N/A · facility",
+          "basis": "not-applicable",
+          "source": "https://www.accessnewswire.com/newsroom/en/metals-and-mining/american-resources-and-reelement-technologies-secure-contract-for-multi-million-do-992710",
+          "note": "Facility node: an in-ground ore grade and contained mineral resource do not apply. Processing capacity and product purity are different measurements."
+        },
+        "amount": {
+          "text": "N/A · no in-ground deposit",
+          "basis": "not-applicable",
+          "source": "https://www.accessnewswire.com/newsroom/en/metals-and-mining/american-resources-and-reelement-technologies-secure-contract-for-multi-million-do-992710",
+          "note": "Facility node: an in-ground ore grade and contained mineral resource do not apply. Processing capacity and product purity are different measurements."
+        }
+      },
+      "sources": [
+        {
+          "id": "reelement-tolling-2025",
+          "title": "American Resources / ReElement antimony stibnite tolling agreement and Noblesville pilot, Feb 27, 2025",
+          "ref": "https://www.accessnewswire.com/newsroom/en/metals-and-mining/american-resources-and-reelement-technologies-secure-contract-for-multi-million-do-992710",
+          "captured": "2025-02-27",
+          "checked": "2026-10-10",
+          "legacy": false
+        },
+        {
+          "id": "reelement-tolling-extension-2025",
+          "title": "American Resources / ReElement antimony refining contract extension, May 28, 2025",
+          "ref": "https://www.accessnewswire.com/newsroom/en/metals-and-mining/american-resources-and-reelement-technologies-expand-long-term-antimony-refining-1032501",
+          "captured": "2025-05-28",
+          "checked": "2026-10-10",
+          "legacy": false
+        },
+        {
+          "id": "reelement-marion-2026",
+          "title": "ReElement Marion Phase 1 update: four lines, >16,000 t/y separated products, Mar 26, 2026",
+          "ref": "https://www.accessnewswire.com/newsroom/en/metals-and-mining/reelement-technologies-provides-update-on-marion-rare-earth-and-critical-mineral-1152143",
+          "captured": "2026-03-26",
+          "checked": "2026-10-10",
+          "legacy": false
+        },
+        {
+          "id": "reelement-germanium-2026",
+          "title": "ReElement Marion progress update: initial germanium line, Jun 22, 2026",
+          "ref": "https://www.accessnewswire.com/newsroom/en/metals-and-mining/american-resources-affiliated-holding-reelement-technologies-provides-progress-up-1180074",
+          "captured": "2026-06-22",
+          "checked": "2026-10-10",
+          "legacy": false
+        },
+        {
+          "id": "arec-10k-2025",
+          "title": "American Resources FY2025 10-K: ~19% retained interest in ReElement; no 2025 revenue",
+          "ref": "https://www.sec.gov/Archives/edgar/data/1590715/000147793226003317/arec_10k.htm",
+          "captured": "2026-05-20",
+          "checked": "2026-10-10",
+          "legacy": false
+        }
+      ],
+      "reason": "ReElement's U.S. antimony initiative: a 2025 pilot demonstrated at Noblesville and a proposed Marion circuit. No antimony capacity recorded; multi-mineral nameplates are excluded. City-level position only."
+    },
+    {
+      "id": "frontier-antimony-refinery",
+      "action": "ADD",
+      "operator": "Felix Gold",
+      "operatorLabel": "Frontier Antimony Refinery Corp. · wholly owned by Felix Gold",
+      "country": "US",
+      "after": {
+        "name": "Frontier Antimony Refinery (proposed · site not selected)",
+        "kind": "smelter",
+        "role": "refinery",
+        "status": "Proposed · U.S. site selection pending; H1 2028 target",
+        "operatingState": "planned",
+        "activity": null,
+        "at": [
+          -98.5795,
+          39.8283
+        ],
+        "locationPrecision": "approximate",
+        "locationNote": "No site has been chosen: a Worley/SLR site-selection study is complete and final U.S. selection is pending. This marker is an illustrative country-level position at the geographic centre of the contiguous United States, not a candidate site. Fairbanks, the Seattle ore stockpile and the third-party pilot facility are not the refinery's location.",
+        "capacity": null,
+        "additionalCapacities": [],
+        "products": [
+          "Antimony metal (proposed)"
+        ],
+        "strategicTier": "minor",
+        "defaultLayer": "strategic"
+      },
+      "measurementEvidence": {
+        "grade": {
+          "text": "N/A · facility",
+          "basis": "not-applicable",
+          "source": "https://announcements.asx.com.au/asxpdf/20260611/pdf/070j96dry1c7lm.pdf",
+          "note": "Facility node: an in-ground ore grade and contained mineral resource do not apply. Processing capacity and product purity are different measurements."
+        },
+        "amount": {
+          "text": "N/A · no in-ground deposit",
+          "basis": "not-applicable",
+          "source": "https://announcements.asx.com.au/asxpdf/20260611/pdf/070j96dry1c7lm.pdf",
+          "note": "Facility node: an in-ground ore grade and contained mineral resource do not apply. Processing capacity and product purity are different measurements."
+        }
+      },
+      "sources": [
+        {
+          "id": "frontier-established-2026",
+          "title": "Felix Gold establishes Frontier Antimony Refinery Corp., Jun 11, 2026",
+          "ref": "https://announcements.asx.com.au/asxpdf/20260611/pdf/070j96dry1c7lm.pdf",
+          "captured": "2026-06-11",
+          "checked": "2026-10-10",
+          "legacy": false
+        },
+        {
+          "id": "frontier-quarterly-2026-06",
+          "title": "Felix Gold June 2026 quarterly activities report (design capacity conceptual)",
+          "ref": "https://announcements.asx.com.au/asxpdf/20260731/pdf/0728mp97nnqdzp.pdf",
+          "captured": "2026-07-31",
+          "checked": "2026-10-10",
+          "legacy": false
+        },
+        {
+          "id": "frontier-doe-2026",
+          "title": "Felix Gold: DOE selection for award negotiation, up to US$18M, Aug 19, 2026",
+          "ref": "https://announcements.asx.com.au/asxpdf/20260819/pdf/072xb94sk20h7d.pdf",
+          "captured": "2026-08-19",
+          "checked": "2026-10-10",
+          "legacy": false
+        },
+        {
+          "id": "frontier-pilot-2026",
+          "title": "Felix Gold / Frontier pilot smelting run results, Aug 27, 2026",
+          "ref": "https://announcements.asx.com.au/asxpdf/20260827/pdf/0739tvzcdv8jmg.pdf",
+          "captured": "2026-08-27",
+          "checked": "2026-10-10",
+          "legacy": false
+        },
+        {
+          "id": "frontier-deck-2026-08",
+          "title": "Felix Gold investor presentation: Frontier refinery H1 2028 target, Aug 28, 2026",
+          "ref": "https://announcements.asx.com.au/asxpdf/20260828/pdf/073cz3pflfd8v7.pdf",
+          "captured": "2026-08-28",
+          "checked": "2026-10-10",
+          "legacy": false
+        }
+      ],
+      "reason": "Felix Gold's proposed refinery as a distinct planned node, separate from Treasure Creek. No site selected (illustrative country-level position), no capacity recorded, H1 2028 target subject to site selection and funding."
+    },
+    {
+      "id": "thompson-falls",
+      "action": "UPDATE",
+      "operator": "United States Antimony Corp.",
+      "country": "US",
+      "fieldsChanged": [
+        "at",
+        "locationPrecision",
+        "locationNote",
+        "capacity",
+        "note",
+        "detail",
+        "sources"
+      ],
+      "before": {
+        "name": "Thompson Falls Smelter",
+        "kind": "smelter",
+        "role": "refinery",
+        "status": "Operating / expansion ramp-up",
+        "operatingState": "ramp-up",
+        "activity": null,
+        "at": [
+          -115.338,
+          47.599
+        ],
+        "locationPrecision": "approximate",
+        "locationNote": null,
+        "capacity": {
+          "value": 230,
+          "unit": "source-tons-products-month",
+          "status": "nameplate",
+          "product": "New nine-furnace plant; product mix not defined",
+          "source": "uamy-q1-2026-call",
+          "asOf": "2026-05-14",
+          "note": "Management's source tons, not asserted metric tonnes. Legacy 75 tons/month was to be refurbished; the two figures are not added. Q2 expansion substantially completed; Q3 ramp expected, actual output unverified."
+        },
+        "additionalCapacities": [],
+        "products": [
+          "Antimony metal",
+          "Antimony trioxide",
+          "Antimony trisulfide"
+        ],
+        "strategicTier": "system-critical",
+        "defaultLayer": "strategic"
+      },
+      "after": {
+        "name": "Thompson Falls Smelter",
+        "kind": "smelter",
+        "role": "refinery",
+        "status": "Operating / expansion ramp-up",
+        "operatingState": "ramp-up",
+        "activity": null,
+        "at": [
+          -115.591828,
+          47.548077
+        ],
+        "locationPrecision": "stored coordinate",
+        "locationNote": "GPS coordinates from the 2025 10-K, which places the smelter about 16 miles west of the town of Thompson Falls on Montana Secondary Highway 471. The earlier pin near the town was a legacy map position.",
+        "capacity": {
+          "value": 230,
+          "unit": "source-tons-month",
+          "status": "nameplate",
+          "product": "New nine-furnace plant · ton basis and feed/product basis not stated",
+          "source": "uamy-q1-2026-call",
+          "asOf": "2026-05-14",
+          "note": "Management: about 230 tons a month with all nine furnaces running. The legacy plant's ~75 tons/month is never added; the August deck's 300+ tons/month platform claim is not verified output."
+        },
+        "additionalCapacities": [],
+        "products": [
+          "Antimony metal",
+          "Antimony trioxide",
+          "Antimony trisulfide"
+        ],
+        "strategicTier": "system-critical",
+        "defaultLayer": "strategic"
+      },
+      "measurementEvidence": {
+        "grade": {
+          "text": "N/A · facility",
+          "basis": "not-applicable",
+          "source": "https://www.sec.gov/Archives/edgar/data/101538/000110465926062742/tm2614820d1_ex99-1.htm",
+          "note": "Facility node: an in-ground ore grade and contained mineral resource do not apply. Processing capacity and product purity are different measurements."
+        },
+        "amount": {
+          "text": "N/A · no in-ground deposit",
+          "basis": "not-applicable",
+          "source": "https://www.sec.gov/Archives/edgar/data/101538/000110465926062742/tm2614820d1_ex99-1.htm",
+          "note": "Facility node: an in-ground ore grade and contained mineral resource do not apply. Processing capacity and product purity are different measurements."
+        }
+      },
+      "sources": [
+        {
+          "id": "uamy-q1-2026-call",
+          "title": "US Antimony Q1 2026 management transcript (SEC)",
+          "ref": "https://www.sec.gov/Archives/edgar/data/101538/000110465926062742/tm2614820d1_ex99-1.htm",
+          "captured": "2026-05-14",
+          "checked": "2026-10-05",
+          "legacy": false
+        },
+        {
+          "id": "strategy-uamy-q2",
+          "title": "UAMY Q2 2026 results",
+          "ref": "https://usantimony.com/wp-content/uploads/gravity_forms/2-dbc5eb4a0dee7afbc4a7138457de0fdb/2026/08/Q2_2026_EPR_8.11.26-AsFiled.pdf",
+          "captured": "2026-08-11",
+          "checked": "2026-10-05",
+          "legacy": false
+        },
+        {
+          "id": "strategy-uamy-deck",
+          "title": "UAMY August 2026 operating-facility presentation",
+          "ref": "https://usantimony.com/wp-content/uploads/gravity_forms/5-bb2404d2e0871868d6eaff6d8ea5afba/2026/08/UAMY-Investor-Presentation_2026-0812.pdf",
+          "captured": "2026-08-12",
+          "checked": "2026-10-05",
+          "legacy": false
+        },
+        {
+          "id": "uamy-10k-2025",
+          "title": "US Antimony 2025 10-K",
+          "ref": "https://www.sec.gov/Archives/edgar/data/101538/000110465926032049/uamy-20251231x10k.htm",
+          "captured": "2026-09-20",
+          "legacy": false
+        },
+        {
+          "id": "uamy-q2-release-2026",
+          "title": "US Antimony Q2 2026 results release (8-K Ex. 99.1)",
+          "ref": "https://www.sec.gov/Archives/edgar/data/101538/000110465926094130/tm2622899d1_ex99-1.htm",
+          "captured": "2026-08-11",
+          "checked": "2026-10-10",
+          "legacy": false
+        },
+        {
+          "id": "uamy-q3-update-2026",
+          "title": "US Antimony Q3 2026 update: DoW shipments, Bolivian flake, Radersburg stockpile",
+          "ref": "https://www.financialcontent.com/article/accwirecq-2026-9-30-united-states-antimony-corporation-provides-third-quarter-update-on-antimony-shipments-to-the-dow",
+          "captured": "2026-09-30",
+          "checked": "2026-10-10",
+          "legacy": false
+        },
+        {
+          "id": "uamy-august-slide-5",
+          "title": "US Antimony investor presentation · August 2026 · slide 5",
+          "ref": "https://usantimony.com/wp-content/uploads/gravity_forms/5-bb2404d2e0871868d6eaff6d8ea5afba/2026/08/UAMY-Investor-Presentation_2026-0812.pdf#page=5",
+          "captured": "2026-08-12",
+          "checked": "2026-10-07",
+          "legacy": false
+        },
+        {
+          "id": "uamy-august-slide-6",
+          "title": "US Antimony investor presentation · August 2026 · slide 6",
+          "ref": "https://usantimony.com/wp-content/uploads/gravity_forms/5-bb2404d2e0871868d6eaff6d8ea5afba/2026/08/UAMY-Investor-Presentation_2026-0812.pdf#page=6",
+          "captured": "2026-08-12",
+          "checked": "2026-10-07",
+          "legacy": false
+        }
+      ],
+      "reason": "Moved about 20 km to the 2025 10-K GPS coordinates. The 230 tons/month nameplate keeps its value but now says the ton and feed/product basis is unstated; all-furnace operation was a Q3 target, not confirmed."
+    },
+    {
+      "id": "madero",
+      "action": "UPDATE",
+      "operator": "United States Antimony Corp.",
+      "country": "MX",
+      "fieldsChanged": [
+        "at",
+        "locationPrecision",
+        "locationNote",
+        "capacity",
+        "products",
+        "metrics",
+        "note",
+        "sources"
+      ],
+      "before": {
+        "name": "Madero Smelter",
+        "kind": "smelter",
+        "role": "smelter",
+        "status": "Operating",
+        "operatingState": "operating",
+        "activity": null,
+        "at": [
+          -101.247,
+          25.447
+        ],
+        "locationPrecision": "approximate",
+        "locationNote": null,
+        "capacity": {
+          "value": 200,
+          "unit": "source-tons-products-month",
+          "status": "nameplate",
+          "product": "Antimony products",
+          "source": "strategy-uamy-deck",
+          "asOf": "2026-08-12",
+          "note": "Presentation uses tons/month; metric basis is not specified. The Q1 225 tons/month figure describes delivered feed, not finished output."
+        },
+        "additionalCapacities": [],
+        "products": [
+          "Antimony metal",
+          "Antimony trioxide"
+        ],
+        "strategicTier": "major",
+        "defaultLayer": "strategic"
+      },
+      "after": {
+        "name": "Madero Smelter",
+        "kind": "smelter",
+        "role": "smelter",
+        "status": "Operating",
+        "operatingState": "operating",
+        "activity": null,
+        "at": [
+          -102.188,
+          25.719
+        ],
+        "locationPrecision": "approximate",
+        "locationNote": "Estación Madero, Parras de la Fuente (2025 10-K: about 7 km north of the Paila gas station). OpenStreetMap position for Madero village, not surveyed plant coordinates; the earlier pin near Saltillo was roughly 100 km off.",
+        "capacity": {
+          "value": 200,
+          "unit": "source-tons-month",
+          "status": "nameplate",
+          "product": "Smelter capacity · ton basis and feed/product basis not stated",
+          "source": "strategy-uamy-deck",
+          "asOf": "2026-08-12",
+          "note": "August deck: 200 tons/month or 7 tons/day, alternative descriptions rather than additional output. Q1's 225 tons/month describes delivered feed, not output."
+        },
+        "additionalCapacities": [],
+        "products": [
+          "Antimony metal ingots",
+          "Low-grade antimony oxide"
+        ],
+        "strategicTier": "major",
+        "defaultLayer": "strategic"
+      },
+      "measurementEvidence": {
+        "grade": {
+          "text": "N/A · facility",
+          "basis": "not-applicable",
+          "source": "https://usantimony.com/wp-content/uploads/gravity_forms/5-bb2404d2e0871868d6eaff6d8ea5afba/2026/08/UAMY-Investor-Presentation_2026-0812.pdf",
+          "note": "Facility node: an in-ground ore grade and contained mineral resource do not apply. Processing capacity and product purity are different measurements."
+        },
+        "amount": {
+          "text": "N/A · no in-ground deposit",
+          "basis": "not-applicable",
+          "source": "https://usantimony.com/wp-content/uploads/gravity_forms/5-bb2404d2e0871868d6eaff6d8ea5afba/2026/08/UAMY-Investor-Presentation_2026-0812.pdf",
+          "note": "Facility node: an in-ground ore grade and contained mineral resource do not apply. Processing capacity and product purity are different measurements."
+        }
+      },
+      "sources": [
+        {
+          "id": "strategy-uamy-deck",
+          "title": "UAMY August 2026 operating-facility presentation",
+          "ref": "https://usantimony.com/wp-content/uploads/gravity_forms/5-bb2404d2e0871868d6eaff6d8ea5afba/2026/08/UAMY-Investor-Presentation_2026-0812.pdf",
+          "captured": "2026-08-12",
+          "checked": "2026-10-05",
+          "legacy": false
+        },
+        {
+          "id": "uamy-q1-2026-call",
+          "title": "US Antimony Q1 2026 management transcript (SEC)",
+          "ref": "https://www.sec.gov/Archives/edgar/data/101538/000110465926062742/tm2614820d1_ex99-1.htm",
+          "captured": "2026-05-14",
+          "checked": "2026-10-05",
+          "legacy": false
+        },
+        {
+          "id": "uamy-10k-2025",
+          "title": "US Antimony 2025 10-K",
+          "ref": "https://www.sec.gov/Archives/edgar/data/101538/000110465926032049/uamy-20251231x10k.htm",
+          "captured": "2026-09-20",
+          "legacy": false
+        },
+        {
+          "id": "uamy-august-slide-5",
+          "title": "US Antimony investor presentation · August 2026 · slide 5",
+          "ref": "https://usantimony.com/wp-content/uploads/gravity_forms/5-bb2404d2e0871868d6eaff6d8ea5afba/2026/08/UAMY-Investor-Presentation_2026-0812.pdf#page=5",
+          "captured": "2026-08-12",
+          "checked": "2026-10-07",
+          "legacy": false
+        }
+      ],
+      "reason": "Moved roughly 100 km to Estación Madero, Parras de la Fuente (10-K description; OSM village position, approximate). Capacity basis unstated; products per the 10-K."
+    },
+    {
+      "id": "stibnite-hill",
+      "action": "UPDATE",
+      "operator": "United States Antimony Corp.",
+      "country": "US",
+      "fieldsChanged": [
+        "at",
+        "locationPrecision",
+        "locationNote",
+        "note",
+        "detail",
+        "sources"
+      ],
+      "before": {
+        "name": "Stibnite Hill",
+        "kind": "mine",
+        "role": null,
+        "status": "Active seasonal mining",
+        "operatingState": "operating",
+        "activity": null,
+        "at": [
+          -114.747,
+          47.68
+        ],
+        "locationPrecision": "approximate",
+        "locationNote": null,
+        "capacity": null,
+        "additionalCapacities": [],
+        "products": [],
+        "strategicTier": "regional",
+        "defaultLayer": "strategic"
+      },
+      "after": {
+        "name": "Stibnite Hill",
+        "kind": "mine",
+        "role": null,
+        "status": "Active seasonal mining",
+        "operatingState": "operating",
+        "activity": null,
+        "at": [
+          -115.591828,
+          47.548077
+        ],
+        "locationPrecision": "approximate",
+        "locationNote": "The 2025 10-K gives the property's approximate centre at the coordinates of the immediately adjacent smelter. The earlier pin east of Thompson Falls was a legacy map position.",
+        "capacity": null,
+        "additionalCapacities": [],
+        "products": [],
+        "strategicTier": "regional",
+        "defaultLayer": "strategic"
+      },
+      "measurementEvidence": {
+        "grade": {
+          "text": "≈10% Sb · hauled ore",
+          "basis": "shipment",
+          "source": "https://www.sec.gov/Archives/edgar/data/101538/000110465926100539/tm2623553d2_ex99-1.htm",
+          "asOf": "2026-08-25",
+          "note": "Average of a 42-truck hauled batch of approximately 576 tons (ton basis not stated). This is shipment grade, not a remaining deposit resource grade."
+        },
+        "amount": {
+          "text": "Resource not reported",
+          "basis": "not-reported",
+          "source": "https://www.sec.gov/Archives/edgar/data/101538/000110465926100539/tm2623553d2_ex99-1.htm",
+          "note": "No contained-antimony mineral resource has been verified from this source. Sample grades do not determine deposit size."
+        }
+      },
+      "sources": [
+        {
+          "id": "strategy-stibnite-hill",
+          "title": "UAMY Stibnite Hill hauled-ore batch and processing route (SEC)",
+          "ref": "https://www.sec.gov/Archives/edgar/data/101538/000110465926100539/tm2623553d2_ex99-1.htm",
+          "captured": "2026-08-25",
+          "checked": "2026-10-05",
+          "legacy": false
+        },
+        {
+          "id": "uamy-10k-2025",
+          "title": "US Antimony 2025 10-K",
+          "ref": "https://www.sec.gov/Archives/edgar/data/101538/000110465926032049/uamy-20251231x10k.htm",
+          "captured": "2026-09-20",
+          "legacy": false
+        },
+        {
+          "id": "uamy-q3-update-2026",
+          "title": "US Antimony Q3 2026 update: DoW shipments, Bolivian flake, Radersburg stockpile",
+          "ref": "https://www.financialcontent.com/article/accwirecq-2026-9-30-united-states-antimony-corporation-provides-third-quarter-update-on-antimony-shipments-to-the-dow",
+          "captured": "2026-09-30",
+          "checked": "2026-10-10",
+          "legacy": false
+        }
+      ],
+      "reason": "Moved to the 10-K property centre, which the filing places at the adjacent smelter; the 576-ton batch is no longer asserted as short tons."
+    },
+    {
+      "id": "radersburg-mill",
+      "action": "UPDATE",
+      "operator": "United States Antimony Corp.",
+      "country": "US",
+      "fieldsChanged": [
+        "metrics",
+        "sources"
+      ],
+      "before": {
+        "name": "Radersburg Critical Minerals Mill",
+        "kind": "processing",
+        "role": "flotation",
+        "status": "Operating / daily ore feed",
+        "operatingState": "operating",
+        "activity": null,
+        "at": [
+          -111.63,
+          46.18
+        ],
+        "locationPrecision": "stored coordinate",
+        "locationNote": null,
+        "capacity": {
+          "value": 150,
+          "unit": "source-tons-ore-day",
+          "status": "nameplate",
+          "product": "Ore feed · 150+ in the presentation",
+          "asOf": "2026-08-12",
+          "source": "uamy-august-slide-5",
+          "scope": "facility",
+          "note": "150+ source tons/day; unspecified ton basis. Potential 250 tons/day requires upgrades and is not installed capacity or actual production."
+        },
+        "additionalCapacities": [],
+        "products": [
+          "Antimony concentrate"
+        ],
+        "strategicTier": "major",
+        "defaultLayer": "strategic"
+      },
+      "after": {
+        "name": "Radersburg Critical Minerals Mill",
+        "kind": "processing",
+        "role": "flotation",
+        "status": "Operating / daily ore feed",
+        "operatingState": "operating",
+        "activity": null,
+        "at": [
+          -111.63,
+          46.18
+        ],
+        "locationPrecision": "stored coordinate",
+        "locationNote": null,
+        "capacity": {
+          "value": 150,
+          "unit": "source-tons-ore-day",
+          "status": "nameplate",
+          "product": "Ore feed · 150+ in the presentation",
+          "asOf": "2026-08-12",
+          "source": "uamy-august-slide-5",
+          "scope": "facility",
+          "note": "150+ source tons/day; unspecified ton basis. Potential 250 tons/day requires upgrades and is not installed capacity or actual production."
+        },
+        "additionalCapacities": [],
+        "products": [
+          "Antimony concentrate"
+        ],
+        "strategicTier": "major",
+        "defaultLayer": "strategic"
+      },
+      "measurementEvidence": {
+        "grade": {
+          "text": "N/A · facility",
+          "basis": "not-applicable",
+          "source": "https://usantimony.com/wp-content/uploads/gravity_forms/2-dbc5eb4a0dee7afbc4a7138457de0fdb/2026/08/Q2_2026_EPR_8.11.26-AsFiled.pdf",
+          "note": "Facility node: an in-ground ore grade and contained mineral resource do not apply. Processing capacity and product purity are different measurements."
+        },
+        "amount": {
+          "text": "N/A · no in-ground deposit",
+          "basis": "not-applicable",
+          "source": "https://usantimony.com/wp-content/uploads/gravity_forms/2-dbc5eb4a0dee7afbc4a7138457de0fdb/2026/08/Q2_2026_EPR_8.11.26-AsFiled.pdf",
+          "note": "Facility node: an in-ground ore grade and contained mineral resource do not apply. Processing capacity and product purity are different measurements."
+        }
+      },
+      "sources": [
+        {
+          "id": "strategy-uamy-q2",
+          "title": "UAMY Q2 2026 results",
+          "ref": "https://usantimony.com/wp-content/uploads/gravity_forms/2-dbc5eb4a0dee7afbc4a7138457de0fdb/2026/08/Q2_2026_EPR_8.11.26-AsFiled.pdf",
+          "captured": "2026-08-11",
+          "checked": "2026-10-05",
+          "legacy": false
+        },
+        {
+          "id": "strategy-uamy-q2-call",
+          "title": "UAMY Q2 management transcript (republication)",
+          "ref": "https://www.webull.com/news/15426393301033984",
+          "captured": "2026-08-11",
+          "checked": "2026-10-05",
+          "legacy": false
+        },
+        {
+          "id": "strategy-stibnite-hill",
+          "title": "UAMY Stibnite Hill hauled-ore batch and processing route (SEC)",
+          "ref": "https://www.sec.gov/Archives/edgar/data/101538/000110465926100539/tm2623553d2_ex99-1.htm",
+          "captured": "2026-08-25",
+          "checked": "2026-10-05",
+          "legacy": false
+        },
+        {
+          "id": "uamy-q3-update-2026",
+          "title": "US Antimony Q3 2026 update: DoW shipments, Bolivian flake, Radersburg stockpile",
+          "ref": "https://www.financialcontent.com/article/accwirecq-2026-9-30-united-states-antimony-corporation-provides-third-quarter-update-on-antimony-shipments-to-the-dow",
+          "captured": "2026-09-30",
+          "checked": "2026-10-10",
+          "legacy": false
+        },
+        {
+          "id": "uamy-august-slide-5",
+          "title": "US Antimony investor presentation · August 2026 · slide 5",
+          "ref": "https://usantimony.com/wp-content/uploads/gravity_forms/5-bb2404d2e0871868d6eaff6d8ea5afba/2026/08/UAMY-Investor-Presentation_2026-0812.pdf#page=5",
+          "captured": "2026-08-12",
+          "checked": "2026-10-07",
+          "legacy": false
+        },
+        {
+          "id": "uamy-august-slide-20",
+          "title": "US Antimony investor presentation · August 2026 · slide 20",
+          "ref": "https://usantimony.com/wp-content/uploads/gravity_forms/5-bb2404d2e0871868d6eaff6d8ea5afba/2026/08/UAMY-Investor-Presentation_2026-0812.pdf#page=20",
+          "captured": "2026-08-12",
+          "checked": "2026-10-07",
+          "legacy": false
+        }
+      ],
+      "reason": "Adds the September 30 company statement of stockpiled Stibnite Hill material, with its undefined basis."
+    },
+    {
+      "id": "bolivia-hydromet",
+      "action": "UPDATE",
+      "operator": "United States Antimony Corp.",
+      "country": "BO",
+      "fieldsChanged": [
+        "operatorLabel",
+        "locality",
+        "locationNote",
+        "note",
+        "capacity",
+        "sources"
+      ],
+      "before": {
+        "name": "Bolivia Hydromet Facility",
+        "kind": "processing",
+        "role": "hydromet",
+        "status": "Commissioned / ramp-up",
+        "operatingState": "ramp-up",
+        "activity": null,
+        "at": [
+          -65.75,
+          -19.58
+        ],
+        "locationPrecision": "approximate",
+        "locationNote": "Bolivia country-level illustrative position; partner and facility coordinates undisclosed.",
+        "capacity": {
+          "value": 150,
+          "unit": "source-tons-products-month",
+          "status": "target",
+          "product": "Metallic antimony flake",
+          "source": "strategy-uamy-q2-call",
+          "asOf": "2026-08-11",
+          "note": "Ultimate expected rate; not actual output. Source ton basis unspecified."
+        },
+        "additionalCapacities": [],
+        "products": [
+          "Metallic antimony flake"
+        ],
+        "strategicTier": "major",
+        "defaultLayer": "strategic"
+      },
+      "after": {
+        "name": "Bolivia Hydromet Facility",
+        "kind": "processing",
+        "role": "hydromet",
+        "status": "Commissioned / ramp-up",
+        "operatingState": "ramp-up",
+        "activity": null,
+        "at": [
+          -65.75,
+          -19.58
+        ],
+        "locationPrecision": "approximate",
+        "locationNote": "Owner-supplied position near Potosí. No UAMY disclosure names the Bolivian city, the partner or facility coordinates; the Q1 call says only that UAMY assisted in building the partner's system.",
+        "capacity": {
+          "value": 150,
+          "unit": "source-tons-products-month",
+          "status": "target",
+          "product": "Metallic antimony flake",
+          "source": "strategy-uamy-q2-call",
+          "asOf": "2026-08-11",
+          "note": "Ultimate expected rate (the August deck says metric tons); not actual output."
+        },
+        "additionalCapacities": [],
+        "products": [
+          "Metallic antimony flake"
+        ],
+        "strategicTier": "major",
+        "defaultLayer": "strategic"
+      },
+      "measurementEvidence": {
+        "grade": {
+          "text": "N/A · facility",
+          "basis": "not-applicable",
+          "source": "https://www.webull.com/news/15426393301033984",
+          "note": "Facility node: an in-ground ore grade and contained mineral resource do not apply. Processing capacity and product purity are different measurements."
+        },
+        "amount": {
+          "text": "N/A · no in-ground deposit",
+          "basis": "not-applicable",
+          "source": "https://www.webull.com/news/15426393301033984",
+          "note": "Facility node: an in-ground ore grade and contained mineral resource do not apply. Processing capacity and product purity are different measurements."
+        }
+      },
+      "sources": [
+        {
+          "id": "strategy-uamy-q2-call",
+          "title": "UAMY Q2 management transcript (republication)",
+          "ref": "https://www.webull.com/news/15426393301033984",
+          "captured": "2026-08-11",
+          "checked": "2026-10-05",
+          "legacy": false
+        },
+        {
+          "id": "uamy-q1-2026-call",
+          "title": "US Antimony Q1 2026 management transcript (SEC)",
+          "ref": "https://www.sec.gov/Archives/edgar/data/101538/000110465926062742/tm2614820d1_ex99-1.htm",
+          "captured": "2026-05-14",
+          "checked": "2026-10-05",
+          "legacy": false
+        },
+        {
+          "id": "uamy-q3-update-2026",
+          "title": "US Antimony Q3 2026 update: DoW shipments, Bolivian flake, Radersburg stockpile",
+          "ref": "https://www.financialcontent.com/article/accwirecq-2026-9-30-united-states-antimony-corporation-provides-third-quarter-update-on-antimony-shipments-to-the-dow",
+          "captured": "2026-09-30",
+          "checked": "2026-10-10",
+          "legacy": false
+        },
+        {
+          "id": "uamy-august-slide-9",
+          "title": "US Antimony investor presentation · August 2026 · slide 9",
+          "ref": "https://usantimony.com/wp-content/uploads/gravity_forms/5-bb2404d2e0871868d6eaff6d8ea5afba/2026/08/UAMY-Investor-Presentation_2026-0812.pdf#page=9",
+          "captured": "2026-08-12",
+          "checked": "2026-10-07",
+          "legacy": false
+        }
+      ],
+      "reason": "First antimony flake landed at Thompson Falls in Q3 2026; 150 tons/month remains a target. Operator label corrected to the undisclosed operating partner (UAMY assisted the build); the unsupported 'near Potosí' locality is removed while the owner-supplied pin stays."
+    },
+    {
+      "id": "antimony-jv",
+      "action": "UPDATE",
+      "operator": "United States Antimony Corp.",
+      "country": "US",
+      "fieldsChanged": [
+        "status",
+        "capacity",
+        "detail"
+      ],
+      "before": {
+        "name": "Antimony JV Facility",
+        "kind": "smelter",
+        "role": "hydromet",
+        "status": "Planned hydromet refinery / 2028 target",
+        "operatingState": "planned",
+        "activity": null,
+        "at": [
+          -115.96,
+          47.48
+        ],
+        "locationPrecision": "stored coordinate",
+        "locationNote": null,
+        "capacity": {
+          "value": 1000,
+          "unit": "source-tons-products-month",
+          "status": "target",
+          "product": "High-purity antimony metal",
+          "source": "uamy-q1-2026-call",
+          "asOf": "2026-05-14",
+          "note": "Target by 2028; not installed or operating capacity. Source tons not defined as metric."
+        },
+        "additionalCapacities": [],
+        "products": [
+          "High-purity antimony metal"
+        ],
+        "strategicTier": "major",
+        "defaultLayer": "strategic"
+      },
+      "after": {
+        "name": "Antimony JV Facility",
+        "kind": "smelter",
+        "role": "hydromet",
+        "status": "Planned hydromet refinery · design phase; 2028 target",
+        "operatingState": "planned",
+        "activity": null,
+        "at": [
+          -115.96,
+          47.48
+        ],
+        "locationPrecision": "stored coordinate",
+        "locationNote": null,
+        "capacity": {
+          "value": 1000,
+          "unit": "source-tons-products-month",
+          "status": "target",
+          "product": "High-purity antimony (99% in the August deck; 99.9% on the Q1 call)",
+          "source": "uamy-q1-2026-call",
+          "asOf": "2026-05-14",
+          "note": "Target on completion: 2028 on the Q1 call, while the August roadmap shows 2027 commercial production. Not installed or operating capacity; tons not defined as metric."
+        },
+        "additionalCapacities": [],
+        "products": [
+          "High-purity antimony metal"
+        ],
+        "strategicTier": "major",
+        "defaultLayer": "strategic"
+      },
+      "measurementEvidence": {
+        "grade": {
+          "text": "N/A · facility",
+          "basis": "not-applicable",
+          "source": "https://www.sec.gov/Archives/edgar/data/101538/000110465926062742/tm2614820d1_ex99-1.htm",
+          "note": "Facility node: an in-ground ore grade and contained mineral resource do not apply. Processing capacity and product purity are different measurements."
+        },
+        "amount": {
+          "text": "N/A · no in-ground deposit",
+          "basis": "not-applicable",
+          "source": "https://www.sec.gov/Archives/edgar/data/101538/000110465926062742/tm2614820d1_ex99-1.htm",
+          "note": "Facility node: an in-ground ore grade and contained mineral resource do not apply. Processing capacity and product purity are different measurements."
+        }
+      },
+      "sources": [
+        {
+          "id": "uamy-q1-2026-call",
+          "title": "US Antimony Q1 2026 management transcript (SEC)",
+          "ref": "https://www.sec.gov/Archives/edgar/data/101538/000110465926062742/tm2614820d1_ex99-1.htm",
+          "captured": "2026-05-14",
+          "checked": "2026-10-05",
+          "legacy": false
+        },
+        {
+          "id": "usas-jv-release",
+          "title": "Americas Gold and Silver JV release, Feb 10, 2026",
+          "ref": "https://www.newsfilecorp.com/release/283399/Americas-Gold-and-Silver-Signs-Joint-Venture-Agreement-with-US-Antimony-to-Construct-Antimony-Processing-Facility-in-Idahos-Silver-Valley-Unlocking-Value-from-Its-Antimony-Production-and-Strengthening-U.S.-Critical-Mineral-Security",
+          "captured": "2026-09-18",
+          "legacy": false
+        },
+        {
+          "id": "uamy-10q-2026q2",
+          "title": "US Antimony 10-Q, quarter ended Jun 30, 2026",
+          "ref": "https://www.sec.gov/Archives/edgar/data/101538/000110465926094035/uamy-20260630x10q.htm",
+          "captured": "2026-09-18",
+          "legacy": false
+        },
+        {
+          "id": "uamy-august-slide-6",
+          "title": "US Antimony investor presentation · August 2026 · slide 6",
+          "ref": "https://usantimony.com/wp-content/uploads/gravity_forms/5-bb2404d2e0871868d6eaff6d8ea5afba/2026/08/UAMY-Investor-Presentation_2026-0812.pdf#page=6",
+          "captured": "2026-08-12",
+          "checked": "2026-10-07",
+          "legacy": false
+        },
+        {
+          "id": "uamy-august-slide-21",
+          "title": "US Antimony investor presentation · August 2026 · slide 21",
+          "ref": "https://usantimony.com/wp-content/uploads/gravity_forms/5-bb2404d2e0871868d6eaff6d8ea5afba/2026/08/UAMY-Investor-Presentation_2026-0812.pdf#page=21",
+          "captured": "2026-08-12",
+          "checked": "2026-10-07",
+          "legacy": false
+        }
+      ],
+      "reason": "Operator wording corrected (filings say operator, not managing member); 99% vs 99.9% purity and 2027 vs 2028 timing recorded; Galena feed only once the plant exists."
+    },
+    {
+      "id": "galena",
+      "action": "UPDATE",
+      "operator": "Americas Gold & Silver",
+      "country": "US",
+      "fieldsChanged": [
+        "products",
+        "metrics",
+        "detail",
+        "sources"
+      ],
+      "before": {
+        "name": "Galena Complex",
+        "kind": "mine",
+        "role": "concentrator",
+        "status": "Operating / payable antimony byproduct",
+        "operatingState": "operating",
+        "activity": null,
+        "at": [
+          -115.96,
+          47.48
+        ],
+        "locationPrecision": "approximate",
+        "locationNote": null,
+        "capacity": null,
+        "additionalCapacities": [],
+        "products": [],
+        "strategicTier": null,
+        "defaultLayer": "strategic"
+      },
+      "after": {
+        "name": "Galena Complex",
+        "kind": "mine",
+        "role": "concentrator",
+        "status": "Operating / payable antimony byproduct",
+        "operatingState": "operating",
+        "activity": null,
+        "at": [
+          -115.96,
+          47.48
+        ],
+        "locationPrecision": "approximate",
+        "locationNote": null,
+        "capacity": null,
+        "additionalCapacities": [],
+        "products": [
+          "Silver-copper concentrate with payable antimony"
+        ],
+        "strategicTier": null,
+        "defaultLayer": "strategic"
+      },
+      "measurementEvidence": {
+        "grade": {
+          "text": "Grade not reported",
+          "basis": "not-reported",
+          "source": "https://mrdata.usgs.gov/mrds/show-mrds.php?dep_id=10078343",
+          "note": "No elemental-antimony grade has been verified. Record-quality ratings and recovery percentages are not ore grades."
+        },
+        "amount": {
+          "text": "Resource not reported",
+          "basis": "not-reported",
+          "source": "https://mrdata.usgs.gov/mrds/show-mrds.php?dep_id=10078343",
+          "note": "No contained-antimony mineral resource has been verified; absence of a figure does not imply zero antimony."
+        }
+      },
+      "sources": [
+        {
+          "id": "strategy-galena",
+          "title": "Americas Galena antimony production",
+          "ref": "https://americas-gold.com/operations/galena-complex/antimony-production/",
+          "captured": "2026-10-05",
+          "checked": "2026-10-05",
+          "legacy": false
+        },
+        {
+          "id": "usas-offtake-2025",
+          "title": "Americas Gold & Silver: Ocean Partners offtake for Galena concentrates at Teck Trail (6-K Ex. 99.1)",
+          "ref": "https://www.sec.gov/Archives/edgar/data/1286973/000147793225004328/usas_ex991.htm",
+          "captured": "2025-06-03",
+          "checked": "2026-10-10",
+          "legacy": false
+        },
+        {
+          "id": "usas-q1-2026",
+          "title": "Americas Gold & Silver Q1 2026 results: antimony first monetized under the Teck agreement (6-K Ex. 99.1)",
+          "ref": "https://www.sec.gov/Archives/edgar/data/0001286973/000106299326002644/exhibit99-1.htm",
+          "captured": "2026-05-14",
+          "checked": "2026-10-10",
+          "legacy": false
+        },
+        {
+          "id": "usas-q2-production-2026",
+          "title": "Americas Gold & Silver Q2 2026 production (6-K Ex. 99.1)",
+          "ref": "https://www.sec.gov/Archives/edgar/data/1286973/000106299326003793/exhibit99-1.htm",
+          "captured": "2026-07-23",
+          "checked": "2026-10-10",
+          "legacy": false
+        }
+      ],
+      "reason": "Removes the legacy 'dedicated Sb plant under construction' claim. Adds 2026 contained-antimony production and the active concentrate route to Teck Trail."
+    },
+    {
+      "id": "sunshine-antimony",
+      "action": "UPDATE",
+      "operator": "Sunshine Silver Mining & Refining Co.",
+      "country": "US",
+      "fieldsChanged": [
+        "name",
+        "short",
+        "at",
+        "locationPrecision",
+        "locationNote",
+        "status",
+        "capacity",
+        "products",
+        "metrics",
+        "note",
+        "detail",
+        "sources"
+      ],
+      "before": {
+        "name": "Sunshine Complex (proposed antimony plant)",
+        "kind": "smelter",
+        "role": "refinery",
+        "status": "Under evaluation / feasibility underway",
+        "operatingState": "planned",
+        "activity": null,
+        "at": [
+          -116.08,
+          47.5
+        ],
+        "locationPrecision": "approximate",
+        "locationNote": null,
+        "capacity": {
+          "value": 15649,
+          "unit": "t-sb-metal-y",
+          "status": "potential",
+          "product": "Finished antimony",
+          "source": "strategy-sunshine",
+          "asOf": "2026-06-30",
+          "note": "34.5 million lb/year converted to metric tonnes (rounded). Proposed nameplate, not installed capacity or production. Study completion targeted early 2027."
+        },
+        "additionalCapacities": [],
+        "products": [
+          "Finished antimony (proposed)"
+        ],
+        "strategicTier": "major",
+        "defaultLayer": "strategic"
+      },
+      "after": {
+        "name": "Sunshine Antimony Plant (proposed) · Sunshine Complex",
+        "kind": "smelter",
+        "role": "refinery",
+        "status": "Proposed · under evaluation; feasibility targeted early 2027",
+        "operatingState": "planned",
+        "activity": null,
+        "at": [
+          -116.0694,
+          47.5017
+        ],
+        "locationPrecision": "approximate",
+        "locationNote": "Sunshine Mine coordinates from the S-K 1300 technical report (47°30′06″ N, 116°04′10″ W), about 4.5 miles southeast of Kellogg. Filings place the proposed plant on site at the Sunshine Complex without a plant footprint; the existing silver-copper refinery is about one mile north of the mine.",
+        "capacity": {
+          "value": 15649,
+          "unit": "t-antimony-products-y",
+          "status": "potential",
+          "product": "Finished antimony · metal or oxide form not specified",
+          "source": "sunshine-prospectus-2026",
+          "asOf": "2026-06-05",
+          "note": "\"Potential nameplate annual capacity of up to 34.5 million pounds (15.6 kilotonnes)\"; 15,649 t is that pound figure converted and rounded. Study basis: 100 tons/day of antimony concentrate. Not installed capacity or production."
+        },
+        "additionalCapacities": [],
+        "products": [
+          "Finished antimony (proposed; form not specified)"
+        ],
+        "strategicTier": "major",
+        "defaultLayer": "strategic"
+      },
+      "measurementEvidence": {
+        "grade": {
+          "text": "N/A · facility",
+          "basis": "not-applicable",
+          "source": "https://www.sec.gov/Archives/edgar/data/2091017/000162828026056217/ssmr-20260630.htm",
+          "note": "Facility node: an in-ground ore grade and contained mineral resource do not apply. Processing capacity and product purity are different measurements."
+        },
+        "amount": {
+          "text": "N/A · no in-ground deposit",
+          "basis": "not-applicable",
+          "source": "https://www.sec.gov/Archives/edgar/data/2091017/000162828026056217/ssmr-20260630.htm",
+          "note": "Facility node: an in-ground ore grade and contained mineral resource do not apply. Processing capacity and product purity are different measurements."
+        }
+      },
+      "sources": [
+        {
+          "id": "strategy-sunshine",
+          "title": "Sunshine SEC June 2026 report: proposed antimony refinery evaluation",
+          "ref": "https://www.sec.gov/Archives/edgar/data/2091017/000162828026056217/ssmr-20260630.htm",
+          "captured": "2026-08-12",
+          "checked": "2026-10-05",
+          "legacy": false
+        },
+        {
+          "id": "sunshine-trs-2026",
+          "title": "Sunshine S-K 1300 technical report summary (SLR), Mar 25, 2026: location and existing plant",
+          "ref": "https://www.sec.gov/Archives/edgar/data/2091017/000114036126020608/ny20061035x4_ex96-1.htm",
+          "captured": "2026-03-25",
+          "checked": "2026-10-10",
+          "legacy": false
+        },
+        {
+          "id": "sunshine-prospectus-2026",
+          "title": "Sunshine IPO prospectus (424B4), Jun 5, 2026: antimony-plant study basis and potential capacity",
+          "ref": "https://www.sec.gov/Archives/edgar/data/2091017/000114036126024037/ny20061035x7_424b4.htm",
+          "captured": "2026-06-05",
+          "checked": "2026-10-10",
+          "legacy": false
+        }
+      ],
+      "reason": "Separates the demolished historic antimony plant and the idle silver-copper refinery from the proposed plant. Potential capacity re-labelled as finished antimony of unspecified form; mine coordinates from the S-K 1300 report."
+    },
+    {
+      "id": "campine-beerse",
+      "action": "UPDATE",
+      "operator": "Campine NV",
+      "country": "BE",
+      "fieldsChanged": [
+        "at",
+        "locationPrecision",
+        "locationNote",
+        "capacity",
+        "additionalCapacities",
+        "products",
+        "note",
+        "detail",
+        "sources"
+      ],
+      "before": {
+        "name": "Campine Beerse Plant",
+        "kind": "processing",
+        "role": "recycler",
+        "status": "Operating / expansion planned",
+        "operatingState": "operating",
+        "activity": null,
+        "at": [
+          4.87,
+          51.33
+        ],
+        "locationPrecision": "approximate",
+        "locationNote": null,
+        "capacity": null,
+        "additionalCapacities": [
+          {
+            "value": 800,
+            "unit": "t-sb-metal-y",
+            "status": "target",
+            "product": "Additional recycled commercial-grade antimony metal",
+            "source": "strategy-campine",
+            "asOf": "2025-12-18",
+            "note": "Third-generation recycling expansion expected online mid-2027. Not current output or total installed capacity.",
+            "maximum": 1000,
+            "scope": "additional"
+          }
+        ],
+        "products": [
+          "Antimony trioxide",
+          "Recycled antimony metal"
+        ],
+        "strategicTier": "major",
+        "defaultLayer": "strategic"
+      },
+      "after": {
+        "name": "Campine Beerse Plant",
+        "kind": "processing",
+        "role": "recycler",
+        "status": "Operating / expansion planned",
+        "operatingState": "operating",
+        "activity": null,
+        "at": [
+          4.8027,
+          51.3255
+        ],
+        "locationPrecision": "approximate",
+        "locationNote": "Geocoded from the plant address, Nijverheidsstraat 2, Beerse (OpenStreetMap building). The earlier pin was about 4.6 km east.",
+        "capacity": {
+          "value": 18000,
+          "unit": "t-ato-y",
+          "status": "nameplate",
+          "product": "Antimony trioxide (ATO)",
+          "source": "campine-ato-2025",
+          "asOf": "2025-07-31",
+          "note": "\"Yearly ATO output potential to about 18.000 tons\" after a 50% capacity addition; the 2025 annual report repeats 18,000 t/y. Capacity, not achieved output; no ATO-only tonnage is disclosed."
+        },
+        "additionalCapacities": [
+          {
+            "value": 800,
+            "unit": "t-sb-metal-y",
+            "status": "target",
+            "product": "Additional recycled commercial-grade antimony metal",
+            "source": "strategy-campine",
+            "asOf": "2025-12-18",
+            "note": "Board-approved Dec 17, 2025 (~EUR 7M), expected operational by mid-2027. Campine does not yet sell antimony metal; this metal line is never combined with the ATO capacity.",
+            "maximum": 1000,
+            "scope": "additional"
+          }
+        ],
+        "products": [
+          "Antimony trioxide",
+          "Recycled antimony metal (planned, mid-2027)"
+        ],
+        "strategicTier": "major",
+        "defaultLayer": "strategic"
+      },
+      "measurementEvidence": {
+        "grade": {
+          "text": "N/A · facility",
+          "basis": "not-applicable",
+          "source": "https://www.campine.com/wp-content/uploads/2025/12/251218share.pdf",
+          "note": "Facility node: an in-ground ore grade and contained mineral resource do not apply. Processing capacity and product purity are different measurements."
+        },
+        "amount": {
+          "text": "N/A · no in-ground deposit",
+          "basis": "not-applicable",
+          "source": "https://www.campine.com/wp-content/uploads/2025/12/251218share.pdf",
+          "note": "Facility node: an in-ground ore grade and contained mineral resource do not apply. Processing capacity and product purity are different measurements."
+        }
+      },
+      "sources": [
+        {
+          "id": "strategy-campine",
+          "title": "Campine additional metal recycling plant approved; online mid-2027",
+          "ref": "https://www.campine.com/wp-content/uploads/2025/12/251218share.pdf",
+          "captured": "2025-12-18",
+          "checked": "2026-10-05",
+          "legacy": false
+        },
+        {
+          "id": "strategy-campine-current",
+          "title": "Campine H1 2026 regulatory operating report",
+          "ref": "https://www.campine.com/wp-content/uploads/2026/09/26-rep-half-eng.pdf",
+          "captured": "2026-09-01",
+          "checked": "2026-10-05",
+          "legacy": false
+        },
+        {
+          "id": "campine-ato-2025",
+          "title": "Campine: 50% ATO capacity addition, ~18,000 t/y output potential, Jul 31, 2025",
+          "ref": "https://www.campine.com/wp-content/uploads/2025/07/250731duties-eng.pdf",
+          "captured": "2025-07-31",
+          "checked": "2026-10-10",
+          "legacy": false
+        },
+        {
+          "id": "campine-annual-2025",
+          "title": "Campine 2025 annual report (Dutch): 18,000 t/y ATO capacity; ~15% of Sb supply from own recycling",
+          "ref": "https://www.campine.com/wp-content/uploads/2026/04/campine-jaarverslag-2025-a4-nl-esef-final-digi-002.pdf",
+          "captured": "2026-03-26",
+          "checked": "2026-10-10",
+          "legacy": false
+        }
+      ],
+      "reason": "Adds the 18,000 t/y ATO nameplate (July 2025 release, repeated in the 2025 annual report), kept separate from the additional 800–1,000 t/y recycled-metal target. Moved about 4.6 km to the plant address."
+    },
+    {
+      "id": "sohar-antimony",
+      "action": "UPDATE",
+      "operator": "Strategic & Precious Metals Processing (SPMP)",
+      "country": "OM",
+      "fieldsChanged": [
+        "at",
+        "locationPrecision",
+        "locationNote",
+        "status",
+        "activity",
+        "operatingState",
+        "strategicTier",
+        "capacity",
+        "note",
+        "detail",
+        "sources"
+      ],
+      "before": {
+        "name": "Sohar Antimony Roaster",
+        "kind": "smelter",
+        "role": "integrated",
+        "status": "Producer per company; utilization unverified",
+        "operatingState": "unverified",
+        "activity": null,
+        "at": [
+          56.61,
+          24.46
+        ],
+        "locationPrecision": "approximate",
+        "locationNote": null,
+        "capacity": {
+          "value": 20000,
+          "unit": "t-antimony-products-y",
+          "status": "nameplate",
+          "product": "Mixed antimony metal + trioxide",
+          "source": "strategy-sohar",
+          "asOf": "Undated; checked 2026-10-05",
+          "note": "Full-capacity company statement; not verified current annual production or 20,000 t metal."
+        },
+        "additionalCapacities": [],
+        "products": [
+          "Antimony metal",
+          "Antimony trioxide"
+        ],
+        "strategicTier": "system-critical",
+        "defaultLayer": "strategic"
+      },
+      "after": {
+        "name": "Sohar Antimony Roaster",
+        "kind": "smelter",
+        "role": "integrated",
+        "status": "Idle · production suspended early 2024; no restart reported",
+        "operatingState": "dormant",
+        "activity": "dormant",
+        "at": [
+          56.556,
+          24.465
+        ],
+        "locationPrecision": "approximate",
+        "locationNote": "Sohar Freezone industrial-area centroid (OpenStreetMap); SPMP's plant plot is not published. The earlier pin fell about 5 km east of the free zone, and the contact-page map marker is SPMP's office, not the plant.",
+        "capacity": {
+          "value": 20000,
+          "unit": "t-antimony-products-y",
+          "status": "nameplate",
+          "product": "Design capacity · antimony metal and trioxide combined; split not disclosed",
+          "source": "spmp-release-2020",
+          "asOf": "2020-02-16",
+          "note": "\"Operating at full capacity, SPMP will produce 20,000 tonnes of antimony products (metal and trioxide)\"; a design figure never shown to be achieved, and not finished-metal capacity."
+        },
+        "additionalCapacities": [],
+        "products": [
+          "Antimony metal",
+          "Antimony trioxide"
+        ],
+        "strategicTier": "major",
+        "defaultLayer": "strategic"
+      },
+      "measurementEvidence": {
+        "grade": {
+          "text": "N/A · facility",
+          "basis": "not-applicable",
+          "source": "https://www.spmp.co.om/what-we-do",
+          "note": "Facility node: an in-ground ore grade and contained mineral resource do not apply. Processing capacity and product purity are different measurements."
+        },
+        "amount": {
+          "text": "N/A · no in-ground deposit",
+          "basis": "not-applicable",
+          "source": "https://www.spmp.co.om/what-we-do",
+          "note": "Facility node: an in-ground ore grade and contained mineral resource do not apply. Processing capacity and product purity are different measurements."
+        }
+      },
+      "sources": [
+        {
+          "id": "strategy-sohar",
+          "title": "SPMP producer and stated capacity (undated; checked October 5)",
+          "ref": "https://www.spmp.co.om/what-we-do",
+          "captured": "2026-10-05",
+          "checked": "2026-10-05",
+          "legacy": false
+        },
+        {
+          "id": "spmp-release-2020",
+          "title": "SPMP press release: design capacity at full operation, Feb 16, 2020",
+          "ref": "https://cdn.prod.website-files.com/5fd330895016c52c47b9c6fe/5fd330895016c57f80b9c817_SPMP%20PR%20Eng%2016%20Feb%202020.pdf",
+          "captured": "2020-02-16",
+          "checked": "2026-10-10",
+          "legacy": false
+        },
+        {
+          "id": "spmp-commerce-2025",
+          "title": "U.S. Commerce Country Commercial Guide, Oman mining and minerals (SPMP status)",
+          "ref": "https://www.trade.gov/country-commercial-guides/oman-mining-and-minerals",
+          "captured": "2025-12-18",
+          "checked": "2026-10-10",
+          "legacy": false
+        },
+        {
+          "id": "spmp-argus-2024",
+          "title": "Argus: SPMP suspended Oman Antimony Roaster production at the start of 2024",
+          "ref": "https://www.argusmedia.com/ja/news-and-insights/latest-market-news/2571158-record-high-eu-antimony-prices-in-uncharted-territory",
+          "captured": "2024-05-23",
+          "checked": "2026-10-10",
+          "legacy": false
+        }
+      ],
+      "reason": "Status reconciled to idle on dated U.S. Commerce (Dec 2025) and Argus (May 2024) evidence; design capacity sourced to SPMP's 2020 release; moved into the Sohar Freezone."
+    },
+    {
+      "id": "treasure-creek",
+      "action": "UPDATE",
+      "operator": "Felix Gold",
+      "country": "US",
+      "fieldsChanged": [
+        "status",
+        "note",
+        "detail",
+        "sources"
+      ],
+      "before": {
+        "name": "Treasure Creek / NW Array",
+        "kind": "project",
+        "role": null,
+        "status": "Exploration / pilot processing development",
+        "operatingState": "exploration",
+        "activity": null,
+        "at": [
+          -147.7627,
+          65.00694
+        ],
+        "locationPrecision": "approximate",
+        "locationNote": null,
+        "capacity": null,
+        "additionalCapacities": [],
+        "products": [],
+        "strategicTier": null,
+        "defaultLayer": "strategic"
+      },
+      "after": {
+        "name": "Treasure Creek / NW Array",
+        "kind": "project",
+        "role": null,
+        "status": "Bulk-sample extraction under permit · mine permit pending",
+        "operatingState": "exploration",
+        "activity": null,
+        "at": [
+          -147.7627,
+          65.00694
+        ],
+        "locationPrecision": "approximate",
+        "locationNote": null,
+        "capacity": null,
+        "additionalCapacities": [],
+        "products": [],
+        "strategicTier": null,
+        "defaultLayer": "strategic"
+      },
+      "measurementEvidence": {
+        "grade": {
+          "text": "50.26% Sb over 3 m · trench",
+          "basis": "intercept",
+          "source": "https://announcements.asx.com.au/asxpdf/20250212/pdf/06ff7jpkfr0qcx.pdf",
+          "asOf": "2025-02-12",
+          "note": "Continuous trench sample (NWTR004, reported true width); no JORC antimony resource or reserve declared, and the 2026 bulk-sample stockpile is unassayed."
+        },
+        "amount": {
+          "text": "Resource not reported",
+          "basis": "not-reported",
+          "source": "https://announcements.asx.com.au/asxpdf/20250212/pdf/06ff7jpkfr0qcx.pdf",
+          "note": "No contained-antimony mineral resource has been verified from this source. Sample grades do not determine deposit size."
+        }
+      },
+      "sources": [
+        {
+          "id": "strategy-treasure",
+          "title": "Felix Gold current Treasure Creek / antimony pilot development",
+          "ref": "https://www.felixgold.com.au/treasure-creek-antimony-project",
+          "captured": "2026-10-05",
+          "checked": "2026-10-05",
+          "legacy": false
+        },
+        {
+          "id": "felix-trench-2025",
+          "title": "Felix Gold: 3 m true width at 50.26% Sb from continuous trench sampling, Feb 12, 2025",
+          "ref": "https://announcements.asx.com.au/asxpdf/20250212/pdf/06ff7jpkfr0qcx.pdf",
+          "captured": "2025-02-12",
+          "checked": "2026-10-10",
+          "legacy": false
+        },
+        {
+          "id": "frontier-established-2026",
+          "title": "Felix Gold establishes Frontier Antimony Refinery Corp., Jun 11, 2026",
+          "ref": "https://announcements.asx.com.au/asxpdf/20260611/pdf/070j96dry1c7lm.pdf",
+          "captured": "2026-06-11",
+          "checked": "2026-10-10",
+          "legacy": false
+        },
+        {
+          "id": "frontier-doe-2026",
+          "title": "Felix Gold: DOE selection for award negotiation, up to US$18M, Aug 19, 2026",
+          "ref": "https://announcements.asx.com.au/asxpdf/20260819/pdf/072xb94sk20h7d.pdf",
+          "captured": "2026-08-19",
+          "checked": "2026-10-10",
+          "legacy": false
+        },
+        {
+          "id": "frontier-deck-2026-08",
+          "title": "Felix Gold investor presentation: Frontier refinery H1 2028 target, Aug 28, 2026",
+          "ref": "https://announcements.asx.com.au/asxpdf/20260828/pdf/073cz3pflfd8v7.pdf",
+          "captured": "2026-08-28",
+          "checked": "2026-10-10",
+          "legacy": false
+        }
+      ],
+      "reason": "Bulk-sample extraction under permit, mine permit pending; DOE selection still in negotiation; trench citation corrected to the ASX announcement; Frontier kept as a separate node."
+    }
+  ],
+  "withheld": [
+    {
+      "item": "Frontier '5,000 tpa, scalable to 10,000 tpa' design figure (Jul 20, 2026 deck)",
+      "reason": "Basis (metal or feed) unstated; the company calls design-capacity references conceptual and not a production target; the figure is absent from the August decks. The deck itself exceeded fetch limits and was not independently read."
+    },
+    {
+      "item": "Treasure Creek → Frontier feed line",
+      "reason": "The intra-group ore rights are recorded on both nodes, but the refinery has no site, so a drawn line would assert false geography."
+    },
+    {
+      "item": "ReElement antimony volumes and financing (500 and 1,000 t/month ore, >$29M/y tolling revenue, EXIM $150M letter of interest, DoW $25M)",
+      "reason": "Not evidenced as delivered, or not antimony-specific. The tolling agreement is between American Resources and its then-subsidiary; the ore supplier is unnamed."
+    },
+    {
+      "item": "ReElement Noblesville pin and Marion street address",
+      "reason": "The Noblesville processing building and the Marion facility address could not be confirmed from a filing; Marion is city-level."
+    },
+    {
+      "item": "XTPT stockpile tonnage estimates, BLM SBC01–SBC60 claim match, ownership of patented Bray-Beulah / Hard Luck-Pradier, any UAMY or Sunshine offtake",
+      "reason": "Unverified estimates or inferences; only a testing agreement exists with Sunshine's subsidiary, and UAMY has no disclosed relationship."
+    },
+    {
+      "item": "SPMP metal/ATO split, 40,000 t/y figures, named feed suppliers or bidders, plant plot coordinates",
+      "reason": "No primary source; the free-zone centroid is used instead of a plot."
+    },
+    {
+      "item": "Sunshine silver-copper refinery as its own node; an antimony-plant-specific permit",
+      "reason": "The refinery is not an antimony facility (recorded as a fact on the proposed-plant node); filings cite only major site permits."
+    },
+    {
+      "item": "Galena → Antimony JV feed line",
+      "reason": "Galena feed applies only once the JV plant exists, and both share the Galena pin."
+    },
+    {
+      "item": "Thompson Falls all-nine-furnace operation, a Radersburg hydromet refinery, Nolan Creek production, UAMY H1 2026 sales total",
+      "reason": "Targets or applications only, or not verified against a primary source in this pass (Q2 2026 sales of 428,425 lb are verified)."
+    }
+  ],
+  "stillToVerify": [
+    "Frontier final U.S. site selection (Q4 2026 on the August 28 deck) and the DOE award outcome (negotiations up to 120 days from August 18, 2026).",
+    "SPMP's 2026 status from SPMP or the Oman Investment Authority directly; current evidence is a December 2025 U.S. Commerce guide and trade press.",
+    "Thompson Falls all-furnace operation and Q3 output, due with UAMY's Q3 2026 results.",
+    "Campine's ATO-only actual tonnage and progress on the mid-2027 recycled-metal line.",
+    "The contained-metal basis of the 400,000 lb Radersburg stockpile statement.",
+    "Stibium Creek claim boundaries and any XTPT work there.",
+    "Any ReElement antimony activity after 2025."
+  ]
+}

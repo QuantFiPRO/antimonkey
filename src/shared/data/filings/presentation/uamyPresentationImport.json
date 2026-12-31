@@ -1,0 +1,417 @@
+{
+  "source": {
+    "title": "UAMY August 2026 investor presentation",
+    "date": "2026-08-12",
+    "sha256": "821e0039f157fe047374459da8a40de0d86c15b8056c2356d3a643581d30d938"
+  },
+  "updates": [
+    {
+      "collection": "uamy_projects",
+      "id": "proj_mt_smelter",
+      "set": {
+        "capacity_size": "9 new + 6 existing furnaces; deck: 300+ source tons/month or 11 tons/day capacity, not output"
+      },
+      "expected": {
+        "capacity_size": "9 new + 6 existing furnaces; 3-4x historical output"
+      },
+      "append": {
+        "field": "status",
+        "text": "Slide 5 reports 300+ source tons/month or 11 tons/day beginning June 2026. Capacity is not actual output, and the deck does not specify metric versus short tons. The separate 230 tons/month new-plant and legacy line figures are not summed. Sources: https://usantimony.com/wp-content/uploads/gravity_forms/5-bb2404d2e0871868d6eaff6d8ea5afba/2026/08/UAMY-Investor-Presentation_2026-0812.pdf#page=5"
+      }
+    },
+    {
+      "collection": "uamy_projects",
+      "id": "proj_mt_mining",
+      "set": {
+        "status": "Stibnite Hill mining restarted in April 2026. By August 25, 42 truckloads totaling approximately 576 tons of ore had been hauled, with approximately 10% Sb average batch grade. Concentrate from Radersburg is routed to Thompson Falls or Madero.",
+        "capacity_size": "August 25 campaign: ~576 source tons hauled ore; ~10% Sb batch grade"
+      },
+      "expected": {
+        "status": "Stibnite Hill mining restarted April 2 and is producing raw ore for the 2026 season. Initial material is queued for Radersburg concentration, then Thompson Falls smelting.",
+        "capacity_size": ">800 tons staged at Radersburg; >10% Sb feed"
+      },
+      "append": {
+        "field": "status",
+        "text": "The deck places the first Montana mining campaign in October 2025. Later evidence takes precedence: the August 25 release reports approximately 576 tons of hauled ore in 42 truckloads averaging approximately 10% Sb, then Radersburg flotation and conversion at Thompson Falls or Madero. Hauled ore is not a mineral reserve. Later source: https://www.sec.gov/Archives/edgar/data/101538/000110465926100539/tm2623553d2_ex99-1.htm Sources: https://usantimony.com/wp-content/uploads/gravity_forms/5-bb2404d2e0871868d6eaff6d8ea5afba/2026/08/UAMY-Investor-Presentation_2026-0812.pdf#page=3"
+      }
+    },
+    {
+      "collection": "uamy_projects",
+      "id": "proj_fostung",
+      "set": {},
+      "expected": {},
+      "append": {
+        "field": "status",
+        "text": "Slide 11 identifies the S-K 1300 report effective January 31, dated March 24 and filed April 10, 2026; 100% ownership acquired for $5M. Its 54.2M-pound figure does not clearly distinguish W from WO3. Conflicting $4.6B/$9.3B gross-metal values are excluded from project valuation. Existing technical-report quantities are retained. Sources: https://usantimony.com/wp-content/uploads/gravity_forms/5-bb2404d2e0871868d6eaff6d8ea5afba/2026/08/UAMY-Investor-Presentation_2026-0812.pdf#page=11"
+      }
+    },
+    {
+      "collection": "uamy_projects",
+      "id": "proj_madero",
+      "set": {
+        "capacity_size": "200 source tons/month or 7 tons/day product capacity; ~225 source tons/month feed is a separate measure"
+      },
+      "expected": {
+        "capacity_size": "200 MTPM nameplate; ~225 tons/month feedstock"
+      },
+      "append": {
+        "field": "status",
+        "text": "Slide 5 lists 200 source tons/month or 7 tons/day capacity. These are product capacity descriptions, separate from the prior ~225 tons/month delivered-feed figure; the deck does not specify metric tons. Sources: https://usantimony.com/wp-content/uploads/gravity_forms/5-bb2404d2e0871868d6eaff6d8ea5afba/2026/08/UAMY-Investor-Presentation_2026-0812.pdf#page=5"
+      }
+    },
+    {
+      "collection": "uamy_projects",
+      "id": "proj_radersburg",
+      "set": {
+        "phase": "operational",
+        "status": "Commissioned and in the operating phase by the August 11 Q2 update; lab installation complete and ore feeding daily. The July 7 wet-commissioning plan has advanced to operations.",
+        "capacity_size": "150+ source tons/day ore-feed nameplate; up to 250 source tons/day potential after upgrades"
+      },
+      "expected": {
+        "phase": "commissioning",
+        "status": "Wet commissioning began July 7 after about $2M of upgrades. The new lab and first concentrate production were targeted for mid-July, starting with ~800 tons from Stibnite Hill.",
+        "capacity_size": "100-150 TPD; target ~60% Sb concentrate"
+      },
+      "append": {
+        "field": "status",
+        "text": "Slide 5 lists 150+ source tons/day nameplate ore-feed capacity and potential expansion to 250 source tons/day with light upgrades. Slide 20 lists Radersburg grant applications, not awards. August 11 operating-results source: https://usantimony.com/wp-content/uploads/gravity_forms/2-dbc5eb4a0dee7afbc4a7138457de0fdb/2026/08/Q2_2026_EPR_8.11.26-AsFiled.pdf Sources: https://usantimony.com/wp-content/uploads/gravity_forms/5-bb2404d2e0871868d6eaff6d8ea5afba/2026/08/UAMY-Investor-Presentation_2026-0812.pdf#page=5, https://usantimony.com/wp-content/uploads/gravity_forms/5-bb2404d2e0871868d6eaff6d8ea5afba/2026/08/UAMY-Investor-Presentation_2026-0812.pdf#page=20"
+      }
+    },
+    {
+      "collection": "uamy_projects",
+      "id": "proj_bolivia",
+      "set": {
+        "location": "Bolivia · partner facility location undisclosed",
+        "capacity_size": "150 source tons/month ultimate ramp target in operating call; deck uses 150 metric tons/month, not actual output"
+      },
+      "expected": {
+        "location": "Potosi-Oruro Corridor, Bolivia",
+        "capacity_size": "~150 MTPM antimony flake; 15x expanded"
+      },
+      "append": {
+        "field": "status",
+        "text": "Slide 9 describes an initial 15-metric-ton June schedule and a 150-metric-ton/month ramp target. The August 11 call instead says the first shipment was on the water; the June schedule is not proof of arrival. Additional counterparties were under negotiations, with 18 metric tons for testing expected in port at the end of October 2026. No precise partner-plant location is disclosed. Sources: https://usantimony.com/wp-content/uploads/gravity_forms/5-bb2404d2e0871868d6eaff6d8ea5afba/2026/08/UAMY-Investor-Presentation_2026-0812.pdf#page=9"
+      }
+    },
+    {
+      "collection": "uamy_projects",
+      "id": "proj_idaho_jv",
+      "set": {
+        "location": "Galena Complex / Silver Valley, Idaho · approximate proposed site",
+        "capacity_size": "49% USAC / 51% USAS; 120,000 sq ft design; 1,000 source tons/month of 99%-pure Sb target"
+      },
+      "expected": {
+        "location": "Silver Valley, ID",
+        "capacity_size": "49% USAC / 51% USAS; commercial-scale hydromet"
+      },
+      "append": {
+        "field": "status",
+        "text": "Slide 6 describes a 120,000 sq ft facility in design, targeting 1,000 source tons/month of 99%-pure Sb, and exclusive North American/Australian hydromet licensing rights. Wider-feed and recovery benefits are design claims. Slide 21 targets construction in 2026 and commercial production/ramp-up in 2027; earlier management discussed 2028. Permits/funding, existing phase and completion percentage remain separate from this roadmap. Sources: https://usantimony.com/wp-content/uploads/gravity_forms/5-bb2404d2e0871868d6eaff6d8ea5afba/2026/08/UAMY-Investor-Presentation_2026-0812.pdf#page=6, https://usantimony.com/wp-content/uploads/gravity_forms/5-bb2404d2e0871868d6eaff6d8ea5afba/2026/08/UAMY-Investor-Presentation_2026-0812.pdf#page=21"
+      }
+    },
+    {
+      "collection": "uamy_projects",
+      "id": "proj_alaska",
+      "set": {},
+      "expected": {},
+      "append": {
+        "field": "status",
+        "text": "Slides 8 and 15 identify Nolan Creek near Wiseman, Ester Dome/Mohawk in the Ester-Fairbanks area, True North and Fox near Fairbanks, Stibnite Creek in the Tok-area portfolio and Maclaren on the Denali Highway. The maps are illustrative; they establish no new resource grade or surveyed coordinates. Slide 21 lists a Nolan Creek resource report as a 2027 target. Existing acreage, claim totals and exploration plans are retained. Sources: https://usantimony.com/wp-content/uploads/gravity_forms/5-bb2404d2e0871868d6eaff6d8ea5afba/2026/08/UAMY-Investor-Presentation_2026-0812.pdf#page=8, https://usantimony.com/wp-content/uploads/gravity_forms/5-bb2404d2e0871868d6eaff6d8ea5afba/2026/08/UAMY-Investor-Presentation_2026-0812.pdf#page=15, https://usantimony.com/wp-content/uploads/gravity_forms/5-bb2404d2e0871868d6eaff6d8ea5afba/2026/08/UAMY-Investor-Presentation_2026-0812.pdf#page=21"
+      }
+    },
+    {
+      "collection": "uamy_projects",
+      "id": "proj_iron_mask",
+      "set": {},
+      "expected": {},
+      "append": {
+        "field": "status",
+        "text": "Slide 12 reports 455 claims / ~9,483 hectares for the wider Sudbury Basin cobalt portfolio. This is not the 97-claim Iron Mask subproject and does not replace its existing claim count. Road, rail and power access are portfolio context; no compliant cobalt resource is supplied. Sources: https://usantimony.com/wp-content/uploads/gravity_forms/5-bb2404d2e0871868d6eaff6d8ea5afba/2026/08/UAMY-Investor-Presentation_2026-0812.pdf#page=12"
+      }
+    },
+    {
+      "collection": "uamy_projects",
+      "id": "proj_brz",
+      "set": {},
+      "expected": {},
+      "append": {
+        "field": "status",
+        "text": "Slides 5 and 14 report 82 completed drill holes, a completed SEC technical report, two sales professionals focused on agriculture and water filtration, and modernization of crushing/packaging. The deck gives potential 200+ year supply life; this is not a new reserve estimate and does not replace the existing technical-report-based 400+ year claim. Sources: https://usantimony.com/wp-content/uploads/gravity_forms/5-bb2404d2e0871868d6eaff6d8ea5afba/2026/08/UAMY-Investor-Presentation_2026-0812.pdf#page=5, https://usantimony.com/wp-content/uploads/gravity_forms/5-bb2404d2e0871868d6eaff6d8ea5afba/2026/08/UAMY-Investor-Presentation_2026-0812.pdf#page=14"
+      }
+    },
+    {
+      "collection": "uamy_projects",
+      "id": "zv97aa7g2fp0lel",
+      "set": {},
+      "expected": {},
+      "append": {
+        "field": "status",
+        "text": "Slide 9 describes initial deliveries beginning November 2025 and future shipments expected to exceed 100 metric tons/month, with 60%+ Sb material. This is a dated procurement expectation; the existing ~350 tons/month operating claim is preserved, not replaced by the lower deck expectation. Counterparty identity and a particular mine are not disclosed. Sources: https://usantimony.com/wp-content/uploads/gravity_forms/5-bb2404d2e0871868d6eaff6d8ea5afba/2026/08/UAMY-Investor-Presentation_2026-0812.pdf#page=9"
+      }
+    },
+    {
+      "collection": "uamy_projects",
+      "id": "1dwd6rt74ri08d0",
+      "set": {},
+      "expected": {},
+      "append": {
+        "field": "status",
+        "text": "Slide 15 locates Puerto Blanco Mill in Guanajuato, Mexico; showing an asset on a map does not establish a restart. Existing inactive Los Juarez/Puerto Blanco status and monetization commentary remain in force. Sources: https://usantimony.com/wp-content/uploads/gravity_forms/5-bb2404d2e0871868d6eaff6d8ea5afba/2026/08/UAMY-Investor-Presentation_2026-0812.pdf#page=15"
+      }
+    },
+    {
+      "collection": "uamy_offtake",
+      "id": "4xrumuyvisjrv7e",
+      "set": {
+        "Business_Name": "Americas Gold and Silver",
+        "UAMY_Relevance": "Confirmed Idaho hydromet JV with USAC: 51% Americas / 49% USAC, USAC managing member. Proposed plant at the Galena Complex in Silver Valley, Idaho. Galena antimony is sold into the JV on market terms; facility remains planned."
+      },
+      "expected": {
+        "Business_Name": "Americas Silver",
+        "UAMY_Relevance": "CONFIRMED TOLLBOOTH TEMPLATE. Galena Complex tetrahedrite (Cu-Sb sulfide) concentrate → Thompson Falls hydromet. Cut out Teck middleman. Polymetallic sulfide, >90% Sb recovery in met tests. THIS IS the model all other candidates are scored against."
+      },
+      "append": {
+        "field": "UAMY_Relevance",
+        "text": "Slide 6: planned commercial hydromet facility at the Idaho JV; 120,000 sq ft design and 1,000 source tons/month of 99%-pure Sb target. February 10 JV disclosures establish 51% Americas / 49% USAC and USAC as managing member. No current production or third-party feed contract is inferred. Sources: https://usantimony.com/wp-content/uploads/gravity_forms/5-bb2404d2e0871868d6eaff6d8ea5afba/2026/08/UAMY-Investor-Presentation_2026-0812.pdf#page=6"
+      }
+    }
+  ],
+  "records": [
+    {
+      "collection": "uamy_offtake",
+      "slug": "offtake:dla",
+      "payload": {
+        "Business_Name": "Defense Logistics Agency",
+        "Country": "USA",
+        "Primary_Minerals": "Antimony metal",
+        "Projects_Asset": "Sole-source multi-year IDIQ, $245M ceiling",
+        "Region_District": "United States",
+        "Relationship": [
+          "Confirmed Partner"
+        ],
+        "UAMY_Relevance": "$245M ceiling is not guaranteed revenue or a single delivery order. The August deck confirms the strategic contract. Existing delivery and later order updates remain separate. As of August 12, 2026. Source: https://usantimony.com/wp-content/uploads/gravity_forms/5-bb2404d2e0871868d6eaff6d8ea5afba/2026/08/UAMY-Investor-Presentation_2026-0812.pdf#page=19",
+        "Link": "https://usantimony.com/wp-content/uploads/gravity_forms/5-bb2404d2e0871868d6eaff6d8ea5afba/2026/08/UAMY-Investor-Presentation_2026-0812.pdf#page=19",
+        "DoD": true,
+        "Offtake": "Downstream"
+      },
+      "identity": {
+        "field": "UAMY_Relevance",
+        "value": "https://usantimony.com/wp-content/uploads/gravity_forms/5-bb2404d2e0871868d6eaff6d8ea5afba/2026/08/UAMY-Investor-Presentation_2026-0812.pdf#page=19"
+      }
+    },
+    {
+      "collection": "uamy_offtake",
+      "slug": "offtake:fabric",
+      "payload": {
+        "Business_Name": "Undisclosed U.S. industrial fabric manufacturer",
+        "Country": "USA",
+        "Primary_Minerals": "Antimony trioxide",
+        "Projects_Asset": "Corporate supply contract described at $106.7M",
+        "Region_District": "United States",
+        "Relationship": [
+          "Confirmed Partner"
+        ],
+        "UAMY_Relevance": "Purchase of antimony trioxide for flame-retardant materials. Customer identity, exact site and fulfillment are not disclosed; contract value is not recognized revenue. As of August 12, 2026. Source: https://usantimony.com/wp-content/uploads/gravity_forms/5-bb2404d2e0871868d6eaff6d8ea5afba/2026/08/UAMY-Investor-Presentation_2026-0812.pdf#page=19",
+        "Link": "https://usantimony.com/wp-content/uploads/gravity_forms/5-bb2404d2e0871868d6eaff6d8ea5afba/2026/08/UAMY-Investor-Presentation_2026-0812.pdf#page=19",
+        "DoD": false,
+        "Offtake": "Downstream"
+      },
+      "identity": {
+        "field": "UAMY_Relevance",
+        "value": "https://usantimony.com/wp-content/uploads/gravity_forms/5-bb2404d2e0871868d6eaff6d8ea5afba/2026/08/UAMY-Investor-Presentation_2026-0812.pdf#page=19"
+      }
+    },
+    {
+      "collection": "uamy_offtake",
+      "slug": "offtake:canada-supply",
+      "payload": {
+        "Business_Name": "Undisclosed Canadian sodium-antimonate supplier",
+        "Country": "Canada",
+        "Primary_Minerals": "Sodium antimonate",
+        "Projects_Asset": "Canadian procurement supply agreement",
+        "Region_District": "Canada · supplier location undisclosed",
+        "Relationship": [
+          "Confirmed Partner"
+        ],
+        "UAMY_Relevance": "Slide 9 states receipt of 120 source tons/month of sodium antimonate. This is compound feedstock, not 120 tons of elemental Sb or finished metal. The deck does not name the supplier; no attribution to Teck is inferred. As of August 12, 2026. Source: https://usantimony.com/wp-content/uploads/gravity_forms/5-bb2404d2e0871868d6eaff6d8ea5afba/2026/08/UAMY-Investor-Presentation_2026-0812.pdf#page=9",
+        "Link": "https://usantimony.com/wp-content/uploads/gravity_forms/5-bb2404d2e0871868d6eaff6d8ea5afba/2026/08/UAMY-Investor-Presentation_2026-0812.pdf#page=9",
+        "DoD": false,
+        "Offtake": "Feedstock"
+      },
+      "identity": {
+        "field": "UAMY_Relevance",
+        "value": "https://usantimony.com/wp-content/uploads/gravity_forms/5-bb2404d2e0871868d6eaff6d8ea5afba/2026/08/UAMY-Investor-Presentation_2026-0812.pdf#page=9"
+      }
+    },
+    {
+      "collection": "uamy_offtake",
+      "slug": "offtake:bolivia-supply",
+      "payload": {
+        "Business_Name": "Undisclosed Bolivian antimony counterparties",
+        "Country": "Bolivia",
+        "Primary_Minerals": "Antimony flake",
+        "Projects_Asset": "Existing supply plus additional negotiations",
+        "Region_District": "Bolivia · partner locations undisclosed",
+        "Relationship": [
+          "Confirmed Partner"
+        ],
+        "UAMY_Relevance": "Initial 15 metric tons were scheduled for June and a ramp to 150 metric tons/month was planned. The August 11 call reports first cargo on the water. Additional sources were in negotiations and 18 metric tons of test material were expected in port end-October 2026. Forecast dates are not confirmed receipt. As of August 12, 2026. Source: https://usantimony.com/wp-content/uploads/gravity_forms/5-bb2404d2e0871868d6eaff6d8ea5afba/2026/08/UAMY-Investor-Presentation_2026-0812.pdf#page=9",
+        "Link": "https://usantimony.com/wp-content/uploads/gravity_forms/5-bb2404d2e0871868d6eaff6d8ea5afba/2026/08/UAMY-Investor-Presentation_2026-0812.pdf#page=9",
+        "DoD": false,
+        "Offtake": "Feedstock"
+      },
+      "identity": {
+        "field": "UAMY_Relevance",
+        "value": "https://usantimony.com/wp-content/uploads/gravity_forms/5-bb2404d2e0871868d6eaff6d8ea5afba/2026/08/UAMY-Investor-Presentation_2026-0812.pdf#page=9"
+      }
+    },
+    {
+      "collection": "uamy_offtake",
+      "slug": "offtake:chad-supply",
+      "payload": {
+        "Business_Name": "Undisclosed Chadian antimony supplier",
+        "Country": "Chad",
+        "Primary_Minerals": "Antimony-bearing feedstock",
+        "Projects_Asset": "International procurement supply contract",
+        "Region_District": "Chad · mine and counterparty undisclosed",
+        "Relationship": [
+          "Confirmed Partner"
+        ],
+        "UAMY_Relevance": "Deck describes contracts finalized, initial 400-metric-ton delivery started November 2025, >100 metric tons/month anticipated thereafter and 60%+ Sb material. These are disclosed procurement quantities/expectations, not an identified mine resource or current guaranteed shipment rate. As of August 12, 2026. Source: https://usantimony.com/wp-content/uploads/gravity_forms/5-bb2404d2e0871868d6eaff6d8ea5afba/2026/08/UAMY-Investor-Presentation_2026-0812.pdf#page=9",
+        "Link": "https://usantimony.com/wp-content/uploads/gravity_forms/5-bb2404d2e0871868d6eaff6d8ea5afba/2026/08/UAMY-Investor-Presentation_2026-0812.pdf#page=9",
+        "DoD": false,
+        "Offtake": "Feedstock"
+      },
+      "identity": {
+        "field": "UAMY_Relevance",
+        "value": "https://usantimony.com/wp-content/uploads/gravity_forms/5-bb2404d2e0871868d6eaff6d8ea5afba/2026/08/UAMY-Investor-Presentation_2026-0812.pdf#page=9"
+      }
+    },
+    {
+      "collection": "uamy_timeline",
+      "slug": "calendar:riley",
+      "payload": {
+        "event": "B. Riley report: BUY, $13 target",
+        "date": "2026-06-29 12:00:00.000Z",
+        "type": "pt",
+        "details": "Historical research coverage listed in the August 12, 2026 deck, slide 25. Analyst: Nick Giles; BUY; target: $13.00; report date: 2026-06-29. Later price-target changes in the app remain authoritative for current coverage. Source: https://usantimony.com/wp-content/uploads/gravity_forms/5-bb2404d2e0871868d6eaff6d8ea5afba/2026/08/UAMY-Investor-Presentation_2026-0812.pdf#page=25 Report link supplied by the deck: https://usantimony.com/wp-content/uploads/gravity_forms/4-1debd81c534b0a2b0b061959a2fe2725/2026/08/BRileyResearch_2026-0629.pdf"
+      },
+      "identity": {
+        "field": "details",
+        "value": "https://usantimony.com/wp-content/uploads/gravity_forms/5-bb2404d2e0871868d6eaff6d8ea5afba/2026/08/UAMY-Investor-Presentation_2026-0812.pdf#page=25"
+      }
+    },
+    {
+      "collection": "uamy_timeline",
+      "slug": "calendar:agp",
+      "payload": {
+        "event": "AGP report: BUY, $13.60 target",
+        "date": "2026-05-15 12:00:00.000Z",
+        "type": "pt",
+        "details": "Historical research coverage listed in the August 12, 2026 deck, slide 25. Analyst: Jake Sekelsky; BUY; target: $13.60; report date: 2026-05-15. Later price-target changes in the app remain authoritative for current coverage. Source: https://usantimony.com/wp-content/uploads/gravity_forms/5-bb2404d2e0871868d6eaff6d8ea5afba/2026/08/UAMY-Investor-Presentation_2026-0812.pdf#page=25 Report link supplied by the deck: https://usantimony.com/wp-content/uploads/gravity_forms/4-1debd81c534b0a2b0b061959a2fe2725/2026/08/AllianceGlobalPartnersResearch_2026-0515.pdf"
+      },
+      "identity": {
+        "field": "details",
+        "value": "https://usantimony.com/wp-content/uploads/gravity_forms/5-bb2404d2e0871868d6eaff6d8ea5afba/2026/08/UAMY-Investor-Presentation_2026-0812.pdf#page=25"
+      }
+    },
+    {
+      "collection": "uamy_timeline",
+      "slug": "calendar:blair",
+      "payload": {
+        "event": "William Blair report: BUY, $14 target",
+        "date": "2026-07-01 12:00:00.000Z",
+        "type": "pt",
+        "details": "Historical research coverage listed in the August 12, 2026 deck, slide 25. Analyst: Neal Dingmann; BUY; target: $14.00; report date: 2026-07-01. Later price-target changes in the app remain authoritative for current coverage. Source: https://usantimony.com/wp-content/uploads/gravity_forms/5-bb2404d2e0871868d6eaff6d8ea5afba/2026/08/UAMY-Investor-Presentation_2026-0812.pdf#page=25 Report link supplied by the deck: https://usantimony.com/wp-content/uploads/gravity_forms/4-1debd81c534b0a2b0b061959a2fe2725/2026/08/WilliamBlairResearch_2026-0701.pdf"
+      },
+      "identity": {
+        "field": "details",
+        "value": "https://usantimony.com/wp-content/uploads/gravity_forms/5-bb2404d2e0871868d6eaff6d8ea5afba/2026/08/UAMY-Investor-Presentation_2026-0812.pdf#page=25"
+      }
+    },
+    {
+      "collection": "uamy_timeline",
+      "slug": "calendar:hcw",
+      "payload": {
+        "event": "H.C. Wainwright report: BUY, $11.75 target",
+        "date": "2026-05-18 12:00:00.000Z",
+        "type": "pt",
+        "details": "Historical research coverage listed in the August 12, 2026 deck, slide 25. Analyst: Heiko F. Ihle; BUY; target: $11.75; report date: 2026-05-18. Later price-target changes in the app remain authoritative for current coverage. Source: https://usantimony.com/wp-content/uploads/gravity_forms/5-bb2404d2e0871868d6eaff6d8ea5afba/2026/08/UAMY-Investor-Presentation_2026-0812.pdf#page=25 Report link supplied by the deck: https://usantimony.com/wp-content/uploads/gravity_forms/4-1debd81c534b0a2b0b061959a2fe2725/2026/08/HCWainwrightResearch_2026-0518.pdf"
+      },
+      "identity": {
+        "field": "details",
+        "value": "https://usantimony.com/wp-content/uploads/gravity_forms/5-bb2404d2e0871868d6eaff6d8ea5afba/2026/08/UAMY-Investor-Presentation_2026-0812.pdf#page=25"
+      },
+      "match": {
+        "ids": [
+          "oqok4qg5bjjkwba"
+        ]
+      }
+    },
+    {
+      "collection": "uamy_transcripts",
+      "slug": "presentation:full-text",
+      "payload": {
+        "title": "US Antimony Investor Presentation · August 2026 (25 slides)",
+        "type": "Presentation",
+        "date": "2026-08-12 12:00:00.000Z",
+        "length": 4017,
+        "transcript": "<p>Source: <a href=\"https://usantimony.com/wp-content/uploads/gravity_forms/5-bb2404d2e0871868d6eaff6d8ea5afba/2026/08/UAMY-Investor-Presentation_2026-0812.pdf\" target=\"_blank\" rel=\"noreferrer\">US Antimony August 2026 presentation</a>, dated August 12 by the published file. All 25 slides are preserved below as extracted source text. This is a presentation, not an earnings-call transcript. Tables and graphics may lose layout in extraction; consult the PDF. Conflicting financial labels, valuation figures and grant amounts are catalogued in the research notes and are not treated as current app metrics.</p>\n<h2>Slide 1</h2><p><a href=\"https://usantimony.com/wp-content/uploads/gravity_forms/5-bb2404d2e0871868d6eaff6d8ea5afba/2026/08/UAMY-Investor-Presentation_2026-0812.pdf#page=1\" target=\"_blank\" rel=\"noreferrer\">View original slide</a></p><p>Investor Presentation<br>United States Antimony Corporation<br>August 2026<br>Gary C. Evans, CEO</p>\n<h2>Slide 2</h2><p><a href=\"https://usantimony.com/wp-content/uploads/gravity_forms/5-bb2404d2e0871868d6eaff6d8ea5afba/2026/08/UAMY-Investor-Presentation_2026-0812.pdf#page=2\" target=\"_blank\" rel=\"noreferrer\">View original slide</a></p><p>Forward-Looking Statements<br>References in this presentation to the &quot;Company,&quot; &quot;US Antimony,&quot; &quot;USAC,&quot; the &quot;Company,&quot; &quot;we,&quot; &quot;us&quot; and &quot;our&quot; refer to <br>United States Antimony Corporation and its consolidated subsidiaries (&quot;USAC&quot;).<br>The statements in this presentation that are not historical facts may be forward-looking statements. Within the meaning of, <br>and intended to be covered by, the safe harbor provisions of the Private Securities Litigation Reform Act of 1995. These <br>forward-looking statements involve risks and uncertainties that could cause actual results or events to be materially different. <br>Forward-looking statements may include, but are not limited to, statements regarding the Company&#x27;s operations, pending <br>contracts and future revenues, financial performance, and profitability, ability to execute on its increased production and <br>installation schedules for planned capital expenditures, stockholder liquidity and investment value and returns. The words <br>&quot;anticipates,&quot; &quot;believes,&quot; &quot;expects,&quot; &quot;estimates,&quot; &quot;projects,&quot; &quot;plans,&quot; &quot;intends,&quot; &quot;may,&quot; &quot;will,&quot; &quot;would&quot; and similar <br>expressions are intended to identify forward-looking statements, although not all forward-looking statements contain these <br>identifying words. Actual results may differ materially from those contemplated by such forward-looking statements, some of <br>the reasons of which are set forth in the section titled Risk Factors in our Annual Report on Form 10-K and all other filings <br>with the Securities and Exchange Commission (&quot;SEC&quot;), as such risks, uncertainties and other important factors may be <br>updated from time to time in USAC&#x27;s subsequent filings. Forward-looking statements speak only as of the date they are made, <br>and USAC undertakes no obligation to update or revise any forward-looking statement to reflect changed assumptions, the <br>occurrence of unanticipated events or changes to future operating results, unless required to do so by law.<br>This presentation includes estimated projections of future operating results. These projections were not prepared in <br>accordance with published guidelines of the SEC, or the guidelines established by the American Institute of Certified Public <br>Accountants for preparation and presentation of financial projections. This information is not fact and should not be relied <br>upon as being necessarily indicative of future results; the projections are based on numerous assumptions that may prove to <br>be wrong. The projections also reflect assumptions as to certain business decisions that are subject to change. As a result, <br>actual results may differ materially from those contained in the estimates. Accordingly, there can be no assurance that the <br>estimates will be realized.<br>2</p>\n<h2>Slide 3</h2><p><a href=\"https://usantimony.com/wp-content/uploads/gravity_forms/5-bb2404d2e0871868d6eaff6d8ea5afba/2026/08/UAMY-Investor-Presentation_2026-0812.pdf#page=3\" target=\"_blank\" rel=\"noreferrer\">View original slide</a></p><p>&gt;55 Years of Proven Execution: Building a Secure North <br>American Antimony Supply Chain<br>Strengthening Supply Security. Powering Defense, Industry &amp; America&#x27;s Future.<br>Proven Track Record<br>&gt;55 years operating in the antimony <br>industry<br>Expanding Capabilities<br>Investing in mines, smelters, and<br>advanced processing<br>Supply Security<br>Strengthening U.S. critical mineral<br>independence &amp; defense readiness<br>*Future potential revenues of $9.3 Billion over the life of the property, based on the assumptions detailed in the resource report filed with the SEC, updated <br>for spot Tungsten pricing.<br>1968<br>Company Founded<br>2023<br>Q3: A turnaround of<br>the company begins<br>2024<br>New management team<br>at all levels installed<br>2025<br>Madero smelter <br>reopens;<br>international shipments <br>begin arriving<br>2025<br>Tungsten mining claims<br>acquisition completed<br>2025<br>Continued acreage expansion<br>and all mining permits approved <br>in Alaska to begin exploration<br>2025<br>$245M sole -source U.S. DLA<br>contract awarded and first<br>delivery order received<br>2026<br>Acquisition of flot ation<br>facility at Radersburg  Mill<br>2026<br>2026 Inferred Tungsten <br>Resource value exceeds <br>$9.3 Billion<br>2012<br>Company lists on the NYSE<br>under Ticker Symbol UAMY<br>2024<br>Significant board &amp;<br>management changes<br>2024<br>Alaska mining claims and <br>Canada mining claims <br>acquisition<br>2025<br>Significant increase in<br>Montana smelter <br>volume<br>(six months); expansion<br>project underway<br>2025<br>General Keane (4s)<br>appointed to Board<br>2025<br>Montana ant imony mine<br>begins mining operations<br>2025<br>$106.7M agreement  with<br>large U.S. industrial fabric<br>manufacturer<br>2026<br>JV wit h America Gold and Silver <br>to build hydromet  plant adjacent <br>to operating mines in Idaho<br>Strategic Growth<br>Delivering long-term value through <br>innovation &amp; responsible production<br>3</p>\n<h2>Slide 4</h2><p><a href=\"https://usantimony.com/wp-content/uploads/gravity_forms/5-bb2404d2e0871868d6eaff6d8ea5afba/2026/08/UAMY-Investor-Presentation_2026-0812.pdf#page=4\" target=\"_blank\" rel=\"noreferrer\">View original slide</a></p><p>Why Antimony Matters<br>• Critical mineral designated by the U.S. <br>Department of War<br>• China controls the majority of global supply and <br>refining<br>• Essential to ammunition, flame retardants, <br>batteries and semiconductors<br>• No substitute in many military and industrial <br>applications<br>• Demand increasing from defense <br>modernization and AI data center infrastructure<br>• U.S. Antimony operates North America&#x27;s only <br>fully integrated primary antimony production <br>platform<br>Antimony (Sb), a critical mineral and semimetal with the atomic number 51<br>Defense &amp; Military<br>Ammunition · Artillery Shells · Military <br>Electronics<br>Flame Retardants<br>Roofing Fabrics · Building Materials · <br>Data Centers · Textiles<br>Energy Storage<br>Lead-Acid Batteries · Grid Storage · <br>Solar Applications<br>Electronics<br>Semiconductors · Circuit Boards · <br>Military Systems<br>Transportation &amp; Industry<br>Brake Pads · Friction Materials · <br>Maritime &amp; Heavy Equipment<br>Glass &amp; Ceramics<br>PV Glass · Specialty Coatings · <br>Smartphone Glass · Ceramics<br>Antimony (Sb)<br>A Critical Mineral for Defense, Energy &amp; Advanced Manufacturing<br>4</p>\n<h2>Slide 5</h2><p><a href=\"https://usantimony.com/wp-content/uploads/gravity_forms/5-bb2404d2e0871868d6eaff6d8ea5afba/2026/08/UAMY-Investor-Presentation_2026-0812.pdf#page=5\" target=\"_blank\" rel=\"noreferrer\">View original slide</a></p><p>Scaling North America’s Only Fully-Integrated Antimony <br>Producer<br>U.S. Antimony is North America&#x27;s only fully integrated primary antimony miner and producer - and the region&#x27;s only downstream <br>manufacturer of finished antimony products - supported by two fully permitted, operational antimony smelters &amp; critical<br>minerals mill<br>THOMPSON FALLS SMELTER<br>Sanders County, Montana<br>Smelter capacity to operate 300+ tons per <br>month or 11 tons per day beginning June <br>2026<br>BEAR RIVER ZEOLITE MINE<br>Preston, Idaho<br>Finished SEC Technical Report.<br>Positioned to continue significant increases <br>in production to volumes over the next <br>several years<br>USAC CRITICAL MINERALS MILL<br>Radersburg, Montana<br>Refurbished and commissioned in Q2-Q3 <br>2026. Nameplate capacity 150+ tons per day <br>with the ability to expand up to 250 tons per <br>day with light upgrades<br>MADERO SMELTER PLANT<br>Coahuila, Mexico<br>Smelter capacity of 200 tons per month or 7 <br>tons per day<br>• Leading U.S. domestic processor <br>of primary antimony products, <br>supporting a shorter, more <br>secure supply chain for domestic <br>customers<br>• Only operating, fully permitted <br>primary antimony smelter in the <br>U.S., providing critical domestic <br>processing capacity<br>• Leading operating antimony <br>smelter in Mexico, adding <br>scalable regional processing <br>throughput<br>• Fast one-to-product turnaround <br>with minimal shipping time to <br>U.S. buyers by our estimates<br>• Track record of delivering quality <br>products on-time <br>• Midstream &amp; Downstream <br>Assets for full vertical integration<br>Antimony<br>Zeolite<br>Flotation &amp; Contact Mill <br>Our North American Platform<br>5</p>\n<h2>Slide 6</h2><p><a href=\"https://usantimony.com/wp-content/uploads/gravity_forms/5-bb2404d2e0871868d6eaff6d8ea5afba/2026/08/UAMY-Investor-Presentation_2026-0812.pdf#page=6\" target=\"_blank\" rel=\"noreferrer\">View original slide</a></p><p>STAGE 1 - Mining<br>• Raw antimony ore<br>• &gt;10% Sb<br>• &lt;0.2% Pb, As, S<br>• Limited acceptable feedstock<br>STAGE 1 - Mining<br>• Raw antimony ore <br>• Accepts a much wider range Of <br>antimony-bearing material<br>• Includes most domestic &amp; global <br>material currently not meeting <br>traditional spec<br>120,000 SQ FT<br>COMMERCIAL FACILITY<br>Design Phase<br>• 1 ,OOO TPM Capacity of 99% pure Sb<br>• JV with Americas Gold &amp; Silver <br>Corporation<br>• Idaho Location<br>• Commercial Scale Facility<br>• Designed to process domestic &amp; <br>international feedstock<br>STAGE 2 - Flotation Mill<br>• Produces -60% Sb concentrate<br>• Midstream beneficiation<br>• Requires specification-compliant ore<br>Hydromet Facility <br>• 99% Pure Sb<br>• Wider feedstock acceptance<br>• Cleaner processing<br>• Faster furnace throughput<br>• Higher recovery rates<br>• Reduced environmental footprint<br>• Replaces flotation<br>STAGE 3 - Smelters<br>• Iron ore reduction smelting<br>• Removes remaining impurities<br>• Produces finished antimony products<br>STAGE 3 - Smelters<br>• Iron ore reduction smelting<br>• Feeds furnaces faster with 99% pure Sb<br>• More efficient production<br>• Higher production volume<br>U.S. ANTIMONY <br>DEMAND <br>23,000 TPY<br>Expected to <br>grow 6% YOY<br>NEXT-GENERATION HYDROMET PLATFORM<br>DEMAND <br>GROWTH YOY<br>Driven by <br>defense, energy <br>&amp; technology<br>EXCLUSIVE <br>HYDROMET <br>RIGHTS <br>Licensed <br>proprietary <br>hydromet <br>technology<br>Revolutionizing Antimony Processing <br>Proprietary Hydromet Technology<br>Exclusive North American &amp; Australian licensing rights<br>Traditional 3-Stage Process<br>6</p>\n<h2>Slide 7</h2><p><a href=\"https://usantimony.com/wp-content/uploads/gravity_forms/5-bb2404d2e0871868d6eaff6d8ea5afba/2026/08/UAMY-Investor-Presentation_2026-0812.pdf#page=7\" target=\"_blank\" rel=\"noreferrer\">View original slide</a></p><p>Robust Portfolio of Mission-Critical Products<br>Antimony is a designated critical material, essential for defense, energy and technology applications<br>Flame retardant synergist, Plastics &amp; polymers,  Glass &amp; ceramics, Pigments <br>&amp; coatings, PET catalyst<br>Sb2O3<br>Antimony <br>Oxide<br>Sb<br>Antimony <br>Metal<br>Sb2O3<br>Antimony <br>Trioxide<br>Sb2S3<br>Antimony <br>Trisulfide<br>Sb<br>Antimony <br>Nanocrystals<br>Lead alloy hardener, Batteries, Ammunition, Bearings, Semiconductors<br>Flame retardants, Plastics &amp; polymers, Glass &amp; Ceramics,<br>Pigments &amp; paints, PET catalyst <br>Ammunition &amp; military uses, Pyrotechnics, Match heads, Explosives, <br>Brake linings<br>Advanced batteries, Thermoelectric materials, Catalysts, Flame retardants, <br>Semiconductor application<br>CRITICAL. VERSATILE. <br>INDISPENSABLE<br>From defense to clean energy, <br>electronics to everyday essentials—<br>antimony strengthens the technologies <br>the world depends on.<br>7</p>\n<h2>Slide 8</h2><p><a href=\"https://usantimony.com/wp-content/uploads/gravity_forms/5-bb2404d2e0871868d6eaff6d8ea5afba/2026/08/UAMY-Investor-Presentation_2026-0812.pdf#page=8\" target=\"_blank\" rel=\"noreferrer\">View original slide</a></p><p>USAC Operations Alaska<br>Significant resource base. Proven history. Strategic location<br>Alaska a Legacy of Mineral <br>Production<br>Alaska has a long history of mining critical <br>minerals that have supported U.S. industry, <br>infrastructure, and national defense.<br>Positioned to be a leading North American producer <br>of antimony &amp; gold<br>Leveraging high -grade assets, advanced processing <br>technology, and strategic partnerships.<br>STRATEGIC ALASKA LOCATIONS<br>Established mining jurisdict ion with access t o <br>infrast ructure &amp; skilled labor.<br>MULTIPLE HIGH-VALUE PROJECTS<br>Antimony &amp; gold assets with district -scale <br>potential and <br>expansion upside.<br>BUILDING AMERICA&#x27;SANTIMONY &amp; <br>GOLD SUPPLY CHAIN<br>Advancing critical minerals for defense, <br>technology &amp; energy.<br>Nolan Creek<br>Antimony &amp; gold district<br>Ester Dome<br>Gold project<br>Maclaren<br>Gold project<br>True North<br>Gold project<br>Stibnite Creek<br>Antimony &amp; gold project<br>8</p>\n<h2>Slide 9</h2><p><a href=\"https://usantimony.com/wp-content/uploads/gravity_forms/5-bb2404d2e0871868d6eaff6d8ea5afba/2026/08/UAMY-Investor-Presentation_2026-0812.pdf#page=9\" target=\"_blank\" rel=\"noreferrer\">View original slide</a></p><p>Resilient Procurement Supply Agreements<br>Key international partners<br>USAC&#x27;s international supply partnerships and the restart of our Madero Smelter enhance our strategic leverage against Chinese dominance in antimony.<br>Canada<br>Receive 120 tons a month of sodium antimonate<br>Bolivia<br>• Initial shipments (15 metric tons) of Sb <br>scheduled for June delivery, ramping up to <br>150 metric tons per month thereafter<br>• Antimony flake material meets processing <br>requirements for Thompson Falls facility, <br>ready for immediate ATO production <br>• Additional Bolivian sources under active <br>contract negotiations, 18 tons for testing <br>landing in port end of October 2026<br>Chad<br>• Contracts finalized for initial delivery (400 <br>metric tons) started in November 2025<br>• Anticipating ongoing future shipments <br>exceeding 100 metric tons per month<br>• High-quality material (60%+ antimony)<br>• US/Chadian citizen contracted to manage <br>better pricing and logistics from Chad<br>China&#x27;s antimony embargo that began in September 2024 caused a <br>380% appreciation in the commodity forcing up a global antimony <br>market of artisanal miners. However, the majority of that material <br>does not meet our spec without hydromet technology.<br>Diversified sourcing. Strategic partnerships.<br>Building a secure and resilient supply chain <br>for the future.<br>9</p>\n<h2>Slide 10</h2><p><a href=\"https://usantimony.com/wp-content/uploads/gravity_forms/5-bb2404d2e0871868d6eaff6d8ea5afba/2026/08/UAMY-Investor-Presentation_2026-0812.pdf#page=10\" target=\"_blank\" rel=\"noreferrer\">View original slide</a></p><p>Structural Antimony Deficit, Driving Record Prices<br>China export controls + defense demand + limited western processing capacity<br>CURRENT SPOT PRICE<br>$37,000 / TON Sb           $18.50 / LB Sb<br>U.S. Antimony is the only fully vertically integrated antimony company in <br>the western hemisphere capable of producing finished antimony products <br>at commercial scale.<br>GLOBAL SUPPL Y CONSTRAINTS<br>• China &amp; Russia control &gt;60% of <br>global antimony supply <br>• China dominates global antimony <br>processing capacity<br>• Chinese export restrictions have <br>materially reduced Western <br>availability <br>• Solar, semiconductor and defense <br>demand continue accelerating<br>• Global inventories remain historically <br>low<br>• Few new Western production <br>sources expected this decade$5.02 $5.98 $5.50<br>$18.94 $18.50<br>$25.00<br>$20.00<br>$15.00<br>$10.00<br>$5.00<br>$0.00<br>U.S. &amp; ROTTERDAM PRICE OF ANTIMONY METAL PER LB.<br>Following Antimony price spike on the back of <br>China export controls announced in late 2024, <br>U.S. &amp; Rotterdam Antimony prices have <br>remained substantially above historical levels.<br>2021 2022 2023 2024<br>3.8x<br>INCREASE<br>VS 2021<br>AVERAGE<br>PRICING<br>Antimony price surge in 2024-2025 reflects large supply-demand imbalance, and U.S. Antimony is well positioned to <br>meet fast-growing western demand through domestic smelting capabilities.<br>Source: S&amp;P Global Market Int elligence — Spot Prices as of May 26, 2026. Antimony (Sb): $37,000/ton ($18.50/ lb).<br>May 26, 2026<br>Spot Price<br>(includes metal only)<br>10</p>\n<h2>Slide 11</h2><p><a href=\"https://usantimony.com/wp-content/uploads/gravity_forms/5-bb2404d2e0871868d6eaff6d8ea5afba/2026/08/UAMY-Investor-Presentation_2026-0812.pdf#page=11\" target=\"_blank\" rel=\"noreferrer\">View original slide</a></p><p>Tungsten (W)<br>A critical metal for a high-tech world<br>Sources: Tungsten value references the S-K 1300 Technical Report Summary on the Fostung Tungsten Project, prepared <br>by SRK Consulting (Canada) Inc. (effective January 31, 2026, report dated March 24, 2026), filed as Exhibit 96/99 to <br>UAMY&#x27;s 8-K on April 10, 2026 updated for spo t tungsten pricing.<br>Aerospace<br>Kinetic energy penetrators<br>Defense<br>Armor shielding, bullets and <br>counterweights<br>Electronics<br>Semiconductors, X-ray tubes<br>Mining/Tooling<br>High-speed drills &amp; cutters<br>Energy<br>Electrodes, arc welding<br>Medical<br>Radiation shielding<br>Robotics<br>Desired for manufacturing robotic <br>arms and heavy equipment<br>Semiconductors<br>Applied to boost conductivity and <br>protect against heat<br>Electric Vehicles<br>The average EV contains about 1.5 kg <br>of tungsten components<br>11<br>TUNGSTEN MINING IN CANADA<br>• STRATEGIC LOCATION<br>Located Near Sudbury, Ontario with Existing <br>Infrastructure &amp; Permits<br>• HIGH-GRADE TUNGSTEN<br>54.2 Million Pounds of in SEC SK-1300 <br>Inferred Resource property, based on the <br>assumptions detailed in the resource report <br>filed with the SEC<br>• VALUATION<br>Acquired 100% ownership for $5 million; <br>current contained metal value estimated <br>future potential revenues of $4.6 Billion <br>over the life of the mine<br>• SUPPLY SOURCE<br>Potential Domestic Tungsten Supply Source <br>Amid Chinese Export Restrictions and Global <br>Supply Shortages</p>\n<h2>Slide 12</h2><p><a href=\"https://usantimony.com/wp-content/uploads/gravity_forms/5-bb2404d2e0871868d6eaff6d8ea5afba/2026/08/UAMY-Investor-Presentation_2026-0812.pdf#page=12\" target=\"_blank\" rel=\"noreferrer\">View original slide</a></p><p>Superalloys<br>Industrial tools<br>Clean energy<br>Oil &amp; gas applications<br>Cobalt is a strategic metal powering the future. USAC is <br>positioned to develop domestic sources of critical supply.<br>COBAL T MINING IN <br>CANADA<br>• STRATEGIC LOCATION<br>Sudbury Basin, Ontario - <br>one of the world&#x27;s most <br>prolific mining districts.<br>• HIGH-GRADE COBALT <br>ASSETS 455 claims <br>covering -9,483 hectares <br>in the Sudbury Basin.<br>• EXCELLENT <br>INFRASTRUCTURE Year-<br>round access, nearby rail, <br>power, skilled labor &amp; <br>services.<br>• PROVEN MINING <br>DISTRICT Cobalt mining in <br>Ontario since 1883 with a <br>long history of production.<br>• FAVORABLE <br>JURISDICTION Stable <br>political environment, <br>strong rule of law &amp; <br>mining support.<br>Proven history of mining In the Sudbury <br>Basin since 1883<br>Year-round access to roads, rail<br>&amp; power<br>455 claims<br>(~9,483 hectares)<br>Sudbury Basin<br>Ontario<br>Battery cathodes<br>Electric vehicles<br>Defense &amp; aerospace<br> Consumer electronics<br>Medical devices<br>12<br>Cobalt Canada<br>High-grade assets in a tier-1 mining jurisdiction<br></p>\n<h2>Slide 13</h2><p><a href=\"https://usantimony.com/wp-content/uploads/gravity_forms/5-bb2404d2e0871868d6eaff6d8ea5afba/2026/08/UAMY-Investor-Presentation_2026-0812.pdf#page=13\" target=\"_blank\" rel=\"noreferrer\">View original slide</a></p><p>Building a Strategic Critical Minerals Platform<br>Expanding beyond antimony through targeted acquisitions and exploration<br>Sb<br>Antimony<br>Co<br>Cobalt<br>Au<br>Gold<br>Ag<br>Silver<br>W<br>Tungsten<br>Ni<br>Nickel<br>Cu<br>Cooper<br>Zn<br>Zinc<br>Bi<br>Bismuth<br>Mg<br>Magnesium<br>CRITICAL MINERALS<br>• Antimony (Sb)<br>• Cobalt (Co)<br>• Tungsten (W)<br>PRECIOUS METALS<br>• Gold (Au)<br>• Silver (Ag)<br>EXPLORA TION UPSIDE<br>• Nickel (Ni)<br>• Copper (Cu)<br>• Zinc (Zn)<br>• Bismuth (Bj)<br>• Magnesium (Mg)<br>Essential <br>Materials <br>for a stronger,<br>More secure<br>Future<br>From North America&#x27;s only fully integrated antimony producer to <br>a diversified critical minerals platform<br>Powering critical industries meeting global demand<br>13</p>\n<h2>Slide 14</h2><p><a href=\"https://usantimony.com/wp-content/uploads/gravity_forms/5-bb2404d2e0871868d6eaff6d8ea5afba/2026/08/UAMY-Investor-Presentation_2026-0812.pdf#page=14\" target=\"_blank\" rel=\"noreferrer\">View original slide</a></p><p>Bear River Zeolite<br>A strategic industrial minerals platform<br>BEAR RIVER ZEOLITE <br>KEY HIGHLIGHTS<br>• 100% owned subsidiary <br>of U.S. Antimony<br>• Expanded commercial <br>sales organization<br>• Two new sales <br>professionals focused on:<br>• Agriculture<br>• Water Filtration<br>• Long-term reserve <br>growth supported by 82 <br>drill holes<br>• SEC Technical Report <br>completed<br>• Modernizing crushing <br>and packaging <br>infrastructure<br>• Positioned for significant <br>production growth<br>• High-purity natural <br>clinoptilolite deposit<br>Multi-billion<br>Dollar<br>end markets<br>82 DRILL HOLES <br>COMPLETED<br>SEC technical report <br>filed<br>POTENTIAL 200+ <br>YEAR SUPPLY LIFE<br>One of North America’s <br>largest zeolite deposits<br>STRONG GROWTH <br>OUTLOOK<br>Positioned for <br>Significant production <br>growt h<br>Bear river zeolite mine &amp; processing facility<br>Preston, Idaho<br>High-purity clinoptilolite zeolite deposit<br>Idaho&#x27;s premier z eolite resource<br>Strategically positioned to supply growing demand across agriculture, water <br>infrastructure, construction and environmental markets<br>Applications of Zeolite<br>14</p>\n<h2>Slide 15</h2><p><a href=\"https://usantimony.com/wp-content/uploads/gravity_forms/5-bb2404d2e0871868d6eaff6d8ea5afba/2026/08/UAMY-Investor-Presentation_2026-0812.pdf#page=15\" target=\"_blank\" rel=\"noreferrer\">View original slide</a></p><p>Assets in North America<br>Strategic locations. Critical minerals. National security.<br>All catalysts above are <br>applied and in government <br>review with the DoW.<br>Includes grants. Awards and <br>other funding applications.<br>15<br>GULF OF<br>AMERICA<br>ATLANTIC<br>OCEAN<br>PACIFIC<br>OCEAN</p>\n<h2>Slide 16</h2><p><a href=\"https://usantimony.com/wp-content/uploads/gravity_forms/5-bb2404d2e0871868d6eaff6d8ea5afba/2026/08/UAMY-Investor-Presentation_2026-0812.pdf#page=16\" target=\"_blank\" rel=\"noreferrer\">View original slide</a></p><p>Notable Milestones<br>Strong execution. Continued momentum. Positioned for growth.<br>• Year End December 31, 2025 - Revenues up 163% YOY and Gross Profit up 185% YOY<br>• Restarted Madero Antimony Smelter in Mexico in April with new international shipments of raw ore arriving monthly<br>• Continued leasing of new mining claims associated with Critical Minerals located in Alaska, Canada, and Montana*<br>• Commissioned substantial expansion of Thompson Falls Smelter expected to be completed in June 2026 (300+ tons per month)<br>• Bear River Zeolite Mine hit record production in QI 2026 and well positioned to continue to grow production<br>• Received all Alaska mining permits to begin exploration in June 2026 as weather improves<br>• Started highly successful mining operations in Montana October 2025; Restarted in April 2026<br>• Maintaining high cash balance, fed funds, and marketable securities of approximately $152 million as of March 31, 2026 <br>• Increased Market capitalization from $192 million as of January 1, 2025, to $1.515 billion as of April 17, 2026 <br>• Completed joint venture with Americas Gold &amp; Silver NYSE I USAS for first of its kind hydromet processing facility to be constructed<br>• Uplisted from NYSE American Board to NYSE Classic Board on March 11, 2026<br>Advancing a diversified critical minerals portfolio creating long-term value for shareholders<br>16*Liquidity as 3/31/26 defined as cash plus investment in debt securities plus investment in marketable securities <br>pro forma for post 3/31/26 equity issuances detailed as subsequent events in USAC&#x27;s 3/31/26 10Q.</p>\n<h2>Slide 17</h2><p><a href=\"https://usantimony.com/wp-content/uploads/gravity_forms/5-bb2404d2e0871868d6eaff6d8ea5afba/2026/08/UAMY-Investor-Presentation_2026-0812.pdf#page=17\" target=\"_blank\" rel=\"noreferrer\">View original slide</a></p><p>Strong Revenue &amp; Gross Profit Generation<br>Delivering significant growth and enhancing shareholder value<br>$9.3<br>$26.2<br>25<br>20<br>15<br>10<br>5<br>0<br>Revenue (Us $Mm)<br>2024 2025<br>30<br>$2.3<br>$7.2<br>8<br>6<br>4<br>2<br>0<br>Gross Profit (Us $Mm)<br>2024 2025<br>10 +219%<br>Revenues up 182% year over year Gross profit up 219%  year over year<br>Consistent execution. Strong <br>financial performance.<br>Positioned for continued <br>growth and value creation.+182%<br>17</p>\n<h2>Slide 18</h2><p><a href=\"https://usantimony.com/wp-content/uploads/gravity_forms/5-bb2404d2e0871868d6eaff6d8ea5afba/2026/08/UAMY-Investor-Presentation_2026-0812.pdf#page=18\" target=\"_blank\" rel=\"noreferrer\">View original slide</a></p><p>Market Cap Growth vs Share Count Growth <br>Since January 2024<br>0%<br>1000%<br>2000%<br>3000%<br>4000%<br>5000%<br>6000%<br>Share Count Growth % (Millions) Market Cap Growth % (US $mm)<br>Significant market cap <br>appreciation driven by <br>strong stock price <br>performance<br>40X<br>UAMY Market Cap increased primarily due to <br>stock price increase not share count growth<br>Cumulative Change (%)<br>$27M / 0%<br>$1,330M / 4,826%<br>18<br>Market cap: 1.07B<br>Price $7.70 <br>JM: TBU, last updated 8/10 </p>\n<h2>Slide 19</h2><p><a href=\"https://usantimony.com/wp-content/uploads/gravity_forms/5-bb2404d2e0871868d6eaff6d8ea5afba/2026/08/UAMY-Investor-Presentation_2026-0812.pdf#page=19\" target=\"_blank\" rel=\"noreferrer\">View original slide</a></p><p>Attractive, Long-Term Strategic Partnerships<br>To secure North America supply chains for antimony<br>$245 MILLION DLA CONTRACT &amp; STRATEGIC DEFENSE <br>PARTNERSHIP<br>• Validation &amp; De-Risking: Sole-source DoW contract confirms U.S. defense <br>confidence<br>• Scale Leverage: $245M award &amp;16x 2024 revenue - transformational growth<br>• Supply Chain Security: Reduces reliance on China; ensures U.S. alternatives<br>• Barrier to Entry: Only DOW-approved antimony fully integrated miner and <br>producer in North America. Proprietary process engineering<br>• Policy Alignment: Backed by DOW, DPA, and U.S. critical mineral strategy<br>• Revenue Visibility: Mulli-year IDIQ enables stable, predictable revenue<br>• Upside Optionality: Rising defense demand could unlock further awards<br>• Replicable Model: Blueprint for future defense mineral partnerships<br>$106.7 MILLION CORPORATE CONTRACT WITH U.S. INDUSTRIAL <br>FABRIC MANUFACTURER<br>• Purchase of Antimony Trioxide, a key ingredient in flame retardant materials<br>• Reinforces both parties&#x27; commitment to supply security within the USA<br>• Reduces customer exposure to international supply disruption<br>• Signals a broader industrial policy trend toward reshoring critical mineral supply <br>chains<br>• This contract represents a key milestone in restoring and strengthening <br>domestic industrial collaboration<br>SECURING AMERICA&#x27;S SUPPLY CHAINS FOR CRITICAL MINERALS<br>2024: China cuts off global antimony exports, intensifying US. supply crisis<br>2025: U.S. Antimony applies for DoW-aligned critical mineral grant project<br>We have secured a strategic partnership with the Defense Logistics Agency (DLA), aligning with the U.S. government&#x27;s push under Executive <br>Order 14017 to rebuild resilient domestic critical-mineral supply chains<br>With global antimony supply increasingly constrained by China’s <br>dominant position, the U.S. Supply crunch &#x27;s intensifying, <br>strengthening the case under DPA for domestic production by 2027<br>19</p>\n<h2>Slide 20</h2><p><a href=\"https://usantimony.com/wp-content/uploads/gravity_forms/5-bb2404d2e0871868d6eaff6d8ea5afba/2026/08/UAMY-Investor-Presentation_2026-0812.pdf#page=20\" target=\"_blank\" rel=\"noreferrer\">View original slide</a></p><p>Government Grant Applications<br>Summary<br>DIBC (via Cornerstone): $30M Propsal, $25 in USG funds, $5M in USAC funds<br>• “Critical Minerals Production Exploration, Enhancement, Expansion, &amp; innovation for Defense Industrial Base Needs” @ Radersburg<br>DIBC (via Cornerstone): ~$230M, each 20% USAC cost share, 80% USG funding<br>• Sent MAR 2026, all 3 accepted for potential RFP and no date for Proposal Submission<br>• ”Re-establishing Domestic Supply of Tungsten for US Defense Systems via Exploration &amp; Extraction”: $5M ($4M USG Funds + $1M USAC Funds)<br>• ”Re-establishing Domestic Supply of Tungsten for US Defense Systems via Novel Hydrometallurgical Processing Capability”: $105M ($84M USG Funds + $21M USAC Funds)<br>• Universal Concentrator for Critical Minerals”: $19M ($95.2M USG Funds + $23.8M USAC Funds)<br>DOE (via direct application): $44M, $35.2M in USG funds<br>• “Hydrometallurgical Refinery with Critical Materials Byproduct Recovery&quot; @ Radersburg<br>20</p>\n<h2>Slide 21</h2><p><a href=\"https://usantimony.com/wp-content/uploads/gravity_forms/5-bb2404d2e0871868d6eaff6d8ea5afba/2026/08/UAMY-Investor-Presentation_2026-0812.pdf#page=21\" target=\"_blank\" rel=\"noreferrer\">View original slide</a></p><p>Value Creation Roadmap<br>Multiple near-term catalysts supporting growth through 2027<br>Hydromet <br>Joint Venture <br>with USAS<br>COMPLETED<br>$27M DOW <br>Award for <br>Thompson <br>Falls <br>Expansion<br>AWARDED<br>Uplisted to <br>NYSE Classic <br>Board<br>COMPLETED<br>Tungsten <br>Resource<br>Report <br>COMPLETED<br>Apply for <br>$20M <br>Tungsten <br>Award with <br>DoW<br>Apply for <br>S44M DOW <br>Award for <br>Hydromet JV<br>Supercharge <br>Zeolite <br>Revenues<br>Begin <br>construction <br>of Hydromet <br>Facility<br>2026<br>Delivering <br>Today. <br>Building <br>Tomorrow.<br>Nolan Creek <br>Resource <br>Report<br>Apply for <br>Cobalt Award <br>with DOW<br>Commercial <br>Hydromet <br>Production<br>Hydromet <br>Facility Ramp-<br>Up<br>Increased <br>Domestic <br>Antimony <br>Production<br>2027<br>Expanding <br>Resources. <br>Scaling <br>Production.<br>FUTURE CATALYSTS<br>DONE OR IN PROGRESS RECEIVE AWARD OR FEEDBACK ON GRANT<br>All catalysts above are applied and in government review with the DoW.<br>21</p>\n<h2>Slide 22</h2><p><a href=\"https://usantimony.com/wp-content/uploads/gravity_forms/5-bb2404d2e0871868d6eaff6d8ea5afba/2026/08/UAMY-Investor-Presentation_2026-0812.pdf#page=22\" target=\"_blank\" rel=\"noreferrer\">View original slide</a></p><p>Q1 Operating Results<br>Revenue, production growth &amp; strategic investment phase<br>REVENUE<br>$6.78M<br>vs. $7.00M in QI 2025<br>GROSS PROFIT<br>$1.11M<br>vs. $2.37M in QI 2025<br>GROSS MARGIN<br>16.4%<br>vs. 33.9% in QI 2025<br>ANTIMONY SALES<br>279k lbs<br>vs. 241k lbs in QI 2025<br>ZEOLITE SALES<br>3,681 tons<br>vs. 4,089 tons in QI 2025<br>$7M $6.78M<br>$8M<br>$6M<br>$4M<br>$2M<br>$0M<br>REVENUE (USD MILLIONS)<br>Q1 2025 Q1 2026<br>-3.1%<br>$2.37M<br>$1.11M<br>$3M<br>$2M<br>$1M<br>$0M<br>GROSS PROFIT (USD MILLIONS)<br>Q1 2025 Q1 2026<br>-53.2%<br>STRATEGIC INVESTMENT PHASE<br>• THOMPSON FALLS EXPANSION<br>Construction advancing on new <br>crushing, grinding and flotation circuits.<br>• MADERO SMELTER RAMP-UP<br>Increasing capacity and optimizing <br>operations for higher throughput.<br>• RADERSBURG MILL COMMISSIONING<br>Bringing key equipment online to <br>support future antimony production,<br>• HYDROMET JV DEVELOPMENT<br>Advancing Hydromet technology to <br>secure critical minerals supply chains.<br>• CRITICAL MINERALS GROWTH <br>STRATEGY<br>Focused on expanding domestic <br>production of antimony and other <br>critical minerals.<br>QI 2026 results reflect substantial investment in growth initiatives, expansion projects, and <br>strategic infrastructure designed to support significantly higher future production volumes.<br>NON-CASH ITEM IMPACT<br>QI 2026 results include a $4.06M unrealized loss on investment in equity securities, a noncash item.<br>Note: Comparisons are to three months ended March 3], 2025.<br>22</p>\n<h2>Slide 23</h2><p><a href=\"https://usantimony.com/wp-content/uploads/gravity_forms/5-bb2404d2e0871868d6eaff6d8ea5afba/2026/08/UAMY-Investor-Presentation_2026-0812.pdf#page=23\" target=\"_blank\" rel=\"noreferrer\">View original slide</a></p><p>US Antimony<br>Financial snapshot<br>Share Price (06/30/2026)<br>52 Week Range (06/30/2025 to 06/30/2026)<br>Market Capitalization (06/30/2026)<br>Liquidity (Cash, Investments in Debt Securities and Marketable Equity Securities) (03/31/2026)<br>Average Daily Volume (3-Month) (as of 06/30/2026)<br>Shares Outstanding (06/30/2026)<br>QI 2026 Antimony Sales Volume<br>QI 2026 Zeolite Sales Volume<br>$7.26<br>$3.41 - $19.71<br>$1.085 Billion<br>$105.4 Million<br>7.8 Million<br>149.5 Million<br>428,425k lbs<br>6,609 tons<br>Liquidity comprised of cash, <br>investments in debt <br>securities and marketable <br>equity securities pro forma <br>for post 3/31/26 equity <br>issuances detailed as <br>subsequent events in <br>UAMY&#x27;s QI 2026 IOQ.<br>23<br>Liquidity as 3/31/26 defined as cash plus investment in debt securities plus investment in marketable securities pro forma for post 3/31/26 equity issuances detailed as subsequent events in USAC&#x27;s 3/31/26 10Q.</p>\n<h2>Slide 24</h2><p><a href=\"https://usantimony.com/wp-content/uploads/gravity_forms/5-bb2404d2e0871868d6eaff6d8ea5afba/2026/08/UAMY-Investor-Presentation_2026-0812.pdf#page=24\" target=\"_blank\" rel=\"noreferrer\">View original slide</a></p><p>Recent Publications<br>Additional publications may be found at www.usantimony.com/newsroom<br>The Exploring Mining Podcast<br>Host Cali Van Zant | April 12, 2026 | LINK<br>USAC announces New Joint Venture with Americas <br>Gold and Silver Corporation<br>Bloomberg Television | February 10, 2026 | LINK<br>Gary Evans, Chairman and CEO joins Money Channel <br>NYC<br>October 28, 2025 | LINK<br>Inside the ICE House Podcast<br>| March 11, 2026 | LINK<br>The hottest commodity in the mining business: <br>American generals<br>WSJ | February 2, 2026 | LINK<br>UAMY CEO featured on Payne Capital Management<br>October 24, 2025 | LINK<br>US Antimony Wins $27M Pentagon Grant<br>Bloomberg Television | March 11, 2026 | LINK<br>USAC Company Interview<br>TWST | December 10, 2025 | LINK<br>USAC CEO Featured on FOX Business with Maria <br>Bartiromo<br>October 22, 2025 | LINK<br>US Antimony CEO of Dept of War Contract<br>Schwab Network | March 11, 2026 | LINK<br>US Antimony sees increased Sb demand for US<br>Argus | November 20, 2025 | LINK<br>USAC CEO Featured on Bloomberg Television<br>October 2025 | LINK<br>US Antimony receives $27M Grant<br>FOX Business | March 11, 2026 | LINK<br>Alaska&#x27;s New Mining Rush Chases Something More <br>Coveted Than Gold<br>Wall Street Journal | November 8, 2025 | LINK<br>Alaska revives U.S. antimony supply chain<br>October 1, 2025 | LINK<br>The New American Revolution: Silver, Antimony &amp; <br>U.S. Independence<br>Payne Capital | February 12, 2026 | LINK<br>24</p>\n<h2>Slide 25</h2><p><a href=\"https://usantimony.com/wp-content/uploads/gravity_forms/5-bb2404d2e0871868d6eaff6d8ea5afba/2026/08/UAMY-Investor-Presentation_2026-0812.pdf#page=25\" target=\"_blank\" rel=\"noreferrer\">View original slide</a></p><p>Equity Research Coverage<br>FIRM RA TING PRICE T ARGET ANAL YST NAME REPORT DATE<br>B. Riley Securities BUY $13.00 Nick Giles June 29, 2026 View<br>Alliance Global Partners BUY $13.60 Jake Sekelsky May 15, 2026 View<br>William Blair BUY $14.00 Neal Dingmann July 1, 2026 View<br>H.C. Wainwright BUY $11.75 Heiko F. Ihle May 18, 2026 View<br>25</p>\n<h2>Source publication links</h2><ul><li><a href=\"https://www.youtube.com/watch?v=GCvBcIMnBXU\" target=\"_blank\" rel=\"noreferrer\">Exploring Mining Podcast</a></li><li><a href=\"https://www.youtube.com/watch?v=uuRwE3iohro\" target=\"_blank\" rel=\"noreferrer\">Bloomberg JV announcement</a></li><li><a href=\"https://moneychannelnyc.vids.io/videos/069bdfb91b17e1c68c/money-channel-nyc-centurion-one-bahamas-summit-2025-gary-evans-ceo-us-antimony-corp\" target=\"_blank\" rel=\"noreferrer\">Money Channel NYC</a></li><li><a href=\"https://open.spotify.com/episode/4hWHls9BRGN1TFklMVlxM8?si=WULVaWj7T5y3RNMCcdRQpQ&amp;utm_source2=30541&amp;nd=1&amp;dlsi=e969af18aa374490\" target=\"_blank\" rel=\"noreferrer\">Inside the ICE House</a></li><li><a href=\"https://www.msn.com/en-us/money/news/the-hottest-commodity-in-the-mining-business-american-generals/ar-AA1VqIP8?ocid=BingNewsVerp\" target=\"_blank\" rel=\"noreferrer\">WSJ: American generals in mining</a></li><li><a href=\"https://www.youtube.com/watch?v=eDl5uJ8XJmg&amp;t=1s\" target=\"_blank\" rel=\"noreferrer\">Payne Capital Management</a></li><li><a href=\"https://www.youtube.com/watch?v=3DbI_rIWy8o&amp;list=TLGGCGBckReNTikxMjAzMjAyNg&amp;t=215s\" target=\"_blank\" rel=\"noreferrer\">Bloomberg: $27M grant</a></li><li><a href=\"https://728a6835-c471-4ca5-90de-39ab017faaa5.filesusr.com/ugd/3b68bf_a476902f46db455e967c52ba93bafa10.pdf\" target=\"_blank\" rel=\"noreferrer\">The Wall Street Transcript</a></li><li><a href=\"https://www.foxbusiness.com/video/6383517589112\" target=\"_blank\" rel=\"noreferrer\">FOX Business: Maria Bartiromo</a></li><li><a href=\"https://www.youtube.com/watch?v=icrxb0v80IM\" target=\"_blank\" rel=\"noreferrer\">Schwab Network: Department of War contract</a></li><li><a href=\"https://www.argusmedia.com/en/news-and-insights/latest-market-news/2756620-q-a-us-antimony-sees-increased-sb-demand-for-us\" target=\"_blank\" rel=\"noreferrer\">Argus Q&amp;A</a></li><li><a href=\"https://www.youtube.com/watch?si=OCIn-0GGmUWdd19b&amp;v=WElWp7qcQjw&amp;feature=youtu.be\" target=\"_blank\" rel=\"noreferrer\">Bloomberg CEO interview</a></li><li><a href=\"https://www.foxbusiness.com/video/6390735143112\" target=\"_blank\" rel=\"noreferrer\">FOX Business: $27M grant</a></li><li><a href=\"https://www.wsj.com/us-news/alaskas-new-mining-rush-chases-something-more-coveted-than-gold-f3992f3c\" target=\"_blank\" rel=\"noreferrer\">WSJ: Alaska mining rush</a></li><li><a href=\"https://www.miningnewsnorth.com/story/2025/10/03/news/alaska-revives-us-antimony-supply-chain/9287.html\" target=\"_blank\" rel=\"noreferrer\">Alaska revives antimony supply chain</a></li><li><a href=\"https://www.youtube.com/watch?v=lTKljyz0j64\" target=\"_blank\" rel=\"noreferrer\">Payne Capital: Silver, antimony and U.S. independence</a></li></ul>"
+      },
+      "identity": {
+        "field": "transcript",
+        "value": "https://usantimony.com/wp-content/uploads/gravity_forms/5-bb2404d2e0871868d6eaff6d8ea5afba/2026/08/UAMY-Investor-Presentation_2026-0812.pdf"
+      }
+    }
+  ],
+  "notes": [
+    {
+      "slug": "platform",
+      "title": "UAMY platform and hydromet design · Aug 12, 2026",
+      "markdown": "Source: [August 2026 investor presentation](https://usantimony.com/wp-content/uploads/gravity_forms/5-bb2404d2e0871868d6eaff6d8ea5afba/2026/08/UAMY-Investor-Presentation_2026-0812.pdf), slides 3–7, 13 and 15. This is dated company disclosure; current operating information takes precedence.\n\nFounded in 1968, initially listed under UAMY in 2012; turnaround began in Q3 2023 and management rebuilt in 2024. The company presents its mines, concentrator, smelters and finished antimony products as an integrated platform.\n\n| Facility | Deck description | Basis |\n| --- | --- | --- |\n| Thompson Falls, Sanders County, Montana | 300+ source tons/month or 11 tons/day beginning June 2026 | Platform capacity claim; not output and not additive to 230 tons/month new plant |\n| Madero, Coahuila, Mexico | 200 source tons/month or 7 tons/day | Product capacity; unspecified ton basis |\n| Radersburg, Montana | 150+ source tons/day; up to 250 with light upgrades | Ore-feed nameplate versus expansion potential |\n| Idaho JV | 120,000 sq ft; 1,000 source tons/month of 99%-pure Sb | Design phase; no installed capacity |\n\nTraditional pathway: ore (>10% Sb, <0.2% Pb, As, S) → flotation (~60% Sb concentrate) → smelting. These are process specifications, not deposit grades. Proposed hydromet replaces flotation, broadens acceptable feed and targets high-purity Sb. Exclusive North American and Australian license rights are reported by the company; claimed recovery/environmental advantages are future design benefits.\n\nProduct applications: antimony metal for alloys, batteries, ammunition and semiconductors; oxide/trioxide for flame retardants, glass, coatings and PET catalyst; trisulfide for ammunition primers, pyrotechnics and brake linings; nanocrystals for advanced batteries, thermoelectrics and semiconductors. Oxide and trioxide are overlapping labels, not separate additive product volumes. Diversification covers Co, W, Au, Ag with exploration upside in Ni, Cu, Zn, Bi and Mg.\n\n![North American assets · illustrative company map](august-2026-north-america-map.jpg)\nCompany map, slide 15. Washington government affairs has no published office address. Puerto Blanco is shown as an asset, which does not prove it has restarted.\n\n![Thompson Falls · presentation illustration](august-2026-thompson-falls.jpg)\n![Radersburg · presentation illustration](august-2026-radersburg.jpg)\n![Madero · presentation illustration](august-2026-madero.jpg)\nGraphics above are slide 5 illustrations, not verified facility photographs.\n",
+      "files": [
+        "august-2026-north-america-map.jpg",
+        "august-2026-thompson-falls.jpg",
+        "august-2026-radersburg.jpg",
+        "august-2026-madero.jpg"
+      ]
+    },
+    {
+      "slug": "resources",
+      "title": "Alaska, Fostung and cobalt · August source context",
+      "markdown": "Source: [presentation](https://usantimony.com/wp-content/uploads/gravity_forms/5-bb2404d2e0871868d6eaff6d8ea5afba/2026/08/UAMY-Investor-Presentation_2026-0812.pdf), slides 8, 11, 12, 15 and 21.\n\nAlaska portfolio: Nolan Creek near Wiseman (gold-antimony); Ester Dome/Mohawk in the Ester–Fairbanks area; True North near Fairbanks; Stibnite Creek in the Tok-area portfolio; Maclaren on the Denali Highway; Fox as logistics support. Slide 8's gold labels and slide 15's antimony labels describe an exploration portfolio, not proven resource quantities or operating mine production. Existing filing-based pins remain intact. No coordinate was derived from an illustrative map.\n\n![Alaska projects · illustrative company map](august-2026-alaska-map.jpg)\n\nFostung: 100% ownership acquired for $5M; S-K 1300 report effective January 31, 2026, dated March 24, cited as filed April 10. The app retains existing technical-report quantities of 14.62M tonnes at 0.17% WO3 / 53.6M lb WO3. Slide 11's 54.2M pounds lacks a clear elemental-W/WO3 basis. Slide 3's $9.3B and slide 11's $4.6B promotional values conflict; neither is a mine valuation, reserve, NPV or assured revenue. Tungsten uses include defense, tooling, electronics, energy, medical shielding and EV components.\n\nSudbury cobalt portfolio: 455 claims over approximately 9,483 hectares; road, rail and power infrastructure. This is not the 97-claim Iron Mask subproject. No compliant cobalt resource or quantified deposit grade is supplied. Uses include battery cathodes, aerospace/defense, superalloys, electronics and medical devices.\n\n![Sudbury cobalt portfolio · company claim map](august-2026-cobalt-map.jpg)\n\nThe 2027 Nolan Creek resource-report and cobalt-funding objectives are targets without precise dates. Prior app drilling/permitting plans are retained.\n",
+      "files": [
+        "august-2026-alaska-map.jpg",
+        "august-2026-cobalt-map.jpg"
+      ]
+    },
+    {
+      "slug": "supply",
+      "title": "UAMY procurement and customer contracts · Aug 12, 2026",
+      "markdown": "Source: [presentation slides 9 and 19](https://usantimony.com/wp-content/uploads/gravity_forms/5-bb2404d2e0871868d6eaff6d8ea5afba/2026/08/UAMY-Investor-Presentation_2026-0812.pdf#page=9).\n\n| Route / customer | What the company discloses | Limitation |\n| --- | --- | --- |\n| Canada | 120 source tons/month of sodium antimonate | Supplier unnamed; compound feed mass is not elemental Sb |\n| Bolivia | 15 metric tons initially scheduled for June; 150 metric tons/month ramp | August 11 call reports first cargo on the water; June schedule is not receipt |\n| Additional Bolivian sources | Negotiations; 18 metric tons for testing expected in port at end-October 2026 | Target window; supplier and contract completion undisclosed |\n| Chad | Initial 400 metric tons started November 2025; >100 metric tons/month anticipated; 60%+ Sb material | No named mine; expectations are not verified current monthly output |\n| DLA | $245M sole-source multi-year IDIQ ceiling | Ceiling is not guaranteed revenue or a single delivery order |\n| U.S. industrial fabric manufacturer | $106.7M contract for antimony trioxide | Customer unnamed; contract amount is not recognized revenue |\n\nThe app's existing ~350 tons/month Chad operating claim and subsequent DLA orders/deliveries remain separate dated evidence. The deck does not identify the Canadian supplier as Teck, the fabric customer as Clarios, or particular Bolivian/Chadian mine coordinates.\n",
+      "files": []
+    },
+    {
+      "slug": "funding",
+      "title": "Grant applications and 2026–2027 roadmap · August deck",
+      "markdown": "Source: [grant applications, slide 20](https://usantimony.com/wp-content/uploads/gravity_forms/5-bb2404d2e0871868d6eaff6d8ea5afba/2026/08/UAMY-Investor-Presentation_2026-0812.pdf#page=20) and [roadmap, slide 21](https://usantimony.com/wp-content/uploads/gravity_forms/5-bb2404d2e0871868d6eaff6d8ea5afba/2026/08/UAMY-Investor-Presentation_2026-0812.pdf#page=21). Applications, accepted proposals and awards are different states.\n\n- Radersburg DIBC/Cornerstone proposal: $30M total described as $25M USG plus $5M USAC (the printed USG entry omits “M”).\n- Three DIBC concepts sent March 2026, accepted for potential RFP with no proposal submission date: tungsten exploration/extraction ($5M = $4M USG + $1M USAC); tungsten hydromet processing ($105M = $84M + $21M); universal concentrator (printed $19M but components $95.2M + $23.8M = $119M). The printed ~$230M summary and inconsistent line are not turned into a verified award total.\n- DOE direct application at Radersburg: $44M total, $35.2M USG, “Hydrometallurgical Refinery with Critical Materials Byproduct Recovery.” Slide 21 instead calls a $44M item DoW/Idaho hydromet JV. The agency/site mismatch is unresolved; these are not collapsed into one confirmed award.\n- Slide 21 marks the $27M Thompson Falls award, JV formation, NYSE Classic uplisting and tungsten resource report complete. It also lists $20M tungsten-award application, zeolite revenue growth and beginning hydromet construction as 2026 objectives.\n- 2027 objectives: Nolan Creek resource report, cobalt award application, commercial hydromet production, facility ramp-up and increased domestic antimony production. No exact day is supplied. Earlier management's 2028 hydromet capacity target and the owner's existing 2027 completion catalyst are preserved with their source context.\n\nThe deck's generic “all catalysts applied” footer does not prove every application funded, every project permitted or any future facility operational. Undated funding decisions remain here; broad roadmap years and the October cargo window appear as targets on Timeline, without fake Calendar dates.\n",
+      "files": []
+    },
+    {
+      "slug": "zeolite",
+      "title": "Bear River Zeolite · August operating platform",
+      "markdown": "Source: [slides 5 and 14](https://usantimony.com/wp-content/uploads/gravity_forms/5-bb2404d2e0871868d6eaff6d8ea5afba/2026/08/UAMY-Investor-Presentation_2026-0812.pdf#page=14).\n\n100%-owned mine and processing facility near Preston, Idaho; high-purity natural clinoptilolite. Company reports 82 completed drill holes and a completed SEC technical report, two sales professionals focused on agriculture and water filtration, and modernization of crushing and packaging.\n\nApplications: agriculture/animal nutrition, water filtration, environmental remediation, nuclear cleanup, energy, concrete/construction, air purification and industrial absorbents. “Multi-billion-dollar end markets” is market context, not BRZ revenue. Potential 200+ year supply life is a deck claim; it does not replace the app's existing technical-report-based 400+ year figure or create a new mineral reserve.\n\n![Bear River facility · presentation illustration](august-2026-brz-facility.jpg)\n![Clinoptilolite deposit · presentation illustration](august-2026-brz-deposit.jpg)\nThese are presentation illustrations, not verified photographs.\n\n![Zeolite applications · company diagram](august-2026-zeolite-uses.jpg)\n",
+      "files": [
+        "august-2026-brz-facility.jpg",
+        "august-2026-brz-deposit.jpg",
+        "august-2026-zeolite-uses.jpg"
+      ]
+    },
+    {
+      "slug": "financial-and-links",
+      "title": "August financial context, coverage and source links",
+      "markdown": "Source: [presentation slides 10, 16–18, 22–25](https://usantimony.com/wp-content/uploads/gravity_forms/5-bb2404d2e0871868d6eaff6d8ea5afba/2026/08/UAMY-Investor-Presentation_2026-0812.pdf). Historical deck figures do not replace live Dashboard/Historical prices, shares, market cap, or the existing August 11 Q2 results.\n\nSlide 22 reports Q1 2026 revenue $6.78M versus $7.00M; gross profit $1.11M versus $2.37M; gross margin 16.4% versus 33.9%; antimony sales ~279,000 lb versus ~241,000 lb; zeolite sales 3,681 tons versus 4,089 tons; and $4.06M unrealized noncash investment loss. These are historical company figures, not guidance.\n\nUnreconciled deck items are retained as source issues, not new headline facts:\n\n- Slide 16 reports 163% revenue / 185% gross-profit growth; slide 17 shows $9.3M→$26.2M revenue (+182%) and $2.3M→$7.2M gross profit (+219%). These conflicting annual-growth labels need reconciliation against filings.\n- Slide 23 prints Q1 sales of “428,425k lbs” and 6,609 tons, unlike slide 22's Q1 figures. The published Q2 release instead reports 428,425 lb and 6,609 tons for Q2. The printed Q1 label/“k” is not imported as a new metric.\n- Slide 16's approximately $152M liquidity differs from slide 23's $105.4M under a stated March 31/pro-forma definition. The Q2 release separates $62.2M cash plus Treasuries and $43.2M strategic equity investment at June 30; these components are not cash equivalents by assumption.\n- Slide 18 contains an editorial “TBU, last updated 8/10” note and mismatched market-cap/price figures. The chart is not a current financial source.\n- Slide 10's $37,000/ton and $18.50/lb antimony metal quote is explicitly as of May 26, 2026; the ton basis is unspecified and it is not a live commodity quote. The deck's U.S. demand estimate of 23,000 tons/year and 6% annual growth is dated company market context, not a new forecast model.\n\n| Firm | Deck-listed rating / target | Analyst | Report date |\n| --- | --- | --- | --- |\n| B. Riley | BUY / $13.00 | Nick Giles | June 29, 2026 |\n| Alliance Global Partners | BUY / $13.60 | Jake Sekelsky | May 15, 2026 |\n| William Blair | BUY / $14.00 | Neal Dingmann | July 1, 2026 |\n| H.C. Wainwright | BUY / $11.75 | Heiko F. Ihle | May 18, 2026 |\n\nThese are historical targets; later August cuts/reiterations in Calendar remain intact. Report links: [B. Riley](https://usantimony.com/wp-content/uploads/gravity_forms/4-1debd81c534b0a2b0b061959a2fe2725/2026/08/BRileyResearch_2026-0629.pdf), [AGP](https://usantimony.com/wp-content/uploads/gravity_forms/4-1debd81c534b0a2b0b061959a2fe2725/2026/08/AllianceGlobalPartnersResearch_2026-0515.pdf), [William Blair](https://usantimony.com/wp-content/uploads/gravity_forms/4-1debd81c534b0a2b0b061959a2fe2725/2026/08/WilliamBlairResearch_2026-0701.pdf), [H.C. Wainwright](https://usantimony.com/wp-content/uploads/gravity_forms/4-1debd81c534b0a2b0b061959a2fe2725/2026/08/HCWainwrightResearch_2026-0518.pdf).\n\nPublications linked directly by slide 24 (existing transcripts are retained, not replaced by link-only copies):\n\n- [Exploring Mining Podcast](https://www.youtube.com/watch?v=GCvBcIMnBXU)\n- [Bloomberg JV announcement](https://www.youtube.com/watch?v=uuRwE3iohro)\n- [Money Channel NYC](https://moneychannelnyc.vids.io/videos/069bdfb91b17e1c68c/money-channel-nyc-centurion-one-bahamas-summit-2025-gary-evans-ceo-us-antimony-corp)\n- [Inside the ICE House](https://open.spotify.com/episode/4hWHls9BRGN1TFklMVlxM8?si=WULVaWj7T5y3RNMCcdRQpQ&utm_source2=30541&nd=1&dlsi=e969af18aa374490)\n- [WSJ: American generals in mining](https://www.msn.com/en-us/money/news/the-hottest-commodity-in-the-mining-business-american-generals/ar-AA1VqIP8?ocid=BingNewsVerp)\n- [Payne Capital Management](https://www.youtube.com/watch?v=eDl5uJ8XJmg&t=1s)\n- [Bloomberg: $27M grant](https://www.youtube.com/watch?v=3DbI_rIWy8o&list=TLGGCGBckReNTikxMjAzMjAyNg&t=215s)\n- [The Wall Street Transcript](https://728a6835-c471-4ca5-90de-39ab017faaa5.filesusr.com/ugd/3b68bf_a476902f46db455e967c52ba93bafa10.pdf)\n- [FOX Business: Maria Bartiromo](https://www.foxbusiness.com/video/6383517589112)\n- [Schwab Network: Department of War contract](https://www.youtube.com/watch?v=icrxb0v80IM)\n- [Argus Q&A](https://www.argusmedia.com/en/news-and-insights/latest-market-news/2756620-q-a-us-antimony-sees-increased-sb-demand-for-us)\n- [Bloomberg CEO interview](https://www.youtube.com/watch?si=OCIn-0GGmUWdd19b&v=WElWp7qcQjw&feature=youtu.be)\n- [FOX Business: $27M grant](https://www.foxbusiness.com/video/6390735143112)\n- [WSJ: Alaska mining rush](https://www.wsj.com/us-news/alaskas-new-mining-rush-chases-something-more-coveted-than-gold-f3992f3c)\n- [Alaska revives antimony supply chain](https://www.miningnewsnorth.com/story/2025/10/03/news/alaska-revives-us-antimony-supply-chain/9287.html)\n- [Payne Capital: Silver, antimony and U.S. independence](https://www.youtube.com/watch?v=lTKljyz0j64)\n\nThe deck dates Exploring Mining on April 12 and ICE House on March 11; existing app transcripts carry April 13 and April 8. Those dates are retained pending primary publication verification. Article dates and transcript dates are not assumed interchangeable.\n\n[Published Q2 results](https://usantimony.com/wp-content/uploads/gravity_forms/2-dbc5eb4a0dee7afbc4a7138457de0fdb/2026/08/Q2_2026_EPR_8.11.26-AsFiled.pdf).\n",
+      "files": []
+    }
+  ]
+}

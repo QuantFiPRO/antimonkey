@@ -1,0 +1,98 @@
+/* ---- Map chrome ---- */
+.atlas-controls {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  background: rgba(0, 0, 0, 0.72);
+  border: 1px solid var(--line);
+}
+
+.atlas-controls .am-icon-btn + .am-icon-btn {
+  border-top-color: var(--line-soft);
+}
+
+.atlas-readout {
+  position: absolute;
+  left: 8px;
+  bottom: 6px;
+  display: flex;
+  gap: 12px;
+  font-family: var(--font-ui);
+  font-size: var(--fs-meta);
+  color: var(--text-muted);
+  font-variant-numeric: tabular-nums;
+  white-space: pre;
+  pointer-events: none;
+  text-shadow: 0 0 3px #000;
+}
+
+.atlas-map-status {
+  position: absolute;
+  left: 8px;
+  top: 8px;
+  font-size: var(--fs-meta);
+  color: var(--text-muted);
+  pointer-events: none;
+}
+
+.atlas-tip {
+  position: absolute;
+  z-index: 3;
+  min-width: 150px;
+  max-width: 250px;
+  padding: 6px 8px 7px;
+  background: var(--surface-raised);
+  border: 1px solid var(--line-strong);
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.6);
+  pointer-events: none;
+}
+
+.atlas-tip-name {
+  font-size: var(--fs-body);
+  font-weight: 600;
+  line-height: 1.3;
+  color: var(--text-primary);
+}
+
+.atlas-tip-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px 8px;
+  margin-top: 3px;
+  font-size: var(--fs-caption);
+  font-weight: 700;
+  letter-spacing: var(--tracking-caps);
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+.atlas-tip-size {
+  margin-top: 4px;
+  font-size: var(--fs-meta);
+  color: var(--text-muted);
+}
+
+.atlas-tip-grade {
+  margin-top: 4px;
+  font-family: var(--font-ui);
+  font-size: var(--fs-dense);
+  color: var(--text-secondary);
+  font-variant-numeric: tabular-nums;
+}
+
+/* ---- Glyph icons (legend, rows) ---- */
+.atlas-glyph-icon {
+  display: block;
+  flex: 0 0 auto;
+}
+
+.atlas-glyph-icon.home {
+  color: #f01414;
+}
+
+.atlas-glyph-icon.peer {
+  color: #b8b8b8;
+}

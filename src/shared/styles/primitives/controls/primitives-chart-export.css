@@ -1,0 +1,270 @@
+/* ---- Chart export -----------------------------------------------------------
+   The picture exactly as it will save (always 16:9), with its options in a
+   column beside it on a desktop and under it in a bottom sheet on a phone.
+   Every option is one row: a label and a switch, grouped quote row first. */
+.chart-export-preview {
+  width: min(1180px, calc(100vw - 48px));
+}
+
+.chart-export-preview .export-dialog-main {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 288px;
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow: hidden;
+}
+
+.chart-export-preview .chart-export-preview-body {
+  min-width: 0;
+  padding: 20px;
+  overflow: hidden;
+}
+
+.chart-export-preview .chart-export-preview-canvas {
+  width: 100%;
+  height: auto;
+  max-height: calc(86vh - 120px);
+  object-fit: contain;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
+}
+
+.chart-export-preview .chart-export-options {
+  flex-direction: column;
+  flex-wrap: nowrap;
+  align-items: stretch;
+  gap: 12px;
+  padding: 20px 16px;
+  overflow-y: auto;
+  border-top: 0;
+  border-left: 1px solid rgba(255, 255, 255, 0.075);
+}
+
+.chart-export-preview .chart-export-title {
+  flex: none;
+  max-width: none;
+}
+
+/* The field says what it is through its value; the caption stays for screen readers. */
+.chart-export-preview .chart-export-title .am-field-label {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.export-group {
+  display: flex;
+  flex-direction: column;
+  flex: none;
+  overflow: hidden;
+  background: rgba(255, 255, 255, 0.035);
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  border-radius: 9px;
+}
+
+.export-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  min-height: 36px;
+  padding: 0 10px 0 12px;
+}
+
+.export-row + .export-row {
+  border-top: 1px solid rgba(255, 255, 255, 0.055);
+}
+
+.export-row-label {
+  font-size: var(--fs-body);
+  color: #e6e6ea;
+  white-space: nowrap;
+}
+
+.export-switch-row {
+  width: 100%;
+  margin: 0;
+  font: inherit;
+  text-align: left;
+  color: inherit;
+  background: transparent;
+  border: 0;
+  cursor: pointer;
+  transition: background-color 120ms ease;
+}
+
+.export-switch-row:hover {
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.export-switch-row[aria-checked="false"] .export-row-label {
+  color: #8a8a92;
+}
+
+.export-switch {
+  display: flex;
+  flex: none;
+  width: 30px;
+  height: 18px;
+  padding: 2px;
+  background: rgba(255, 255, 255, 0.12);
+  border-radius: 999px;
+  transition: background-color 140ms ease;
+}
+
+.export-switch > i {
+  display: block;
+  width: 14px;
+  height: 14px;
+  background: #8a8a90;
+  border-radius: 50%;
+  transition: transform 140ms ease, background-color 140ms ease;
+}
+
+.export-switch-row[aria-checked="true"] .export-switch {
+  background: #e5e5e9;
+}
+
+.export-switch-row[aria-checked="true"] .export-switch > i {
+  background: #151517;
+  transform: translateX(12px);
+}
+
+.export-swatches {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.export-swatch {
+  display: flex;
+  width: 24px;
+  height: 24px;
+  padding: 2px;
+  background: transparent;
+  border: 1.5px solid transparent;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.export-swatch.is-selected {
+  border-color: #e5e5e9;
+}
+
+.export-swatch-fill {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.18);
+}
+
+.export-swatch-fill.is-transparent {
+  background-color: #d9d9de;
+  background-image: linear-gradient(45deg, #8c8c94 25%, transparent 25%, transparent 75%, #8c8c94 75%), linear-gradient(45deg, #8c8c94 25%, transparent 25%, transparent 75%, #8c8c94 75%);
+  background-size: 8px 8px;
+  background-position: 0 0, 4px 4px;
+}
+
+.export-swatch-custom .export-swatch-fill {
+  background: conic-gradient(#ff3b30, #ffcc00, #34c759, #32ade6, #5856d6, #ff2d55, #ff3b30);
+}
+
+.export-file-meta {
+  color: #5f5f68;
+  white-space: nowrap;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .export-switch-row,
+  .export-switch,
+  .export-switch > i { transition: none; }
+}
+
+/* Phone: a bottom sheet, the picture full width, then the rows at touch size. */
+@media (max-width: 760px) {
+  .ant-modal-root .ant-modal-wrap:has(.chart-export-preview) {
+    align-items: flex-end;
+    padding: 0;
+  }
+
+  .chart-export-preview {
+    width: 100vw;
+    max-height: calc(100dvh - 16px);
+    border-bottom: 0;
+    border-radius: 16px 16px 0 0;
+  }
+
+  .chart-export-preview .export-dialog-main {
+    display: flex;
+    flex-direction: column;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+  }
+
+  .chart-export-preview .chart-export-preview-body {
+    flex: none;
+    padding: 16px 16px 0;
+    background: transparent;
+  }
+
+  .chart-export-preview .chart-export-preview-canvas {
+    max-height: none;
+  }
+
+  .chart-export-preview .chart-export-options {
+    gap: 14px;
+    padding: 14px 16px 16px;
+    overflow: visible;
+    background: transparent;
+    border-left: 0;
+  }
+
+  .export-row {
+    min-height: 44px;
+    padding: 0 12px 0 14px;
+  }
+
+  .export-row-label {
+    font-size: 15px;
+  }
+
+  .export-switch {
+    width: 42px;
+    height: 26px;
+  }
+
+  .export-switch > i {
+    width: 22px;
+    height: 22px;
+  }
+
+  .export-switch-row[aria-checked="true"] .export-switch > i {
+    transform: translateX(16px);
+  }
+
+  .export-swatch {
+    width: 30px;
+    height: 30px;
+  }
+
+  .chart-export-preview .export-dialog-foot {
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 10px 16px calc(12px + env(safe-area-inset-bottom));
+  }
+
+  .chart-export-preview .export-file-info {
+    flex-basis: 100%;
+    margin-right: 0;
+  }
+
+  .chart-export-preview .export-dialog-foot .am-btn {
+    flex: 1 1 0;
+    height: 44px;
+    font-size: 15px;
+  }
+}

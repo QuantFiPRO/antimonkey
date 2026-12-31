@@ -1,0 +1,212 @@
+/* ─── Zoomed day cells ────────────────────────────────────────────────────
+   One line that never wraps: day · likes in the left lane · $close dead
+   centre · ±% at the end. On a day with two or more posts an "N POSTS" tag
+   sits in the bottom-right corner. */
+.tw-cell-top {
+  position: relative;
+  justify-content: space-between;
+  gap: 4px;
+  flex-wrap: nowrap;
+  min-width: 0;
+  min-height: 20px;
+  overflow: visible;
+  white-space: nowrap;
+}
+
+/* Same 13px/600 day number as the Calendar's cells (calendar.css). */
+.tw-cell-top .cal-zoom-day-num {
+  flex-shrink: 0;
+}
+
+.tw-cell-top .cal-zoom-price {
+  font-size: var(--fs-dense);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Likes and the day's move as badges: the am-tag box (square, a wash and a
+   hairline tinted by --tag) cut to 14px, the height the move's chip always
+   had, so both sit inside the row's 20px line without growing it. The
+   figures keep their own size, weight and case rather than the tag's caps. */
+.tw-cell-top .tw-cell-badge {
+  height: 14px;
+  padding: 0 3px;
+  font-size: var(--fs-meta);
+  font-weight: 600;
+  letter-spacing: 0;
+  line-height: 1;
+  text-transform: none;
+}
+
+/* The calendar family's up/down pair tints the box as well as the figure. */
+.tw-cell-top .cal-zoom-pct-up { --tag: var(--accent-green); }
+.tw-cell-top .cal-zoom-pct-down { --tag: var(--accent-red); }
+
+.tw-cell-center {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  display: flex;
+  align-items: center;
+  pointer-events: none;
+}
+
+/* Likes: a neutral badge, the figure behind a quieter glyph. */
+.tw-cell-likes {
+  position: absolute;
+  left: 25%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  color: var(--text-secondary);
+  font-variant-numeric: tabular-nums;
+  pointer-events: none;
+}
+
+.tw-heart-icon {
+  display: block;
+  flex-shrink: 0;
+  width: 8px;
+  height: 8px;
+  fill: none;
+  stroke: var(--text-muted);
+  stroke-width: 1.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+/* A narrow cell (about 100px at the 1400px window with both sidebars open)
+   cannot hold day · likes · $close · ±% on one line. The close — the figure
+   the Calendar page already carries — steps out, the likes badge falls into
+   the row beside the day and drops its glyph, and the row never overlaps. */
+.tw-cell { container-type: inline-size; }
+
+@container (width < 128px) {
+  .tw-cell-top .tw-cell-center { display: none; }
+  .tw-cell-top .tw-cell-likes {
+    position: static;
+    transform: none;
+    margin-left: 4px;
+  }
+  .tw-cell-top .tw-heart-icon { display: none; }
+}
+
+.tw-cell-spark {
+  margin-left: 1px;
+  font-size: 8px;
+  line-height: 1;
+  color: #fbbf24;
+}
+
+/* "N POSTS": an am-tag at the Today flag's size, on the same 8px/6px inset
+   in the opposite corner. It can sit over a thumbnail, so the tag's wash is
+   flattened onto the dark rather than left translucent. */
+.tw-cell-count {
+  --tag: var(--text-secondary);
+  position: absolute;
+  right: 8px;
+  bottom: 6px;
+  z-index: 4;
+  height: 14px;
+  padding: 0 4px;
+  background: color-mix(in srgb, var(--tag) 9%, #0a0a0a);
+  font-variant-numeric: tabular-nums;
+  pointer-events: none;
+}
+
+/* One post: its media fills the cell, the caption over a bottom gradient. */
+.tw-single-media {
+  position: relative;
+  flex: 1;
+  min-height: 0;
+  overflow: hidden;
+  background: var(--wash-hover);
+}
+
+.tw-single-img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.92;
+  cursor: zoom-in;
+  transition: opacity 0.12s ease;
+}
+
+.tw-single-img:hover {
+  opacity: 1;
+}
+
+.tw-single-img-link {
+  cursor: pointer;
+}
+
+.tw-caption-overlay {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 16px 6px 5px;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.88) 0%, rgba(0, 0, 0, 0.62) 55%, rgba(0, 0, 0, 0) 100%);
+  pointer-events: none;
+}
+
+.tw-caption-text {
+  font-size: var(--fs-dense);
+  line-height: 1.3;
+  color: var(--text-primary);
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.6);
+}
+
+.tw-single-text {
+  flex: 1;
+  min-height: 0;
+  overflow: hidden;
+  padding-top: 1px;
+}
+
+.tw-single-text .tw-caption-text {
+  font-size: var(--fs-body);
+  line-height: 1.4;
+  text-shadow: none;
+}
+
+.tw-caption-article {
+  font-weight: 600;
+  color: #7dd3fc;
+}
+
+.tw-play-icon {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: var(--ctl-h);
+  height: var(--ctl-h);
+  padding: 0 6px;
+  font-size: var(--fs-meta);
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  color: #ffffff;
+  background: rgba(0, 0, 0, 0.6);
+  border: 1px solid var(--line-strong);
+  pointer-events: none;
+}
+
+.tw-media-count {
+  position: absolute;
+  right: 4px;
+  top: 4px;
+  padding: 1px 5px;
+  font-size: var(--fs-caption);
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  color: #ffffff;
+  background: rgba(0, 0, 0, 0.6);
+  pointer-events: none;
+}

@@ -1,0 +1,140 @@
+/* ========== ATLAS ==========
+   A flat page on the starfield, like Historical: one head for title, filters,
+   and region scope, then the map and its readout rail. The globe is a dark
+   shape the stars show faintly through; land is one step lighter; every line
+   on it is a 1px hairline at any zoom (`non-scaling-stroke`). UAMY's own sites
+   are the brand red, everyone else's are neutral, and selection is a white
+   reticle — red on this map always means UAMY. */
+
+/* The map runs to the panel's bottom edge. The panel body's page inset below
+   it left a strip of bare panel (black, with the starfield showing) where the
+   map stopped short — plain to see once the map was dragged past Antarctica —
+   with the site rail ending on the same short line. Only the bottom inset
+   goes: the sides keep theirs, so the control row lines up with the toolbar. */
+.app-panel-body:has(> .atlas-page) {
+  padding-bottom: 0;
+}
+
+.atlas-page {
+  /* Small containers devote the body to the map; see the foot. */
+  container: atlas / inline-size;
+  height: 100%;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Keep kinds, operators, feed and regions on one line. Narrow panes scroll
+   this control row horizontally rather than moving groups below each other. */
+.atlas-head {
+  display: flex;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  align-items: center;
+  gap: 6px 12px;
+  min-width: 0;
+  overflow-x: auto;
+  scrollbar-width: thin;
+}
+
+/* The page title in the panel's toolbar, centred over the page by AtlasView. */
+.antimony-toolbar-title {
+  font-family: "Black Ops One", var(--font-ui);
+  font-size: 18px;
+  font-weight: 400;
+  letter-spacing: 0.06em;
+  color: var(--text-primary);
+}
+.atlas-capacity-product, .atlas-capacity-note, .atlas-chemistry-value { display: block; }
+.atlas-capacity-note, .atlas-feed-evidence { font-size: 10px; line-height: 1.4; color: var(--text-muted); }
+.atlas-feed-evidence { padding: 0 8px 8px; }
+.atlas-head-start { flex: 0 0 auto; flex-wrap: nowrap; }
+
+/* ---- Header: kinds | UAMY/peers/feed (centered in the leftover) | regions ---- */
+.atlas-head-start,
+.atlas-head-center {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  min-width: 0;
+}
+
+.atlas-head-center {
+  flex: 1 0 auto;
+  justify-content: center;
+  flex-wrap: nowrap;
+}
+
+.atlas-head-start .am-toggle,
+.atlas-head-center .am-toggle {
+  flex: 0 0 auto;
+  border: 1px solid var(--line);
+}
+
+.atlas-head-start .am-toggle:hover,
+.atlas-head-center .am-toggle:hover {
+  border-color: var(--line-strong);
+}
+
+.atlas-head-regions {
+  flex: 0 0 auto;
+  flex-wrap: nowrap;
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* The build's own actions (the desktop CSV) sit just left of the tabs,
+   parted from them by the app's hairline divider. */
+.atlas-head-actions {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding-right: 10px;
+  border-right: 1px solid var(--line);
+}
+
+/* The glyph is the swatch: it stands in for the toggle's square. */
+.atlas-kind-toggle::before {
+  display: none;
+}
+
+.atlas-kind-toggle .atlas-glyph-icon {
+  color: inherit;
+  opacity: 0.4;
+}
+
+.atlas-kind-toggle.active .atlas-glyph-icon {
+  opacity: 1;
+}
+
+/* A switched-off filter reads as off at a glance: dimmer than an idle toggle,
+   its label struck through, the hairline box still there to click. */
+.atlas-head-start .am-toggle[aria-pressed="false"],
+.atlas-head-center .am-toggle[aria-pressed="false"] {
+  color: var(--text-faint);
+}
+
+.atlas-head-start .am-toggle[aria-pressed="false"]:hover,
+.atlas-head-center .am-toggle[aria-pressed="false"]:hover {
+  color: var(--text-tertiary);
+}
+
+.atlas-kind-toggle[aria-pressed="false"] span {
+  text-decoration: line-through;
+  text-decoration-color: rgba(255, 255, 255, 0.28);
+}
+
+.atlas-panel-toggle svg {
+  width: 13px;
+  height: 13px;
+}
+
+/* ---- Body ---- */
+.atlas-body {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  margin-top: 0;
+}

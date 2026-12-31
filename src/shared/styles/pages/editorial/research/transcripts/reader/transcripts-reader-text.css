@@ -1,0 +1,134 @@
+/* ---- Transcript text --------------------------------------------------------
+   Long-form reading: comfortable text measure and leading, with clear speakers
+   and section headings. Headings stay near body size — the source HTML uses
+   h2 for speaker names as often as for sections. */
+.transcript-body {
+  width: 100%;
+  max-width: var(--reader-measure);
+  min-width: 0;
+  font-size: 16px;
+  line-height: 1.85;
+  color: #d1d1d1;
+  text-wrap: pretty;
+  overflow-wrap: break-word;
+}
+
+.transcript-body > :first-child {
+  margin-top: 0;
+}
+
+.transcript-body p {
+  margin: 0 0 20px;
+}
+
+.transcript-body h1,
+.transcript-body h2,
+.transcript-body h3,
+.transcript-body h4 {
+  color: var(--text-primary);
+  font-weight: 650;
+  line-height: 1.45;
+}
+
+.transcript-body h1 { font-size: 20px; margin: 28px 0 12px; }
+.transcript-body h2 { font-size: 17px; margin: 26px 0 10px; }
+.transcript-body h3 { font-size: 16px; margin: 24px 0 8px; }
+.transcript-body h4 { font-size: 15px; margin: 20px 0 8px; }
+
+.transcript-body strong,
+.transcript-body b {
+  color: var(--text-primary);
+  font-weight: 650;
+}
+
+.transcript-body ul,
+.transcript-body ol {
+  margin: 0 0 12px;
+  padding-left: 20px;
+}
+
+.transcript-body li {
+  margin-bottom: 4px;
+}
+
+.transcript-body blockquote {
+  margin: 12px 0;
+  padding: 2px 0 2px 14px;
+  border-left: 2px solid var(--line-strong);
+  border-radius: 0;
+  color: var(--text-secondary);
+}
+
+.transcript-body a {
+  color: var(--accent-link);
+  text-decoration: underline;
+  text-decoration-color: var(--accent-link-line);
+  text-underline-offset: 2px;
+}
+
+.transcript-body a:hover {
+  color: var(--accent-link-hover);
+  text-decoration-color: currentColor;
+}
+
+.transcript-body hr {
+  height: 1px;
+  margin: 20px 0;
+  border: none;
+  background: var(--line);
+}
+
+.transcript-body img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 12px 0;
+}
+
+.transcript-body table {
+  margin: 12px 0;
+  border-collapse: collapse;
+  font-size: var(--fs-body);
+  font-variant-numeric: tabular-nums;
+}
+
+.transcript-body th,
+.transcript-body td {
+  padding: 4px 16px 4px 0;
+  text-align: left;
+  vertical-align: top;
+  border-bottom: 1px solid var(--line-soft);
+}
+
+.transcript-body th {
+  font-size: var(--fs-caption);
+  font-weight: 700;
+  letter-spacing: var(--tracking-caps);
+  text-transform: uppercase;
+  color: var(--text-muted);
+  border-bottom-color: var(--line);
+}
+
+.transcript-body sup {
+  font-size: 0.75em;
+  line-height: 0;
+}
+
+/* Search hits in the text: a red wash with a one-pixel red foot. No padding,
+   so a marked word keeps its exact place in the line. */
+.transcript-highlight {
+  padding: 0;
+  color: var(--text-primary);
+  background: var(--accent-red-dim);
+  border-radius: 0;
+  box-shadow: inset 0 -1px 0 var(--accent-red);
+}
+
+.transcript-highlight[data-active="true"] {
+  background: var(--accent-red);
+  color: #fff;
+  box-shadow: none;
+}
+
+@keyframes transcript-arrive { from { opacity: 0; translate: 0 6px; } to { opacity: var(--transcript-opacity, 1); translate: 0 0; } }
+@keyframes transcript-progress { from { transform: scaleX(0); } to { transform: scaleX(1); } }

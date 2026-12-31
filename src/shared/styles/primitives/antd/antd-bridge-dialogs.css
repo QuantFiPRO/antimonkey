@@ -1,0 +1,172 @@
+@layer antd-bridge {
+  /* ------------------------------------------------------------------------
+     Modals
+     ------------------------------------------------------------------------
+     Every hand-rolled modal here was the same shape: a fixed full-screen
+     backdrop centring a panel that drew its own header, body and footer. That
+     shape is mapped onto antd's nodes — the surface's backdrop class goes on
+     the mask and its panel class on the body — so each modal keeps the exact
+     width, radius, padding and internal layout it had, and antd takes over the
+     focus trap, Escape, scroll lock and restore-focus that each one was
+     hand-writing.
+     ------------------------------------------------------------------------ */
+  .ant-modal-root .ant-modal-wrap {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+    /* The panels scroll inside themselves, as they always did. */
+    overflow: hidden;
+  }
+
+  /* antd centres with an inline-block strut; the app centred with flex. */
+  .ant-modal-root .ant-modal-centered::before {
+    content: none;
+  }
+
+  .ant-modal-root .ant-modal {
+    top: 0;
+    margin: 0;
+    max-width: 100%;
+    max-height: 100%;
+    padding-bottom: 0;
+    display: flex;
+    flex-direction: column;
+    min-height: 0;
+  }
+
+  /* The container and body antd wraps the children in are pass-throughs: each
+     surface still renders its own panel div, and that is what paints and sizes
+     the modal. (antd 6 calls the outer one `-container`; v5 called it
+     `-content`.) */
+  .ant-modal .ant-modal-container,
+  .ant-modal .ant-modal-content,
+  .ant-modal .ant-modal-body {
+    padding: 0;
+    background: transparent;
+    box-shadow: none;
+    border-radius: 0;
+    display: flex;
+    flex-direction: column;
+    min-height: 0;
+    max-height: 100%;
+  }
+
+  /* ------------------------------------------------------------------------
+     Selects
+     ------------------------------------------------------------------------ */
+  /* A Select standing in for a hand-rolled `<select>`: the app class still
+     paints the box, so antd's selector becomes a transparent pass-through and
+     the root keeps the element's own height and type. */
+  .ant-select.am-select-bare {
+    height: auto;
+    font-size: inherit;
+    /* A native select sized its own box from the text; antd's fixed line-height
+       would make these a couple of pixels taller. */
+    line-height: normal;
+  }
+
+  /* antd 6 calls the inner nodes `-content`, `-input` and `-suffix`
+     (they were `-selector`, `-selection-item` and `-arrow` in v5). */
+  .ant-select.am-select-bare .ant-select-content,
+  .ant-select.am-select-bare .ant-select-selector {
+    padding: 0;
+    border: none;
+    background: transparent;
+    box-shadow: none;
+    height: auto;
+    line-height: normal;
+    font-size: inherit;
+    color: inherit;
+  }
+
+  .ant-select.am-select-bare .ant-select-selection-item,
+  .ant-select.am-select-bare .ant-select-selection-placeholder {
+    padding: 0;
+    line-height: normal;
+    font-size: inherit;
+    color: inherit;
+  }
+
+  .ant-select.am-select-bare .ant-select-input,
+  .ant-select.am-select-bare .ant-select-selection-search-input {
+    height: 100%;
+    font-size: inherit;
+  }
+
+  /* For the selects whose own rule already draws a caret. */
+  .ant-select.am-select-no-arrow .ant-select-suffix,
+  .ant-select.am-select-no-arrow .ant-select-arrow {
+    display: none;
+  }
+
+  .ant-select .ant-select-suffix {
+    color: var(--text-muted);
+    inset-inline-end: 8px;
+  }
+
+  .ant-select .ant-select-arrow {
+    color: var(--text-muted);
+    font-size: 10px;
+    inset-inline-end: 8px;
+  }
+
+  .ant-select .ant-select-selection-placeholder {
+    color: var(--text-muted);
+  }
+
+  /* ------------------------------------------------------------------------
+     Segmented
+     ------------------------------------------------------------------------ */
+  /* The same square track as `.am-seg` in primitives.css. */
+  .ant-segmented {
+    padding: 1px;
+    border: 1px solid var(--line);
+  }
+
+  .ant-segmented .ant-segmented-item {
+    cursor: pointer;
+  }
+
+  .ant-segmented .ant-segmented-item-label {
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+  }
+
+  .ant-segmented .ant-segmented-thumb,
+  .ant-segmented .ant-segmented-item-selected {
+    box-shadow: none;
+  }
+
+  /* ------------------------------------------------------------------------
+     Tags
+     ------------------------------------------------------------------------ */
+  .ant-tag {
+    margin-inline-end: 0;
+    font-weight: 600;
+    letter-spacing: 0.3px;
+    line-height: 1.6;
+  }
+
+  /* ------------------------------------------------------------------------
+     Popup scrollbars
+     ------------------------------------------------------------------------
+     `utilities.css` styles the app's scrollbars, but antd's virtual list draws
+     its own element, so restate it here.
+     ------------------------------------------------------------------------ */
+  .ant-select-dropdown .rc-virtual-list-scrollbar-thumb {
+    background: var(--border-color) !important;
+  }
+
+  /* ------------------------------------------------------------------------
+     Empty
+     ------------------------------------------------------------------------ */
+  .ant-empty .ant-empty-description {
+    color: var(--text-muted);
+  }
+
+  .ant-empty-normal {
+    margin-block: 16px;
+  }
+}

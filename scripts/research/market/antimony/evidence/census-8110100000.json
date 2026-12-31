@@ -1,0 +1,1616 @@
+{
+ "hts": "8110100000",
+ "description": "Antimony, unwrought; powders",
+ "measure": "Imports for consumption: monthly customs value (USD, excludes duty, freight, insurance) and quantity (kg)",
+ "sourcePage": "https://www.census.gov/foreign-trade/data/dataproducts.html",
+ "rows": [
+  {
+   "month": "2010-01",
+   "valueUsd": 1473469,
+   "quantityKg": 261550,
+   "lineItems": 13,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2010/Merch/im_m/IMDB1001.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2010-02",
+   "valueUsd": 779449,
+   "quantityKg": 128249,
+   "lineItems": 10,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2010/Merch/im_m/IMDB1002.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2010-03",
+   "valueUsd": 813580,
+   "quantityKg": 129897,
+   "lineItems": 10,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2010/Merch/im_m/IMDB1003.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2010-04",
+   "valueUsd": 3343899,
+   "quantityKg": 557976,
+   "lineItems": 21,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2010/Merch/im_m/IMDB1004.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2010-05",
+   "valueUsd": 2772169,
+   "quantityKg": 385088,
+   "lineItems": 15,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2010/Merch/im_m/IMDB1005.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2010-06",
+   "valueUsd": 2528701,
+   "quantityKg": 330935,
+   "lineItems": 15,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2010/Merch/im_m/IMDB1006.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2010-07",
+   "valueUsd": 1411212,
+   "quantityKg": 148993,
+   "lineItems": 8,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2010/Merch/im_m/IMDB1007.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2010-08",
+   "valueUsd": 2720321,
+   "quantityKg": 346728,
+   "lineItems": 15,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2010/Merch/im_m/IMDB1008.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2010-09",
+   "valueUsd": 1533767,
+   "quantityKg": 186210,
+   "lineItems": 9,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2010/Merch/im_m/IMDB1009.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2010-10",
+   "valueUsd": 2043838,
+   "quantityKg": 221091,
+   "lineItems": 11,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2010/Merch/im_m/IMDB1010.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2010-11",
+   "valueUsd": 780529,
+   "quantityKg": 109304,
+   "lineItems": 6,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2010/Merch/im_m/IMDB1011.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2010-12",
+   "valueUsd": 2720551,
+   "quantityKg": 268464,
+   "lineItems": 11,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2010/Merch/im_m/IMDB1012.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2011-01",
+   "valueUsd": 4114275,
+   "quantityKg": 410565,
+   "lineItems": 16,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2011/Merch/im_m/IMDB1101.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2011-02",
+   "valueUsd": 5698427,
+   "quantityKg": 566544,
+   "lineItems": 21,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2011/Merch/im_m/IMDB1102.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2011-03",
+   "valueUsd": 2995022,
+   "quantityKg": 228356,
+   "lineItems": 13,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2011/Merch/im_m/IMDB1103.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2011-04",
+   "valueUsd": 3151652,
+   "quantityKg": 240122,
+   "lineItems": 10,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2011/Merch/im_m/IMDB1104.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2011-05",
+   "valueUsd": 3395863,
+   "quantityKg": 221859,
+   "lineItems": 7,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2011/Merch/im_m/IMDB1105.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2011-06",
+   "valueUsd": 5067256,
+   "quantityKg": 359501,
+   "lineItems": 14,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2011/Merch/im_m/IMDB1106.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2011-07",
+   "valueUsd": 3324261,
+   "quantityKg": 242666,
+   "lineItems": 11,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2011/Merch/im_m/IMDB1107.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2011-08",
+   "valueUsd": 3206296,
+   "quantityKg": 243133,
+   "lineItems": 11,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2011/Merch/im_m/IMDB1108.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2011-09",
+   "valueUsd": 3388702,
+   "quantityKg": 298201,
+   "lineItems": 12,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2011/Merch/im_m/IMDB1109.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2011-10",
+   "valueUsd": 2200608,
+   "quantityKg": 154952,
+   "lineItems": 6,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2011/Merch/im_m/IMDB1110.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2011-11",
+   "valueUsd": 1945998,
+   "quantityKg": 134438,
+   "lineItems": 10,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2011/Merch/im_m/IMDB1111.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2011-12",
+   "valueUsd": 2208388,
+   "quantityKg": 169943,
+   "lineItems": 7,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2011/Merch/im_m/IMDB1112.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2012-01",
+   "valueUsd": 3921078,
+   "quantityKg": 323280,
+   "lineItems": 15,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2012/Merch/im_m/IMDB1201.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2012-02",
+   "valueUsd": 2693551,
+   "quantityKg": 229954,
+   "lineItems": 13,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2012/Merch/im_m/IMDB1202.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2012-03",
+   "valueUsd": 3281236,
+   "quantityKg": 279421,
+   "lineItems": 17,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2012/Merch/im_m/IMDB1203.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2012-04",
+   "valueUsd": 4036867,
+   "quantityKg": 336821,
+   "lineItems": 16,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2012/Merch/im_m/IMDB1204.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2012-05",
+   "valueUsd": 3113604,
+   "quantityKg": 262817,
+   "lineItems": 13,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2012/Merch/im_m/IMDB1205.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2012-06",
+   "valueUsd": 1657332,
+   "quantityKg": 122452,
+   "lineItems": 12,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2012/Merch/im_m/IMDB1206.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2012-07",
+   "valueUsd": 6197820,
+   "quantityKg": 462949,
+   "lineItems": 22,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2012/Merch/im_m/IMDB1207.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2012-08",
+   "valueUsd": 4751324,
+   "quantityKg": 393315,
+   "lineItems": 20,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2012/Merch/im_m/IMDB1208.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2012-09",
+   "valueUsd": 3565447,
+   "quantityKg": 304528,
+   "lineItems": 17,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2012/Merch/im_m/IMDB1209.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2012-10",
+   "valueUsd": 2997989,
+   "quantityKg": 258213,
+   "lineItems": 14,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2012/Merch/im_m/IMDB1210.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2012-11",
+   "valueUsd": 3940215,
+   "quantityKg": 396956,
+   "lineItems": 15,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2012/Merch/im_m/IMDB1211.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2012-12",
+   "valueUsd": 3304289,
+   "quantityKg": 282845,
+   "lineItems": 14,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2012/Merch/im_m/IMDB1212.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2013-01",
+   "valueUsd": 3986069,
+   "quantityKg": 355568,
+   "lineItems": 17,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2013/Merch/im_m/IMDB1301.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2013-02",
+   "valueUsd": 2377298,
+   "quantityKg": 213678,
+   "lineItems": 14,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2013/Merch/im_m/IMDB1302.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2013-03",
+   "valueUsd": 3384516,
+   "quantityKg": 286202,
+   "lineItems": 16,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2013/Merch/im_m/IMDB1303.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2013-04",
+   "valueUsd": 5033492,
+   "quantityKg": 481496,
+   "lineItems": 22,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2013/Merch/im_m/IMDB1304.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2013-05",
+   "valueUsd": 2459597,
+   "quantityKg": 247215,
+   "lineItems": 13,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2013/Merch/im_m/IMDB1305.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2013-06",
+   "valueUsd": 3296143,
+   "quantityKg": 347476,
+   "lineItems": 19,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2013/Merch/im_m/IMDB1306.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2013-07",
+   "valueUsd": 5705036,
+   "quantityKg": 615155,
+   "lineItems": 26,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2013/Merch/im_m/IMDB1307.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2013-08",
+   "valueUsd": 4947005,
+   "quantityKg": 536331,
+   "lineItems": 26,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2013/Merch/im_m/IMDB1308.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2013-09",
+   "valueUsd": 5102831,
+   "quantityKg": 542325,
+   "lineItems": 26,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2013/Merch/im_m/IMDB1309.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2013-10",
+   "valueUsd": 5228971,
+   "quantityKg": 553119,
+   "lineItems": 22,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2013/Merch/im_m/IMDB1310.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2013-11",
+   "valueUsd": 3488981,
+   "quantityKg": 364602,
+   "lineItems": 18,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2013/Merch/im_m/IMDB1311.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2013-12",
+   "valueUsd": 2218514,
+   "quantityKg": 273292,
+   "lineItems": 14,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2013/Merch/im_m/IMDB1312.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2014-01",
+   "valueUsd": 4360259,
+   "quantityKg": 472057,
+   "lineItems": 21,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2014/Merch/im_m/IMDB1401.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2014-02",
+   "valueUsd": 1438226,
+   "quantityKg": 159743,
+   "lineItems": 9,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2014/Merch/im_m/IMDB1402.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2014-03",
+   "valueUsd": 4428420,
+   "quantityKg": 999950,
+   "lineItems": 24,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2014/Merch/im_m/IMDB1403.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2014-04",
+   "valueUsd": 4037876,
+   "quantityKg": 426931,
+   "lineItems": 19,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2014/Merch/im_m/IMDB1404.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2014-05",
+   "valueUsd": 1472880,
+   "quantityKg": 175520,
+   "lineItems": 13,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2014/Merch/im_m/IMDB1405.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2014-06",
+   "valueUsd": 1639642,
+   "quantityKg": 174589,
+   "lineItems": 11,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2014/Merch/im_m/IMDB1406.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2014-07",
+   "valueUsd": 5620614,
+   "quantityKg": 630846,
+   "lineItems": 23,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2014/Merch/im_m/IMDB1407.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2014-08",
+   "valueUsd": 2937034,
+   "quantityKg": 332846,
+   "lineItems": 22,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2014/Merch/im_m/IMDB1408.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2014-09",
+   "valueUsd": 4075399,
+   "quantityKg": 441670,
+   "lineItems": 22,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2014/Merch/im_m/IMDB1409.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2014-10",
+   "valueUsd": 6158869,
+   "quantityKg": 679242,
+   "lineItems": 36,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2014/Merch/im_m/IMDB1410.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2014-11",
+   "valueUsd": 2341379,
+   "quantityKg": 249854,
+   "lineItems": 16,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2014/Merch/im_m/IMDB1411.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2014-12",
+   "valueUsd": 1488234,
+   "quantityKg": 160025,
+   "lineItems": 10,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2014/Merch/im_m/IMDB1412.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2015-01",
+   "valueUsd": 2720578,
+   "quantityKg": 302519,
+   "lineItems": 21,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2015/Merch/im_m/IMDB1501.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2015-02",
+   "valueUsd": 5432745,
+   "quantityKg": 662685,
+   "lineItems": 28,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2015/Merch/im_m/IMDB1502.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2015-03",
+   "valueUsd": 1661833,
+   "quantityKg": 205558,
+   "lineItems": 13,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2015/Merch/im_m/IMDB1503.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2015-04",
+   "valueUsd": 1924308,
+   "quantityKg": 240676,
+   "lineItems": 19,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2015/Merch/im_m/IMDB1504.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2015-05",
+   "valueUsd": 4029800,
+   "quantityKg": 498465,
+   "lineItems": 23,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2015/Merch/im_m/IMDB1505.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2015-06",
+   "valueUsd": 4672453,
+   "quantityKg": 612772,
+   "lineItems": 28,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2015/Merch/im_m/IMDB1506.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2015-07",
+   "valueUsd": 3916549,
+   "quantityKg": 480205,
+   "lineItems": 28,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2015/Merch/im_m/IMDB1507.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2015-08",
+   "valueUsd": 3954383,
+   "quantityKg": 538683,
+   "lineItems": 25,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2015/Merch/im_m/IMDB1508.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2015-09",
+   "valueUsd": 2182513,
+   "quantityKg": 286603,
+   "lineItems": 19,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2015/Merch/im_m/IMDB1509.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2015-10",
+   "valueUsd": 1616567,
+   "quantityKg": 220968,
+   "lineItems": 14,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2015/Merch/im_m/IMDB1510.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2015-11",
+   "valueUsd": 1834356,
+   "quantityKg": 287969,
+   "lineItems": 17,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2015/Merch/im_m/IMDB1511.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2015-12",
+   "valueUsd": 1926057,
+   "quantityKg": 308010,
+   "lineItems": 19,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2015/Merch/im_m/IMDB1512.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2016-01",
+   "valueUsd": 3103619,
+   "quantityKg": 592663,
+   "lineItems": 25,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2016/Merch/im_m/IMDB1601.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2016-02",
+   "valueUsd": 3186469,
+   "quantityKg": 333688,
+   "lineItems": 17,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2016/Merch/im_m/IMDB1602.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2016-03",
+   "valueUsd": 2395206,
+   "quantityKg": 459970,
+   "lineItems": 20,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2016/Merch/im_m/IMDB1603.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2016-04",
+   "valueUsd": 2865903,
+   "quantityKg": 526729,
+   "lineItems": 26,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2016/Merch/im_m/IMDB1604.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2016-05",
+   "valueUsd": 2150123,
+   "quantityKg": 377665,
+   "lineItems": 17,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2016/Merch/im_m/IMDB1605.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2016-06",
+   "valueUsd": 3580940,
+   "quantityKg": 628373,
+   "lineItems": 30,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2016/Merch/im_m/IMDB1606.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2016-07",
+   "valueUsd": 2285239,
+   "quantityKg": 362899,
+   "lineItems": 22,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2016/Merch/im_m/IMDB1607.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2016-08",
+   "valueUsd": 4314076,
+   "quantityKg": 661929,
+   "lineItems": 33,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2016/Merch/im_m/IMDB1608.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2016-09",
+   "valueUsd": 4332683,
+   "quantityKg": 636237,
+   "lineItems": 27,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2016/Merch/im_m/IMDB1609.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2016-10",
+   "valueUsd": 5777623,
+   "quantityKg": 834513,
+   "lineItems": 36,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2016/Merch/im_m/IMDB1610.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2016-11",
+   "valueUsd": 2171437,
+   "quantityKg": 293624,
+   "lineItems": 20,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2016/Merch/im_m/IMDB1611.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2016-12",
+   "valueUsd": 3492323,
+   "quantityKg": 454140,
+   "lineItems": 22,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2016/Merch/im_m/IMDB1612.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2017-01",
+   "valueUsd": 3823981,
+   "quantityKg": 529756,
+   "lineItems": 24,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2017/Merch/im_m/IMDB1701.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2017-02",
+   "valueUsd": 3372966,
+   "quantityKg": 464080,
+   "lineItems": 24,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2017/Merch/im_m/IMDB1702.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2017-03",
+   "valueUsd": 3926077,
+   "quantityKg": 519245,
+   "lineItems": 27,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2017/Merch/im_m/IMDB1703.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2017-04",
+   "valueUsd": 4187554,
+   "quantityKg": 528543,
+   "lineItems": 28,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2017/Merch/im_m/IMDB1704.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2017-05",
+   "valueUsd": 4750723,
+   "quantityKg": 582579,
+   "lineItems": 28,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2017/Merch/im_m/IMDB1705.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2017-06",
+   "valueUsd": 5329828,
+   "quantityKg": 618685,
+   "lineItems": 28,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2017/Merch/im_m/IMDB1706.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2017-07",
+   "valueUsd": 3031936,
+   "quantityKg": 363429,
+   "lineItems": 19,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2017/Merch/im_m/IMDB1707.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2017-08",
+   "valueUsd": 3931817,
+   "quantityKg": 494202,
+   "lineItems": 22,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2017/Merch/im_m/IMDB1708.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2017-09",
+   "valueUsd": 4229562,
+   "quantityKg": 530914,
+   "lineItems": 28,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2017/Merch/im_m/IMDB1709.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2017-10",
+   "valueUsd": 4935100,
+   "quantityKg": 620641,
+   "lineItems": 30,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2017/Merch/im_m/IMDB1710.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2017-11",
+   "valueUsd": 3190485,
+   "quantityKg": 390908,
+   "lineItems": 21,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2017/Merch/im_m/IMDB1711.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2017-12",
+   "valueUsd": 4489567,
+   "quantityKg": 558380,
+   "lineItems": 28,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2017/Merch/im_m/IMDB1712.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2018-01",
+   "valueUsd": 3829874,
+   "quantityKg": 482165,
+   "lineItems": 24,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2018/Merch/im_m/IMDB1801.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2018-02",
+   "valueUsd": 4554905,
+   "quantityKg": 568542,
+   "lineItems": 24,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2018/Merch/im_m/IMDB1802.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2018-03",
+   "valueUsd": 2735652,
+   "quantityKg": 344673,
+   "lineItems": 20,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2018/Merch/im_m/IMDB1803.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2018-04",
+   "valueUsd": 3655200,
+   "quantityKg": 414795,
+   "lineItems": 22,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2018/Merch/im_m/IMDB1804.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2018-05",
+   "valueUsd": 3400028,
+   "quantityKg": 384155,
+   "lineItems": 20,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2018/Merch/im_m/IMDB1805.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2018-06",
+   "valueUsd": 3881430,
+   "quantityKg": 410383,
+   "lineItems": 25,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2018/Merch/im_m/IMDB1806.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2018-07",
+   "valueUsd": 4534611,
+   "quantityKg": 547601,
+   "lineItems": 25,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2018/Merch/im_m/IMDB1807.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2018-08",
+   "valueUsd": 5031030,
+   "quantityKg": 642908,
+   "lineItems": 30,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2018/Merch/im_m/IMDB1808.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2018-09",
+   "valueUsd": 4850881,
+   "quantityKg": 604511,
+   "lineItems": 25,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2018/Merch/im_m/IMDB1809.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2018-10",
+   "valueUsd": 3497547,
+   "quantityKg": 425775,
+   "lineItems": 22,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2018/Merch/im_m/IMDB1810.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2018-11",
+   "valueUsd": 4176261,
+   "quantityKg": 512825,
+   "lineItems": 29,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2018/Merch/im_m/IMDB1811.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2018-12",
+   "valueUsd": 3399582,
+   "quantityKg": 422787,
+   "lineItems": 19,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2018/Merch/im_m/IMDB1812.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2019-01",
+   "valueUsd": 3381458,
+   "quantityKg": 422112,
+   "lineItems": 21,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2019/Merch/im_m/IMDB1901.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2019-02",
+   "valueUsd": 3970773,
+   "quantityKg": 516634,
+   "lineItems": 22,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2019/Merch/im_m/IMDB1902.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2019-03",
+   "valueUsd": 6822422,
+   "quantityKg": 882966,
+   "lineItems": 32,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2019/Merch/im_m/IMDB1903.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2019-04",
+   "valueUsd": 4613455,
+   "quantityKg": 594101,
+   "lineItems": 26,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2019/Merch/im_m/IMDB1904.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2019-05",
+   "valueUsd": 2163560,
+   "quantityKg": 311220,
+   "lineItems": 17,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2019/Merch/im_m/IMDB1905.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2019-06",
+   "valueUsd": 3898738,
+   "quantityKg": 579780,
+   "lineItems": 27,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2019/Merch/im_m/IMDB1906.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2019-07",
+   "valueUsd": 4534283,
+   "quantityKg": 688023,
+   "lineItems": 27,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2019/Merch/im_m/IMDB1907.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2019-08",
+   "valueUsd": 1738527,
+   "quantityKg": 291842,
+   "lineItems": 11,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2019/Merch/im_m/IMDB1908.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2019-09",
+   "valueUsd": 2656137,
+   "quantityKg": 461332,
+   "lineItems": 18,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2019/Merch/im_m/IMDB1909.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2019-10",
+   "valueUsd": 2661879,
+   "quantityKg": 482781,
+   "lineItems": 25,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2019/Merch/im_m/IMDB1910.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2019-11",
+   "valueUsd": 1968738,
+   "quantityKg": 328079,
+   "lineItems": 17,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2019/Merch/im_m/IMDB1911.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2019-12",
+   "valueUsd": 2755135,
+   "quantityKg": 467212,
+   "lineItems": 20,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2019/Merch/im_m/IMDB1912.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2020-01",
+   "valueUsd": 3544954,
+   "quantityKg": 594382,
+   "lineItems": 29,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2020/Merch/im_m/IMDB2001.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2020-02",
+   "valueUsd": 1425203,
+   "quantityKg": 248781,
+   "lineItems": 13,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2020/Merch/im_m/IMDB2002.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2020-03",
+   "valueUsd": 2667998,
+   "quantityKg": 490689,
+   "lineItems": 27,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2020/Merch/im_m/IMDB2003.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2020-04",
+   "valueUsd": 3566409,
+   "quantityKg": 592739,
+   "lineItems": 24,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2020/Merch/im_m/IMDB2004.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2020-05",
+   "valueUsd": 2747999,
+   "quantityKg": 477805,
+   "lineItems": 17,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2020/Merch/im_m/IMDB2005.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2020-06",
+   "valueUsd": 1420984,
+   "quantityKg": 217233,
+   "lineItems": 14,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2020/Merch/im_m/IMDB2006.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2020-07",
+   "valueUsd": 3147157,
+   "quantityKg": 552184,
+   "lineItems": 26,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2020/Merch/im_m/IMDB2007.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2020-08",
+   "valueUsd": 1003499,
+   "quantityKg": 135206,
+   "lineItems": 8,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2020/Merch/im_m/IMDB2008.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2020-09",
+   "valueUsd": 3035953,
+   "quantityKg": 580173,
+   "lineItems": 19,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2020/Merch/im_m/IMDB2009.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2020-10",
+   "valueUsd": 2820889,
+   "quantityKg": 472190,
+   "lineItems": 22,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2020/Merch/im_m/IMDB2010.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2020-11",
+   "valueUsd": 2592128,
+   "quantityKg": 477923,
+   "lineItems": 24,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2020/Merch/im_m/IMDB2011.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2020-12",
+   "valueUsd": 2283710,
+   "quantityKg": 358983,
+   "lineItems": 26,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2020/Merch/im_m/IMDB2012.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2021-01",
+   "valueUsd": 2518018,
+   "quantityKg": 403491,
+   "lineItems": 16,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2021/Merch/im_m/IMDB2101.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2021-02",
+   "valueUsd": 3380804,
+   "quantityKg": 525474,
+   "lineItems": 24,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2021/Merch/im_m/IMDB2102.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2021-03",
+   "valueUsd": 4527633,
+   "quantityKg": 672173,
+   "lineItems": 26,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2021/Merch/im_m/IMDB2103.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2021-04",
+   "valueUsd": 5234557,
+   "quantityKg": 730382,
+   "lineItems": 35,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2021/Merch/im_m/IMDB2104.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2021-05",
+   "valueUsd": 5029371,
+   "quantityKg": 601698,
+   "lineItems": 22,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2021/Merch/im_m/IMDB2105.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2021-06",
+   "valueUsd": 4012500,
+   "quantityKg": 449548,
+   "lineItems": 18,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2021/Merch/im_m/IMDB2106.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2021-07",
+   "valueUsd": 4941794,
+   "quantityKg": 466793,
+   "lineItems": 24,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2021/Merch/im_m/IMDB2107.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2021-08",
+   "valueUsd": 7791811,
+   "quantityKg": 813857,
+   "lineItems": 32,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2021/Merch/im_m/IMDB2108.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2021-09",
+   "valueUsd": 7356683,
+   "quantityKg": 741684,
+   "lineItems": 29,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2021/Merch/im_m/IMDB2109.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2021-10",
+   "valueUsd": 5381627,
+   "quantityKg": 515072,
+   "lineItems": 23,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2021/Merch/im_m/IMDB2110.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2021-11",
+   "valueUsd": 3226846,
+   "quantityKg": 290081,
+   "lineItems": 12,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2021/Merch/im_m/IMDB2111.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2021-12",
+   "valueUsd": 9342817,
+   "quantityKg": 757735,
+   "lineItems": 35,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2021/Merch/im_m/IMDB2112.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2022-01",
+   "valueUsd": 3550238,
+   "quantityKg": 281498,
+   "lineItems": 17,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2022/Merch/im_m/IMDB2201.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2022-02",
+   "valueUsd": 5220428,
+   "quantityKg": 410567,
+   "lineItems": 35,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2022/Merch/im_m/IMDB2202.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2022-03",
+   "valueUsd": 9288096,
+   "quantityKg": 744954,
+   "lineItems": 62,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2022/Merch/im_m/IMDB2203.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2022-04",
+   "valueUsd": 6016150,
+   "quantityKg": 449411,
+   "lineItems": 36,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2022/Merch/im_m/IMDB2204.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2022-05",
+   "valueUsd": 10151178,
+   "quantityKg": 805093,
+   "lineItems": 58,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2022/Merch/im_m/IMDB2205.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2022-06",
+   "valueUsd": 10393130,
+   "quantityKg": 722789,
+   "lineItems": 46,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2022/Merch/im_m/IMDB2206.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2022-07",
+   "valueUsd": 5196055,
+   "quantityKg": 388742,
+   "lineItems": 24,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2022/Merch/im_m/IMDB2207.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2022-08",
+   "valueUsd": 9901511,
+   "quantityKg": 778728,
+   "lineItems": 47,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2022/Merch/im_m/IMDB2208.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2022-09",
+   "valueUsd": 3999367,
+   "quantityKg": 304383,
+   "lineItems": 23,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2022/Merch/im_m/IMDB2209.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2022-10",
+   "valueUsd": 8835207,
+   "quantityKg": 699193,
+   "lineItems": 41,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2022/Merch/im_m/IMDB2210.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2022-11",
+   "valueUsd": 7957534,
+   "quantityKg": 647756,
+   "lineItems": 32,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2022/Merch/im_m/IMDB2211.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2022-12",
+   "valueUsd": 3478369,
+   "quantityKg": 279291,
+   "lineItems": 37,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2022/Merch/im_m/IMDB2212.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2023-01",
+   "valueUsd": 7340830,
+   "quantityKg": 646472,
+   "lineItems": 55,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2023/Merch/im_m/IMDB2301.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2023-02",
+   "valueUsd": 5723749,
+   "quantityKg": 531512,
+   "lineItems": 48,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2023/Merch/im_m/IMDB2302.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2023-03",
+   "valueUsd": 5374171,
+   "quantityKg": 466728,
+   "lineItems": 50,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2023/Merch/im_m/IMDB2303.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2023-04",
+   "valueUsd": 7248567,
+   "quantityKg": 618249,
+   "lineItems": 52,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2023/Merch/im_m/IMDB2304.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2023-05",
+   "valueUsd": 7096783,
+   "quantityKg": 601299,
+   "lineItems": 37,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2023/Merch/im_m/IMDB2305.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2023-06",
+   "valueUsd": 4107878,
+   "quantityKg": 359633,
+   "lineItems": 32,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2023/Merch/im_m/IMDB2306.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2023-07",
+   "valueUsd": 2743935,
+   "quantityKg": 226935,
+   "lineItems": 38,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2023/Merch/im_m/IMDB2307.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2023-08",
+   "valueUsd": 7259573,
+   "quantityKg": 631122,
+   "lineItems": 60,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2023/Merch/im_m/IMDB2308.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2023-09",
+   "valueUsd": 4906893,
+   "quantityKg": 430439,
+   "lineItems": 33,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2023/Merch/im_m/IMDB2309.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2023-10",
+   "valueUsd": 7426947,
+   "quantityKg": 626253,
+   "lineItems": 48,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2023/Merch/im_m/IMDB2310.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2023-11",
+   "valueUsd": 3697321,
+   "quantityKg": 312818,
+   "lineItems": 39,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2023/Merch/im_m/IMDB2311.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2023-12",
+   "valueUsd": 6898093,
+   "quantityKg": 609532,
+   "lineItems": 55,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2023/Merch/im_m/IMDB2312.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2024-01",
+   "valueUsd": 6059965,
+   "quantityKg": 538091,
+   "lineItems": 43,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2024/Merch/im_m/IMDB2401.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2024-02",
+   "valueUsd": 3649397,
+   "quantityKg": 320217,
+   "lineItems": 36,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2024/Merch/im_m/IMDB2402.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2024-03",
+   "valueUsd": 3343672,
+   "quantityKg": 278181,
+   "lineItems": 35,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2024/Merch/im_m/IMDB2403.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2024-04",
+   "valueUsd": 4723075,
+   "quantityKg": 366252,
+   "lineItems": 44,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2024/Merch/im_m/IMDB2404.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2024-05",
+   "valueUsd": 4644217,
+   "quantityKg": 342851,
+   "lineItems": 53,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2024/Merch/im_m/IMDB2405.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2024-06",
+   "valueUsd": 3110452,
+   "quantityKg": 190838,
+   "lineItems": 35,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2024/Merch/im_m/IMDB2406.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2024-07",
+   "valueUsd": 4008193,
+   "quantityKg": 286850,
+   "lineItems": 47,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2024/Merch/im_m/IMDB2407.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2024-08",
+   "valueUsd": 7699791,
+   "quantityKg": 415927,
+   "lineItems": 54,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2024/Merch/im_m/IMDB2408.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2024-09",
+   "valueUsd": 6947337,
+   "quantityKg": 316805,
+   "lineItems": 50,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2024/Merch/im_m/IMDB2409.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2024-10",
+   "valueUsd": 10767502,
+   "quantityKg": 489490,
+   "lineItems": 46,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2024/Merch/im_m/IMDB2410.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2024-11",
+   "valueUsd": 17576410,
+   "quantityKg": 801874,
+   "lineItems": 61,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2024/Merch/im_m/IMDB2411.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2024-12",
+   "valueUsd": 15877812,
+   "quantityKg": 570616,
+   "lineItems": 58,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2024/Merch/im_m/IMDB2412.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2025-01",
+   "valueUsd": 7703084,
+   "quantityKg": 265576,
+   "lineItems": 31,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2025/Merch/im_m/IMDB2501.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2025-02",
+   "valueUsd": 12326691,
+   "quantityKg": 334594,
+   "lineItems": 38,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2025/Merch/im_m/IMDB2502.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2025-03",
+   "valueUsd": 16968796,
+   "quantityKg": 460997,
+   "lineItems": 53,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2025/Merch/im_m/IMDB2503.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2025-04",
+   "valueUsd": 13254260,
+   "quantityKg": 340342,
+   "lineItems": 49,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2025/Merch/im_m/IMDB2504.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2025-05",
+   "valueUsd": 20975389,
+   "quantityKg": 466477,
+   "lineItems": 50,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2025/Merch/im_m/IMDB2505.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2025-06",
+   "valueUsd": 8587226,
+   "quantityKg": 189155,
+   "lineItems": 55,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2025/Merch/im_m/IMDB2506.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2025-07",
+   "valueUsd": 19974359,
+   "quantityKg": 388055,
+   "lineItems": 64,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2025/Merch/im_m/IMDB2507.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2025-08",
+   "valueUsd": 29471577,
+   "quantityKg": 553205,
+   "lineItems": 64,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2025/Merch/im_m/IMDB2508.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2025-09",
+   "valueUsd": 10923286,
+   "quantityKg": 208571,
+   "lineItems": 48,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2025/Merch/im_m/IMDB2509.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2025-10",
+   "valueUsd": 7509392,
+   "quantityKg": 151126,
+   "lineItems": 28,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2025/Merch/im_m/IMDB2510.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2025-11",
+   "valueUsd": 6240762,
+   "quantityKg": 119972,
+   "lineItems": 15,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2025/Merch/im_m/IMDB2511.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2025-12",
+   "valueUsd": 1548786,
+   "quantityKg": 35313,
+   "lineItems": 49,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2025/Merch/im_m/IMDB2512.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2026-01",
+   "valueUsd": 1779237,
+   "quantityKg": 47163,
+   "lineItems": 10,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2026/Merch/im_m/IMDB2601.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2026-02",
+   "valueUsd": 4121562,
+   "quantityKg": 158746,
+   "lineItems": 17,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2026/Merch/im_m/IMDB2602.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2026-03",
+   "valueUsd": 4479256,
+   "quantityKg": 158882,
+   "lineItems": 21,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2026/Merch/im_m/IMDB2603.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2026-04",
+   "valueUsd": 4260105,
+   "quantityKg": 175270,
+   "lineItems": 16,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2026/Merch/im_m/IMDB2604.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2026-05",
+   "valueUsd": 4299093,
+   "quantityKg": 173864,
+   "lineItems": 28,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2026/Merch/im_m/IMDB2605.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2026-06",
+   "valueUsd": 7784757,
+   "quantityKg": 309989,
+   "lineItems": 43,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2026/Merch/im_m/IMDB2606.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2026-07",
+   "valueUsd": 4157179,
+   "quantityKg": 164161,
+   "lineItems": 26,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2026/Merch/im_m/IMDB2607.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2026-08",
+   "valueUsd": 6295426,
+   "quantityKg": 269742,
+   "lineItems": 34,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2026/Merch/im_m/IMDB2608.ZIP",
+   "retrieved": "2026-11-11"
+  },
+  {
+   "month": "2026-09",
+   "valueUsd": 3352464,
+   "quantityKg": 160230,
+   "lineItems": 26,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2026/Merch/im_m/IMDB2609.ZIP",
+   "retrieved": "2026-11-11"
+  }
+ ]
+}

@@ -1,0 +1,164 @@
+/* ─── Cards ─────────────────────────────────────────────────── */
+
+/* grid-column / grid-row are set inline from the note's stored span. The card is a size
+   container so its own chrome — caption, overflow badge, grip — scales with it: a note
+   can now be two tracks wide, where type sized for a full-row card is unreadable. */
+.content-card {
+  position: relative;
+  container-type: size;
+  min-width: 0;
+  min-height: 0;
+  background: var(--bg-container);
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: border-color 0.12s ease, background-color 0.12s ease;
+}
+
+/* Hover is a brighter hairline and the hover fill: the card stays where it is. */
+.content-card:hover {
+  border-color: var(--line-strong);
+  background: var(--bg-container-hover);
+}
+
+/* The grip owns the whole bottom-right corner: a 36px target is easy to catch on the
+   first try, while the drawn arrow stays small. A soft radial scrim keeps it legible
+   over a photo without boxing the corner in. */
+.content-card-resize {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  z-index: 2;
+  display: grid;
+  width: clamp(26px, 11cqw, 36px);
+  height: clamp(26px, 11cqw, 36px);
+  place-items: end;
+  padding: 0 5px 5px 0;
+  border: 0;
+  background: none;
+  color: rgba(255, 255, 255, 0.62);
+  cursor: nwse-resize;
+  opacity: 0; /* unseen until the pointer is on the grip itself; the cursor still shows it is there */
+  touch-action: none;
+  transition: opacity 0.12s ease, color 0.12s ease;
+}
+
+.content-card-resize::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 0;
+  background: radial-gradient(circle at 100% 100%, rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0) 74%);
+  pointer-events: none;
+}
+
+.content-card-resize svg {
+  position: relative;
+}
+
+.content-card-resize:hover,
+.content-card-resize:focus-visible {
+  color: var(--accent-link);
+  opacity: 1;
+  outline: none;
+}
+
+/* ─── Resizing ──────────────────────────────────────────────── */
+
+/* Lock the cursor for the whole gesture: the pointer routinely leaves the card it
+   started on, and a cursor that flickers between shapes made the drag feel unmoored. */
+body.content-resizing,
+body.content-resizing * {
+  cursor: nwse-resize !important;
+  user-select: none;
+}
+
+/* Neighbours must not light up as the pointer sweeps across them mid-resize — the
+   board is already reflowing under it. */
+.content-grid-resizing .content-card:hover {
+  border-color: var(--border-color);
+  background: var(--bg-container);
+}
+
+.content-grid-resizing .content-card.content-card-resizing {
+  z-index: 3;
+  border-color: var(--accent-link);
+  box-shadow: 0 0 0 1px var(--accent-link-edge), 0 18px 44px rgba(0, 0, 0, 0.55);
+}
+
+.content-card-resizing .content-card-resize {
+  color: var(--accent-link);
+  opacity: 1;
+}
+
+/* Live shape readout: the preset name when the drag lands on one, otherwise the span.
+   Tabular figures stop the badge twitching as the digits change. */
+.content-card-span-readout {
+  position: absolute;
+  right: 8px;
+  bottom: clamp(28px, 11cqw, 38px); /* clears the grip, which scales with the card */
+  z-index: 3;
+  padding: 3px 8px;
+  border: 1px solid var(--accent-link-edge);
+  border-radius: 0;
+  background: rgba(8, 8, 8, 0.88);
+  color: var(--accent-link);
+  font-size: var(--fs-meta);
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.05em;
+  white-space: nowrap;
+  pointer-events: none;
+}
+
+.content-card-hidden {
+  visibility: hidden;
+}
+
+.content-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* The title never drops below the 12px body text under it (a fluid size used to put a
+   standard-width card's title at ~10px over 12px prose); a wide card takes the
+   title step. */
+.content-card-open {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.content-card-open:focus-visible {
+  clip-path: none;
+  width: auto;
+  height: auto;
+  top: 4px;
+  left: 4px;
+  z-index: 2;
+  padding: 4px 8px;
+  background: #000;
+  color: var(--text-primary);
+  border: 1px solid var(--line-strong);
+  outline: 2px solid var(--text-primary);
+}
+
+.content-card-title {
+  color: var(--text-primary);
+  font-size: var(--fs-body);
+  font-weight: 600;
+  line-height: 1.5;
+  word-break: break-word;
+}
+
+@container (min-width: 480px) {
+  .content-card-title {
+    font-size: var(--fs-title);
+  }
+}

@@ -1,0 +1,274 @@
+/* ---- Inspector rail ---- */
+.atlas-inspector {
+  flex: 0 0 440px;
+  width: 440px;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  background: var(--surface-pane);
+  border: 1px solid var(--line);
+  border-left: none;
+  /* It ends flush on the panel's own edge with the map, so the panel's
+     hairline closes it; its own would double that line. */
+  border-bottom: none;
+}
+
+.atlas-inspector-restore {
+  flex: 0 0 20px;
+  width: 20px;
+  display: flex;
+  align-items: stretch;
+  padding: 0;
+  border: none;
+  border-left: 1px solid var(--line);
+  background: var(--surface-pane);
+}
+
+.atlas-inspector-restore .atlas-panel-restore {
+  flex: 1;
+  width: 100%;
+  height: auto;
+  min-height: 100%;
+  border: none;
+  border-radius: 0;
+  color: var(--text-muted);
+}
+
+.atlas-inspector-restore .atlas-panel-restore:hover {
+  color: var(--text-primary);
+  background: var(--wash-hover);
+}
+
+/* A fixed 34px row: collapse · UAMY and its count · the search at the right.
+   The search grows into the free width inside the row and never changes its
+   height, so the list below never moves. */
+.atlas-inspector-head {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  height: 34px;
+  padding: 0 4px 0 8px;
+  border-bottom: 1px solid var(--line-soft);
+  flex-shrink: 0;
+}
+
+.atlas-inspector-head .atlas-panel-toggle {
+  margin-left: -4px;
+}
+
+.atlas-inspector-head .atlas-back {
+  margin-left: auto;
+}
+
+/* Closed: just the magnifier, pushed to the right end. Open: the group grows
+   (flex-grow animates) into the space after the count and the field fades in. */
+.atlas-search {
+  margin-left: auto;
+  flex: 0 1 var(--ctl-h);
+  min-width: var(--ctl-h);
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  transition: flex-grow 0.2s cubic-bezier(0.2, 0, 0, 1);
+}
+
+.atlas-search.open {
+  flex-grow: 1;
+}
+
+.atlas-search-field {
+  position: relative;
+  flex: 1 1 auto;
+  min-width: 0;
+  width: 0;
+  display: flex;
+  align-items: center;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.14s ease, visibility 0s linear 0.14s;
+}
+
+.atlas-search.open .atlas-search-field {
+  opacity: 1;
+  visibility: visible;
+  transition: opacity 0.16s ease 0.06s, visibility 0s;
+}
+
+.atlas-search-input {
+  width: 100%;
+  height: var(--ctl-h);
+  padding: 0 24px 0 8px;
+  font: inherit;
+  font-size: var(--fs-dense);
+  color: var(--text-primary);
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid var(--line);
+  border-radius: 0;
+  outline: none;
+  transition: border-color 0.12s ease, background-color 0.12s ease;
+}
+
+.atlas-search-input::placeholder {
+  color: var(--text-muted);
+}
+
+.atlas-search-input:hover {
+  border-color: var(--line-strong);
+}
+
+.atlas-search-input:focus {
+  background: var(--bg-primary);
+  border-color: #444;
+}
+
+.atlas-search-clear.am-icon-btn {
+  position: absolute;
+  right: 1px;
+  width: 22px;
+  height: 22px;
+}
+
+.atlas-search-clear svg {
+  width: 11px;
+  height: 11px;
+}
+
+.atlas-search-toggle {
+  flex: none;
+}
+
+.atlas-search-toggle svg {
+  width: 13px;
+  height: 13px;
+}
+
+/* An open search marks its magnifier as live. */
+.atlas-search-toggle.filtering,
+.atlas-search.open .atlas-search-toggle {
+  color: var(--text-primary);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .atlas-search,
+  .atlas-search-field,
+  .atlas-search.open .atlas-search-field {
+    transition: none;
+  }
+}
+
+.atlas-inspector-scroll {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  padding: 4px 0 10px;
+}
+
+.atlas-inspector-scroll::-webkit-scrollbar { width: 6px; }
+.atlas-inspector-scroll::-webkit-scrollbar-thumb { background: #333; }
+.atlas-inspector-scroll::-webkit-scrollbar-thumb:hover { background: var(--text-faint); }
+
+/* A long list (the archive layers run to thousands) draws in steps; the next
+   step is one quiet row at the list's foot, never a fixed pager. */
+.atlas-list-more {
+  display: flex;
+  width: calc(100% - 16px);
+  margin: 8px 8px 2px;
+  justify-content: space-between;
+}
+
+.atlas-list-more-count {
+  font-weight: 400;
+  color: var(--text-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.atlas-group + .atlas-group {
+  margin-top: 8px;
+}
+
+.atlas-group-home {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.atlas-group-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 26px;
+  padding: 0 8px;
+  border-top: 1px solid var(--line-soft);
+}
+
+.atlas-group:first-child .atlas-group-head {
+  border-top: none;
+}
+
+/* Peer rows align listing and grade; UAMY names wrap within their grid cells. */
+.atlas-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  height: var(--row-h);
+  padding: 0 8px;
+  font-size: var(--fs-dense);
+  text-align: left;
+  color: var(--text-secondary);
+  cursor: pointer;
+  transition: color 0.1s ease, background-color 0.1s ease;
+}
+
+.atlas-row:hover,
+.atlas-row.hovered {
+  color: var(--text-primary);
+  background: var(--wash-hover);
+}
+
+.atlas-row-name {
+  flex: 1 1 auto;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.atlas-row-ticker {
+  flex: 0 0 46px;
+  font-size: var(--fs-caption);
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  color: var(--text-muted);
+  white-space: nowrap;
+  overflow: hidden;
+}
+
+.atlas-row-grade {
+  flex: 0 0 120px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  text-align: right;
+  font-family: var(--font-ui);
+  font-size: var(--fs-meta);
+  color: var(--text-tertiary);
+  font-variant-numeric: tabular-nums;
+}
+
+.atlas-row-full {
+  height: auto;
+  min-height: var(--row-h);
+  padding-top: 5px;
+  padding-bottom: 5px;
+}
+
+.atlas-row-full .atlas-row-name {
+  overflow: visible;
+  white-space: normal;
+  line-height: 1.35;
+}
+
+.atlas-row-full .atlas-row-grade {
+  flex: 0 0 auto;
+}

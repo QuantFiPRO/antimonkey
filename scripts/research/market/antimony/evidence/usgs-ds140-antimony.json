@@ -1,0 +1,489 @@
+{
+ "title": "USGS Data Series 140 - Historical Statistics for Mineral and Material Commodities in the United States",
+ "landingUrl": "https://www.usgs.gov/media/files/antimony-historical-statistics-data-series-140",
+ "assetUrl": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/media/files/ds140-antimony-2019.xlsx",
+ "retrieved": "2026-07-18",
+ "measure": "USGS DS-140 nominal \"Unit value ($/t)\" = value of U.S. apparent consumption / quantity (contained-metal basis).",
+ "rows": [
+  {
+   "year": 1900,
+   "usdPerT": 209
+  },
+  {
+   "year": 1901,
+   "usdPerT": 182
+  },
+  {
+   "year": 1902,
+   "usdPerT": 135
+  },
+  {
+   "year": 1903,
+   "usdPerT": 132
+  },
+  {
+   "year": 1904,
+   "usdPerT": 140
+  },
+  {
+   "year": 1905,
+   "usdPerT": 227
+  },
+  {
+   "year": 1906,
+   "usdPerT": 478
+  },
+  {
+   "year": 1907,
+   "usdPerT": 326
+  },
+  {
+   "year": 1908,
+   "usdPerT": 176
+  },
+  {
+   "year": 1909,
+   "usdPerT": 165
+  },
+  {
+   "year": 1910,
+   "usdPerT": 163
+  },
+  {
+   "year": 1911,
+   "usdPerT": 166
+  },
+  {
+   "year": 1912,
+   "usdPerT": 171
+  },
+  {
+   "year": 1913,
+   "usdPerT": 166
+  },
+  {
+   "year": 1914,
+   "usdPerT": 193
+  },
+  {
+   "year": 1915,
+   "usdPerT": 668
+  },
+  {
+   "year": 1916,
+   "usdPerT": 560
+  },
+  {
+   "year": 1917,
+   "usdPerT": 456
+  },
+  {
+   "year": 1918,
+   "usdPerT": 278
+  },
+  {
+   "year": 1919,
+   "usdPerT": 180
+  },
+  {
+   "year": 1920,
+   "usdPerT": 187
+  },
+  {
+   "year": 1921,
+   "usdPerT": 109
+  },
+  {
+   "year": 1922,
+   "usdPerT": 121
+  },
+  {
+   "year": 1923,
+   "usdPerT": 174
+  },
+  {
+   "year": 1924,
+   "usdPerT": 238
+  },
+  {
+   "year": 1925,
+   "usdPerT": 386
+  },
+  {
+   "year": 1926,
+   "usdPerT": 351
+  },
+  {
+   "year": 1927,
+   "usdPerT": 271
+  },
+  {
+   "year": 1928,
+   "usdPerT": 227
+  },
+  {
+   "year": 1929,
+   "usdPerT": 197
+  },
+  {
+   "year": 1930,
+   "usdPerT": 169
+  },
+  {
+   "year": 1931,
+   "usdPerT": 148
+  },
+  {
+   "year": 1932,
+   "usdPerT": 124
+  },
+  {
+   "year": 1933,
+   "usdPerT": 144
+  },
+  {
+   "year": 1934,
+   "usdPerT": 197
+  },
+  {
+   "year": 1935,
+   "usdPerT": 306
+  },
+  {
+   "year": 1936,
+   "usdPerT": 271
+  },
+  {
+   "year": 1937,
+   "usdPerT": 340
+  },
+  {
+   "year": 1938,
+   "usdPerT": 273
+  },
+  {
+   "year": 1939,
+   "usdPerT": 273
+  },
+  {
+   "year": 1940,
+   "usdPerT": 309
+  },
+  {
+   "year": 1941,
+   "usdPerT": 309
+  },
+  {
+   "year": 1942,
+   "usdPerT": 344
+  },
+  {
+   "year": 1943,
+   "usdPerT": 351
+  },
+  {
+   "year": 1944,
+   "usdPerT": 348
+  },
+  {
+   "year": 1945,
+   "usdPerT": 348
+  },
+  {
+   "year": 1946,
+   "usdPerT": 381
+  },
+  {
+   "year": 1947,
+   "usdPerT": 739
+  },
+  {
+   "year": 1948,
+   "usdPerT": 809
+  },
+  {
+   "year": 1949,
+   "usdPerT": 853
+  },
+  {
+   "year": 1950,
+   "usdPerT": 648
+  },
+  {
+   "year": 1951,
+   "usdPerT": 974
+  },
+  {
+   "year": 1952,
+   "usdPerT": 926
+  },
+  {
+   "year": 1953,
+   "usdPerT": 791
+  },
+  {
+   "year": 1954,
+   "usdPerT": 672
+  },
+  {
+   "year": 1955,
+   "usdPerT": 710
+  },
+  {
+   "year": 1956,
+   "usdPerT": 772
+  },
+  {
+   "year": 1957,
+   "usdPerT": 774
+  },
+  {
+   "year": 1958,
+   "usdPerT": 701
+  },
+  {
+   "year": 1959,
+   "usdPerT": 690
+  },
+  {
+   "year": 1960,
+   "usdPerT": 690
+  },
+  {
+   "year": 1961,
+   "usdPerT": 747
+  },
+  {
+   "year": 1962,
+   "usdPerT": 767
+  },
+  {
+   "year": 1963,
+   "usdPerT": 767
+  },
+  {
+   "year": 1964,
+   "usdPerT": 930
+  },
+  {
+   "year": 1965,
+   "usdPerT": 1010
+  },
+  {
+   "year": 1966,
+   "usdPerT": 1010
+  },
+  {
+   "year": 1967,
+   "usdPerT": 1010
+  },
+  {
+   "year": 1968,
+   "usdPerT": 1010
+  },
+  {
+   "year": 1969,
+   "usdPerT": 1270
+  },
+  {
+   "year": 1970,
+   "usdPerT": 3170
+  },
+  {
+   "year": 1971,
+   "usdPerT": 1570
+  },
+  {
+   "year": 1972,
+   "usdPerT": 1300
+  },
+  {
+   "year": 1973,
+   "usdPerT": 1510
+  },
+  {
+   "year": 1974,
+   "usdPerT": 4010
+  },
+  {
+   "year": 1975,
+   "usdPerT": 3900
+  },
+  {
+   "year": 1976,
+   "usdPerT": 3640
+  },
+  {
+   "year": 1977,
+   "usdPerT": 3920
+  },
+  {
+   "year": 1978,
+   "usdPerT": 2540
+  },
+  {
+   "year": 1979,
+   "usdPerT": 3110
+  },
+  {
+   "year": 1980,
+   "usdPerT": 3330
+  },
+  {
+   "year": 1981,
+   "usdPerT": 3000
+  },
+  {
+   "year": 1982,
+   "usdPerT": 2360
+  },
+  {
+   "year": 1983,
+   "usdPerT": 2010
+  },
+  {
+   "year": 1984,
+   "usdPerT": 3330
+  },
+  {
+   "year": 1985,
+   "usdPerT": 2890
+  },
+  {
+   "year": 1986,
+   "usdPerT": 2690
+  },
+  {
+   "year": 1987,
+   "usdPerT": 2450
+  },
+  {
+   "year": 1988,
+   "usdPerT": 2290
+  },
+  {
+   "year": 1989,
+   "usdPerT": 2080
+  },
+  {
+   "year": 1990,
+   "usdPerT": 1800
+  },
+  {
+   "year": 1991,
+   "usdPerT": 1810
+  },
+  {
+   "year": 1992,
+   "usdPerT": 1740
+  },
+  {
+   "year": 1993,
+   "usdPerT": 1700
+  },
+  {
+   "year": 1994,
+   "usdPerT": 3920
+  },
+  {
+   "year": 1995,
+   "usdPerT": 5030
+  },
+  {
+   "year": 1996,
+   "usdPerT": 3240
+  },
+  {
+   "year": 1997,
+   "usdPerT": 1490
+  },
+  {
+   "year": 1998,
+   "usdPerT": 1580
+  },
+  {
+   "year": 1999,
+   "usdPerT": 1380
+  },
+  {
+   "year": 2000,
+   "usdPerT": 1440
+  },
+  {
+   "year": 2001,
+   "usdPerT": 1430
+  },
+  {
+   "year": 2002,
+   "usdPerT": 1950
+  },
+  {
+   "year": 2003,
+   "usdPerT": 2370
+  },
+  {
+   "year": 2004,
+   "usdPerT": 2870
+  },
+  {
+   "year": 2005,
+   "usdPerT": 3540
+  },
+  {
+   "year": 2006,
+   "usdPerT": 5250
+  },
+  {
+   "year": 2007,
+   "usdPerT": 5660
+  },
+  {
+   "year": 2008,
+   "usdPerT": 6170
+  },
+  {
+   "year": 2009,
+   "usdPerT": 5200
+  },
+  {
+   "year": 2010,
+   "usdPerT": 8850
+  },
+  {
+   "year": 2011,
+   "usdPerT": 14300
+  },
+  {
+   "year": 2012,
+   "usdPerT": 12500
+  },
+  {
+   "year": 2013,
+   "usdPerT": 10200
+  },
+  {
+   "year": 2014,
+   "usdPerT": 9370
+  },
+  {
+   "year": 2015,
+   "usdPerT": 7210
+  },
+  {
+   "year": 2016,
+   "usdPerT": 7390
+  },
+  {
+   "year": 2017,
+   "usdPerT": 8770
+  },
+  {
+   "year": 2018,
+   "usdPerT": 8550
+  },
+  {
+   "year": 2019,
+   "usdPerT": 8600
+  }
+ ]
+}

@@ -1,0 +1,194 @@
+/* ========== INSET SHELL ==========
+   One layout for the desktop app and antimonkey.app (AppShell.tsx).
+
+   The frame — the left rail, the gutters and, on desktop, the checklist
+   rail — is a single charcoal surface. The page sits in front of it in a
+   darker panel with the one deliberate rounded corner in the app, a hairline
+   edge and a soft drop shadow. A page that has controls declares them with
+   <PageToolbar>, which places them in the panel's own toolbar row; a page
+   without one gets the panel's full padding instead. */
+.app-shell {
+  position: relative;
+  display: flex;
+  width: 100%;
+  /* The visible viewport: a phone's 100vh reaches under its browser toolbar. */
+  height: 100vh;
+  height: 100dvh;
+  overflow: hidden;
+  background-color: var(--surface-shell);
+  container: app-shell / inline-size;
+}
+
+/* The column the panel is inset into. No gutter on the left: the rail's own
+   8px padding already holds its rows off the panel's edge. */
+.app-inset {
+  position: relative;
+  /* The panel slides over the left rail (below its header controls) and under
+     a trailing rail. The shell clips the moving right edge. */
+  z-index: 10;
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  padding: var(--panel-gutter) var(--panel-gutter) var(--panel-gutter) 0;
+}
+
+/* The top gutter is the window's grab strip, as the old top bar was. The
+   native title bar still owns move, snap, minimise and close. */
+.app-inset::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: var(--panel-gutter);
+  -webkit-app-region: drag;
+}
+
+.app-panel {
+  position: relative;
+  flex: 1;
+  min-width: 0;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: auto minmax(0, 1fr);
+  overflow: hidden;
+  background-color: var(--surface-panel);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  box-shadow:
+    0 1px 2px rgba(0, 0, 0, 0.55),
+    0 12px 32px -10px rgba(0, 0, 0, 0.7);
+}
+
+/* The starfield belongs to the page, so it is drawn inside the panel and
+   clipped by its corners rather than spread across the frame. */
+.app-panel > .particle-background {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  opacity: 0.6;
+  pointer-events: none;
+}
+
+/* ---- Page toolbar row ----
+   Empty (and gone) until a page portals a <PageToolbar> into it. Its 24px
+   inset is the body's, so a toolbar's first control lines up with the page. */
+.app-panel-toolbar {
+  grid-row: 1;
+  position: relative;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  min-width: 0;
+  height: var(--toolbar-h);
+  padding: 0 24px;
+}
+
+.app-panel-toolbar:empty {
+  display: none;
+}
+
+/* A loading page shows the orb alone: its controls keep their row (so the
+   page does not jump when it arrives) but are not drawn or reachable. */
+.app-panel[data-page-loading] > .app-panel-toolbar {
+  visibility: hidden;
+}
+
+/* Every page renders here. It is a z-index:1 stacking context above the
+   particles; overlays that must clear the rails portal to <body>. */
+.app-panel-body {
+  grid-row: 2;
+  position: relative;
+  z-index: 1;
+  min-width: 0;
+  min-height: 0;
+  /* The page inset, as a token so an edge scroller can reach past it. */
+  --panel-pad: 24px;
+  padding: var(--panel-pad);
+  overflow: hidden;
+}
+
+/* With a toolbar the toolbar row is the top margin: the page starts right
+   under it, so a toolbar costs a page no more height than the top bar did. */
+.app-panel-toolbar:not(:empty) + .app-panel-body {
+  padding-top: 0;
+}
+
+/* The page's own toolbar element. Zero-specificity defaults, so a page class
+   on the same element (a grid, a centred variant) lays it out instead. */
+:where(.page-toolbar) {
+  flex: 1;
+  min-width: 0;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.page-toolbar-start,
+.page-toolbar-end {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+}
+
+.page-toolbar-end {
+  margin-left: auto;
+  flex-shrink: 0;
+}
+
+/* Search in a toolbar sits on a faint lift instead of the bare page black,
+   so it reads as the toolbar's field rather than a hole in it. */
+.app-panel-toolbar .am-search {
+  background: rgba(255, 255, 255, 0.03);
+  border-color: var(--line);
+  transition: border-color 0.12s ease, background-color 0.12s ease;
+}
+
+.app-panel-toolbar .am-search:hover {
+  border-color: var(--line-strong);
+}
+
+.app-panel-toolbar .am-search:focus-within {
+  background: var(--bg-primary);
+  border-color: #444;
+}
+
+/* ---- Transient notice ----
+   Used by both builds (src/shared/utils/ui/toast.ts, the Twitter refresh and analytics
+   notices): top-right, just inside the panel's corner. */
+.app-toast {
+  position: fixed;
+  top: calc(var(--panel-gutter) + 12px);
+  right: 12px;
+  z-index: 10000;
+  max-width: min(360px, calc(100vw - 32px));
+  padding: 8px 12px;
+  border: 1px solid rgba(52, 211, 153, 0.4);
+  border-radius: 0;
+  background: var(--surface-raised);
+  color: #86efac;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.6);
+  font-size: var(--fs-dense);
+  font-weight: 600;
+  line-height: 1.4;
+  pointer-events: none;
+  animation: app-toast-in 160ms ease-out;
+}
+
+.app-toast-error {
+  border-color: rgba(200, 0, 0, 0.55);
+  color: #fca5a5;
+}
+
+@keyframes app-toast-in {
+  from { opacity: 0; transform: translateY(-4px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@media (max-width: 760px) {
+  .app-inset { padding: 6px 6px 6px 0; }
+  .app-panel-toolbar { padding: 0 12px; }
+  .app-panel-body { --panel-pad: 12px; }
+}

@@ -1,0 +1,185 @@
+/* ─── Spotlight ─────────────────────────────────────────────── */
+
+.content-spotlight-backdrop {
+  position: fixed;
+  inset: 0;
+  background: var(--surface-overlay);
+  backdrop-filter: blur(8px);
+  z-index: 998;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.content-spotlight-backdrop.visible {
+  opacity: 1;
+}
+
+.content-spotlight {
+  position: fixed;
+  z-index: 999;
+  transition: transform 0.32s cubic-bezier(0.22, 1, 0.36, 1), width 0.24s ease, height 0.24s ease, left 0.24s ease, top 0.24s ease;
+  will-change: transform;
+}
+
+/* The same flat raised panel as every other floating surface. */
+.content-spotlight-body {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  background: var(--surface-raised);
+  border: 1px solid var(--line-strong);
+  border-radius: 0;
+  overflow: hidden;
+  box-shadow: 0 24px 80px rgba(0, 0, 0, 0.7);
+}
+
+/* A note that is only a picture: the panel is already its shape, so the picture fills it,
+   centred, with the title as a caption beneath. */
+.content-spotlight-fit {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+}
+
+.content-spotlight-fit .note-media-row {
+  display: block;
+  margin: 0;
+}
+
+.content-spotlight-fit .content-md-image {
+  display: block;
+  width: var(--spot-img-w);
+  max-width: 100%;
+  height: auto;
+  margin: 0 auto;
+}
+
+.content-spotlight-fit .content-spotlight-title,
+.content-spotlight-fit .content-spotlight-md {
+  width: 100%;
+  margin: 0;
+  text-align: center;
+}
+
+.content-markdown.content-spotlight-md {
+  width: 100%;
+  max-width: none;
+  margin-inline: 0;
+  padding: 0;
+  color: var(--text-secondary);
+  font-size: var(--fs-body);
+  line-height: 1.65;
+  text-align: left;
+}
+
+.content-file-caption .content-spotlight-md {
+  margin-top: 4px;
+  font-size: 13px;
+}
+
+.content-spotlight-title {
+  color: var(--text-primary);
+  font-size: 19px;
+  font-weight: 600;
+  line-height: 1.5;
+  white-space: pre-wrap;
+}
+
+/* ─── CSV attachments ───────────────────────────────────────── */
+
+.content-spotlight-file {
+  height: 100%;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  overflow: hidden;
+}
+
+.content-file-caption {
+  flex-shrink: 0;
+}
+
+.content-file-caption .content-spotlight-title {
+  font-size: 18px;
+}
+
+.content-file-view {
+  width: 100%;
+  min-height: 0;
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  overflow: hidden;
+  border: 1px solid var(--border-color);
+  border-radius: 0;
+  background: rgba(0, 0, 0, 0.2);
+}
+
+.content-file-heading {
+  min-height: 32px;
+  padding: 0 10px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+  border-bottom: 1px solid var(--border-color);
+  background: rgba(255, 255, 255, 0.025);
+}
+
+/* the file-type label (CSV / MD / IMG): a square tag */
+.content-file-kind {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  height: 16px;
+  min-width: 30px;
+  padding: 0 5px;
+  border: 1px solid var(--accent-red);
+  border-radius: 0;
+  color: #fff;
+  background: var(--accent-red);
+  font-size: var(--fs-caption);
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: 0.06em;
+}
+
+.content-file-name {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  color: var(--text-secondary);
+  font-size: var(--fs-body);
+  font-weight: 600;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.content-file-body {
+  min-height: 0;
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  overflow: auto;
+}
+
+.content-file-status {
+  margin: auto;
+  padding: 24px;
+  color: var(--text-muted);
+  font-size: var(--fs-body);
+  text-align: center;
+}
+
+.content-file-limit {
+  flex-shrink: 0;
+  padding: 7px 10px;
+  border-top: 1px solid var(--border-color);
+  color: var(--text-muted);
+  background: rgba(0, 0, 0, 0.22);
+  font-size: var(--fs-meta);
+}

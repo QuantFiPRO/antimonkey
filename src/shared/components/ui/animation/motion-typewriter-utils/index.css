@@ -1,0 +1,15 @@
+.typewriter {
+  position: relative;
+  width: max-content;
+  max-width: 100%;
+  margin: 0;
+  font: inherit;
+  white-space: pre;
+}
+
+/* Hold the final line's width so correcting the name doesn't move the text. */
+.typewriter-measure { display: block; visibility: hidden; padding-right: 6px; }
+.typewriter-line { position: absolute; inset: 0; display: flex; align-items: center; }
+/* The wordmark's red, as in `.app-brand-wordmark span` (brand.css). Colour only: no width, no spacing. */
+.typewriter-accent { color: var(--accent-red); }
+.typewriter-caret { display: inline-block; flex: 0 0 2px; height: 0.9em; margin-left: 4px; background: currentColor; }

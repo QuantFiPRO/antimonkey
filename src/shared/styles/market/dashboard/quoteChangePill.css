@@ -1,0 +1,24 @@
+/* Optically center the animated number inside these two capsules. */
+.quote-change-pill.price-card-pct .live-number,
+.quote-change-pill.chart-header-change .live-number {
+  transform: translateY(-1px);
+}
+
+/* Static labels use padding to shift their text without moving the pill. */
+.quote-change-pill.hist-move-pill,
+.quote-change-pill.price-card-pct:not(:has(.live-number, .metric-skeleton)),
+.cal-zoom-cell .cal-zoom-cell-top .cal-zoom-pct-chip.cal-zoom-pct-chip,
+.cal-zoom-cell .cal-zoom-today-chip,
+.cal-zoom-cell .cal-zoom-opex {
+  padding-bottom: 2px;
+}
+
+.quote-change-pill.transcript-type-chip > span {
+  transform: translateY(-1px);
+}
+
+/* The export legend has an auto height, so keep its total padding unchanged. */
+.cal-export .cal-export-legend-label {
+  padding-top: 1px;
+  padding-bottom: 3px;
+}

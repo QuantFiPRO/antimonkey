@@ -1,0 +1,761 @@
+{
+ "rows": [
+  {
+   "quarter": "1998-Q1",
+   "centsPerLb": 79.36,
+   "usdPerLb": 0.7936,
+   "publisher": "USGS Mineral Industry Surveys, Antimony in the third quarter 1998, table 1 (Salient antimony statistics), row 'Price, average, cents per pound'",
+   "sourceUrl": "http://web.archive.org/web/20001007184619id_/http://minerals.usgs.gov:80/minerals/pubs/commodity/antimony/06004398.pdf",
+   "page": "06004398.pdf, PDF page 2, table 1"
+  },
+  {
+   "quarter": "1998-Q2",
+   "centsPerLb": 75.27,
+   "usdPerLb": 0.7527,
+   "publisher": "USGS Mineral Industry Surveys, Antimony in the third quarter 1998, table 1 (Salient antimony statistics), row 'Price, average, cents per pound'",
+   "sourceUrl": "http://web.archive.org/web/20001007184619id_/http://minerals.usgs.gov:80/minerals/pubs/commodity/antimony/06004398.pdf",
+   "page": "06004398.pdf, PDF page 2, table 1"
+  },
+  {
+   "quarter": "1998-Q3",
+   "centsPerLb": 65.15,
+   "usdPerLb": 0.6515,
+   "publisher": "USGS Mineral Industry Surveys, Antimony in the third quarter 1998, table 1 (Salient antimony statistics), row 'Price, average, cents per pound'",
+   "sourceUrl": "http://web.archive.org/web/20001007184619id_/http://minerals.usgs.gov:80/minerals/pubs/commodity/antimony/06004398.pdf",
+   "page": "06004398.pdf, PDF page 2, table 1"
+  },
+  {
+   "quarter": "1998-Q4",
+   "centsPerLb": 67.58,
+   "usdPerLb": 0.6758,
+   "publisher": "USGS Mineral Industry Surveys, Antimony in the first quarter 1999, table 1 (Salient antimony statistics), row 'Price, average, cents per pound'",
+   "sourceUrl": "http://web.archive.org/web/20001007150149id_/http://minerals.usgs.gov:80/minerals/pubs/commodity/antimony/06004199.pdf",
+   "page": "06004199.pdf, PDF page 2, table 1"
+  },
+  {
+   "quarter": "1999-Q1",
+   "centsPerLb": 67.45,
+   "usdPerLb": 0.6745,
+   "publisher": "USGS Mineral Industry Surveys, Antimony in the third quarter 1999, table 1 (Salient antimony statistics), row 'Price, average, cents per pound'",
+   "sourceUrl": "http://web.archive.org/web/20000824083807id_/http://minerals.usgs.gov:80/minerals/pubs/commodity/antimony/06004399.pdf",
+   "page": "06004399.pdf, PDF page 2, table 1"
+  },
+  {
+   "quarter": "1999-Q2",
+   "centsPerLb": 64.1,
+   "usdPerLb": 0.641,
+   "publisher": "USGS Mineral Industry Surveys, Antimony in the third quarter 1999, table 1 (Salient antimony statistics), row 'Price, average, cents per pound'",
+   "sourceUrl": "http://web.archive.org/web/20000824083807id_/http://minerals.usgs.gov:80/minerals/pubs/commodity/antimony/06004399.pdf",
+   "page": "06004399.pdf, PDF page 2, table 1"
+  },
+  {
+   "quarter": "1999-Q3",
+   "centsPerLb": 62.43,
+   "usdPerLb": 0.6243,
+   "publisher": "USGS Mineral Industry Surveys, Antimony in the third quarter 1999, table 1 (Salient antimony statistics), row 'Price, average, cents per pound'",
+   "sourceUrl": "http://web.archive.org/web/20000824083807id_/http://minerals.usgs.gov:80/minerals/pubs/commodity/antimony/06004399.pdf",
+   "page": "06004399.pdf, PDF page 2, table 1"
+  },
+  {
+   "quarter": "2001-Q1",
+   "centsPerLb": 69.03,
+   "usdPerLb": 0.6903,
+   "publisher": "USGS Mineral Industry Surveys, Antimony in the fourth quarter 2001, table 1 (Salient antimony statistics), row 'Price, average, cents per pound'",
+   "sourceUrl": "http://web.archive.org/web/20170212120730id_/https://minerals.usgs.gov/minerals/pubs/commodity/antimony/sbmisq401.pdf",
+   "page": "sbmisq401.pdf, PDF page 2, table 1"
+  },
+  {
+   "quarter": "2001-Q2",
+   "centsPerLb": 68.53,
+   "usdPerLb": 0.6853,
+   "publisher": "USGS Mineral Industry Surveys, Antimony in the fourth quarter 2001, table 1 (Salient antimony statistics), row 'Price, average, cents per pound'",
+   "sourceUrl": "http://web.archive.org/web/20170212120730id_/https://minerals.usgs.gov/minerals/pubs/commodity/antimony/sbmisq401.pdf",
+   "page": "sbmisq401.pdf, PDF page 2, table 1"
+  },
+  {
+   "quarter": "2001-Q3",
+   "centsPerLb": 60.62,
+   "usdPerLb": 0.6062,
+   "publisher": "USGS Mineral Industry Surveys, Antimony in the fourth quarter 2001, table 1 (Salient antimony statistics), row 'Price, average, cents per pound'",
+   "sourceUrl": "http://web.archive.org/web/20170212120730id_/https://minerals.usgs.gov/minerals/pubs/commodity/antimony/sbmisq401.pdf",
+   "page": "sbmisq401.pdf, PDF page 2, table 1"
+  },
+  {
+   "quarter": "2001-Q4",
+   "centsPerLb": 63.84,
+   "usdPerLb": 0.6384,
+   "publisher": "USGS Mineral Industry Surveys, Antimony in the first quarter 2002, table 1 (Salient antimony statistics), row 'Price, average, cents per pound'",
+   "sourceUrl": "http://web.archive.org/web/20170224052550id_/https://minerals.usgs.gov/minerals/pubs/commodity/antimony/sbmisq102.pdf",
+   "page": "sbmisq102.pdf, PDF page 2, table 1"
+  },
+  {
+   "quarter": "2002-Q1",
+   "centsPerLb": 60.84,
+   "usdPerLb": 0.6084,
+   "publisher": "USGS Mineral Industry Surveys, Antimony in the fourth quarter 2002, table 1 (Salient antimony statistics), row 'Price, average, cents per pound'",
+   "sourceUrl": "http://web.archive.org/web/20170215021419id_/https://minerals.usgs.gov/minerals/pubs/commodity/antimony/sbmisq402.pdf",
+   "page": "sbmisq402.pdf, PDF page 3, table 1"
+  },
+  {
+   "quarter": "2002-Q2",
+   "centsPerLb": 64.45,
+   "usdPerLb": 0.6445,
+   "publisher": "USGS Mineral Industry Surveys, Antimony in the fourth quarter 2002, table 1 (Salient antimony statistics), row 'Price, average, cents per pound'",
+   "sourceUrl": "http://web.archive.org/web/20170215021419id_/https://minerals.usgs.gov/minerals/pubs/commodity/antimony/sbmisq402.pdf",
+   "page": "sbmisq402.pdf, PDF page 3, table 1"
+  },
+  {
+   "quarter": "2002-Q3",
+   "centsPerLb": 93.02,
+   "usdPerLb": 0.9302,
+   "publisher": "USGS Mineral Industry Surveys, Antimony in the fourth quarter 2002, table 1 (Salient antimony statistics), row 'Price, average, cents per pound'",
+   "sourceUrl": "http://web.archive.org/web/20170215021419id_/https://minerals.usgs.gov/minerals/pubs/commodity/antimony/sbmisq402.pdf",
+   "page": "sbmisq402.pdf, PDF page 3, table 1"
+  },
+  {
+   "quarter": "2002-Q4",
+   "centsPerLb": 135.25,
+   "usdPerLb": 1.3525,
+   "publisher": "USGS Mineral Industry Surveys, Antimony in the fourth quarter 2002, table 1 (Salient antimony statistics), row 'Price, average, cents per pound'",
+   "sourceUrl": "http://web.archive.org/web/20170215021419id_/https://minerals.usgs.gov/minerals/pubs/commodity/antimony/sbmisq402.pdf",
+   "page": "sbmisq402.pdf, PDF page 3, table 1"
+  },
+  {
+   "quarter": "2003-Q1",
+   "centsPerLb": 119.82,
+   "usdPerLb": 1.1982,
+   "publisher": "USGS Mineral Industry Surveys, Antimony in the fourth quarter 2003, table 1 (Salient antimony statistics), row 'Price, average, cents per pound'",
+   "sourceUrl": "http://web.archive.org/web/20170208020337id_/https://minerals.usgs.gov/minerals/pubs/commodity/antimony/sbmis4q03.pdf",
+   "page": "sbmis4q03.pdf, PDF page 2, table 1"
+  },
+  {
+   "quarter": "2003-Q2",
+   "centsPerLb": 119.58,
+   "usdPerLb": 1.1958,
+   "publisher": "USGS Mineral Industry Surveys, Antimony in the fourth quarter 2003, table 1 (Salient antimony statistics), row 'Price, average, cents per pound'",
+   "sourceUrl": "http://web.archive.org/web/20170208020337id_/https://minerals.usgs.gov/minerals/pubs/commodity/antimony/sbmis4q03.pdf",
+   "page": "sbmis4q03.pdf, PDF page 2, table 1"
+  },
+  {
+   "quarter": "2003-Q3",
+   "centsPerLb": 98.48,
+   "usdPerLb": 0.9848,
+   "publisher": "USGS Mineral Industry Surveys, Antimony in the fourth quarter 2003, table 1 (Salient antimony statistics), row 'Price, average, cents per pound'",
+   "sourceUrl": "http://web.archive.org/web/20170208020337id_/https://minerals.usgs.gov/minerals/pubs/commodity/antimony/sbmis4q03.pdf",
+   "page": "sbmis4q03.pdf, PDF page 2, table 1"
+  },
+  {
+   "quarter": "2003-Q4",
+   "centsPerLb": 92.2,
+   "usdPerLb": 0.922,
+   "publisher": "USGS Mineral Industry Surveys, Antimony in the first quarter 2004, table 1 (Salient antimony statistics), row 'Price, average, cents per pound'",
+   "sourceUrl": "http://web.archive.org/web/20170224052458id_/https://minerals.usgs.gov/minerals/pubs/commodity/antimony/sbmis1q04.pdf",
+   "page": "sbmis1q04.pdf, PDF page 2, table 1"
+  },
+  {
+   "quarter": "2004-Q1",
+   "centsPerLb": 127.67,
+   "usdPerLb": 1.2767,
+   "publisher": "USGS Mineral Industry Surveys, Antimony in the fourth quarter 2004, table 1 (Salient antimony statistics), row 'Price, average, cents per pound'",
+   "sourceUrl": "http://web.archive.org/web/20170224052534id_/https://minerals.usgs.gov/minerals/pubs/commodity/antimony/sbmis4q04.pdf",
+   "page": "sbmis4q04.pdf, PDF page 2, table 1"
+  },
+  {
+   "quarter": "2004-Q2",
+   "centsPerLb": 126.32,
+   "usdPerLb": 1.2632,
+   "publisher": "USGS Mineral Industry Surveys, Antimony in the fourth quarter 2004, table 1 (Salient antimony statistics), row 'Price, average, cents per pound'",
+   "sourceUrl": "http://web.archive.org/web/20170224052534id_/https://minerals.usgs.gov/minerals/pubs/commodity/antimony/sbmis4q04.pdf",
+   "page": "sbmis4q04.pdf, PDF page 2, table 1"
+  },
+  {
+   "quarter": "2004-Q3",
+   "centsPerLb": 128.23,
+   "usdPerLb": 1.2823,
+   "publisher": "USGS Mineral Industry Surveys, Antimony in the fourth quarter 2004, table 1 (Salient antimony statistics), row 'Price, average, cents per pound'",
+   "sourceUrl": "http://web.archive.org/web/20170224052534id_/https://minerals.usgs.gov/minerals/pubs/commodity/antimony/sbmis4q04.pdf",
+   "page": "sbmis4q04.pdf, PDF page 2, table 1"
+  },
+  {
+   "quarter": "2004-Q4",
+   "centsPerLb": 139.02,
+   "usdPerLb": 1.3902,
+   "publisher": "USGS Mineral Industry Surveys, Antimony in the first quarter 2005, table 1 (Salient antimony statistics), row 'Price, average, cents per pound'",
+   "sourceUrl": "http://web.archive.org/web/20170215021327id_/https://minerals.usgs.gov/minerals/pubs/commodity/antimony/sbmis1q05.pdf",
+   "page": "sbmis1q05.pdf, PDF page 2, table 1"
+  },
+  {
+   "quarter": "2005-Q1",
+   "centsPerLb": 142.5,
+   "usdPerLb": 1.425,
+   "publisher": "USGS Mineral Industry Surveys, Antimony in the fourth quarter 2005, table 1 (Salient antimony statistics), row 'Price, average, cents per pound'",
+   "sourceUrl": "http://web.archive.org/web/20170215021344id_/https://minerals.usgs.gov/minerals/pubs/commodity/antimony/sbmis4q05.pdf",
+   "page": "sbmis4q05.pdf, PDF page 3, table 1"
+  },
+  {
+   "quarter": "2005-Q2",
+   "centsPerLb": 146.92,
+   "usdPerLb": 1.4692,
+   "publisher": "USGS Mineral Industry Surveys, Antimony in the fourth quarter 2005, table 1 (Salient antimony statistics), row 'Price, average, cents per pound'",
+   "sourceUrl": "http://web.archive.org/web/20170215021344id_/https://minerals.usgs.gov/minerals/pubs/commodity/antimony/sbmis4q05.pdf",
+   "page": "sbmis4q05.pdf, PDF page 3, table 1"
+  },
+  {
+   "quarter": "2005-Q3",
+   "centsPerLb": 170.6,
+   "usdPerLb": 1.706,
+   "publisher": "USGS Mineral Industry Surveys, Antimony in the fourth quarter 2005, table 1 (Salient antimony statistics), row 'Price, average, cents per pound'",
+   "sourceUrl": "http://web.archive.org/web/20170215021344id_/https://minerals.usgs.gov/minerals/pubs/commodity/antimony/sbmis4q05.pdf",
+   "page": "sbmis4q05.pdf, PDF page 3, table 1"
+  },
+  {
+   "quarter": "2005-Q4",
+   "centsPerLb": 181.83,
+   "usdPerLb": 1.8183,
+   "publisher": "USGS Mineral Industry Surveys, Antimony in the first quarter 2006, table 1 (Salient antimony statistics), row 'Price, average, cents per pound'",
+   "sourceUrl": "http://web.archive.org/web/20170208020300id_/https://minerals.usgs.gov/minerals/pubs/commodity/antimony/sbmis1q06.pdf",
+   "page": "sbmis1q06.pdf, PDF page 3, table 1"
+  },
+  {
+   "quarter": "2006-Q1",
+   "centsPerLb": 199.25,
+   "usdPerLb": 1.9925,
+   "publisher": "USGS Mineral Industry Surveys, Antimony in the fourth quarter 2006, table 1 (Salient antimony statistics), row 'Price, average, cents per pound'",
+   "sourceUrl": "http://web.archive.org/web/20170208020344id_/https://minerals.usgs.gov/minerals/pubs/commodity/antimony/sbmis4q06.pdf",
+   "page": "sbmis4q06.pdf, PDF page 2, table 1"
+  },
+  {
+   "quarter": "2006-Q2",
+   "centsPerLb": 251.23,
+   "usdPerLb": 2.5123,
+   "publisher": "USGS Mineral Industry Surveys, Antimony in the fourth quarter 2006, table 1 (Salient antimony statistics), row 'Price, average, cents per pound'",
+   "sourceUrl": "http://web.archive.org/web/20170208020344id_/https://minerals.usgs.gov/minerals/pubs/commodity/antimony/sbmis4q06.pdf",
+   "page": "sbmis4q06.pdf, PDF page 2, table 1"
+  },
+  {
+   "quarter": "2006-Q3",
+   "centsPerLb": 249.77,
+   "usdPerLb": 2.4977,
+   "publisher": "USGS Mineral Industry Surveys, Antimony in the fourth quarter 2006, table 1 (Salient antimony statistics), row 'Price, average, cents per pound'",
+   "sourceUrl": "http://web.archive.org/web/20170208020344id_/https://minerals.usgs.gov/minerals/pubs/commodity/antimony/sbmis4q06.pdf",
+   "page": "sbmis4q06.pdf, PDF page 2, table 1"
+  },
+  {
+   "quarter": "2006-Q4",
+   "centsPerLb": 251.77,
+   "usdPerLb": 2.5177,
+   "publisher": "USGS Mineral Industry Surveys, Antimony in the fourth quarter 2006, table 1 (Salient antimony statistics), row 'Price, average, cents per pound'",
+   "sourceUrl": "http://web.archive.org/web/20170208020344id_/https://minerals.usgs.gov/minerals/pubs/commodity/antimony/sbmis4q06.pdf",
+   "page": "sbmis4q06.pdf, PDF page 2, table 1"
+  },
+  {
+   "quarter": "2007-Q1",
+   "centsPerLb": 256.28,
+   "usdPerLb": 2.5628,
+   "publisher": "USGS Mineral Industry Surveys, Antimony in the fourth quarter 2007, table 1 (Salient antimony statistics), row 'Price, average, cents per pound'",
+   "sourceUrl": "https://webarchive.library.unt.edu/web/20090506215105id_/http://minerals.usgs.gov/minerals/pubs/commodity/antimony/mis-2007q4-antim.pdf",
+   "page": "mis-2007q4-antim.pdf, PDF page 3, table 1"
+  },
+  {
+   "quarter": "2007-Q2",
+   "centsPerLb": 252.17,
+   "usdPerLb": 2.5217,
+   "publisher": "USGS Mineral Industry Surveys, Antimony in the fourth quarter 2007, table 1 (Salient antimony statistics), row 'Price, average, cents per pound'",
+   "sourceUrl": "https://webarchive.library.unt.edu/web/20090506215105id_/http://minerals.usgs.gov/minerals/pubs/commodity/antimony/mis-2007q4-antim.pdf",
+   "page": "mis-2007q4-antim.pdf, PDF page 3, table 1"
+  },
+  {
+   "quarter": "2007-Q3",
+   "centsPerLb": 256.92,
+   "usdPerLb": 2.5692,
+   "publisher": "USGS Mineral Industry Surveys, Antimony in the fourth quarter 2007, table 1 (Salient antimony statistics), row 'Price, average, cents per pound'",
+   "sourceUrl": "https://webarchive.library.unt.edu/web/20090506215105id_/http://minerals.usgs.gov/minerals/pubs/commodity/antimony/mis-2007q4-antim.pdf",
+   "page": "mis-2007q4-antim.pdf, PDF page 3, table 1"
+  },
+  {
+   "quarter": "2007-Q4",
+   "centsPerLb": 263.67,
+   "usdPerLb": 2.6367,
+   "publisher": "USGS Mineral Industry Surveys, Antimony in the first quarter 2008, table 1 (Salient antimony statistics), row 'Price, average, cents per pound'",
+   "sourceUrl": "https://webarchive.library.unt.edu/web/20090506215105id_/http://minerals.usgs.gov/minerals/pubs/commodity/antimony/mis-2008q1-antim.pdf",
+   "page": "mis-2008q1-antim.pdf, PDF page 2, table 1"
+  },
+  {
+   "quarter": "2008-Q1",
+   "centsPerLb": 266.87,
+   "usdPerLb": 2.6687,
+   "publisher": "USGS Mineral Industry Surveys, Antimony in the fourth quarter 2008, table 1 (Salient antimony statistics), row 'Price, average, cents per pound'",
+   "sourceUrl": "https://webarchive.library.unt.edu/web/20090506215105id_/http://minerals.usgs.gov/minerals/pubs/commodity/antimony/mis-2008q4-antim.pdf",
+   "page": "mis-2008q4-antim.pdf, PDF page 2, table 1"
+  },
+  {
+   "quarter": "2008-Q2",
+   "centsPerLb": 283.95,
+   "usdPerLb": 2.8395,
+   "publisher": "USGS Mineral Industry Surveys, Antimony in the fourth quarter 2008, table 1 (Salient antimony statistics), row 'Price, average, cents per pound'",
+   "sourceUrl": "https://webarchive.library.unt.edu/web/20090506215105id_/http://minerals.usgs.gov/minerals/pubs/commodity/antimony/mis-2008q4-antim.pdf",
+   "page": "mis-2008q4-antim.pdf, PDF page 2, table 1"
+  },
+  {
+   "quarter": "2008-Q3",
+   "centsPerLb": 298.1,
+   "usdPerLb": 2.981,
+   "publisher": "USGS Mineral Industry Surveys, Antimony in the fourth quarter 2008, table 1 (Salient antimony statistics), row 'Price, average, cents per pound'",
+   "sourceUrl": "https://webarchive.library.unt.edu/web/20090506215105id_/http://minerals.usgs.gov/minerals/pubs/commodity/antimony/mis-2008q4-antim.pdf",
+   "page": "mis-2008q4-antim.pdf, PDF page 2, table 1"
+  },
+  {
+   "quarter": "2008-Q4",
+   "centsPerLb": 269.23,
+   "usdPerLb": 2.6923,
+   "publisher": "USGS Mineral Industry Surveys, Antimony in the first quarter 2009, table 1 (Salient antimony statistics), row 'Price, average, cents per pound'",
+   "sourceUrl": "http://web.archive.org/web/20170208104136id_/https://minerals.usgs.gov/minerals/pubs/commodity/antimony/mis-2009q1-antim.pdf",
+   "page": "mis-2009q1-antim.pdf, PDF page 2, table 1"
+  },
+  {
+   "quarter": "2009-Q1",
+   "centsPerLb": 199.75,
+   "usdPerLb": 1.9975,
+   "publisher": "USGS Mineral Industry Surveys, Antimony in the fourth quarter 2009, table 1 (Salient antimony statistics), row 'Price, average, cents per pound'",
+   "sourceUrl": "http://web.archive.org/web/20170224130208id_/https://minerals.usgs.gov/minerals/pubs/commodity/antimony/mis-2009q4-antim.pdf",
+   "page": "mis-2009q4-antim.pdf, PDF page 2, table 1"
+  },
+  {
+   "quarter": "2009-Q2",
+   "centsPerLb": 207.17,
+   "usdPerLb": 2.0717,
+   "publisher": "USGS Mineral Industry Surveys, Antimony in the fourth quarter 2009, table 1 (Salient antimony statistics), row 'Price, average, cents per pound'",
+   "sourceUrl": "http://web.archive.org/web/20170224130208id_/https://minerals.usgs.gov/minerals/pubs/commodity/antimony/mis-2009q4-antim.pdf",
+   "page": "mis-2009q4-antim.pdf, PDF page 2, table 1"
+  },
+  {
+   "quarter": "2009-Q3",
+   "centsPerLb": 253.66,
+   "usdPerLb": 2.5366,
+   "publisher": "USGS Mineral Industry Surveys, Antimony in the fourth quarter 2009, table 1 (Salient antimony statistics), row 'Price, average, cents per pound'",
+   "sourceUrl": "http://web.archive.org/web/20170224130208id_/https://minerals.usgs.gov/minerals/pubs/commodity/antimony/mis-2009q4-antim.pdf",
+   "page": "mis-2009q4-antim.pdf, PDF page 2, table 1"
+  },
+  {
+   "quarter": "2009-Q4",
+   "centsPerLb": 281.63,
+   "usdPerLb": 2.8163,
+   "publisher": "USGS Mineral Industry Surveys, Antimony in the first quarter 2010, table 1 (Salient antimony statistics), row 'Price, average, cents per pound'",
+   "sourceUrl": "http://web.archive.org/web/20111113222240id_/http://minerals.usgs.gov/minerals/pubs/commodity/antimony/mis-2010q1-antim.pdf",
+   "page": "mis-2010q1-antim.pdf, PDF page 2, table 1"
+  },
+  {
+   "quarter": "2010-Q1",
+   "centsPerLb": 294.03,
+   "usdPerLb": 2.9403,
+   "publisher": "USGS Mineral Industry Surveys, Antimony in the fourth quarter 2010, table 1 (Salient antimony statistics), row 'Price, average, cents per pound'",
+   "sourceUrl": "http://web.archive.org/web/20170208104147id_/https://minerals.usgs.gov/minerals/pubs/commodity/antimony/mis-2010q4-antim.pdf",
+   "page": "mis-2010q4-antim.pdf, PDF page 3, table 1"
+  },
+  {
+   "quarter": "2010-Q2",
+   "centsPerLb": 384.67,
+   "usdPerLb": 3.8467,
+   "publisher": "USGS Mineral Industry Surveys, Antimony in the fourth quarter 2010, table 1 (Salient antimony statistics), row 'Price, average, cents per pound'",
+   "sourceUrl": "http://web.archive.org/web/20170208104147id_/https://minerals.usgs.gov/minerals/pubs/commodity/antimony/mis-2010q4-antim.pdf",
+   "page": "mis-2010q4-antim.pdf, PDF page 3, table 1"
+  },
+  {
+   "quarter": "2010-Q3",
+   "centsPerLb": 427.63,
+   "usdPerLb": 4.2763,
+   "publisher": "USGS Mineral Industry Surveys, Antimony in the fourth quarter 2010, table 1 (Salient antimony statistics), row 'Price, average, cents per pound'",
+   "sourceUrl": "http://web.archive.org/web/20170208104147id_/https://minerals.usgs.gov/minerals/pubs/commodity/antimony/mis-2010q4-antim.pdf",
+   "page": "mis-2010q4-antim.pdf, PDF page 3, table 1"
+  },
+  {
+   "quarter": "2010-Q4",
+   "centsPerLb": 498.42,
+   "usdPerLb": 4.9842,
+   "publisher": "USGS Mineral Industry Surveys, Antimony in the first quarter 2011, table 1 (Salient antimony statistics), row 'Price, average, cents per pound'",
+   "sourceUrl": "http://web.archive.org/web/20170224130243id_/https://minerals.usgs.gov/minerals/pubs/commodity/antimony/mis-2011q1-antim.pdf",
+   "page": "mis-2011q1-antim.pdf, PDF page 2, table 1"
+  },
+  {
+   "quarter": "2011-Q1",
+   "centsPerLb": 641.66,
+   "usdPerLb": 6.4166,
+   "publisher": "USGS Mineral Industry Surveys, Antimony in the fourth quarter 2011, table 1 (Salient antimony statistics), row 'Price, average, cents per pound'",
+   "sourceUrl": "http://web.archive.org/web/20170215095607id_/https://minerals.usgs.gov/minerals/pubs/commodity/antimony/mis-2011q4-antim.pdf",
+   "page": "mis-2011q4-antim.pdf, PDF page 2, table 1"
+  },
+  {
+   "quarter": "2011-Q2",
+   "centsPerLb": 702.42,
+   "usdPerLb": 7.0242,
+   "publisher": "USGS Mineral Industry Surveys, Antimony in the fourth quarter 2011, table 1 (Salient antimony statistics), row 'Price, average, cents per pound'",
+   "sourceUrl": "http://web.archive.org/web/20170215095607id_/https://minerals.usgs.gov/minerals/pubs/commodity/antimony/mis-2011q4-antim.pdf",
+   "page": "mis-2011q4-antim.pdf, PDF page 2, table 1"
+  },
+  {
+   "quarter": "2011-Q3",
+   "centsPerLb": 631.83,
+   "usdPerLb": 6.3183,
+   "publisher": "USGS Mineral Industry Surveys, Antimony in the fourth quarter 2011, table 1 (Salient antimony statistics), row 'Price, average, cents per pound'",
+   "sourceUrl": "http://web.archive.org/web/20170215095607id_/https://minerals.usgs.gov/minerals/pubs/commodity/antimony/mis-2011q4-antim.pdf",
+   "page": "mis-2011q4-antim.pdf, PDF page 2, table 1"
+  },
+  {
+   "quarter": "2011-Q4",
+   "centsPerLb": 625.14,
+   "usdPerLb": 6.2514,
+   "publisher": "USGS Mineral Industry Surveys, Antimony in the first quarter 2012, table 1 (Salient antimony statistics), row 'Price, average, cents per pound'",
+   "sourceUrl": "http://web.archive.org/web/20170208104154id_/https://minerals.usgs.gov/minerals/pubs/commodity/antimony/mis-2012q1-antim.pdf",
+   "page": "mis-2012q1-antim.pdf, PDF page 2, table 1"
+  },
+  {
+   "quarter": "2012-Q1",
+   "centsPerLb": 533.0,
+   "usdPerLb": 5.33,
+   "publisher": "USGS Mineral Industry Surveys, Antimony in the fourth quarter 2012, table 1 (Salient antimony statistics), row 'Price, average, cents per pound'",
+   "sourceUrl": "http://web.archive.org/web/20170224130305id_/https://minerals.usgs.gov/minerals/pubs/commodity/antimony/mis-2012q4-antim.pdf",
+   "page": "mis-2012q4-antim.pdf, PDF page 2, table 1"
+  },
+  {
+   "quarter": "2012-Q2",
+   "centsPerLb": 602.0,
+   "usdPerLb": 6.02,
+   "publisher": "USGS Mineral Industry Surveys, Antimony in the fourth quarter 2012, table 1 (Salient antimony statistics), row 'Price, average, cents per pound'",
+   "sourceUrl": "http://web.archive.org/web/20170224130305id_/https://minerals.usgs.gov/minerals/pubs/commodity/antimony/mis-2012q4-antim.pdf",
+   "page": "mis-2012q4-antim.pdf, PDF page 2, table 1"
+  },
+  {
+   "quarter": "2012-Q3",
+   "centsPerLb": 576.02,
+   "usdPerLb": 5.7602,
+   "publisher": "USGS Mineral Industry Surveys, Antimony in the fourth quarter 2012, table 1 (Salient antimony statistics), row 'Price, average, cents per pound'",
+   "sourceUrl": "http://web.archive.org/web/20170224130305id_/https://minerals.usgs.gov/minerals/pubs/commodity/antimony/mis-2012q4-antim.pdf",
+   "page": "mis-2012q4-antim.pdf, PDF page 2, table 1"
+  },
+  {
+   "quarter": "2012-Q4",
+   "centsPerLb": 547.0,
+   "usdPerLb": 5.47,
+   "publisher": "USGS Mineral Industry Surveys, Antimony in the first quarter 2013, table 1 (Salient antimony statistics), row 'Price, average, cents per pound'",
+   "sourceUrl": "http://web.archive.org/web/20170215095619id_/https://minerals.usgs.gov/minerals/pubs/commodity/antimony/mis-2013q1-antim.pdf",
+   "page": "mis-2013q1-antim.pdf, PDF page 2, table 1"
+  },
+  {
+   "quarter": "2013-Q1",
+   "centsPerLb": 482.67,
+   "usdPerLb": 4.8267,
+   "publisher": "USGS Mineral Industry Surveys, Antimony in the fourth quarter 2013, table 1 (Salient antimony statistics), row 'Price, average, cents per pound'",
+   "sourceUrl": "http://web.archive.org/web/20170221161929id_/https://minerals.usgs.gov/minerals/pubs/commodity/antimony/mis-2013q4-antim.pdf",
+   "page": "mis-2013q4-antim.pdf, PDF page 3, table 1"
+  },
+  {
+   "quarter": "2013-Q2",
+   "centsPerLb": 467.92,
+   "usdPerLb": 4.6792,
+   "publisher": "USGS Mineral Industry Surveys, Antimony in the fourth quarter 2013, table 1 (Salient antimony statistics), row 'Price, average, cents per pound'",
+   "sourceUrl": "http://web.archive.org/web/20170221161929id_/https://minerals.usgs.gov/minerals/pubs/commodity/antimony/mis-2013q4-antim.pdf",
+   "page": "mis-2013q4-antim.pdf, PDF page 3, table 1"
+  },
+  {
+   "quarter": "2013-Q3",
+   "centsPerLb": 443.25,
+   "usdPerLb": 4.4325,
+   "publisher": "USGS Mineral Industry Surveys, Antimony in the fourth quarter 2013, table 1 (Salient antimony statistics), row 'Price, average, cents per pound'",
+   "sourceUrl": "http://web.archive.org/web/20170221161929id_/https://minerals.usgs.gov/minerals/pubs/commodity/antimony/mis-2013q4-antim.pdf",
+   "page": "mis-2013q4-antim.pdf, PDF page 3, table 1"
+  },
+  {
+   "quarter": "2013-Q4",
+   "centsPerLb": 456.67,
+   "usdPerLb": 4.5667,
+   "publisher": "USGS Mineral Industry Surveys, Antimony in the first quarter 2014, table 1 (Salient antimony statistics), row 'Price, average, cents per pound'",
+   "sourceUrl": "http://web.archive.org/web/20170224130332id_/https://minerals.usgs.gov/minerals/pubs/commodity/antimony/mis-2014q1-antim.pdf",
+   "page": "mis-2014q1-antim.pdf, PDF page 2, table 1"
+  },
+  {
+   "quarter": "2014-Q1",
+   "centsPerLb": 435.0,
+   "usdPerLb": 4.35,
+   "publisher": "USGS Mineral Industry Surveys, Antimony in the fourth quarter 2014, table 1 (Salient antimony statistics), row 'Price, average, cents per pound'",
+   "sourceUrl": "http://web.archive.org/web/20170224130411id_/https://minerals.usgs.gov/minerals/pubs/commodity/antimony/mis-2014q4-antim.pdf",
+   "page": "mis-2014q4-antim.pdf, PDF page 2, table 1"
+  },
+  {
+   "quarter": "2014-Q2",
+   "centsPerLb": 427.5,
+   "usdPerLb": 4.275,
+   "publisher": "USGS Mineral Industry Surveys, Antimony in the fourth quarter 2014, table 1 (Salient antimony statistics), row 'Price, average, cents per pound'",
+   "sourceUrl": "http://web.archive.org/web/20170224130411id_/https://minerals.usgs.gov/minerals/pubs/commodity/antimony/mis-2014q4-antim.pdf",
+   "page": "mis-2014q4-antim.pdf, PDF page 2, table 1"
+  },
+  {
+   "quarter": "2014-Q3",
+   "centsPerLb": 430.92,
+   "usdPerLb": 4.3092,
+   "publisher": "USGS Mineral Industry Surveys, Antimony in the fourth quarter 2014, table 1 (Salient antimony statistics), row 'Price, average, cents per pound'",
+   "sourceUrl": "http://web.archive.org/web/20170224130411id_/https://minerals.usgs.gov/minerals/pubs/commodity/antimony/mis-2014q4-antim.pdf",
+   "page": "mis-2014q4-antim.pdf, PDF page 2, table 1"
+  },
+  {
+   "quarter": "2014-Q4",
+   "centsPerLb": 405.73,
+   "usdPerLb": 4.0573,
+   "publisher": "USGS Mineral Industry Surveys, Antimony in the first quarter 2015, table 1 (Salient antimony statistics), row 'Price, average, cents per pound'",
+   "sourceUrl": "http://web.archive.org/web/20170224141937id_/https://minerals.usgs.gov/minerals/pubs/commodity//antimony/mis-2015q1-antim.pdf",
+   "page": "mis-2015q1-antim.pdf, PDF page 3, table 1"
+  },
+  {
+   "quarter": "2015-Q1",
+   "centsPerLb": 371.04,
+   "usdPerLb": 3.7104,
+   "publisher": "USGS Mineral Industry Surveys, Antimony in the fourth quarter 2015, table 1 (Salient antimony statistics), row 'Price, average, cents per pound'",
+   "sourceUrl": "http://web.archive.org/web/20170427163739id_/https://minerals.usgs.gov/minerals/pubs/commodity/antimony/mis-2015q4-antim.pdf",
+   "page": "mis-2015q4-antim.pdf, PDF page 3, table 1"
+  },
+  {
+   "quarter": "2015-Q2",
+   "centsPerLb": 345.0,
+   "usdPerLb": 3.45,
+   "publisher": "USGS Mineral Industry Surveys, Antimony in the fourth quarter 2015, table 1 (Salient antimony statistics), row 'Price, average, cents per pound'",
+   "sourceUrl": "http://web.archive.org/web/20170427163739id_/https://minerals.usgs.gov/minerals/pubs/commodity/antimony/mis-2015q4-antim.pdf",
+   "page": "mis-2015q4-antim.pdf, PDF page 3, table 1"
+  },
+  {
+   "quarter": "2015-Q3",
+   "centsPerLb": 300.0,
+   "usdPerLb": 3.0,
+   "publisher": "USGS Mineral Industry Surveys, Antimony in the fourth quarter 2015, table 1 (Salient antimony statistics), row 'Price, average, cents per pound'",
+   "sourceUrl": "http://web.archive.org/web/20170427163739id_/https://minerals.usgs.gov/minerals/pubs/commodity/antimony/mis-2015q4-antim.pdf",
+   "page": "mis-2015q4-antim.pdf, PDF page 3, table 1"
+  },
+  {
+   "quarter": "2015-Q4",
+   "centsPerLb": 290.0,
+   "usdPerLb": 2.9,
+   "publisher": "USGS Mineral Industry Surveys, Antimony in the first quarter 2016, table 1 (Salient antimony statistics), row 'Price, average, cents per pound'",
+   "sourceUrl": "http://web.archive.org/web/20170427163703id_/https://minerals.usgs.gov/minerals/pubs/commodity/antimony/mis-2016q1-antim.pdf",
+   "page": "mis-2016q1-antim.pdf, PDF page 3, table 1"
+  },
+  {
+   "quarter": "2016-Q1",
+   "centsPerLb": 260.0,
+   "usdPerLb": 2.6,
+   "publisher": "USGS Mineral Industry Surveys, Antimony in the fourth quarter 2016, table 1 (Salient antimony statistics), row 'Price, average, cents per pound'",
+   "sourceUrl": "http://web.archive.org/web/20190111061910id_/https://minerals.usgs.gov/minerals/pubs/commodity/antimony/mis-2016q4-antim.pdf",
+   "page": "mis-2016q4-antim.pdf, PDF page 2, table 1"
+  },
+  {
+   "quarter": "2016-Q2",
+   "centsPerLb": 302.5,
+   "usdPerLb": 3.025,
+   "publisher": "USGS Mineral Industry Surveys, Antimony in the fourth quarter 2016, table 1 (Salient antimony statistics), row 'Price, average, cents per pound'",
+   "sourceUrl": "http://web.archive.org/web/20190111061910id_/https://minerals.usgs.gov/minerals/pubs/commodity/antimony/mis-2016q4-antim.pdf",
+   "page": "mis-2016q4-antim.pdf, PDF page 2, table 1"
+  },
+  {
+   "quarter": "2016-Q3",
+   "centsPerLb": 360.67,
+   "usdPerLb": 3.6067,
+   "publisher": "USGS Mineral Industry Surveys, Antimony in the fourth quarter 2016, table 1 (Salient antimony statistics), row 'Price, average, cents per pound'",
+   "sourceUrl": "http://web.archive.org/web/20190111061910id_/https://minerals.usgs.gov/minerals/pubs/commodity/antimony/mis-2016q4-antim.pdf",
+   "page": "mis-2016q4-antim.pdf, PDF page 2, table 1"
+  },
+  {
+   "quarter": "2016-Q4",
+   "centsPerLb": 416.0,
+   "usdPerLb": 4.16,
+   "publisher": "USGS Mineral Industry Surveys, Antimony in the first quarter 2017, table 1 (Salient antimony statistics), row 'Price, average, cents per pound'",
+   "sourceUrl": "http://web.archive.org/web/20190111172153id_/https://minerals.usgs.gov/minerals/pubs/commodity/antimony/mis-2017q1-antim.pdf",
+   "page": "mis-2017q1-antim.pdf, PDF page 2, table 1"
+  },
+  {
+   "quarter": "2017-Q1",
+   "centsPerLb": 400.0,
+   "usdPerLb": 4.0,
+   "publisher": "USGS Mineral Industry Surveys, Antimony in the fourth quarter 2017, table 1 (Salient antimony statistics), row 'Price, average, cents per pound'",
+   "sourceUrl": "http://web.archive.org/web/20190110130011id_/https://minerals.usgs.gov/minerals/pubs/commodity/antimony/mis-2017q4-antim.pdf",
+   "page": "mis-2017q4-antim.pdf, PDF page 2, table 1"
+  },
+  {
+   "quarter": "2017-Q2",
+   "centsPerLb": 400.0,
+   "usdPerLb": 4.0,
+   "publisher": "USGS Mineral Industry Surveys, Antimony in the fourth quarter 2017, table 1 (Salient antimony statistics), row 'Price, average, cents per pound'",
+   "sourceUrl": "http://web.archive.org/web/20190110130011id_/https://minerals.usgs.gov/minerals/pubs/commodity/antimony/mis-2017q4-antim.pdf",
+   "page": "mis-2017q4-antim.pdf, PDF page 2, table 1"
+  },
+  {
+   "quarter": "2017-Q3",
+   "centsPerLb": 403.0,
+   "usdPerLb": 4.03,
+   "publisher": "USGS Mineral Industry Surveys, Antimony in the fourth quarter 2017, table 1 (Salient antimony statistics), row 'Price, average, cents per pound'",
+   "sourceUrl": "http://web.archive.org/web/20190110130011id_/https://minerals.usgs.gov/minerals/pubs/commodity/antimony/mis-2017q4-antim.pdf",
+   "page": "mis-2017q4-antim.pdf, PDF page 2, table 1"
+  },
+  {
+   "quarter": "2017-Q4",
+   "centsPerLb": 387.33,
+   "usdPerLb": 3.8733,
+   "publisher": "USGS Mineral Industry Surveys, Antimony in the fourth quarter 2017, table 1 (Salient antimony statistics), row 'Price, average, cents per pound'",
+   "sourceUrl": "http://web.archive.org/web/20190110130011id_/https://minerals.usgs.gov/minerals/pubs/commodity/antimony/mis-2017q4-antim.pdf",
+   "page": "mis-2017q4-antim.pdf, PDF page 2, table 1"
+  }
+ ],
+ "annualChecks": [
+  {
+   "year": 1998,
+   "meanOfQuarters": 71.84,
+   "publishedAnnual": 71.84,
+   "difference": 0.0,
+   "pass": true,
+   "source": "06004399.pdf (Antimony in the third quarter 1999), table 1, column 1998"
+  },
+  {
+   "year": 2001,
+   "meanOfQuarters": 65.505,
+   "publishedAnnual": 65.5,
+   "difference": 0.005,
+   "pass": true,
+   "source": "sbmisq402.pdf (Antimony in the fourth quarter 2002), table 1, column 2001"
+  },
+  {
+   "year": 2002,
+   "meanOfQuarters": 88.39,
+   "publishedAnnual": 88.39,
+   "difference": 0.0,
+   "pass": true,
+   "source": "sbmis4q03.pdf (Antimony in the fourth quarter 2003), table 1, column 2002 (first quarter 2003 edition printed 353.00; second quarter 2003 edition revised it to 88.39 r)"
+  },
+  {
+   "year": 2003,
+   "meanOfQuarters": 107.52,
+   "publishedAnnual": 107.52,
+   "difference": 0.0,
+   "pass": true,
+   "source": "sbmis4q04.pdf (Antimony in the fourth quarter 2004), table 1, column 2003"
+  },
+  {
+   "year": 2004,
+   "meanOfQuarters": 130.31,
+   "publishedAnnual": 130.31,
+   "difference": 0.0,
+   "pass": true,
+   "source": "sbmis4q05.pdf (Antimony in the fourth quarter 2005), table 1, column 2004"
+  },
+  {
+   "year": 2005,
+   "meanOfQuarters": 160.4625,
+   "publishedAnnual": 160.46,
+   "difference": 0.0025,
+   "pass": true,
+   "source": "sbmis4q06.pdf (Antimony in the fourth quarter 2006), table 1, column 2005"
+  },
+  {
+   "year": 2006,
+   "meanOfQuarters": 238.005,
+   "publishedAnnual": 238.01,
+   "difference": -0.005,
+   "pass": true,
+   "source": "mis-2007q4-antim.pdf (Antimony in the fourth quarter 2007), table 1, column 2006"
+  },
+  {
+   "year": 2007,
+   "meanOfQuarters": 257.26,
+   "publishedAnnual": 257.25,
+   "difference": 0.01,
+   "pass": true,
+   "source": "mis-2008q4-antim.pdf (Antimony in the fourth quarter 2008), table 1, column 2007"
+  },
+  {
+   "year": 2008,
+   "meanOfQuarters": 279.5375,
+   "publishedAnnual": 279.54,
+   "difference": -0.0025,
+   "pass": true,
+   "source": "mis-2009q4-antim.pdf (Antimony in the fourth quarter 2009), table 1, column 2008"
+  },
+  {
+   "year": 2009,
+   "meanOfQuarters": 235.5525,
+   "publishedAnnual": 235.55,
+   "difference": 0.0025,
+   "pass": true,
+   "source": "mis-2010q4-antim.pdf (Antimony in the fourth quarter 2010), table 1, column 2009p"
+  },
+  {
+   "year": 2010,
+   "meanOfQuarters": 401.1875,
+   "publishedAnnual": 401.19,
+   "difference": -0.0025,
+   "pass": true,
+   "source": "mis-2011q4-antim.pdf (Antimony in the fourth quarter 2011), table 1, column 2010"
+  },
+  {
+   "year": 2011,
+   "meanOfQuarters": 650.2625,
+   "publishedAnnual": 650.3,
+   "difference": -0.0375,
+   "pass": true,
+   "source": "mis-2012q4-antim.pdf (Antimony in the fourth quarter 2012), table 1, column 2011"
+  },
+  {
+   "year": 2012,
+   "meanOfQuarters": 564.505,
+   "publishedAnnual": 564.51,
+   "difference": -0.005,
+   "pass": true,
+   "source": "mis-2013q4-antim.pdf (Antimony in the fourth quarter 2013), table 1, column 2012"
+  },
+  {
+   "year": 2013,
+   "meanOfQuarters": 462.6275,
+   "publishedAnnual": 462.63,
+   "difference": -0.0025,
+   "pass": true,
+   "source": "mis-2014q4-antim.pdf (Antimony in the fourth quarter 2014), table 1, column 2013"
+  },
+  {
+   "year": 2014,
+   "meanOfQuarters": 424.7875,
+   "publishedAnnual": 424.79,
+   "difference": -0.0025,
+   "pass": true,
+   "source": "mis-2015q4-antim.pdf (Antimony in the fourth quarter 2015), table 1, column 2014"
+  },
+  {
+   "year": 2015,
+   "meanOfQuarters": 326.51,
+   "publishedAnnual": 326.51,
+   "difference": 0.0,
+   "pass": true,
+   "source": "mis-2016q4-antim.pdf (Antimony in the fourth quarter 2016), table 1, column 2015p"
+  },
+  {
+   "year": 2016,
+   "meanOfQuarters": 334.7925,
+   "publishedAnnual": 334.79,
+   "difference": 0.0025,
+   "pass": true,
+   "source": "mis-2017q4-antim.pdf (Antimony in the fourth quarter 2017), table 1, column 2016"
+  },
+  {
+   "year": 2017,
+   "meanOfQuarters": 397.5825,
+   "publishedAnnual": 397.58,
+   "difference": 0.0025,
+   "pass": true,
+   "source": "mis-2017q4-antim.pdf, table 1, column 2017 \"1st quarter-4th quarter\" (no later MIS edition reachable); Minerals Yearbook 2019 antimony table 1 gives 2017 = $3.98/lb (rounded, consistent)"
+  }
+ ],
+ "notes": [
+  "Coverage: 75 quarters, 1998-Q1 to 2017-Q4. Gaps (no reachable edition): 1994-Q1..1997-Q4 (no USBM/USGS quarterly antimony MIS for those years found on the UNT web archive or Wayback; earliest captured edition is Antimony in the second quarter 1998); 1999-Q4 and 2000-Q1..2000-Q4 (editions for 1999Q4 through 2001Q2 not captured; the 2001 editions only give a 2000 annual column); 2018-Q1..2019-Q4 (2018-2019 antimony MIS exist per the 2019 Minerals Yearbook reference list, but every candidate URL on usgs.gov / S3 returned 403/404 and the Wayback CDX was offline at the end of the session).",
+  "Price definition (table 1 footnote, unchanged 1998-2017): 'New York dealer price for 99.5% to 99.6% metal, c.i.f. U.S. ports'; from 2003 the footnote reads 'Source: Platts Metals Week. New York dealer price for 99.5% to 99.6% metal, c.i.f. U.S. ports.' Note: the 2019 Minerals Yearbook restates the basis as 'New York dealer price for 99.65% metal ... S&P Global Platts Metals Week'.",
+  "Edition choice: each quarter is taken from the latest reachable edition that prints it, normally the fourth-quarter edition of that year for Q1-Q3 and the next year's first-quarter edition for Q4 (that edition prints a 'Fourth quarter' column next to the prior-year total). Exceptions: 1998-Q1..Q3 from the third-quarter 1998 edition and 1999-Q1..Q3 from the third-quarter 1999 edition (no Q4 editions captured); 2002-Q4 from the fourth-quarter 2002 edition (the first-quarter 2003 edition shows the same 135.25); 2006-Q4 and 2017-Q4 from the fourth-quarter editions because the first-quarter 2007 PDF is corrupt in every archive capture and no 2018 edition was reachable.",
+  "Column verification: every value was read from the rendered table (poppler pdftoppm crops of table 1 header + price row, compared visually) and cross-checked against pdftotext -raw content-stream order; no values were taken from -layout output.",
+  "Revisions between editions (latest kept): 2002-Q1 printed 64.70 in the first-quarter 2002 edition, revised to 60.84 r in the second-quarter 2002 edition. 2009-Q3 printed 253.17 in the third-quarter 2009 edition, revised to 253.66 r in the fourth-quarter 2009 edition. 2013-Q1 printed 533.00 in the first- and second-quarter 2013 editions (identical to the 2012-Q1 value, likely a carry-over error), revised to 482.67 in the fourth-quarter 2013 edition. 2013-Q2 printed 467.90 in the second-quarter 2013 edition, 467.92 in the fourth-quarter edition. Third-quarter 2013 edition not reachable.",
+  "Annual revisions or anomalies: the 2002 annual was printed as 353.00 in the first-quarter 2003 edition (an obvious error), then 88.39 r from the second-quarter 2003 edition on. The 2007 annual is 257.26 in the fourth-quarter 2007 edition and 257.25 in later ones. The 2011 annual is 650.26 in the fourth-quarter 2011 edition and 650.30 r from the first-quarter 2012 edition on. The 2001 third- and fourth-quarter editions label the prior-year column '2000' with 65.50, the same figure later editions print as the 2001 annual; the 2000 figure was not used.",
+  "Annual check: every year with all four quarters present (1998, 2001-2017) matches the published annual average within 0.04 cent (largest: 2011, mean 650.2625 vs 650.30). No failures.",
+  "Cross-check against the Minerals Yearbook 2019 table 1 (dollars per pound, rounded): 2015 3.27, 2016 3.35, 2017 3.98, consistent with the MIS annuals 326.51, 334.79, 397.58.",
+  "usdPerLb = centsPerLb / 100. Nothing was interpolated or computed apart from that unit conversion and the annualChecks means."
+ ]
+}

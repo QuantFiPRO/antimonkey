@@ -1,0 +1,53 @@
+/* Query the available page width, including sidebar expansion, rather than
+   viewport width. 52W gives way first, then age and price; on phones the
+   date and full title take priority over Length, type pills and source links. */
+@container (max-width: 1100px) {
+  .transcripts-grid { --transcript-length: clamp(206px, calc(100cqw - 620px - var(--transcript-hits-space)), 414px); }
+  .transcripts-cols, .transcript-card { grid-template-columns: 92px 68px 72px minmax(0, 1fr) var(--transcript-length); }
+  .transcripts-grid.has-hits .transcripts-cols, .transcripts-grid.has-hits .transcript-card { grid-template-columns: 92px 68px 72px minmax(0, 1fr) var(--transcript-length) 72px; }
+  .transcript-card-52w, .transcript-52w-heading { display: none; }
+  .transcript-card-quarter, .transcript-card-range, .transcript-title-heading { grid-column: 4; }
+  .transcript-word-section, .transcript-length-heading { grid-column: 5; }
+  .transcript-match-count { grid-column: 6; }
+}
+@container (max-width: 900px) {
+  .transcripts-grid { --transcript-length: clamp(178px, calc(100cqw - 520px - var(--transcript-hits-space)), 300px); }
+  .transcripts-grid.has-hits { --transcript-hits-space: 64px; }
+  .transcripts-cols, .transcript-card { grid-template-columns: 84px 68px minmax(0, 1fr) var(--transcript-length); column-gap: 10px; }
+  .transcripts-grid.has-hits .transcripts-cols, .transcripts-grid.has-hits .transcript-card { grid-template-columns: 84px 68px minmax(0, 1fr) var(--transcript-length) 54px; }
+  .transcript-card-days, .transcript-days-heading { display: none; }
+  .transcript-card-close { grid-column: 2; }
+  .transcript-card-quarter, .transcript-card-range, .transcript-title-heading { grid-column: 3; padding-left: 0; }
+  .transcript-word-section, .transcript-length-heading { grid-column: 4; }
+  .transcript-match-count { grid-column: 5; }
+  .transcript-word-section, .transcript-length-heading { grid-template-columns: 52px minmax(0, 1fr) 42px; gap: 6px; }
+}
+@container (max-width: 700px) {
+  .transcripts-grid { --transcript-length: 178px; }
+  .transcripts-cols, .transcript-card { grid-template-columns: 84px minmax(0, 1fr) var(--transcript-length); }
+  .transcripts-grid.has-hits .transcripts-cols, .transcripts-grid.has-hits .transcript-card { grid-template-columns: 84px minmax(0, 1fr) var(--transcript-length) 54px; }
+  .transcript-card-close, .transcript-price-heading { display: none; }
+  .transcript-card-quarter, .transcript-card-range, .transcript-title-heading { grid-column: 2; }
+  .transcript-word-section, .transcript-length-heading { grid-column: 3; }
+  .transcript-match-count { grid-column: 4; }
+  .transcript-card-title-text { font-size: 13px; }
+}
+/* Phones: one line per title at one size, no sideways scroll. A numeric date
+   leaves the title the room; a title still too long ends in an ellipsis. */
+@container (max-width: 560px) {
+  .transcripts-cols, .transcript-card, .transcripts-grid.has-hits .transcripts-cols, .transcripts-grid.has-hits .transcript-card { grid-template-columns: 46px minmax(0, 1fr); column-gap: 10px; padding-inline: 6px; }
+  .transcript-match-count, .transcript-matches-heading, .transcript-word-label,
+  .transcript-word-section, .transcript-length-heading, .transcript-type-chip, .transcript-card-range { display: none; }
+  .transcript-date-long { display: none; }
+  .transcript-date-short { display: inline; }
+  .transcript-card { padding-block: 10px; }
+  .transcripts-search-summary { display: none; }
+}
+@container (max-width: 640px) {
+  .transcript-reader-actions { flex-wrap: wrap; gap: 4px; }
+  .transcript-reader-search { flex-basis: 100%; order: -1; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .transcript-card, .transcript-expanded, .transcript-word-fill { animation: none; }
+  .transcript-card, .transcript-card::before { transition: none; }
+}

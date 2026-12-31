@@ -1,0 +1,54 @@
+/* ========== SHOOTING STARS ========== */
+.shooting-stars-wrap {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  z-index: 0;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.shooting-stars-wrap::before,
+.shooting-stars-wrap::after {
+  content: "";
+  position: absolute;
+  width: 200px;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, rgba(200, 210, 230, 0.7), transparent);
+  border-radius: 0;
+  opacity: 0;
+  animation: shooting-star 8s linear infinite;
+}
+
+.shooting-stars-wrap::before {
+  top: 15%;
+  left: -200px;
+  animation-delay: 0s;
+}
+
+.shooting-stars-wrap::after {
+  top: 55%;
+  left: -200px;
+  animation-delay: 4s;
+}
+
+@keyframes shooting-star {
+  0% {
+    opacity: 0;
+    transform: translateX(0) translateY(0) rotate(-15deg);
+  }
+  2% {
+    opacity: 0.8;
+  }
+  5% {
+    opacity: 0;
+    transform: translateX(120vw) translateY(40vh) rotate(-15deg);
+  }
+  100% {
+    opacity: 0;
+    transform: translateX(120vw) translateY(40vh) rotate(-15deg);
+  }
+}
+

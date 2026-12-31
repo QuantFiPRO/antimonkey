@@ -1,0 +1,5 @@
+[
+  { "date": "2011-03-31", "pocketbase": 57164492, "sec": 58356800, "reason": "PocketBase financials_quarterly q1_2011 holds the Q1 2011 weighted-average basic share count (XBRL WeightedAverageNumberOfSharesIssuedBasic, 10-Q 0001354488-12-002270), not the 2011-03-31 balance-sheet count (10-Q 0001072613-11-000476)." },
+  { "date": "2012-06-30", "pocketbase": 61803109, "sec": 61786822, "reason": "PocketBase q2_2012 holds the 10-Q cover count as of 2012-08-10, not the 2012-06-30 balance-sheet count (10-Q 0001354488-12-003933)." },
+  { "date": "2025-12-31", "pocketbase": 140042270, "sec": 139892631, "reason": "PocketBase q4_2025 holds shares issued; the 10-K (0001104659-26-032049) also carries 149,639 treasury shares, which are not outstanding. q3_2025, q1_2026 and q2_2026 in PocketBase already net treasury stock." }
+]

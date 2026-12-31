@@ -1,0 +1,90 @@
+/* Deliveries: DLA order lanes, the contract bar, and the order and shipment tables. */
+
+.dlv-page { height: 100%; overflow: auto; padding: 16px 22px 18px; display: flex; flex-direction: column; gap: 14px; color: var(--text-secondary); font-size: var(--fs-body); font-variant-numeric: tabular-nums; }
+.dlv-page > * { flex-shrink: 0; }
+
+/* Pills: the app's bevelled quote pill, rounded like Historical's move pills. */
+.quote-change-pill.dlv-pill { border-radius: 999px; height: 20px; gap: 5px; padding: 0 8px 2px; font-size: var(--fs-meta); font-weight: 600; white-space: nowrap; color: var(--text-secondary); }
+.dlv-pill i { display: inline-block; width: 8px; height: 8px; }
+
+/* Lanes chart ---------------------------------------------------------------- */
+.dlv-page > .dlv-chart { flex: 1 0 260px; max-height: 540px; position: relative; }
+.dlv-chart svg { position: absolute; inset: 0; overflow: visible; }
+.dlv-axis, .dlv-axis-year { font-family: var(--font-ui); }
+.dlv-axis { fill: var(--text-muted); font-size: 10px; }
+.dlv-axis-year { fill: var(--text-secondary); font-size: 11px; font-weight: 700; letter-spacing: 0.04em; }
+.dlv-quarter-rule { stroke: var(--line-soft); }
+.dlv-year-rule { stroke: var(--line-strong); }
+.dlv-today { stroke: var(--text-tertiary); stroke-dasharray: 1 3; }
+.dlv-lane-bg { fill: rgba(255, 255, 255, 0.018); }
+.dlv-lane.is-hot .dlv-lane-bg { fill: var(--accent-link-wash); stroke: var(--accent-link-edge); }
+.dlv-lane-name { fill: var(--text-primary); font-size: 13px; font-weight: 700; font-family: var(--font-ui); }
+.dlv-lane-sub { fill: var(--text-muted); font-size: 11px; font-family: var(--font-ui); }
+.dlv-lane-bar { fill: rgba(52, 211, 153, 0.16); stroke: rgba(52, 211, 153, 0.5); }
+.dlv-lane-done { fill: #2fc48d; }
+.dlv-dot-pace { fill: var(--accent-green); stroke: #000; stroke-width: 1.5; }
+.dlv-flag { stroke: var(--accent-red); stroke-width: 1.5; }
+.dlv-flag-head { fill: var(--accent-red); }
+.dlv-early, .dlv-late { font-size: 12px; font-weight: 700; font-family: var(--font-ui); }
+.dlv-early { fill: var(--accent-green); }
+.dlv-late { fill: #ff7a7a; }
+
+.dlv-legend { position: absolute; top: 2px; right: 92px; display: flex; gap: 6px; }
+.dlv-legend-accepted i { background: #2fc48d; }
+.dlv-legend-pace i { width: 12px; background: rgba(52, 211, 153, 0.16); box-shadow: inset 0 0 0 1px rgba(52, 211, 153, 0.5); }
+.dlv-legend-deadline i { width: 2px; height: 10px; background: var(--accent-red); }
+
+/* Contract bar --------------------------------------------------------------- */
+.dlv-bar { position: relative; height: 36px; padding: 3px; border-radius: 18px; overflow: hidden; background: #050505; border: 1px solid var(--line); }
+.dlv-seg { position: absolute; top: 3px; bottom: 3px; }
+.dlv-seg-accepted { left: 3px; background: linear-gradient(180deg, #45dca4, #1c9a6b); box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.35); }
+.dlv-seg-pipeline { background: repeating-linear-gradient(90deg, #e8b30a 0 2px, #8a6a05 2px 4px); }
+.dlv-seg-ordered { background: linear-gradient(180deg, rgba(114, 182, 227, 0.42), rgba(114, 182, 227, 0.22)); box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.15); }
+.dlv-seg-open { background: repeating-linear-gradient(135deg, rgba(255, 255, 255, 0.06) 0 1px, transparent 1px 6px); }
+.quote-change-pill.dlv-num { position: absolute; top: 50%; transform: translateY(-50%); font-size: 11px; font-weight: 700; }
+.quote-change-pill.dlv-num-ordered, .quote-change-pill.dlv-num-open { transform: translate(-50%, -50%); }
+.quote-change-pill.dlv-num-accepted { color: #5ef0b8; border-color: #154132; border-top-color: #0d392a; }
+.quote-change-pill.dlv-num-ordered { color: var(--accent-link-hover); border-color: #1d3a4d; border-top-color: #183344; }
+.quote-change-pill.dlv-num-open { color: var(--text-tertiary); }
+
+/* Tables: orders beside shipments --------------------------------------------- */
+.dlv-tables { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); gap: 28px; align-items: start; }
+.dlv-table { width: 100%; border-collapse: collapse; }
+.dlv-table th { text-align: right; font-size: var(--fs-caption); letter-spacing: var(--tracking-caps); text-transform: uppercase; color: var(--text-muted); font-weight: 600; padding: 0 10px 8px; border-bottom: 1px solid var(--line); white-space: nowrap; }
+.dlv-table td { text-align: right; padding: 0 10px; height: 32px; border-bottom: 1px solid var(--line-soft); white-space: nowrap; }
+.dlv-table th:first-child, .dlv-table td:first-child { text-align: left; padding-left: 8px; color: var(--text-primary); font-weight: 600; }
+.dlv-table tr.is-hot td { background: var(--accent-link-wash); color: var(--text-primary); }
+.dlv-table tr.dlv-total td { border-bottom: 0; border-top: 1px solid var(--line); color: var(--text-primary); }
+.dlv-strong { color: var(--text-primary); font-weight: 600; }
+.dlv-meta { margin-left: 8px; font-size: var(--fs-meta); color: var(--text-muted); font-weight: 400; }
+.dlv-chips { display: inline-flex; gap: 6px; align-items: center; justify-content: flex-end; }
+
+.quote-change-pill.dlv-status svg { flex: none; }
+.quote-change-pill.dlv-status-done { color: var(--accent-green); border-color: #154132; border-top-color: #0d392a; }
+.quote-change-pill.dlv-status-sampled { color: var(--accent-amber); border-color: #4a3b0a; border-top-color: #3f3208; }
+.quote-change-pill.dlv-status-waiting { color: var(--text-tertiary); }
+.quote-change-pill.dlv-status-pending { color: var(--accent-link); border-color: #1d3a4d; border-top-color: #183344; }
+
+/* Phone ---------------------------------------------------------------------- */
+.dlv-page.is-compact { padding: 8px 8px 14px; gap: 10px; }
+.dlv-page.is-compact > .dlv-chart { flex: none; }
+.dlv-chart.is-compact .dlv-legend { top: 0; left: 6px; right: auto; gap: 4px; }
+.dlv-chart.is-compact .quote-change-pill.dlv-pill { height: 18px; padding: 0 6px 1px; gap: 4px; font-size: 10px; }
+.dlv-chart.is-compact .dlv-lane-name { font-size: 12px; }
+.dlv-chart.is-compact .dlv-early, .dlv-chart.is-compact .dlv-late { font-size: 11px; }
+
+.dlv-bar-compact { display: flex; flex-direction: column; gap: 6px; }
+.dlv-bar-compact .dlv-bar { height: 16px; padding: 2px; }
+.dlv-bar-compact .dlv-seg { top: 2px; bottom: 2px; }
+.dlv-bar-compact .dlv-seg-accepted { left: 2px; }
+.dlv-bar-key { display: flex; justify-content: space-between; gap: 6px; }
+.dlv-bar-key .quote-change-pill.dlv-pill { position: static; transform: none; font-size: 11px; font-weight: 700; }
+.dlv-bar-key i { width: 10px; height: 8px; }
+.dlv-bar-key i.dlv-seg-open { box-shadow: inset 0 0 0 1px var(--line-strong); }
+
+.dlv-page.is-compact .dlv-tables { grid-template-columns: minmax(0, 1fr); gap: 14px; }
+.dlv-page.is-compact .dlv-table th { padding: 0 5px 6px; }
+.dlv-page.is-compact .dlv-table td { padding: 0 5px; height: 30px; font-size: 13px; }
+.dlv-page.is-compact .dlv-table th:first-child, .dlv-page.is-compact .dlv-table td:first-child { padding-left: 4px; }
+.dlv-page.is-compact .dlv-meta, .dlv-page.is-compact .dlv-col-paid { display: none; }
+.dlv-page.is-compact .quote-change-pill.dlv-pill { height: 18px; padding: 0 6px 1px; gap: 4px; font-size: 10px; }

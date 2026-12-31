@@ -1,0 +1,236 @@
+/* ---- Tabs ------------------------------------------------------------------
+   A single choice among peers (ranges, views, months). The active one takes
+   the primary ink and a red rule along its foot — no filled pill. */
+.am-tabs {
+  display: inline-flex;
+  align-items: stretch;
+  gap: 1px;
+}
+
+.am-tab {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: var(--ctl-h);
+  padding: 0 7px;
+  font-size: var(--fs-meta);
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  line-height: 1;
+  white-space: nowrap;
+  color: var(--text-muted);
+  background: transparent;
+  border: none;
+  border-radius: 0;
+  box-shadow: inset 0 -2px 0 transparent;
+  cursor: pointer;
+  transition: color 0.12s ease, background-color 0.12s ease, box-shadow 0.12s ease;
+}
+
+.am-tab:hover {
+  color: var(--text-secondary);
+  background: var(--wash-hover);
+}
+
+.am-tab.active,
+.am-tab[aria-pressed="true"],
+.am-tab[aria-selected="true"] {
+  color: var(--text-primary);
+  box-shadow: inset 0 -2px 0 var(--accent-red);
+}
+
+.am-tab:disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
+}
+
+/* ---- Segmented -------------------------------------------------------------
+   A mode switch of two to four options, drawn as one square track. */
+.am-seg {
+  display: inline-flex;
+  align-items: stretch;
+  gap: 1px;
+  padding: 1px;
+  background: var(--bg-input);
+  border: 1px solid var(--line);
+}
+
+.am-seg-item {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: var(--ctl-h-sm);
+  padding: 0 9px;
+  font-size: var(--fs-meta);
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  line-height: 1;
+  /* Same caps as the toggles, and as antd Segmented in the bridge. */
+  text-transform: uppercase;
+  white-space: nowrap;
+  color: var(--text-muted);
+  background: transparent;
+  border: none;
+  border-radius: 0;
+  cursor: pointer;
+  transition: color 0.12s ease, background-color 0.12s ease;
+}
+
+.am-seg-item:hover {
+  color: var(--text-secondary);
+  background: var(--wash-hover);
+}
+
+.am-seg-item.active,
+.am-seg-item[aria-pressed="true"],
+.am-seg-item[aria-selected="true"] {
+  color: var(--text-primary);
+  background: var(--wash-selected);
+}
+
+/* ---- Toggle ----------------------------------------------------------------
+   An on/off switch among several independent ones (chart overlays, filters).
+   The square before the label is its state: hollow when off, filled with the
+   series colour when on — so the row of toggles doubles as the legend. Set
+   `--swatch` inline to the series colour; view options leave it neutral. */
+.am-toggle {
+  --swatch: var(--text-tertiary);
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: var(--ctl-h);
+  padding: 0 7px;
+  font-size: var(--fs-meta);
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  line-height: 1;
+  text-transform: uppercase;
+  white-space: nowrap;
+  color: var(--text-muted);
+  background: transparent;
+  border: none;
+  border-radius: 0;
+  cursor: pointer;
+  transition: color 0.12s ease, background-color 0.12s ease;
+}
+
+.am-toggle::before {
+  content: "";
+  flex: 0 0 auto;
+  width: 7px;
+  height: 7px;
+  box-shadow: inset 0 0 0 1px currentColor;
+  opacity: 0.6;
+}
+
+.am-toggle:hover {
+  color: var(--text-secondary);
+  background: var(--wash-hover);
+}
+
+.am-toggle.active,
+.am-toggle[aria-pressed="true"] {
+  color: var(--text-primary);
+}
+
+.am-toggle.active::before,
+.am-toggle[aria-pressed="true"]::before {
+  background: var(--swatch);
+  box-shadow: none;
+  opacity: 1;
+}
+
+.am-toggle:disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
+}
+
+.am-toggle:disabled:hover {
+  color: var(--text-muted);
+  background: transparent;
+}
+
+/* ---- Tags ------------------------------------------------------------------
+   A small square label carrying one category or state. Set `--tag` to tint it
+   by meaning; untinted it stays neutral. */
+.am-tag {
+  --tag: var(--text-tertiary);
+  display: inline-flex;
+  align-items: center;
+  height: 16px;
+  padding: 0 5px;
+  font-size: var(--fs-caption);
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  line-height: 1;
+  text-transform: uppercase;
+  white-space: nowrap;
+  color: var(--tag);
+  background: color-mix(in srgb, var(--tag) 9%, transparent);
+  border: 1px solid color-mix(in srgb, var(--tag) 34%, transparent);
+  border-radius: 0;
+}
+
+/* ---- Key / value -------------------------------------------------------------
+   A caption on the left, the figure on the right, aligned on the baseline. */
+.am-kv {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+  min-width: 0;
+}
+
+.am-kv-key {
+  font-size: var(--fs-caption);
+  font-weight: 700;
+  letter-spacing: var(--tracking-caps);
+  text-transform: uppercase;
+  color: var(--text-muted);
+  white-space: nowrap;
+}
+
+.am-kv-value {
+  font-size: var(--fs-body);
+  font-weight: 600;
+  color: var(--text-primary);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+/* ---- Tables ------------------------------------------------------------------ */
+.am-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  font-size: var(--fs-dense);
+  font-variant-numeric: tabular-nums;
+}
+
+.am-table th {
+  height: 26px;
+  padding: 0 8px;
+  text-align: left;
+  font-size: var(--fs-caption);
+  font-weight: 700;
+  letter-spacing: var(--tracking-caps);
+  text-transform: uppercase;
+  color: var(--text-muted);
+  white-space: nowrap;
+  border-bottom: 1px solid var(--line);
+}
+
+.am-table td {
+  height: var(--row-h);
+  padding: 0 8px;
+  color: var(--text-secondary);
+  border-bottom: 1px solid var(--line-soft);
+}
+
+.am-table tbody tr:hover td {
+  background: var(--wash-hover);
+}
+
+.am-table .num {
+  text-align: right;
+}

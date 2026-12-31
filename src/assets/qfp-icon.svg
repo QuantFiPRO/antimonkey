@@ -1,0 +1,21 @@
+<svg viewBox="0 0 72 72" xmlns="http://www.w3.org/2000/svg">
+  <circle cx="36" cy="36" r="33" fill="#18191c" stroke="#ef1010" stroke-width="2.5" />
+
+  <g transform="translate(6.64 4.52) scale(0.84)">
+    <!-- Military chevron -->
+    <g fill="none" stroke="#b91c1c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <polyline points="2,33 6,29 10,33" />
+      <polyline points="2,38 6,34 10,38" />
+      <polyline points="2,43 6,39 10,43" />
+    </g>
+
+  <!-- Q -->
+    <path d="M1072 -372 683 0H352L86 265V1062L352 1327H693V1062H528V265H878L1309 -142ZM1178 72 927 304V1062H761V1327H1104L1369 1062V265Z" transform="translate(13,44) scale(0.013671875,-0.013671875)" fill="white"/>
+
+  <!-- F -->
+    <path d="M117 0V1327H559V734H967V473H559V0ZM861 887V1062H629V1327H1303V887Z" transform="translate(31,44) scale(0.013671875,-0.013671875)" fill="white"/>
+
+  <!-- P -->
+    <path d="M621 341V607H942V1062H621V1327H1117L1382 1062V607L1117 341ZM117 0V1327H551V0Z" transform="translate(49,44) scale(0.013671875,-0.013671875)" fill="#b91c1c"/>
+  </g>
+</svg>

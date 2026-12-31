@@ -1,0 +1,80 @@
+/* ---- Identity avatar ------------------------------------------------------
+   A fixed square that never shrinks or stretches in the wrapping head row.
+   The image fills the padded box and `contain` keeps the artwork's own aspect
+   ratio, so a wide wordmark sits smaller rather than being cropped or
+   squashed. One neutral light backing for dark-ink marks; an opaque logo's own
+   ground for artwork that brings one. */
+.offtake-avatar {
+  --avatar-size: 32px;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 var(--avatar-size);
+  width: var(--avatar-size);
+  min-width: var(--avatar-size);
+  height: var(--avatar-size);
+  min-height: var(--avatar-size);
+  padding: 4px;
+  overflow: hidden;
+  isolation: isolate;
+  background: #141518;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+.offtake-avatar.is-detail { --avatar-size: 52px; padding: 6px; }
+/* A small mark on a thinner margin: larger inside the same square. */
+.offtake-avatar.is-tight { padding: 1px; }
+.offtake-avatar.is-detail.is-tight { padding: 2px; }
+.offtake-avatar > img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
+}
+.offtake-avatar.is-light { background: #e7e7ea; border-color: rgba(255, 255, 255, 0.24); }
+.offtake-avatar.is-matched { background: var(--avatar-backing); border-color: rgba(255, 255, 255, 0.14); }
+/* Opaque white grounds disappear into the backing instead of drawing a box. */
+.offtake-avatar.is-multiply > img { mix-blend-mode: multiply; }
+.offtake-avatar > svg { width: 16px; height: 16px; }
+.offtake-avatar.is-detail > svg { width: 24px; height: 24px; }
+.offtake-avatar.is-institution { color: #b4b5bd; }
+.offtake-avatar.is-undisclosed { color: #66676e; background: transparent; border-style: dashed; border-color: rgba(255, 255, 255, 0.14); }
+.offtake-card:focus-visible { outline: 1px solid #aaa; outline-offset: -1px; }
+/* The flip carries its own perspective (transformPerspective), so no ancestor
+   adds a second one that would warp the turn. */
+.offtake-detail-modal .ant-modal-content { background: transparent; box-shadow: none; padding: 0; }
+.offtake-detail-modal .ant-modal-container { background: transparent; box-shadow: none; padding: 0; }
+.offtake-flip { position: relative; transform-style: preserve-3d; will-change: transform; }
+.offtake-flip-front, .offtake-flip-back { backface-visibility: hidden; -webkit-backface-visibility: hidden; background: #0b0c0e; border: 1px solid #303137; padding: 28px; }
+/* Landed: no 3D left anywhere, so the details are a plain, crisp surface. */
+.offtake-flip.is-settled { transform: none !important; transform-style: flat; will-change: auto; }
+.offtake-flip.is-settled .offtake-flip-back { transform: none; backface-visibility: visible; -webkit-backface-visibility: visible; }
+.offtake-flip-front { position: absolute; inset: 0; display: flex; flex-direction: column; justify-content: center; align-items: center; }
+.offtake-flip-front strong { font-size: 22px; }
+.offtake-flip-back { transform: rotateY(180deg); display: flex; flex-direction: column; gap: 18px; max-height: 76vh; overflow-y: auto; }
+.offtake-back-head { display: flex; align-items: center; gap: 12px; }
+.offtake-back-head > div { flex: 1; min-width: 0; }
+.offtake-close {
+  flex: none;
+  align-self: flex-start;
+  display: grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  margin: -6px -6px 0 0;
+  padding: 0;
+  border: 1px solid transparent;
+  background: transparent;
+  color: var(--text-tertiary);
+  cursor: pointer;
+}
+.offtake-close:hover { color: var(--text-primary); background: var(--wash-hover); }
+.offtake-close:focus-visible { outline: 1px solid var(--text-primary); outline-offset: 2px; }
+.offtake-freshness { display: flex; flex-wrap: wrap; gap: 18px; margin: 0; padding-bottom: 16px; border-bottom: 1px solid #292a30; }
+.offtake-freshness dt, .offtake-back-facts dt { color: #777980; font-size: 11px; }
+.offtake-freshness dd { margin: 3px 0 0; font-size: 18px; font-variant-numeric: tabular-nums; color: #e1e1e5; }
+.offtake-back-facts { margin: 0; display: flex; flex-direction: column; gap: 8px; }
+.offtake-back-facts > div { display: grid; grid-template-columns: 110px 1fr; gap: 12px; }
+.offtake-back-facts dd { margin: 0; color: #b0b1b9; font-size: 12px; }
+.offtake-source { font-size: 12px; color: #b8b9c1; align-self: flex-start; }

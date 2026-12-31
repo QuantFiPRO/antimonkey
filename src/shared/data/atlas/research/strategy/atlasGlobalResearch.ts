@@ -1,0 +1,63 @@
+import type { AtlasOperator, AtlasSite, AtlasSource } from "../../atlas";
+
+const source = (title: string, ref: string): AtlasSource => ({ title, ref, captured: "2026-10-05", legacy: false });
+export const ATLAS_GLOBAL_SOURCES: Record<string, AtlasSource> = {
+  "usgs-mrds": source("USGS Mineral Resources Data System · archival records", "https://mrdata.usgs.gov/mrds/"),
+  "egdi-antimony": source("EuroGeoSurveys / EGDI · MIN4EU and critical raw materials inventories", "https://maps.europe-geology.eu/?mapname=egdi_geoera_frame"),
+  "brgm-semnon": source("BRGM/RP-66200-FR: Semnon district and La Coëfferie locality", "https://infoterre.brgm.fr/rapports/RP-66200-FR.pdf"),
+  "nagambie-resource": source("Nagambie: November 2024 antimony-gold resource and 2026 earn-in", "https://www.nagambieresources.com.au/projects/antimony-gold-project"),
+  "nagambie-coordinates": source("Nagambie NAD056 drill-collar coordinates, April 2025", "https://announcements.asx.com.au/asxpdf/20250414/pdf/06hpjrmlnb77lv.pdf"),
+  "ricciardo-resource": source("Ricciardo maiden antimony MRE, May 1, 2025", "https://announcements.asx.com.au/asxpdf/20250501/pdf/06j8xtjplgr9lq.pdf"),
+  "ricciardo-owner": source("Capricorn / Latitude 66: Ricciardo ownership, August 2026", "https://capmetals.com.au/wp-content/uploads/2026/08/072r4pxr5vwf74.pdf"),
+  "crucero-resource": source("GoldMining: Crucero February 2026 resource and property coordinates", "https://www.goldmining.com/projects/peru/crucero-project/"),
+  "zopkhito-foreign": source("Krakatoa: Zopkhito foreign estimate and drilling, September 2025", "https://announcements.asx.com.au/asxpdf/20250912/pdf/06p4c0tp1cssx4.pdf"),
+  "zopkhito-coordinates": source("USGS Caucasus mineral deposit database: Zopkhito locality", "https://pubs.usgs.gov/of/2005/1294/d/of2005-1294d.pdf"),
+  "maverick-silver": source("Sun Silver: Maverick Springs silver-gold-antimony project", "https://www.sunsilver.com.au/maverick-silver"),
+  "maverick-coordinates": source("USGS MRDS 10310453: Maverick Springs project locality", "https://mrdata.usgs.gov/mrds/show-mrds.php?dep_id=10310453"),
+  "port-pirie-antimony": source("Nyrstar: Port Pirie's first antimony shipment, February 2026", "https://www.nyrstar.com/resource-center/press-releases/nyrstar-marks-port-piries-first-shipment-of-australian-produced-antimony-metal"),
+  "sunday-creek-target": source("Southern Cross Gold: August 2026 Sunday Creek exploration target", "https://www.southerncrossgold.com/projects/sunday-creek"),
+  "sunday-creek-map": source("Southern Cross Gold: published WGS84 tenement map", "https://cdn.prod.website-files.com/6164f987875e8708b1b1401f/679db45c19105e88b2d02ae5_EL008626%20Tenement%20Map.webp"),
+  "reliance-sb": source("Endurance: Reliance gold-antimony drilling and resource boundaries", "https://endurancegold.com/projects/reliance-gold-project-b.c/overview/"),
+  "reliance-coordinates": source("BC Geological Survey ARIS 40859: Reliance locality", "https://apps.nrs.gov.bc.ca/pub/aris/Detail/40859"),
+  "greenland-sb": source("GEUS MiMa 2023/1: Greenland antimony resources and coordinates", "https://data.geus.dk/pure-pdf/MiMa-R_2023_1_web.pdf"),
+  "pakistan-sb": source("USGS / Geological Survey of Pakistan OFR 75-161: Quetta-Pishin antimony", "https://pubs.usgs.gov/of/1975/0161/report.pdf"),
+};
+
+export const ATLAS_GLOBAL_OPERATORS: readonly AtlasOperator[] = [
+  { id: "archival-inventory", name: "Historic / unverified operator" },
+  { id: "nagambie", name: "Nagambie Resources / Alkane earn-in", ticker: "NAG.AX" },
+  { id: "capricorn", name: "Capricorn Metals (acquired Warriedar)", ticker: "CMM.AX" },
+  { id: "goldmining", name: "GoldMining Inc.", ticker: "GLDG", listing: "GLDG (NYSE American), GOLD (TSX)" },
+  { id: "krakatoa", name: "Krakatoa Resources", ticker: "KTA.AX" },
+  { id: "sun-silver", name: "Sun Silver", ticker: "SS1.AX" },
+  { id: "nyrstar", name: "Nyrstar / Trafigura" },
+  { id: "southern-cross", name: "Southern Cross Gold Consolidated", ticker: "SX2.AX", listing: "SX2 (ASX), SXGC (TSX)" },
+  { id: "endurance", name: "Endurance Gold", ticker: "EDG.V", listing: "EDG (TSXV), ENDGF (OTCQB)" },
+];
+
+export const ATLAS_GLOBAL_PROJECTS: readonly AtlasSite[] = [
+  { id: "nagambie", name: "Nagambie Antimony-Gold", short: "Nagambie", operator: "nagambie", kind: "project", commodities: ["Sb", "Au"], status: "Resource / Alkane earn-in", country: "AU", region: "australia", admin: "Victoria", at: [145.22, -36.80], locationPrecision: "approximate", compliance: "JORC",
+    note: "Antimony-gold vein systems beneath the West Pit at Nagambie Mine. November 2024 Inferred resource; Alkane earn-in signed April 2026.", detail: "Approximate mine locality from the published NAD056 collar: GDA94 Zone 55, 341571.9 E / 5926228.37 N.", sources: ["nagambie-resource", "nagambie-coordinates"] },
+  { id: "ricciardo", name: "Ricciardo / Golden Range", short: "Ricciardo", operator: "capricorn", kind: "project", commodities: ["Au", "Sb"], status: "Resource / Development", country: "AU", region: "australia", admin: "Western Australia", at: [116.95, -28.90], locationPrecision: "approximate", compliance: "JORC",
+    note: "Ricciardo's maiden antimony resource includes open-pit and underground domains. Capricorn acquired Warriedar in November 2025.", detail: "Property location rounded from the published MGA50 drill-collar grid near 495000 E / 6803000 N. Total gold-project ore tonnage is not substituted for the Sb resource shell.", sources: ["ricciardo-resource", "ricciardo-owner"] },
+  { id: "crucero", name: "Crucero Gold-Antimony", short: "Crucero", operator: "goldmining", kind: "project", commodities: ["Au", "Sb"], status: "Resource", country: "PE", admin: "Puno", locality: "Carabaya Province", at: [-69.83, -14.18], locationPrecision: "approximate", compliance: "NI 43-101",
+    note: "GoldMining's A1-zone resource now includes antimony, effective February 4, 2026.", detail: "Rounded property position from the issuer's reported latitude/longitude; original coordinate datum is PSAD56, so this is an approximate locality.", sources: ["crucero-resource"] },
+  { id: "zopkhito", name: "Zopkhito Antimony-Gold", short: "Zopkhito", operator: "krakatoa", kind: "project", commodities: ["Sb", "Au"], status: "Drilling / Foreign-estimate conversion", country: "GE", locality: "Greater Caucasus, Racha", at: [43.42, 42.85], locationPrecision: "approximate",
+    note: "Krakatoa's Georgian antimony-gold project. The foreign estimate is historical and is being tested for conversion to JORC; it is not a current JORC resource.", detail: "Approximate deposit locality from USGS OFR 2005-1294-D: 42°51′ N / 43°25′ E; historical locality, not a surveyed portal.", sources: ["zopkhito-foreign", "zopkhito-coordinates"] },
+  { id: "maverick-springs", name: "Maverick Springs", operator: "sun-silver", kind: "project", commodities: ["Ag", "Au", "Sb"], status: "Exploration / Sb resource not yet reported", country: "US", region: "western-us", admin: "Nevada", at: [-115.45, 39.95], locationPrecision: "approximate",
+    note: "Sun Silver's silver-gold project also reports antimony in drilling. Its silver-gold MRE does not establish a contained-antimony resource.", detail: "Rounded project locality from USGS MRDS 10310453; antimony context is from the current issuer, since the archival record lists silver and gold.", sources: ["maverick-silver", "maverick-coordinates"] },
+  { id: "port-pirie-antimony", name: "Port Pirie Antimony Plant", short: "Port Pirie", operator: "nyrstar", kind: "processing", commodities: ["Sb"], status: "Operating · first shipment February 2026", country: "AU", region: "australia", admin: "South Australia", at: [138.01, -33.17], locationPrecision: "approximate",
+    note: "Nyrstar's Port Pirie smelter produced its first antimony metal in November 2025 and shipped commercially in February 2026. Facility throughput is separate from in-ground antimony.", sources: ["port-pirie-antimony"] },
+  { id: "sunday-creek", name: "Sunday Creek Gold-Antimony", short: "Sunday Creek", operator: "southern-cross", kind: "project", commodities: ["Au", "Sb"], status: "Exploration target / Drilling", country: "AU", region: "australia", admin: "Victoria", at: [145.09, -37.32], locationPrecision: "approximate",
+    note: "Southern Cross Gold's epizonal gold-antimony project north of Melbourne. The August 2026 target is conceptual; no mineral resource is declared.", detail: "Approximate main tenement location from the published WGS84 map: RL6040 near Zone 55, 330500 E / 5867500 N; not a surveyed mine entrance.", sources: ["sunday-creek-target", "sunday-creek-map"] },
+  { id: "reliance", name: "Reliance Gold-Antimony", short: "Reliance", operator: "endurance", kind: "project", commodities: ["Au", "Sb"], status: "Gold resource / Sb evaluation", country: "CA", region: "canada", admin: "British Columbia", locality: "Bridge River / Gold Bridge", at: [-122.785278, 50.875833], locationPrecision: "approximate",
+    note: "Endurance's Reliance project has gold resources and reported antimony drill assays. Its gold MRE is not a contained-Sb estimate; it is distinct from Maxus' adjacent Hurley property.", detail: "Locality from BC Geological Survey ARIS 40859, NAD83. Mineral resource categories and antimony drill results are kept separate.", sources: ["reliance-sb", "reliance-coordinates"] },
+  { id: "margeries-dal-north", name: "Margeries Dal North", operator: "archival-inventory", kind: "project", commodities: ["Sb"], status: "Unexploited · historic resource", country: "GL", locality: "Ymer Ø, East Greenland", at: [-24.8446, 73.2242], locationPrecision: "approximate",
+    note: "GEUS reports a historical non-compliant antimony resource discovered by Nordisk Mineselskab in 1979. Original estimate and coordinates are retained as geological history, not current ownership or a compliant resource.", sources: ["greenland-sb"] },
+  { id: "qila-abdullah", name: "Qila Abdullah Antimony Prospects", short: "Qila Abdullah", operator: "archival-inventory", kind: "project", commodities: ["Sb"], status: "Historic prospects · current status unverified", country: "PK", admin: "Balochistan", locality: "Quetta-Pishin district", at: [66.86, 30.85], locationPrecision: "approximate",
+    note: "Stibnite-quartz fault veins surveyed by USGS and the Geological Survey of Pakistan in 1961–1962. Reported pit samples are not a current resource estimate.", detail: "Approximate historical prospect position from OFR 75-161: 30°51′13″ N / 66°51′30″ E. Mineralogical stibnite percentages and its theoretical Sb purity are not ore assays.", sources: ["pakistan-sb"] },
+  { id: "haji-sardar", name: "Haji Sardar Antimony Deposits", short: "Haji Sardar", operator: "archival-inventory", kind: "project", commodities: ["Sb"], status: "Historic prospects · current status unverified", country: "PK", admin: "Balochistan", locality: "Qila Viala area", at: [67.17, 30.90], locationPrecision: "approximate",
+    note: "Two small stibnite deposits south of Haji Sardar village, documented in USGS / Geological Survey of Pakistan OFR 75-161. No verified remaining contained-Sb resource.", detail: "Historical reported locality: 30°54′ N / 67°10′25″ E. Volume percentages of stibnite are not elemental-antimony ore grades.", sources: ["pakistan-sb"] },
+  { id: "spintangi", name: "Spintangi Antimony Occurrence", short: "Spintangi", operator: "archival-inventory", kind: "occurrence", commodities: ["Sb"], status: "Historic occurrence · current status unverified", country: "PK", admin: "Balochistan", locality: "Spintangi Nala / Qila Viala", at: [67.23, 30.73], locationPrecision: "approximate",
+    note: "Stibnite-bearing quartz veins documented by USGS and the Geological Survey of Pakistan. Occurrence evidence does not establish an economic antimony deposit.", detail: "Approximate historical locality from OFR 75-161: 30°44′ N / 67°14′ E; no inferred mineral resource.", sources: ["pakistan-sb"] },
+];

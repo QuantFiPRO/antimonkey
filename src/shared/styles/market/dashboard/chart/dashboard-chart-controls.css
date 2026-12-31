@@ -1,0 +1,218 @@
+/* ── Moving-average menu (DMA / SMA / EMA in one panel) ── */
+.ma-menu-btn .ma-menu-count {
+  margin-left: -2px;
+  font-size: var(--fs-meta);
+  font-weight: 700;
+  color: var(--text-primary);
+  font-variant-numeric: tabular-nums;
+}
+
+.ma-menu-caret {
+  opacity: 0.6;
+  flex-shrink: 0;
+  margin-left: -2px;
+}
+
+/* The overlay panel is an antd Dropdown: antd positions the wrapper, and these
+   rules dress the menu inside it. */
+.ma-menu-panel .ant-dropdown-menu {
+  min-width: 124px;
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  padding: 4px;
+  background: var(--surface-raised);
+  border: 1px solid var(--line-strong);
+  border-radius: 0;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.62);
+}
+
+/* DMA/SMA/EMA are three labelled groups inside the one MA panel. antd's own
+   group heading carries a wide default padding, so it is re-cut to sit flush
+   with the rows beneath it. */
+.ma-menu-panel-grouped .ant-dropdown-menu {
+  gap: 0;
+}
+
+.ma-menu-panel-grouped .ant-dropdown-menu-item-group-title {
+  padding: 7px 7px 3px;
+  font-size: var(--fs-caption);
+  font-weight: 700;
+  letter-spacing: var(--tracking-caps);
+  text-transform: uppercase;
+  color: var(--text-muted);
+  min-height: 0;
+  line-height: normal;
+}
+
+.ma-menu-panel-grouped .ant-dropdown-menu-item-group:first-child .ant-dropdown-menu-item-group-title {
+  padding-top: 3px;
+}
+
+.ma-menu-panel-grouped .ant-dropdown-menu-item-group-list {
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+}
+
+.ma-menu-item.ant-dropdown-menu-item {
+  /* antd's menu line-height is 1.5; these rows were laid out against the
+     browser default, and a 1.5 line box makes each one ~4px taller. */
+  line-height: normal;
+  min-height: 0;
+  background: transparent;
+  border: none;
+  border-radius: 0;
+  color: var(--text-tertiary);
+  font-family: inherit;
+  font-size: var(--fs-dense);
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  padding: 5px 7px;
+  margin: 0;
+  cursor: pointer;
+  white-space: nowrap;
+  text-align: left;
+  font-variant-numeric: tabular-nums;
+  transition: background 0.1s ease, color 0.1s ease;
+}
+
+.ma-menu-item .ant-dropdown-menu-title-content {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.ma-menu-item.ant-dropdown-menu-item:hover,
+.ma-menu-item.ant-dropdown-menu-item-active {
+  background: var(--wash-hover);
+  color: var(--text-primary);
+}
+
+.ma-menu-item.ant-dropdown-menu-item.active {
+  color: var(--text-primary);
+}
+
+.ma-menu-swatch {
+  width: 8px;
+  height: 8px;
+  border-radius: 0;
+  border: 1px solid;
+  flex-shrink: 0;
+}
+
+/* ---- Export ----
+   The dashboard pairs this class with `am-icon-btn`; the Calendar uses it on
+   its own, so it carries the same square glyph-button look by itself. */
+.chart-export-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: var(--ctl-h);
+  height: var(--ctl-h);
+  padding: 0;
+  color: var(--text-muted);
+  background: transparent;
+  border: 1px solid transparent;
+  border-radius: 0;
+  cursor: pointer;
+  transition: color 0.12s ease, background-color 0.12s ease;
+}
+
+.chart-export-btn:hover {
+  color: var(--text-primary);
+  background: var(--wash-hover);
+}
+
+.chart-export-btn svg {
+  width: 14px;
+  height: 14px;
+}
+
+.chart-export-btn:disabled,
+.chart-export-btn:disabled:hover {
+  color: var(--text-faint);
+  background: transparent;
+  cursor: not-allowed;
+}
+
+/* ========== CHART BODY ========== */
+.chart-content {
+  position: relative;
+  overflow: hidden;
+  min-height: 0;
+  padding: 0;
+}
+
+.chart-skeleton {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  overflow: hidden;
+  pointer-events: none;
+}
+.chart-skeleton-stage { position: relative; flex: 1; min-height: 0; }
+.chart-skeleton-preview { position: absolute; inset: 0; filter: grayscale(1); opacity: 0.8; }
+.chart-skeleton-status {
+  position: absolute;
+  top: 12px;
+  right: 16px;
+  padding: 2px 4px;
+  background: var(--bg-secondary);
+  color: var(--text-muted);
+  font-size: var(--fs-meta);
+  line-height: 1.4;
+  white-space: nowrap;
+}
+.chart-skeleton-progress { position: absolute; top: 0; left: 48px; right: 16px; height: 1px; overflow: hidden; }
+.chart-skeleton-progress::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, transparent, #444, transparent);
+  transform: translateX(-100%);
+  animation: chart-skeleton-scan 2.8s ease-in-out infinite;
+}
+@keyframes chart-skeleton-scan { to { transform: translateX(100%); } }
+.metric-skeleton {
+  display: inline-block;
+  width: 5ch;
+  height: .75em;
+  vertical-align: baseline;
+  background: #282828;
+  opacity: .65;
+  animation: pulse-opacity 1.8s ease-in-out infinite;
+}
+.metric-skeleton-price { width: 6ch; }
+.metric-skeleton-label { width: 3ch; }
+.live-number { display: inline-block; min-width: 5ch; font-variant-numeric: tabular-nums; }
+.chart-header-value .live-number, .price-card-price .live-number, .quote-change-pill .live-number { min-width: 0; }
+.chart-volume-pill-value .live-number { min-width: 5ch; }
+@media (prefers-reduced-motion: reduce) {
+  .chart-skeleton-progress::after, .metric-skeleton { animation: none; }
+  .chart-skeleton-progress::after { display: none; }
+}
+
+.chart-wrap {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  min-height: 0;
+}
+
+.chart-wrap canvas {
+  display: block;
+  width: 100% !important;
+  height: 100% !important;
+}
+
+/* Compact daily IR regime pane, kept inside the price-chart surface so it
+   shares the dashboard's dense chart rhythm without crowding the key stats. */
+
+/* Keyboard target overlays the canvas title; all chart chrome is painted once. */
+.ir-cadence-action { position: absolute; width: 92px; height: 26px; border: 0; padding: 0; background: transparent; cursor: pointer; }
+.ir-cadence-action:focus-visible { outline: 1px solid var(--text-muted); outline-offset: -2px; }

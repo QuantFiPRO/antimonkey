@@ -1,0 +1,201 @@
+/* ─── Undo toast ────────────────────────────────────────────── */
+
+@keyframes content-undo-in {
+  from {
+    transform: translate(-50%, 20px);
+    opacity: 0;
+  }
+  to {
+    transform: translate(-50%, 0);
+    opacity: 1;
+  }
+}
+
+@keyframes content-undo-drain {
+  from { transform: scaleX(1); }
+  to { transform: scaleX(0); }
+}
+
+.content-undo-toast {
+  position: fixed;
+  left: 50%;
+  bottom: 26px;
+  transform: translateX(-50%);
+  z-index: 1001; /* above the spotlight, which closes on delete but may still be settling */
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 40px;
+  overflow: hidden;
+  padding: 0 8px 0 14px;
+  border: 1px solid var(--line-strong);
+  border-radius: 0;
+  background: var(--surface-raised);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.62);
+  animation: content-undo-in 0.22s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.content-undo-text {
+  color: var(--text-secondary);
+  font-size: var(--fs-body);
+  max-width: 340px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* Undo is an .am-btn-primary; the class only keeps it whole in a tight toast */
+.content-undo-btn {
+  flex-shrink: 0;
+}
+
+.content-undo-bar {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 2px;
+  background: var(--accent-red);
+  transform-origin: left;
+  animation-name: content-undo-drain;
+  animation-timing-function: linear;
+  animation-fill-mode: forwards;
+}
+
+/* One document surface in cards, viewer and editor. Media and tables always
+   participate in normal flow; only card previews clip at measured boundaries. */
+.content-desktop-toolbar {
+  display: flex;
+  justify-content: center;
+}
+
+.content-toolbar-boundary {
+  max-width: 100%;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  align-items: center;
+  gap: 8px;
+}
+
+.content-toolbar-start {
+  grid-column: 1;
+  grid-row: 1;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+}
+
+.content-toolbar-boundary > .content-search {
+  grid-column: 2;
+  grid-row: 1;
+}
+
+.content-toolbar-boundary .content-layout-undo {
+  grid-column: auto;
+}
+
+.content-toolbar-boundary .content-search {
+  width: min(28vw, 320px);
+  min-width: 100px;
+}
+
+.note-card-preview {
+  height: 100%;
+  padding: clamp(8px, 3.4cqw, 18px);
+  overflow: hidden;
+}
+
+.note-card-document {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  min-width: 0;
+  text-align: left;
+}
+
+.note-card-document > .content-card-title {
+  flex-shrink: 0;
+  margin-bottom: 12px;
+  font-size: var(--fs-title);
+}
+
+.note-card-document .content-markdown {
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow: hidden;
+  container-type: size;
+  padding: 0;
+  margin: 0;
+  max-width: none;
+}
+
+/* Fit leading, unsized media into the space below the title. Prose stays at its
+   normal font size, and later media keeps its saved document order. */
+.content-card-md > .note-media-row:first-child {
+  margin-top: 0;
+}
+
+.content-card-md > .note-media-row:first-child > img:not([width]) {
+  max-height: 100cqh;
+}
+
+.content-markdown.content-card-md {
+  font-size: var(--fs-body);
+  line-height: 1.65;
+}
+
+.content-card .content-md-image {
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: none;
+  object-fit: contain;
+}
+
+.content-spotlight-document {
+  height: 100%;
+  overflow: auto;
+  padding: var(--note-document-pad, 24px);
+  text-align: left;
+}
+
+.content-spotlight-title {
+  margin-bottom: 12px;
+  text-align: left;
+  font-size: var(--fs-title);
+}
+
+.content-markdown.content-spotlight-md {
+  max-width: none;
+  margin: 0;
+  padding: 0;
+  font-size: var(--fs-body);
+}
+
+.content-markdown {
+  overflow-wrap: break-word;
+}
+
+.content-markdown .note-media-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 12px;
+  margin-block: 12px;
+}
+
+.note-media-row > .content-md-image {
+  flex: 0 1 auto;
+  min-width: 0;
+  margin: 0;
+}
+
+.content-markdown .content-md-image {
+  display: inline-block;
+  width: auto;
+  max-width: 100%;
+  height: auto;
+  margin: 0;
+  vertical-align: top;
+}

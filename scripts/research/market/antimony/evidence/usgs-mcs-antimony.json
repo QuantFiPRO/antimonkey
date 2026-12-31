@@ -1,0 +1,54 @@
+{
+ "product": "Antimony metal, minimum 99.65%",
+ "basis": "Cost, insurance and freight; USGS cites Argus Media, Argus Non-Ferrous Markets",
+ "rows": [
+  {
+   "year": 2020,
+   "usdPerLb": 2.67,
+   "estimate": false,
+   "edition": "Mineral Commodity Summaries 2025",
+   "sourceUrl": "https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-antimony.pdf",
+   "usdPerT": 5886.34
+  },
+  {
+   "year": 2021,
+   "usdPerLb": 5.31,
+   "estimate": false,
+   "edition": "Mineral Commodity Summaries 2026",
+   "sourceUrl": "https://www.sciencebase.gov/catalog/item/69837e43b66b01367d7ec7c7",
+   "usdPerT": 11706.55
+  },
+  {
+   "year": 2022,
+   "usdPerLb": 6.18,
+   "estimate": false,
+   "edition": "Mineral Commodity Summaries 2026",
+   "sourceUrl": "https://www.sciencebase.gov/catalog/item/69837e43b66b01367d7ec7c7",
+   "usdPerT": 13624.57
+  },
+  {
+   "year": 2023,
+   "usdPerLb": 5.49,
+   "estimate": false,
+   "edition": "Mineral Commodity Summaries 2026",
+   "sourceUrl": "https://www.sciencebase.gov/catalog/item/69837e43b66b01367d7ec7c7",
+   "usdPerT": 12103.38
+  },
+  {
+   "year": 2024,
+   "usdPerLb": 10.24,
+   "estimate": false,
+   "edition": "Mineral Commodity Summaries 2026",
+   "sourceUrl": "https://www.sciencebase.gov/catalog/item/69837e43b66b01367d7ec7c7",
+   "usdPerT": 22575.34
+  },
+  {
+   "year": 2025,
+   "usdPerLb": 25,
+   "estimate": true,
+   "edition": "Mineral Commodity Summaries 2026",
+   "sourceUrl": "https://www.sciencebase.gov/catalog/item/69837e43b66b01367d7ec7c7",
+   "usdPerT": 55115.57
+  }
+ ]
+}

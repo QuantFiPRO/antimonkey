@@ -1,0 +1,167 @@
+/* ─── Day modal ───────────────────────────────────────────────────────────
+   The analytics read as one ruled table: a 160px market column (UAMY) and
+   three posting columns, carried through the summary, the per-post averages,
+   the picks and the 30-day comparison so every figure lines up. */
+.tw-day-modal {
+  width: 780px;
+  max-width: 100%;
+}
+
+.tw-modal-count {
+  font-size: var(--fs-dense);
+  color: var(--text-muted);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.tw-day-body {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.tw-modal-hint {
+  margin-right: auto;
+  font-size: var(--fs-dense);
+  color: var(--text-muted);
+}
+
+/* A figure and its caption: caption left, value right, hairline under. */
+.tw-metric {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+  min-width: 0;
+  padding: 3px 0;
+  line-height: 16px;
+  border-bottom: 1px solid var(--line-soft);
+}
+
+.tw-metric-k {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  font-size: var(--fs-caption);
+  font-weight: 700;
+  letter-spacing: var(--tracking-caps);
+  text-transform: uppercase;
+  color: var(--text-muted);
+  white-space: nowrap;
+}
+
+.tw-metric-v {
+  flex-shrink: 0;
+  font-size: var(--fs-body);
+  font-weight: 600;
+  color: var(--text-primary);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.tw-summary {
+  display: grid;
+  grid-template-columns: 160px minmax(0, 1fr);
+  column-gap: 24px;
+}
+
+.tw-summary-card {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.tw-summary-title {
+  margin: 0 0 4px;
+  font-size: var(--fs-meta);
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  line-height: 1.2;
+  text-transform: uppercase;
+  color: var(--text-tertiary);
+}
+
+/* Read down the columns: volume, then conversation, then the totals. */
+.tw-summary-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-rows: repeat(3, auto);
+  grid-auto-flow: column;
+  column-gap: 24px;
+}
+
+.tw-derived {
+  display: flex;
+  flex-direction: column;
+}
+
+.tw-derived-row,
+.tw-compare-grid {
+  display: grid;
+  grid-template-columns: 160px repeat(3, minmax(0, 1fr));
+  column-gap: 24px;
+}
+
+/* The averages are posting figures, so they sit under the posting columns. */
+.tw-derived-row > :first-child {
+  grid-column: 2;
+}
+
+/* The three 30-day comparisons always land under the posting columns; the
+   UAMY move, when there was a session, stays under the UAMY column. */
+.tw-compare-grid > :nth-last-child(3) {
+  grid-column: 2;
+}
+
+.tw-picks {
+  display: flex;
+  flex-direction: column;
+}
+
+.tw-pick {
+  display: grid;
+  grid-template-columns: 160px minmax(0, 1fr) auto;
+  column-gap: 24px;
+  align-items: baseline;
+  min-width: 0;
+  padding: 3px 0;
+  line-height: 16px;
+  border-bottom: 1px solid var(--line-soft);
+}
+
+.tw-pick-label {
+  font-size: var(--fs-caption);
+  font-weight: 700;
+  letter-spacing: var(--tracking-caps);
+  text-transform: uppercase;
+  color: var(--text-muted);
+  white-space: nowrap;
+}
+
+.tw-pick-text {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  font-size: var(--fs-body);
+  color: var(--text-primary);
+  white-space: nowrap;
+}
+
+.tw-pick-metrics {
+  font-size: var(--fs-dense);
+  color: var(--text-muted);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.tw-compare {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.tw-fineprint {
+  font-size: var(--fs-meta);
+  line-height: 1.4;
+  color: var(--text-muted);
+}

@@ -1,0 +1,162 @@
+.foundry-page {
+  --f-ink: #e3e8df; --f-dim: #aab5a5; --f-faint: #7f8c7c; --f-line: rgba(170, 186, 160, 0.18);
+  --f-panel: rgba(9, 15, 12, 0.84); --f-accent: var(--accent-red, #c80000); --f-focus: var(--focus-ring, #f01414); --f-dla: #93c3da; --f-company: #a9d3ae; --f-unknown: #d6a28c;
+  --f-facility: var(--focus-ring, #f01414); --f-material: #9fc7b4; --f-accounting: #8fb5d8;
+  --f-tool-bg: rgba(7, 12, 10, 0.62); --f-tool-hover: rgba(255, 255, 255, 0.05); --f-tool-selected: rgba(255, 255, 255, 0.1);
+  position: absolute; inset: 0; isolation: isolate; overflow: hidden; container: foundry / size;
+  background: #000; color: var(--f-ink);
+}
+.foundry-page:focus-visible { outline: none; box-shadow: inset 0 0 0 2px var(--f-focus); }
+.foundry-page button, .foundry-page select { font: inherit; cursor: pointer; }
+.foundry-page button:focus-visible, .foundry-toolbar button:focus-visible, .foundry-page input:focus-visible, .foundry-page a:focus-visible { outline: 2px solid var(--f-focus); outline-offset: 3px; }
+.foundry-scene, .foundry-fallback, .foundry-vignette, .foundry-labels { position: absolute; inset: 0; }
+.foundry-scene canvas { display: block; touch-action: pan-y; }
+.foundry-fallback svg { width: 100%; height: 100%; }
+.foundry-fallback-note { position: absolute; left: 50%; top: 50%; transform: translate(-50%, 90px); font-size: 10px; color: #d3dacc; background: rgba(9, 15, 12, 0.7); padding: 3px 8px; }
+/* Clear of the feed-source strip and view tools that sit over the top of the scene. */
+.foundry-vignette { pointer-events: none; background: linear-gradient(180deg, rgba(8, 14, 10, 0.66) 0%, rgba(8, 14, 10, 0.12) 20%, transparent 30%, transparent 68%, rgba(6, 11, 8, 0.5) 82%, rgba(6, 11, 8, 0.82) 100%); }
+
+/* ---- Top band: feed source | milestone notice | view tools, top edges aligned ---- */
+.foundry-top { position: absolute; z-index: 3; top: 14px; left: 16px; right: 16px; display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: start; gap: 14px; pointer-events: none; }
+.foundry-site { display: flex; flex-direction: column; gap: 2px; text-shadow: 0 2px 8px #0b130e; }
+.foundry-site span { font-size: 9px; letter-spacing: 0.18em; text-transform: uppercase; color: var(--f-faint); }
+.foundry-site strong { font-size: 18px; font-weight: 650; letter-spacing: 0.08em; text-transform: uppercase; }
+.foundry-site small { font-size: 9px; letter-spacing: 0.08em; color: var(--f-dim); }
+/* Feed source: a view filter, drawn as the same glass strip as the view tools (30 px cells, hairline
+   dividers, labels short, full titles in tooltips). Selected reads like a pressed tool, never a coloured badge. */
+.foundry-routes { display: flex; align-items: stretch; pointer-events: auto; background: var(--f-tool-bg); border: 1px solid var(--f-line); backdrop-filter: blur(14px) saturate(0.9); }
+.foundry-routes-caption { display: flex; align-items: center; padding: 0 10px 0 11px; font-size: 8.5px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--f-faint); user-select: none; box-shadow: inset -1px 0 0 var(--f-line); }
+.foundry-route {
+  display: flex; align-items: center; gap: 6px; height: 30px; padding: 0 11px 0 9px; border: 0; white-space: nowrap;
+  font-size: 11px; font-weight: 550; letter-spacing: 0.01em; color: var(--f-dim); background: transparent;
+  transition: color 120ms ease, background-color 120ms ease;
+}
+.foundry-route + .foundry-route { box-shadow: inset 1px 0 0 var(--f-line); }
+.foundry-route:hover:not(:disabled) { color: var(--f-ink); background: var(--f-tool-hover); }
+.foundry-route[aria-checked="true"] { color: #f2f5ef; background: var(--f-tool-selected); }
+.foundry-route:disabled { opacity: 0.4; cursor: default; }
+.foundry-glyph { width: 13px; height: 13px; flex: none; opacity: 0.8; }
+.foundry-route[aria-checked="true"] .foundry-glyph { opacity: 1; }
+.foundry-route:not(.is-live) .foundry-glyph { opacity: 0.4; }
+.foundry-compass { justify-self: end; display: flex; flex-direction: column; align-items: center; gap: 2px; font-size: 9px; color: var(--f-dim); }
+.foundry-top-end { grid-column: -2 / -1; justify-self: end; display: flex; align-items: center; gap: 12px; }
+/* View tools: one quiet segmented strip of vector icons, equal 30 px cells, labels in tooltips. */
+.foundry-tools { display: flex; pointer-events: auto; background: var(--f-tool-bg); border: 1px solid var(--f-line); backdrop-filter: blur(14px) saturate(0.9); }
+.foundry-tool {
+  display: grid; place-items: center; width: 30px; height: 30px; padding: 0; border: 0; color: var(--f-dim); background: transparent;
+  transition: color 120ms ease, background-color 120ms ease;
+}
+.foundry-tool + .foundry-tool { box-shadow: inset 1px 0 0 var(--f-line); }
+.foundry-tool:hover { color: var(--f-ink); background: var(--f-tool-hover); }
+.foundry-tool[aria-pressed="true"] { color: #f2f5ef; background: var(--f-tool-selected); }
+.foundry-tool svg { display: block; }
+/* Controlled orbit: understated edge controls, vertically centred, never a card. */
+.foundry-orbit {
+  position: absolute; z-index: 3; top: 50%; display: grid; place-items: center; width: 28px; height: 56px; margin-top: -28px; padding: 0;
+  color: var(--f-dim); background: rgba(6, 10, 8, 0.38); border: 1px solid rgba(170, 186, 160, 0.12); backdrop-filter: blur(10px);
+  opacity: 0.7; transition: opacity 140ms ease, color 140ms ease, background-color 140ms ease;
+}
+.foundry-orbit.is-left { left: 12px; }
+.foundry-orbit.is-right { right: 12px; }
+.foundry-orbit:hover, .foundry-orbit:focus-visible { opacity: 1; color: var(--f-ink); background: rgba(8, 13, 10, 0.72); }
+
+/* ---- Milestone notice: its own overlay, centred on the whole panel (width and row set from the measured band) ---- */
+.foundry-notice { position: absolute; z-index: 5; left: 50%; transform: translateX(-50%); max-width: calc(100% - 32px); pointer-events: none; }
+.foundry-toast {
+  width: 100%; padding: 10px 14px 9px; pointer-events: auto;
+  border: 1px solid var(--f-line); background: rgba(8, 14, 10, 0.86); backdrop-filter: blur(14px); box-shadow: 0 12px 32px rgba(0, 0, 0, 0.32);
+}
+.foundry-toast > div { display: flex; justify-content: space-between; font-size: 10px; color: var(--f-dim); }
+.foundry-toast button { padding: 0 2px; border: 0; background: none; color: var(--f-dim); font-size: 15px; line-height: 1; }
+.foundry-toast h3 { margin: 5px 0 4px; font-size: 12.5px; letter-spacing: 0.06em; }
+.foundry-toast p { margin: 0 0 6px; font-size: 11px; line-height: 1.55; color: #c3ccbc; }
+.foundry-toast small { font-size: 9px; color: var(--f-faint); }
+.foundry-toast p.foundry-toast-also { margin: 0 0 4px; padding-top: 6px; border-top: 1px solid var(--f-line); font-size: 9.5px; line-height: 1.5; letter-spacing: 0.04em; color: var(--f-dim); }
+.foundry-toast-also span { margin-right: 6px; font-size: 8.5px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--f-faint); }
+.foundry-dla-scenario summary { cursor: pointer; font-size: 11px; font-weight: 600; color: var(--f-ink); }
+.foundry-dla-scenario section { max-height: min(42vh, 240px); overflow-y: auto; margin-top: 6px; scrollbar-width: thin; }
+.foundry-toast .foundry-dla-scenario p { display: block; }
+.foundry-dla-scenario a { text-decoration: underline; text-underline-offset: 2px; }
+/* V16 milestone photograph: a small exhibit inside the same notice. The photograph sits on the left,
+   inset by the notice's own padding; the text keeps exactly the text notice's spacing on the right.
+   Each notice sets its own width (text or photo) and centres itself in the overlay. */
+.foundry-notice { container: foundry-notice / inline-size; }
+.foundry-notice > .foundry-toast { margin-inline: auto; }
+.foundry-toast.has-photo { display: grid; grid-template-columns: 156px minmax(0, 1fr); column-gap: 14px; padding: 6px 14px 6px 6px; }
+.foundry-toast-photo { position: relative; min-height: 96px; margin: 0; overflow: hidden; border: 1px solid var(--f-line); background: rgba(255, 255, 255, 0.03); }
+.foundry-toast-photo img { position: absolute; inset: 0; display: block; width: 100%; height: 100%; object-fit: cover; }
+.foundry-toast > .foundry-toast-text { display: block; min-width: 0; padding: 4px 0 3px; font-size: inherit; color: inherit; }
+.foundry-toast-text > div { display: flex; justify-content: space-between; font-size: 10px; color: var(--f-dim); }
+.foundry-toast small.foundry-toast-credit { display: block; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; font-size: 9px; letter-spacing: 0.04em; color: var(--f-faint); }
+.foundry-toast-credit a { color: var(--f-dim); text-decoration: none; }
+.foundry-toast-credit a:hover { color: var(--f-ink); text-decoration: underline; text-underline-offset: 2px; }
+/* A narrow notice stacks the photograph above the text as a short band. */
+@container foundry-notice (width < 560px) {
+  .foundry-toast.has-photo { grid-template-columns: minmax(0, 1fr); row-gap: 6px; padding: 6px 6px 6px; }
+  .foundry-toast-photo { min-height: 0; height: 104px; }
+  .foundry-toast.has-photo > .foundry-toast-text { padding: 4px 8px 3px; }
+}
+/* A short panel keeps the scene clear: the notice drops back to its text form. */
+@container foundry (height < 600px) {
+  .foundry-toast.has-photo { display: block; max-width: var(--foundry-toast-text-width, 100%); padding: 10px 14px 9px; }
+  .foundry-toast.has-photo > .foundry-toast-photo, .foundry-toast small.foundry-toast-credit { display: none; }
+  .foundry-toast.has-photo > .foundry-toast-text { padding: 0; }
+}
+
+/* ---- Off-site schematic ---- */
+.foundry-schematic {
+  position: absolute; z-index: 2; top: 50%; left: 50%; transform: translate(-50%, -54%); width: min(780px, calc(100% - 32px));
+  padding: 12px 16px 12px; background: rgba(12, 17, 18, 0.93); border: 1px solid var(--f-line); border-top: 2px solid var(--route); box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+}
+.foundry-schematic header span { font-size: 9px; letter-spacing: 0.18em; text-transform: uppercase; color: var(--route); }
+.foundry-schematic header h3 { margin: 3px 0 2px; font-size: 14px; letter-spacing: 0.05em; font-weight: 600; }
+.foundry-schematic svg { display: block; width: 100%; height: auto; }
+.foundry-schematic svg text { font-size: 10px; letter-spacing: 0.08em; fill: var(--f-dim); }
+.foundry-schematic svg [data-state="not-yet"], .foundry-schematic svg [data-state="pending"] { opacity: 0.32; }
+.sch-hill { fill: #3f4a3e; stroke: #66755f; }
+.sch-adit { fill: #14191a; }
+.sch-road { stroke: #8a8270; stroke-width: 3; stroke-dasharray: 9 6; }
+.sch-boundary { fill: rgba(197, 143, 208, 0.04); stroke: rgba(197, 143, 208, 0.45); stroke-dasharray: 4 4; }
+.foundry-schematic svg .sch-site-label { font-size: 9.5px; fill: var(--route); letter-spacing: 0.14em; }
+.sch-pile { fill: #5c4f42; stroke: #7d6c58; }
+.sch-cell { fill: #213036; stroke: #5d7a83; }
+.sch-bubble { fill: #c9d7db; opacity: 0.75; }
+.sch-conc { fill: #3d4246; stroke: #8b949a; }
+.sch-branch { fill: none; stroke: var(--route); stroke-width: 2; stroke-dasharray: 3 5; opacity: 0.8; }
+.sch-gate { fill: #11161a; stroke: var(--route); }
+.foundry-schematic svg .sch-q { fill: var(--route); font-size: 12px; font-weight: 700; }
+.foundry-schematic svg .sch-sub { font-size: 8.5px; fill: var(--f-faint); }
+.sch-parcel .sch-ore { fill: #8b6f55; stroke: #2a2420; stroke-width: 0.6; }
+.sch-parcel .sch-conc-parcel { fill: #4d5459; stroke: #9aa3a8; stroke-width: 0.6; display: none; }
+.sch-parcel[data-form="concentrate"] .sch-ore { display: none; }
+.sch-parcel[data-form="concentrate"] .sch-conc-parcel { display: inline; }
+.foundry-mill-steps { display: flex; gap: 0; margin: 6px 0 8px; padding: 0; list-style: none; font-size: 9.5px; color: var(--f-faint); }
+.foundry-mill-steps li { flex: 1; padding: 4px 8px 0; border-top: 2px solid rgba(170, 186, 160, 0.2); }
+.foundry-mill-steps li.is-done { color: var(--f-ink); border-top-color: var(--route); }
+.foundry-schematic-facts { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin: 0; }
+.foundry-schematic-facts dt { font-size: 8.5px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--f-faint); }
+.foundry-schematic-facts dd { margin: 3px 0 0; font-size: 11px; color: var(--f-ink); }
+
+/* ---- Inspector ---- */
+.foundry-inspector {
+  position: absolute; z-index: 3; top: 78px; left: 16px; width: min(310px, calc(100% - 32px)); padding: 13px 16px 14px;
+  background: rgba(8, 13, 10, 0.93); border: 1px solid var(--f-line);  box-shadow: 0 14px 40px rgba(0, 0, 0, 0.45);
+}
+.foundry-inspector > button { position: absolute; top: 8px; right: 10px; border: 0; background: none; color: var(--f-dim); font-size: 16px; padding: 0; }
+.foundry-inspector > span { font-size: 9px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--f-faint); }
+.foundry-inspector h3 { margin: 4px 0 8px; font-size: 14px; letter-spacing: 0.04em; }
+.foundry-inspector p { margin: 0 0 7px; font-size: 11px; line-height: 1.55; color: #c3ccbc; }
+.foundry-inspector dl { margin: 0; }
+.foundry-inspector dl > div { display: grid; grid-template-columns: 92px 1fr; gap: 10px; padding: 5px 0; border-top: 1px solid var(--f-line); font-size: 10.5px; }
+.foundry-inspector dt { color: var(--f-faint); }
+.foundry-inspector dd { margin: 0; color: var(--f-ink); line-height: 1.45; }
+.foundry-inspector dd.is-unknown { color: var(--f-unknown); letter-spacing: 0.06em; text-transform: uppercase; }
+.foundry-inspector a { font-size: 10.5px; color: #c9d5bf; text-underline-offset: 3px; }
+.foundry-certainty { display: inline-block; padding: 2px 7px; font-size: 9.5px !important; letter-spacing: 0.08em; text-transform: uppercase; border: 1px solid var(--route); }
+.foundry-certainty[data-certainty="illustrative"] { border-style: dashed; }
+.foundry-certainty[data-certainty="unknown"] { border-style: dotted; color: var(--f-unknown) !important; }
+.foundry-provenance { margin-top: 2px; font-size: 10px; color: var(--f-dim); }
+.foundry-provenance summary { cursor: pointer; color: var(--f-faint); letter-spacing: 0.04em; }
+.foundry-provenance ul { margin: 6px 0 0; padding-left: 14px; line-height: 1.5; }
+.foundry-provenance li { margin-bottom: 4px; }
+.foundry-fine { font-size: 9.5px !important; line-height: 1.6 !important; color: var(--f-faint) !important; }

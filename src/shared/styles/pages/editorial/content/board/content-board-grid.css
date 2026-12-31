@@ -1,0 +1,256 @@
+/* ─── Content page ─────────────────────────────────────────── */
+
+.content-page {
+  /* One measure for the toolbar, tag bar, result line and board, so their edges
+     line up on a wide window instead of the toolbar sitting in a narrower column. */
+  --content-max: 1680px;
+  position: relative;
+  height: 100%;
+  overflow-y: auto;
+  padding: 24px;
+  /* Its own 24px stays inside the edge bar (`am-edge-scroll`). */
+  --edge-scroll-inset: 24px;
+}
+
+.notes-save-error { max-width: var(--content-max); margin: 0 auto 16px; padding: 10px 12px; color: #ff6969; background: #190707; border: 1px solid #581414; font-size: 12px; }
+
+/* dropping a file anywhere on the board captures it straight to a note */
+.content-page-dropping::after {
+  content: "Drop to capture";
+  position: absolute;
+  inset: 8px;
+  z-index: 5;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px dashed rgba(224, 75, 58, 0.8);
+  border-radius: 0;
+  background: rgba(224, 75, 58, 0.06);
+  color: var(--text-primary);
+  font-size: var(--fs-page);
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  pointer-events: none;
+}
+
+/* ─── Toolbar ───────────────────────────────────────────────── */
+
+/* Search, sort and New share the content panel's toolbar row (<PageToolbar>).
+   Equal side tracks centre search over the whole panel, independently of the
+   width of the actions on the right. */
+.content-toolbar {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  align-items: center;
+  gap: 8px;
+}
+
+.content-toolbar > .content-search {
+  grid-column: 2;
+  grid-row: 1;
+}
+
+.content-toolbar-actions {
+  grid-column: 3;
+  grid-row: 1;
+  justify-self: end;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.am-search.content-search {
+  flex: 0 1 clamp(220px, 28vw, 320px);
+  width: clamp(220px, 28vw, 320px);
+}
+
+/* The "/" focus shortcut. `.am-kbd` draws the keycap; the slash is set a size up so
+   it reads. */
+/* An antd Select (flex root, aligned to the top by default) drawing its own caret. */
+.content-sort {
+  flex-shrink: 0;
+  height: var(--ctl-h-lg);
+  align-items: center;
+  padding: 0 32px 0 10px;
+  background: var(--bg-input) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 24 24' fill='none' stroke='%23a6a6a6' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m7 10 5 5 5-5'/%3E%3C/svg%3E") no-repeat right 12px center / 14px;
+  border: 1px solid var(--border-color);
+  border-radius: 0;
+  color: var(--text-secondary);
+  font-family: inherit;
+  font-size: var(--fs-body);
+  cursor: pointer;
+  outline: none;
+  transition: border-color 0.12s ease, color 0.12s ease;
+}
+
+.content-sort:hover {
+  border-color: var(--line-strong);
+  color: var(--text-primary);
+}
+
+/* open or focused: the same edge the search field takes when it has focus */
+.content-sort.ant-select-focused,
+.content-sort.ant-select-open {
+  border-color: #444;
+  color: var(--text-primary);
+}
+
+.content-new-btn {
+  flex-shrink: 0;
+}
+
+/* Visibility cycles Private / Both / Public: a fixed width keeps the row from
+   shifting as the label changes. Rearrange is a bare square glyph. */
+.content-visibility-btn {
+  flex-shrink: 0;
+  min-width: 92px;
+}
+
+.content-arrange-btn {
+  flex-shrink: 0;
+  width: var(--ctl-h-lg);
+  padding: 0;
+}
+
+/* Search is centred between two equal side tracks; on a small window the actions
+   would outgrow theirs and run under it, so the visibility button drops its word. */
+@media (max-width: 1280px) {
+  .content-visibility-btn {
+    min-width: 0;
+    width: var(--ctl-h-lg);
+    padding: 0;
+  }
+
+  .content-visibility-label {
+    display: none;
+  }
+}
+
+/* A shortcut shown inside a filled button: the keycap takes the button's own ink. */
+.content-kbd {
+  display: inline-flex;
+  align-items: center;
+  height: 14px;
+  padding: 0 4px;
+  border: 1px solid currentColor;
+  border-radius: 0;
+  font-size: var(--fs-caption);
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  line-height: 1;
+  opacity: 0.6;
+}
+
+/* ─── Tags ──────────────────────────────────────────────────── */
+
+/* A #tag as a square label inline in a note: inert on a card, a filter in the
+   spotlight. Tags are lower-cased user text, so unlike .am-tag they keep their case. */
+.content-tag-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  height: 18px;
+  padding: 0 6px;
+  border: 1px solid var(--accent-green-dim);
+  border-radius: 0;
+  background: color-mix(in srgb, var(--accent-green) 10%, transparent);
+  color: var(--accent-green);
+  font-size: var(--fs-dense);
+  font-weight: 600;
+  line-height: 1;
+  white-space: nowrap;
+  vertical-align: baseline;
+}
+
+button.content-tag-chip-btn {
+  font-family: inherit;
+  cursor: pointer;
+  transition: border-color 0.12s ease, background-color 0.12s ease, color 0.12s ease;
+}
+
+button.content-tag-chip-btn:hover {
+  border-color: var(--accent-green);
+  background: var(--accent-green-dim);
+  color: var(--accent-green);
+}
+
+button.content-tag-chip-btn.active {
+  border-color: var(--accent-green);
+  background: var(--accent-green);
+  color: #fff;
+}
+
+.content-result-line {
+  max-width: var(--content-max);
+  margin: 0 auto 12px;
+  color: var(--text-secondary);
+  font-size: var(--fs-dense);
+  font-variant-numeric: tabular-nums;
+}
+
+.content-result-hint {
+  color: var(--text-muted);
+}
+
+/* "Clear filter" — an .am-btn-quiet text action at the end of the result line */
+.content-result-clear {
+  height: var(--ctl-h-sm);
+  margin-left: 10px;
+  padding: 0 8px;
+  vertical-align: middle;
+}
+
+.content-empty-search {
+  max-width: var(--content-max);
+  margin: 40px auto;
+  color: var(--text-muted);
+  font-size: var(--fs-body);
+  text-align: center;
+}
+
+.content-empty-search code {
+  padding: 1px 5px;
+  border-radius: 0;
+  background: rgba(255, 255, 255, 0.06);
+  color: var(--text-secondary);
+}
+
+/* Twenty-four tracks: a note is sized and placed in half of what used to be one step of
+   the twelve-track board (stored sizes may end in .5). Row tracks are set to the measured
+   column width by the board (--content-row), so they stay square: a note's aspect ratio
+   is just its cols:rows, and dragging diagonally reads the same on both axes. */
+.content-grid {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(24, 1fr);
+  grid-auto-rows: var(--content-row, 77px);
+  gap: 16px; /* GRID_GAP_PX in Content.tsx measures the tracks from this; change both together */
+  /* fill the pane rather than sitting in a narrow column; the cap only stops cards
+     ballooning on a very wide window */
+  max-width: var(--content-max);
+  margin: 0 auto;
+}
+
+.content-selection-box {
+  position: absolute; pointer-events: none; z-index: 5; box-sizing: border-box;
+  border: 1px dashed var(--accent-red);
+  background: linear-gradient(135deg, rgba(180, 35, 35, .15), rgba(180, 35, 35, .035));
+}
+.content-card.content-card-selected, .content-grid-dragging .content-card.content-card-selected:hover {
+  border-color: var(--accent-red); box-shadow: inset 0 0 0 1px rgba(180, 35, 35, .4);
+}
+.content-card-selected::after {
+  content: ""; position: absolute; inset: 0; pointer-events: none;
+  background: linear-gradient(135deg, rgba(180, 35, 35, .09), transparent);
+}
+body.content-board-selecting { user-select: none; cursor: grabbing; }
+.content-layout-undo {
+  grid-column: 1; grid-row: 1; justify-self: start; position: relative; overflow: hidden;
+  animation: content-layout-undo-life 5s linear both;
+}
+@keyframes content-layout-undo-life {
+  0% { opacity: 0; transform: translateY(-3px); }
+  4%, 94% { opacity: 1; transform: translateY(0); }
+  100% { opacity: 0; transform: translateY(-3px); }
+}
+@media (prefers-reduced-motion: reduce) { .content-layout-undo { animation: none; } }

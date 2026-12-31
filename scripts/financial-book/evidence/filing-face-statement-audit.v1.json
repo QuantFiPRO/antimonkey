@@ -1,0 +1,158 @@
+{
+  "auditMethod": "Review actual face statements for diluted EPS and nil cells. Four historical filings incorrectly tag weighted-average share counts under diluted EPS. Preserve raw input, reject those exact accession/tag pairs, and replace only explicitly inspected face-statement amounts. Nil is disclosed rounded zero, not mathematical exact zero.",
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/101538/000110465926094035/uamy-20260630x10q.htm",
+  "filingFacts": [
+    {
+      "key": "eps",
+      "periodStart": "2026-04-01",
+      "periodEnd": "2026-06-30",
+      "value": 0,
+      "accession": "0001104659-26-094035",
+      "form": "10-Q",
+      "publicationDate": "2026-08-11",
+      "note": "Diluted EPS is printed as nil in the actual filing. Zero represents the reported rounded display, not mathematical exact zero or an inference from missing XBRL."
+    },
+    {
+      "key": "eps",
+      "periodStart": "2025-04-01",
+      "periodEnd": "2025-06-30",
+      "value": 0,
+      "accession": "0001104659-26-094035",
+      "form": "10-Q",
+      "publicationDate": "2026-08-11",
+      "note": "Comparative diluted EPS is printed as nil in the actual filing. Zero represents the reported rounded display; provider precision is superseded by this source's disclosed presentation."
+    },
+    {
+      "key": "eps",
+      "periodStart": "2021-01-01",
+      "periodEnd": "2021-03-31",
+      "value": 0,
+      "accession": "0001654954-21-005709",
+      "form": "10-Q",
+      "publicationDate": "2021-05-14",
+      "note": "Actual face statement reports diluted net EPS as nil. Zero represents the disclosed rounded display; the erroneous XBRL weighted-share value is rejected."
+    },
+    {
+      "key": "eps",
+      "periodStart": "2020-01-01",
+      "periodEnd": "2020-03-31",
+      "value": 0,
+      "accession": "0001654954-21-005709",
+      "form": "10-Q",
+      "publicationDate": "2021-05-14",
+      "note": "Actual face statement reports diluted net EPS as nil. Zero represents the disclosed rounded display; the erroneous XBRL weighted-share value is rejected."
+    },
+    {
+      "key": "eps",
+      "periodStart": "2024-01-01",
+      "periodEnd": "2024-03-31",
+      "value": 0,
+      "accession": "0001654954-24-006358",
+      "form": "10-Q",
+      "publicationDate": "2024-05-15",
+      "note": "Actual face statement reports diluted net EPS as nil. Zero represents the disclosed rounded display; the erroneous XBRL weighted-share value is rejected."
+    },
+    {
+      "key": "eps",
+      "periodStart": "2023-01-01",
+      "periodEnd": "2023-03-31",
+      "value": -0.01,
+      "accession": "0001654954-24-006358",
+      "form": "10-Q",
+      "publicationDate": "2024-05-15",
+      "note": "Actual face statement reports this diluted net EPS amount. Erroneous XBRL weighted-share value is rejected; this is not derived by summing or dividing other metrics."
+    },
+    {
+      "key": "eps",
+      "periodStart": "2024-04-01",
+      "periodEnd": "2024-06-30",
+      "value": 0,
+      "accession": "0001654954-24-010214",
+      "form": "10-Q",
+      "publicationDate": "2024-08-09",
+      "note": "Actual face statement reports diluted net EPS as nil. Zero represents the disclosed rounded display; the erroneous XBRL weighted-share value is rejected."
+    },
+    {
+      "key": "eps",
+      "periodStart": "2023-04-01",
+      "periodEnd": "2023-06-30",
+      "value": 0,
+      "accession": "0001654954-24-010214",
+      "form": "10-Q",
+      "publicationDate": "2024-08-09",
+      "note": "Actual face statement reports diluted net EPS as nil. Zero represents the disclosed rounded display; the erroneous XBRL weighted-share value is rejected."
+    },
+    {
+      "key": "eps",
+      "periodStart": "2024-01-01",
+      "periodEnd": "2024-06-30",
+      "value": 0,
+      "accession": "0001654954-24-010214",
+      "form": "10-Q",
+      "publicationDate": "2024-08-09",
+      "note": "Actual face statement reports diluted net EPS as nil. Zero represents the disclosed rounded display; the erroneous XBRL weighted-share value is rejected."
+    },
+    {
+      "key": "eps",
+      "periodStart": "2023-01-01",
+      "periodEnd": "2023-06-30",
+      "value": -0.01,
+      "accession": "0001654954-24-010214",
+      "form": "10-Q",
+      "publicationDate": "2024-08-09",
+      "note": "Actual face statement reports this diluted net EPS amount. Erroneous XBRL weighted-share value is rejected; this is not derived by summing or dividing other metrics."
+    },
+    {
+      "key": "eps",
+      "periodStart": "2024-07-01",
+      "periodEnd": "2024-09-30",
+      "value": -0.01,
+      "accession": "0001654954-24-014176",
+      "form": "10-Q",
+      "publicationDate": "2024-11-12",
+      "note": "Actual face statement reports this diluted net EPS amount. Erroneous XBRL weighted-share value is rejected; this is not derived by summing or dividing other metrics."
+    },
+    {
+      "key": "eps",
+      "periodStart": "2023-07-01",
+      "periodEnd": "2023-09-30",
+      "value": -0.01,
+      "accession": "0001654954-24-014176",
+      "form": "10-Q",
+      "publicationDate": "2024-11-12",
+      "note": "Actual face statement reports this diluted net EPS amount. Erroneous XBRL weighted-share value is rejected; this is not derived by summing or dividing other metrics."
+    },
+    {
+      "key": "eps",
+      "periodStart": "2024-01-01",
+      "periodEnd": "2024-09-30",
+      "value": -0.01,
+      "accession": "0001654954-24-014176",
+      "form": "10-Q",
+      "publicationDate": "2024-11-12",
+      "note": "Actual face statement reports this diluted net EPS amount. Erroneous XBRL weighted-share value is rejected; this is not derived by summing or dividing other metrics."
+    },
+    {
+      "key": "eps",
+      "periodStart": "2023-01-01",
+      "periodEnd": "2023-09-30",
+      "value": -0.03,
+      "accession": "0001654954-24-014176",
+      "form": "10-Q",
+      "publicationDate": "2024-11-12",
+      "note": "Actual face statement reports this diluted net EPS amount. Erroneous XBRL weighted-share value is rejected; this is not derived by summing or dividing other metrics."
+    }
+  ],
+  "rejectedEpsAccessions": [
+    "0001654954-21-005709",
+    "0001654954-24-006358",
+    "0001654954-24-010214",
+    "0001654954-24-014176"
+  ],
+  "reviewedSourceUrls": [
+    "https://www.sec.gov/Archives/edgar/data/101538/000165495421005709/uamy_10q.htm",
+    "https://www.sec.gov/Archives/edgar/data/101538/000165495424006358/uamy_10q.htm",
+    "https://www.sec.gov/Archives/edgar/data/101538/000165495424010214/uamy_10q.htm",
+    "https://www.sec.gov/Archives/edgar/data/101538/000165495424014176/uamy_10q.htm"
+  ]
+}

@@ -1,0 +1,262 @@
+/* ========== OFFTAKE / ECOSYSTEM PAGE ==========
+   The page head, then the companies as a ledger: unboxed entries in as many
+   columns as fit, each ruled off by a hairline. Relationship, DoD and offtake
+   are tags; everything else is type. An entry with a link opens it.
+
+   Text is inset 8px (head and entries alike) so it starts on one vertical
+   line; the hairlines run the full width. */
+
+.offtake-page {
+  height: 100%;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+/* Also the Options Flow page's loading state — keep it generic. */
+.offtake-loading {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.offtake-page .loading-pulse {
+  font-size: var(--fs-dense);
+}
+
+/* ---- Ledger ---------------------------------------------------------------- */
+/* No toolbar: the ledger's scroller runs to the panel's top edge, padding
+   the inset back inside. */
+.app-panel-body:has(> .offtake-page) {
+  padding-top: 0;
+}
+
+.offtake-grid {
+  flex: 1;
+  min-height: 0;
+  overflow-x: hidden;
+  overflow-y: auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+  align-content: start;
+  column-gap: 24px;
+  padding-top: var(--panel-pad, 24px);
+  padding-bottom: 16px;
+}
+
+/* Entries in one grid row stretch to the same height, so their hairlines
+   line up across the columns. */
+.offtake-card {
+  position: relative;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 10px 8px 12px;
+  border-bottom: 1px solid var(--line-soft);
+  cursor: default;
+  transition: background-color 0.1s ease;
+}
+
+/* Vertical rules sit in the column gap and clip off the trailing edge. */
+.offtake-card::after {
+  content: "";
+  position: absolute;
+  top: 8px;
+  bottom: 8px;
+  right: -12px;
+  width: 1px;
+  background: var(--line);
+  pointer-events: none;
+}
+
+.offtake-card-link {
+  cursor: pointer;
+}
+
+.offtake-card-link:hover {
+  background: var(--wash-hover);
+}
+
+.offtake-card-hit-area {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+}
+
+.offtake-card-hit-area:focus-visible {
+  outline: 2px solid var(--text-secondary);
+  outline-offset: -2px;
+}
+
+.offtake-notes a {
+  position: relative;
+  z-index: 2;
+}
+
+/* ---- Identity line: ticker, countries, DoD ... market cap ---------------- */
+.offtake-card-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  min-height: 16px;
+}
+
+.offtake-card-head-left {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 2px 6px;
+  min-width: 0;
+}
+
+.offtake-ticker {
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  color: var(--text-primary);
+  white-space: nowrap;
+}
+
+/* An unknown market cap prints its dash faint. A company with no ticker
+   prints nothing in its place. */
+
+.offtake-sep {
+  font-size: var(--fs-dense);
+  color: var(--text-faint);
+}
+
+.offtake-country {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: var(--fs-meta);
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  color: var(--text-tertiary);
+  white-space: nowrap;
+}
+
+.offtake-flag {
+  width: 14px;
+  height: 10px;
+  object-fit: cover;
+  border-radius: 0;
+}
+
+.offtake-dod {
+  --tag: var(--accent-red);
+}
+
+.offtake-mcap {
+  font-size: var(--fs-dense);
+  font-weight: 600;
+  color: var(--text-secondary);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.offtake-mcap.offtake-absent {
+  font-weight: 400;
+  color: var(--text-faint);
+}
+
+/* ---- Body: name, detail lines, tags, relevance --------------------------- */
+.offtake-card-body {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+/* A long name keeps every word: the minerals drop to the next line instead
+   of the name being cut. */
+.offtake-name-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  column-gap: 8px;
+  min-width: 0;
+}
+
+.offtake-name {
+  margin: 0;
+  min-width: 0;
+  font-size: var(--fs-title);
+  font-weight: 600;
+  line-height: 1.35;
+  color: #ceced3;
+  overflow-wrap: break-word;
+}
+
+.offtake-minerals {
+  font-size: var(--fs-dense);
+  color: var(--text-tertiary);
+}
+
+.offtake-details {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+/* `.am-caption` sets the label; a fixed width lines the values up. */
+.offtake-detail-row {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  min-width: 0;
+  font-size: var(--fs-dense);
+  line-height: 1.45;
+}
+
+.offtake-detail-label {
+  flex: 0 0 56px;
+}
+
+.offtake-detail-value {
+  min-width: 0;
+  color: var(--text-secondary);
+  overflow-wrap: break-word;
+}
+
+.offtake-project-value {
+  flex: 1;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.offtake-badges {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px;
+}
+
+/* Relationship tags (`.am-tag`), tinted by what the relationship is. */
+.offtake-rel-badge.confirmed { --tag: var(--accent-green); }
+.offtake-rel-badge.potential { --tag: #a78bfa; }
+.offtake-rel-badge.past { --tag: var(--text-muted); }
+.offtake-rel-badge.target { --tag: #f59e0b; }
+.offtake-rel-badge.competitor { --tag: var(--accent-red); }
+
+/* The offtake value is free text, so a long one wraps inside its tag rather
+   than running out of the entry. */
+.offtake-offtake-badge {
+  height: auto;
+  min-height: 16px;
+  padding-block: 2px;
+  line-height: 1.2;
+  white-space: normal;
+}
+
+.offtake-notes {
+  font-size: var(--fs-dense);
+  line-height: 1.5;
+  color: var(--text-tertiary);
+  overflow-wrap: break-word;
+}
+.offtake-notes a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }

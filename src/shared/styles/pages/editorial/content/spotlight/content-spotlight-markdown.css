@@ -1,0 +1,234 @@
+.content-markdown {
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 18px 20px 28px;
+  color: var(--text-secondary);
+  font-size: 14px;
+  line-height: 1.65;
+  overflow-wrap: anywhere;
+}
+
+.content-markdown > :first-child {
+  margin-top: 0;
+}
+
+.content-markdown > :last-child {
+  margin-bottom: 0;
+}
+
+.content-markdown h1,
+.content-markdown h2,
+.content-markdown h3,
+.content-markdown h4 {
+  margin: 1.35em 0 0.55em;
+  color: var(--text-primary);
+  line-height: 1.25;
+}
+
+.content-markdown h1 {
+  padding-bottom: 0.35em;
+  border-bottom: 1px solid var(--border-color);
+  font-size: 1.7em;
+}
+
+.content-markdown h2 {
+  font-size: 1.4em;
+}
+
+.content-markdown h3 {
+  font-size: 1.17em;
+}
+
+.content-markdown p,
+.content-markdown ul,
+.content-markdown ol,
+.content-markdown blockquote,
+.content-markdown pre,
+.content-markdown table {
+  margin: 0.75em 0;
+}
+
+.content-markdown ul,
+.content-markdown ol {
+  padding-left: 1.6em;
+}
+
+.content-markdown li + li {
+  margin-top: 0.25em;
+}
+
+.content-markdown blockquote {
+  padding: 0.1em 0 0.1em 1em;
+  border-left: 2px solid var(--line-strong);
+  color: var(--text-muted);
+}
+
+.content-markdown code {
+  padding: 0.15em 0.35em;
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  border-radius: 0;
+  background: rgba(255, 255, 255, 0.055);
+  color: #ddd;
+  font-family: var(--font-ui);
+  font-size: 0.88em;
+}
+
+.content-markdown pre {
+  padding: 12px 14px;
+  overflow-x: auto;
+  border: 1px solid var(--border-color);
+  border-radius: 0;
+  background: rgba(0, 0, 0, 0.35);
+}
+
+.content-markdown pre code {
+  padding: 0;
+  border: 0;
+  background: transparent;
+}
+
+.content-markdown a,
+.content-markdown-link {
+  color: var(--accent-link);
+  text-decoration: none;
+  text-decoration-color: var(--accent-link-line);
+  text-underline-offset: 2px;
+  transition: color 0.12s ease, text-decoration-color 0.12s ease;
+}
+
+.content-markdown a:hover {
+  color: var(--accent-link-hover);
+  text-decoration-color: var(--accent-link-hover);
+}
+
+.content-markdown img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 12px auto;
+  border-radius: 0;
+}
+
+.content-markdown table,
+.content-csv-table {
+  width: max-content;
+  min-width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+}
+
+.content-markdown table {
+  display: block;
+  max-width: 100%;
+  overflow-x: auto;
+}
+
+.content-markdown th,
+.content-markdown td,
+.content-csv-table th,
+.content-csv-table td {
+  padding: 6px 8px;
+  border-right: 1px solid var(--border-color);
+  border-bottom: 1px solid var(--border-color);
+  text-align: left;
+  vertical-align: top;
+}
+
+.content-markdown th,
+.content-csv-table th {
+  color: var(--text-primary);
+  background: #1b1b1b;
+  font-weight: 600;
+}
+
+.content-csv-scroll {
+  min-height: 0;
+  flex: 1;
+  overflow: auto;
+}
+
+.content-csv-table {
+  color: var(--text-secondary);
+  font-family: var(--font-ui);
+  font-size: var(--fs-dense);
+  line-height: 1.4;
+  font-variant-numeric: tabular-nums;
+}
+
+.content-csv-table th {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  white-space: nowrap;
+}
+
+.content-csv-table td {
+  max-width: 320px;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.content-csv-table tr:nth-child(even) td {
+  background: rgba(255, 255, 255, 0.018);
+}
+
+/* the card's thumbnail of a CSV: the same view, shrunk */
+.content-file-view-compact .content-file-heading {
+  min-height: 24px;
+  padding: 0 8px;
+  gap: 6px;
+}
+
+.content-file-view-compact .content-file-kind {
+  height: 14px;
+  min-width: 26px;
+  padding: 0 4px;
+}
+
+.content-file-view-compact .content-file-name {
+  font-size: var(--fs-meta);
+}
+
+.content-file-view-compact .content-file-body {
+  overflow: hidden;
+}
+
+.content-file-view-compact .content-csv-scroll {
+  overflow: hidden;
+}
+
+.content-file-view-compact .content-csv-table {
+  font-size: var(--fs-caption);
+  line-height: 1.25;
+}
+
+.content-file-view-compact .content-csv-table th,
+.content-file-view-compact .content-csv-table td {
+  max-width: 94px;
+  padding: 4px 5px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.content-file-view-compact .content-file-limit {
+  padding: 4px 6px;
+  font-size: var(--fs-caption);
+}
+
+.content-spotlight-editor {
+  padding: 0;
+  gap: 0;
+  overflow: hidden;
+}
+
+.content-spotlight-editor .content-idea-body {
+  padding: 0;
+}
+
+.content-editor-desc {
+  flex: 1;
+  min-height: 80px;
+  resize: none;
+}

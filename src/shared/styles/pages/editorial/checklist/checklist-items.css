@@ -1,0 +1,181 @@
+/* ───── Items ───── */
+.checklist-items {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.checklist-item {
+  transition: background-color 0.1s ease;
+}
+
+.checklist-item:hover {
+  background-color: var(--wash-hover);
+}
+
+/* The row is an antd Checkbox; its wrapper is the label the list always had,
+   and the box it draws is dressed by the rules below. */
+.checklist-item-label {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  min-height: 26px;
+  padding: 0 4px;
+  cursor: pointer;
+  user-select: none;
+  margin: 0;
+  font-size: inherit;
+  line-height: inherit;
+  color: inherit;
+}
+
+/* antd appends a zero-width nbsp pseudo to its wrapper. In this flex row that
+   pseudo still carries a 16px strut and stretches every row by ~5px. */
+.checklist-item-label::after {
+  content: none;
+}
+
+.checklist-item-label .ant-checkbox {
+  width: 14px;
+  height: 14px;
+  flex-shrink: 0;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  border-radius: 0;
+  background-color: var(--bg-input);
+  transition: border-color 0.12s ease, background-color 0.12s ease;
+}
+
+.checklist-item-label .ant-checkbox-input {
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+/* antd wraps the row text in a span of its own. Left alone that span brings a
+   16px strut from the page font and makes every row ~5px taller, so it is a
+   flex box that takes its height from the text inside it instead. */
+.checklist-item-label .ant-checkbox-label {
+  padding: 0;
+  display: flex;
+  align-items: center;
+  flex: 1;
+  min-width: 0;
+}
+
+.checklist-item-label:hover .ant-checkbox {
+  border-color: var(--accent-red);
+}
+
+.checklist-item-label .ant-checkbox-checked,
+.checklist-item-label:hover .ant-checkbox-checked {
+  background-color: var(--accent-green);
+  border-color: var(--accent-green);
+}
+
+/* antd draws the tick on the box's ::after; sized for the 14px box and hidden
+   until the box is checked. */
+.checklist-item-label .ant-checkbox::after {
+  content: "";
+  position: absolute;
+  inset-inline-start: 4px;
+  top: 1px;
+  width: 4px;
+  height: 8px;
+  border: solid #000;
+  border-width: 0 2px 2px 0;
+  border-radius: 0;
+  background: none;
+  transform: rotate(45deg);
+  opacity: 0;
+  transition: none;
+  animation: none;
+}
+
+.checklist-item-label .ant-checkbox-checked::after {
+  opacity: 1;
+}
+
+.checklist-item-text {
+  font-size: var(--fs-body);
+  color: var(--text-secondary);
+  line-height: 1.4;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.checklist-item.checked .checklist-item-text {
+  color: var(--text-muted);
+  text-decoration: line-through;
+  text-decoration-color: var(--text-faint);
+}
+
+.checklist-settings-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 22px;
+  height: 22px;
+  padding: 0;
+  border: none;
+  border-radius: 0;
+  background: none;
+  color: var(--text-muted);
+  cursor: pointer;
+  transition: color 0.12s ease, background-color 0.12s ease;
+}
+
+.checklist-settings-btn:hover {
+  color: var(--text-primary);
+  background-color: var(--wash-hover);
+}
+
+.checklist-settings-btn svg {
+  width: 13px;
+  height: 13px;
+}
+
+/* ───── Recurring section ───── */
+.tier-recurring {
+  border-top: 1px solid var(--line-soft);
+  padding-top: 12px;
+}
+
+.checklist-item-tags {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  margin-left: auto;
+  padding-left: 6px;
+  flex-shrink: 0;
+}
+
+.checklist-cadence-badge {
+  display: inline-flex;
+  align-items: center;
+  height: 14px;
+  padding: 0 4px;
+  font-size: var(--fs-caption);
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  line-height: 1;
+  color: var(--text-tertiary);
+  border: 1px solid var(--line);
+  border-radius: 0;
+  font-variant-numeric: tabular-nums;
+}
+
+.checklist-tier-chip {
+  font-size: var(--fs-caption);
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  color: var(--text-muted);
+  text-transform: uppercase;
+}
+
+/* A finished floating item sinks and dims but stays visible so it can be undone. */
+.tier-recurring .checklist-item.checked {
+  opacity: 0.5;
+}

@@ -1,0 +1,139 @@
+/* ─── Spotlight icon rail ───────────────────────────────────── */
+
+.content-spotlight-rail {
+  position: absolute;
+  left: calc(100% + 12px);
+  top: 50%;
+  transform: translateY(-50%);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  pointer-events: none;
+}
+
+@keyframes content-rail-in {
+  from {
+    opacity: 0;
+    transform: translateX(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.content-rail-btn {
+  position: relative;
+  width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--surface-raised);
+  border: 1px solid var(--line);
+  border-radius: 0;
+  color: var(--text-secondary);
+  cursor: pointer;
+  opacity: 0;
+  transition: border-color 0.12s ease, color 0.12s ease, background-color 0.12s ease, opacity 0.25s ease;
+}
+
+/* only the buttons take clicks — gaps between them fall through to the backdrop's close */
+.content-spotlight-rail.visible .content-rail-btn {
+  opacity: 1;
+  pointer-events: auto;
+  animation: content-rail-in 0.28s cubic-bezier(0.22, 1, 0.36, 1) backwards;
+}
+
+/* staggered entrance, top to bottom */
+.content-spotlight-rail.visible .content-rail-btn:nth-child(1) {
+  animation-delay: 0.16s;
+}
+.content-spotlight-rail.visible .content-rail-btn:nth-child(2) {
+  animation-delay: 0.22s;
+}
+.content-spotlight-rail.visible .content-rail-btn:nth-child(3) {
+  animation-delay: 0.28s;
+}
+.content-spotlight-rail.visible .content-rail-btn:nth-child(4) {
+  animation-delay: 0.34s;
+}
+.content-spotlight-rail.visible .content-rail-btn:nth-child(5) {
+  animation-delay: 0.4s;
+}
+.content-spotlight-rail.visible .content-rail-btn:nth-child(6) {
+  animation-delay: 0.46s;
+}
+.content-spotlight-rail.visible .content-rail-btn:nth-child(7) {
+  animation-delay: 0.52s;
+}
+
+/* published state: a green check when public, a muted ringed slash when private */
+.content-spotlight-rail.visible .content-rail-btn.content-rail-public {
+  border-color: var(--accent-green-dim);
+  color: var(--accent-green);
+}
+.content-spotlight-rail.visible .content-rail-btn.content-rail-private {
+  color: var(--text-muted);
+}
+.content-spotlight-rail.visible .content-rail-btn.content-rail-public:hover {
+  border-color: var(--accent-green);
+}
+
+.content-rail-btn:hover {
+  border-color: var(--line-strong);
+  background: var(--bg-container-hover);
+  color: var(--text-primary);
+}
+
+.content-spotlight-rail.visible .content-rail-btn:disabled {
+  opacity: 0.4;
+  cursor: default;
+  pointer-events: none; /* no hover state or tooltip on a dead button */
+}
+
+/* hover tooltip to the right of each icon, drawn like the app's other tooltips */
+.content-rail-btn::after {
+  content: attr(data-tip);
+  position: absolute;
+  left: calc(100% + 8px);
+  top: 50%;
+  transform: translateY(-50%) translateX(-4px);
+  padding: 5px 8px;
+  border: 1px solid var(--line-strong);
+  border-radius: 0;
+  background: var(--surface-raised);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.6);
+  color: var(--text-secondary);
+  font-size: var(--fs-dense);
+  font-weight: 400;
+  line-height: 1.4;
+  white-space: nowrap;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.12s ease, transform 0.12s ease;
+}
+
+.content-rail-btn:hover::after {
+  opacity: 1;
+  transform: translateY(-50%) translateX(0);
+}
+
+/* Save: the committing action, filled like .am-btn-primary (light, not red or green) */
+.content-rail-primary {
+  background: var(--text-primary);
+  border-color: var(--text-primary);
+  color: #0a0a0a;
+}
+
+.content-rail-primary:hover:not(:disabled) {
+  background: #ffffff;
+  border-color: #ffffff;
+  color: #000000;
+}
+
+.content-rail-delete:hover {
+  border-color: var(--accent-red);
+  background: var(--wash-accent);
+  color: var(--accent-red);
+}

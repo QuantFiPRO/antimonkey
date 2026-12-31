@@ -1,0 +1,162 @@
+/* Antimonkey - Dark Dashboard Theme */
+
+/*
+ * Cascade layers, lowest priority first.
+ *
+ *   reset       - the universal element reset below
+ *   antd        - every Ant Design rule (emitted by StyleProvider layer)
+ *   antd-bridge - Antimonkey corrections to antd (styles/antd-bridge.css)
+ *   <none>      - all other Antimonkey CSS, unlayered and therefore winning
+ *
+ * Unlayered CSS beats layered CSS whatever its specificity, so Antimonkey's
+ * own rules stay in charge of geometry and colour while antd owns the parts
+ * the app never styled. The reset has to sit *below* antd or `* { padding: 0 }`
+ * would strip the padding out of every antd popup. This statement must come
+ * before any layered rule, so base.css is imported first.
+ */
+@layer reset, antd, antd-bridge;
+
+@font-face {
+  font-family: "Black Ops One";
+  src: url("../../../assets/fonts/BlackOpsOne-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  /* ---- Surfaces ---------------------------------------------------------- */
+  --bg-primary: #000000;
+  --bg-secondary: #0a0a0a;
+  --bg-sidebar: #0d0d0d;
+  --bg-container: #111111;
+  --bg-container-hover: #161616;
+  --bg-input: #0a0a0a;
+  /* The persistent frame (left rail, gutters, right rail) is one charcoal
+     surface, a step lighter than the page, so the content panel inset into it
+     reads as the layer in front. */
+  --surface-shell: #111111;
+  /* The inset content panel: the page's own black, so every page keeps the
+     ground it was designed on. */
+  --surface-panel: var(--bg-primary);
+  /* A content pane that has to sit on something darker than the starfield. */
+  --surface-pane: rgba(8, 8, 8, 0.82);
+  /* Anything floating above the page: menus, popovers, tooltips, modals. */
+  --surface-raised: #0f0f0f;
+  --surface-overlay: rgba(0, 0, 0, 0.66);
+
+  /* ---- Accents ----------------------------------------------------------- */
+  --accent-red: #C80000;
+  --accent-red-hover: #a00000;
+  --accent-green: #34d399;
+  --accent-amber: #eab308;
+  /* Links and interactive chrome. Deliberately cool: red and green carry data meaning
+     in this app (up/down, amplify/investigate), so anything merely clickable stays out
+     of that range instead of reading as a signal. */
+  --accent-link: #72b6e3;
+  --accent-link-hover: #a6d6f5;
+  --accent-link-line: rgba(114, 182, 227, 0.4);
+  --accent-link-edge: rgba(114, 182, 227, 0.32);
+  --accent-link-wash: rgba(114, 182, 227, 0.09);
+  --accent-link-glow: rgba(114, 182, 227, 0.16);
+  --accent-green-dim: #34d39944;
+  --accent-red-dim: #c8000044;
+
+  /* ---- Text ramp ----------------------------------------------------------
+     primary   values, titles, the thing the row is about
+     secondary body copy and ordinary cell values
+     tertiary  metadata that still has to be read (timestamps, section titles)
+     muted     labels, captions, inactive controls
+     faint     absent values, disabled, the dash in an empty cell           */
+  --text-primary: #e8e8e8;
+  --text-secondary: #C7C7C7;
+  --text-tertiary: #9a9a9a;
+  --text-muted: #767676;
+  --text-faint: #4a4a4a;
+
+  /* ---- Lines --------------------------------------------------------------
+     Solid greys for chrome drawn on the black page; translucent whites for
+     rules drawn over a surface of any shade. */
+  --border-color: #1e1e1e;
+  --border-subtle: #161616;
+  --line: rgba(255, 255, 255, 0.08);
+  --line-soft: rgba(255, 255, 255, 0.05);
+  --line-strong: rgba(255, 255, 255, 0.14);
+
+  /* ---- Interaction washes -------------------------------------------------
+     Hover and selection are neutral. Red marks "you are here" (a tab's
+     underline, the current page's nav icon, the focus ring); red and green
+     fills stay reserved for what the data says. */
+  --wash-hover: rgba(255, 255, 255, 0.04);
+  --wash-press: rgba(255, 255, 255, 0.065);
+  --wash-selected: rgba(255, 255, 255, 0.075);
+  --wash-accent: rgba(200, 0, 0, 0.14);
+  --focus-ring: #f01414;   /* the brighter step of the red ramp (Historical) */
+
+  /* ---- Type ---------------------------------------------------------------
+     Segoe UI only has 400 / 600 / 700 / 900 on Windows: 500 renders Regular,
+     650 renders Bold and anything from 750 up renders Black. Use 400, 600 and
+     700. Its digits are already tabular. */
+  --font-ui: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  --fs-caption: 9px;   /* uppercase captions: column heads, stat labels */
+  --fs-meta: 10px;     /* chips, tags, secondary metadata */
+  --fs-dense: 11px;    /* dense rows, toolbar controls */
+  --fs-body: 12px;     /* default body, inputs, menu items */
+  --fs-title: 13px;    /* row titles, modal titles */
+  --fs-page: 15px;     /* page titles */
+  --tracking-caps: 0.07em;
+
+  /* ---- Geometry ------------------------------------------------------------ */
+  --ctl-h: 24px;       /* toolbar buttons, tabs, toggles, compact inputs */
+  --ctl-h-sm: 20px;    /* segmented items inside a track, inline actions */
+  --ctl-h-lg: 28px;    /* form inputs and modal actions */
+  --row-h: 28px;       /* a dense list or table row */
+  --sidebar-width: 240px;
+  /* The inset shell: the gutter between the content panel and the frame, and
+     the height of the panel's page toolbar. */
+  --panel-gutter: 8px;
+  --toolbar-h: 44px;
+}
+
+@layer reset {
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+}
+
+html, body, #root {
+  height: 100%;
+  width: 100%;
+  overflow: hidden;
+}
+
+body {
+  font-family: var(--font-ui);
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+}
+
+/*
+ * Form controls do not inherit the page font, so before the Ant Design work
+ * every hand-rolled button rendered in the browser default (Arial) while the
+ * text around it rendered in Segoe UI. Antd gives its own controls the app
+ * font; this makes the remaining native ones agree rather than leaving the two
+ * families mixed.
+ */
+button, input, select, textarea {
+  font-family: inherit;
+}
+
+/*
+ * Keyboard focus. The app draws no ring on a mouse click (antd's outline is
+ * zeroed in the theme), but a control reached with Tab gets one hairline of
+ * red on its inside edge, so it never shifts the layout or bleeds into a
+ * neighbour. Zero specificity: any surface that styles its own focus wins.
+ */
+:where(button, a[href], summary, [role="button"], [role="tab"], [tabindex]:not([tabindex="-1"])):focus-visible {
+  outline: 1px solid var(--focus-ring);
+  outline-offset: -1px;
+}
+

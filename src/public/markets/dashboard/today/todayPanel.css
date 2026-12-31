@@ -1,0 +1,157 @@
+/* ---- Today: phone readouts under the dashboard chart ----
+   The chart is the page; this only adds what the chart cannot show. Flat on
+   the same black as the chart (no pane, no frame), square, hairline
+   divisions. Each readout is one label, one figure with its qualifier on the
+   same line, and one picture; both pictures start on the same line. */
+.today-panel {
+  --ti-ink: rgba(255, 255, 255, 0.22);
+  --ti-ink-strong: rgba(255, 255, 255, 0.5);
+  flex: none;
+  display: flex;
+  flex-direction: column;
+  font-variant-numeric: tabular-nums;
+}
+
+.today-pair { display: flex; }
+
+.today-module {
+  flex: 1 1 0;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  padding: 12px 0;
+}
+
+.today-module + .today-module { padding-left: 14px; border-left: 1px solid var(--line-soft); }
+.today-module:first-child:not(:last-child) { padding-right: 14px; }
+
+.today-caption {
+  font-size: var(--fs-meta);
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+.today-figure {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+  margin: 6px 0 10px;
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: -0.02em;
+  color: var(--text-primary);
+  white-space: nowrap;
+}
+
+.today-figure small {
+  font-size: var(--fs-dense);
+  font-weight: 400;
+  letter-spacing: 0;
+  color: var(--text-tertiary);
+}
+
+/* ---- Volume: 30 sessions, today last and lit, average dashed ---- */
+.ti-bars {
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  gap: 1px;
+  height: 28px;
+  border-bottom: 1px solid var(--ti-ink-strong);
+}
+
+.ti-bars > span {
+  flex: 1 1 0;
+  min-width: 0;
+  background: rgba(255, 255, 255, 0.2);
+  transform-origin: bottom;
+}
+
+.ti-bars > span[data-today] { flex-grow: 2; background: var(--text-primary); }
+.ti-bars > span[data-today][data-tone="up"] { background: var(--accent-green); }
+.ti-bars > span[data-today][data-tone="down"] { background: var(--accent-red); }
+
+.ti-bars-average {
+  position: absolute;
+  left: 0;
+  right: 0;
+  border-top: 1px dashed rgba(255, 255, 255, 0.55);
+}
+
+/* ---- 52 week: ten graduations, the price as a needle ---- */
+.ti-year-scale {
+  position: relative;
+  height: 28px;
+  border-bottom: 1px solid var(--ti-ink-strong);
+}
+
+.ti-tick {
+  position: absolute;
+  bottom: 0;
+  width: 1px;
+  height: 5px;
+  background: var(--ti-ink);
+  transform: translateX(-50%);
+}
+
+.ti-tick[data-major] { height: 10px; background: var(--ti-ink-strong); }
+
+.ti-year-fill {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  height: 100%;
+  background: linear-gradient(to top, rgba(255, 255, 255, 0.12), rgba(255, 255, 255, 0));
+  transform-origin: left;
+}
+
+.ti-needle {
+  position: absolute;
+  top: 0;
+  bottom: -4px;
+  width: 2px;
+  background: var(--text-primary);
+  transform: translateX(-50%);
+}
+
+.ti-year-ends {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 5px;
+  font-size: var(--fs-meta);
+  color: var(--text-muted);
+}
+
+/* ---- Earnings and size: dates and amounts, not positions ---- */
+.today-strip {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding-top: 10px;
+  border-top: 1px solid var(--line-soft);
+  font-size: var(--fs-body);
+  color: var(--text-secondary);
+  white-space: nowrap;
+}
+
+.today-strip-item { display: inline-flex; align-items: baseline; gap: 6px; min-width: 0; }
+.today-when { font-weight: 600; color: var(--text-primary); }
+
+/* The panel sits closer under the chart than the desktop grid gap. */
+@media (max-width: 760px) {
+  .main-grid:has(> .today-panel) { gap: 4px; }
+}
+
+/* ---- Arrival: bars rise in sequence and the needle settles, once ---- */
+@media (prefers-reduced-motion: no-preference) {
+  .ti-bars > span { animation: ti-rise 420ms cubic-bezier(0.2, 0, 0, 1) backwards; }
+  .ti-year-fill { animation: ti-draw 620ms 200ms cubic-bezier(0.2, 0, 0, 1) backwards; }
+  .ti-needle { animation: ti-drop 380ms 260ms cubic-bezier(0.2, 0, 0, 1) backwards; }
+}
+
+@keyframes ti-rise { from { transform: scaleY(0); } }
+@keyframes ti-draw { from { transform: scaleX(0); } }
+@keyframes ti-drop { from { opacity: 0; transform: translate(-50%, -6px); } }

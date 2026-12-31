@@ -1,0 +1,167 @@
+/* ---- Playback: one bottom band, status card | media controls | view control, on one baseline ---- */
+.foundry-page { --dock-w: min(1040px, calc(100% - 184px)); --dock-h: 62px; --dock-bottom: 16px; --nav-size: 62px; }
+.foundry-bottom { display: contents; }
+.foundry-status:empty { display: none; }
+.foundry-dock { position: absolute; z-index: 4; left: 0; right: 0; bottom: var(--dock-bottom); width: var(--dock-w); margin: 0 auto; display: flex; flex-direction: column; gap: 8px; pointer-events: none; container: foundry-dock / inline-size; }
+.foundry-dock > * { pointer-events: auto; }
+.foundry-controls { box-sizing: border-box; display: flex; align-items: center; height: var(--dock-h); padding: 0 18px 0 12px; background: var(--f-panel); border: 1px solid var(--f-line); backdrop-filter: blur(18px) saturate(0.8); box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35); }
+.foundry-playbar { flex: 1; min-width: 0; display: grid; grid-template-columns: auto auto 1px auto minmax(0, 1fr) 1px auto auto; align-items: center; column-gap: 14px; }
+.foundry-rule { width: 1px; height: 28px; background: var(--f-line); }
+.foundry-transport { display: flex; align-items: center; gap: 4px; }
+.foundry-transport button { display: grid; place-items: center; width: 34px; height: 34px; padding: 0; border: 1px solid var(--f-line); background: rgba(255, 255, 255, 0.03); color: var(--f-ink); transition: color 120ms ease, background-color 120ms ease, transform 120ms ease; }
+.foundry-transport button:hover { border-color: rgba(240, 20, 20, 0.55); }
+.foundry-transport button:disabled { opacity: 0.4; cursor: wait; }
+.foundry-transport .foundry-step { border-color: transparent; background: transparent; color: var(--f-dim); }
+.foundry-transport .foundry-step:hover:not(:disabled) { color: var(--f-ink); background: rgba(255, 255, 255, 0.07); border-color: transparent; }
+.foundry-transport .foundry-step:active:not(:disabled) { transform: scale(0.94); }
+.foundry-skip-icon { display: block; }
+.foundry-skip-icon text { font-family: inherit; letter-spacing: -0.02em; }
+.foundry-restart { display: grid; place-items: center; width: 28px; height: 28px; padding: 0; border: 1px solid transparent; background: transparent; color: var(--f-dim); transition: color 120ms ease, background-color 120ms ease; }
+.foundry-restart:hover { color: var(--f-ink); background: rgba(255, 255, 255, 0.07); }
+.foundry-date { display: flex; flex-direction: column; gap: 2px; min-width: 104px; }
+.foundry-date strong { font-size: 15.5px; font-weight: 600; font-variant-numeric: tabular-nums; letter-spacing: 0.01em; white-space: nowrap; }
+.foundry-date small { font-size: 8.5px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--f-faint); white-space: nowrap; }
+.foundry-timeline { position: relative; height: 46px; min-width: 0; }
+.foundry-months { position: absolute; inset: 0 0 auto; height: 12px; pointer-events: none; }
+.foundry-months span { position: absolute; top: 0; height: 30px; padding-left: 3px; border-left: 1px solid rgba(170, 186, 160, 0.16); font-size: 8.5px; letter-spacing: 0.08em; text-transform: uppercase; white-space: nowrap; color: var(--f-faint); }
+/* A quarter whose label would collide keeps a short rule only. */
+.foundry-months span.is-quiet { top: 9px; height: 6px; border-left-color: rgba(170, 186, 160, 0.2); }
+.foundry-track { position: absolute; top: 14px; left: 0; right: 0; height: 14px; background: linear-gradient(transparent 6px, rgba(150, 170, 140, 0.32) 6px 8px, transparent 8px); }
+.foundry-track-fill { position: absolute; top: 6px; left: 0; height: 2px; background: var(--f-accent); pointer-events: none; }
+.foundry-track input { position: absolute; inset: 0; width: 100%; height: 14px; margin: 0; appearance: none; background: transparent; cursor: pointer; }
+.foundry-track input::-webkit-slider-thumb { appearance: none; width: 12px; height: 12px; background: #f1f1f1; border: 2px solid #1a231d; }
+.foundry-track input::-moz-range-thumb { width: 10px; height: 10px; background: #f1f1f1; border: 2px solid #1a231d; border-radius: 0; }
+.foundry-track input::-moz-range-track { background: transparent; }
+.foundry-markers { position: absolute; top: 31px; left: 0; right: 0; height: 14px; }
+.foundry-span { position: absolute; top: 2px; height: 7px; opacity: 0.75; pointer-events: none; }
+.foundry-span.is-facility { background: repeating-linear-gradient(135deg, var(--f-facility) 0 2px, transparent 2px 5px); }
+.foundry-span.is-material { background: repeating-linear-gradient(135deg, var(--f-material) 0 2px, transparent 2px 5px); }
+.foundry-span.is-accounting { background: repeating-linear-gradient(135deg, var(--f-accounting) 0 2px, transparent 2px 5px); }
+.foundry-marker { position: absolute; top: 1px; width: 9px; height: 9px; padding: 0; transform: translateX(-50%) rotate(45deg); border: 1px solid #0d1310; }
+.foundry-marker.is-facility { background: var(--f-facility); }
+.foundry-marker.is-material { background: var(--f-material); }
+.foundry-marker.is-accounting { background: var(--f-accounting); }
+.foundry-marker.is-uncertain { background: #121b15; border-width: 2px; }
+.foundry-marker.is-uncertain.is-facility { border-color: var(--f-facility); }
+.foundry-marker.is-uncertain.is-material { border-color: var(--f-material); }
+.foundry-marker.is-uncertain.is-accounting { border-color: var(--f-accounting); }
+.foundry-marker:hover, .foundry-marker:focus-visible { transform: translateX(-50%) rotate(45deg) scale(1.35); z-index: 1; }
+.foundry-marker-tooltip { position: absolute; z-index: 5; bottom: 50px; transform: translateX(-50%); display: flex; flex-direction: column; gap: 3px; width: max-content; max-width: 240px; padding: 8px 11px; background: rgba(6, 11, 8, 0.96); border: 1px solid var(--f-line); font-size: 10px; pointer-events: none; }
+.foundry-marker-tooltip span { color: var(--f-dim); }
+.foundry-speed { display: flex; border: 1px solid var(--f-line); }
+.foundry-speed button { padding: 4px 7px; border: 0; background: none; color: var(--f-dim); font-size: 10px; font-variant-numeric: tabular-nums; }
+.foundry-speed button[aria-checked="true"] { background: var(--f-accent); color: #141b16; }
+/* Phone-only speed control; foundry-responsive.css shows it in place of the four-button group. */
+.foundry-speed-cycle { display: none; place-items: center; min-width: 36px; height: 26px; padding: 0 8px; border: 0; border-radius: 7px; background: #ffffff10; color: var(--f-ink); font-size: 11px; font-weight: 600; font-variant-numeric: tabular-nums; }
+.foundry-speed-cycle:active { background: #ffffff1c; }
+/* ---- Panel-width breakpoints ---- */
+@container foundry (width < 1000px) {
+  .foundry-site small { display: none; }
+  .foundry-schematic-facts { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@container foundry (width < 820px) {
+  .foundry-top { grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 6px; left: 12px; right: 12px; }
+  .foundry-site, .foundry-compass, .foundry-routes-caption { display: none; }
+  .foundry-top-end { justify-self: end; min-width: 0; }
+  .foundry-routes { min-width: 0; overflow-x: auto; scrollbar-width: thin; }
+  .foundry-route { flex: 0 0 auto; padding-inline: 7px; gap: 4px; }
+  .foundry-inspector { top: 66px; }
+}
+@container foundry (width < 620px) {
+  .foundry-route { padding: 0 9px 0 8px; font-size: 10.5px; }
+  .foundry-schematic { top: 46%; padding: 10px; }
+  .foundry-mill-steps { flex-wrap: wrap; }
+}
+@container foundry (height < 600px) {
+  .foundry-toast p { display: none; }
+
+}
+@media (max-width: 760px) {
+}
+@media (prefers-reduced-motion: reduce) { .foundry-page *, .foundry-page *::after, .foundry-toolbar * { scroll-behavior: auto; animation: none !important; transition: none !important; } }
+
+/* Centred without a transform (the reveal animation owns transform): auto margins. */
+.foundry-controls { border-radius: 14px; background: linear-gradient(125deg, rgba(12,18,15,.9), rgba(6,11,9,.78)); border-color: rgba(200,218,197,.2); box-shadow: 0 16px 45px #0006, inset 0 1px 0 #ffffff0a; }
+.foundry-transport button { border-radius: 50%; }
+.foundry-play { width: 42px !important; height: 42px !important; margin: 0 2px; background: #d5ddce !important; color: #172019 !important; box-shadow: 0 4px 14px rgba(0, 0, 0, 0.35); }
+.foundry-play:hover:not(:disabled) { background: #e6ece0 !important; }
+.foundry-speed { border: 0; border-radius: 7px; overflow: hidden; background: #ffffff08; }
+.foundry-speed button[aria-checked="true"] { background: #d4dccb; }
+.foundry-track input::-webkit-slider-thumb { border-radius: 50%; box-shadow: 0 0 10px rgba(240, 20, 20, 0.45); }
+.foundry-track input::-moz-range-thumb { border-radius: 50%; }
+.foundry-top { align-items: start; }
+.foundry-routes { justify-self: start; }
+/* Minor status (construction phase, DLA deliveries): cards on the dock's baseline at the dock's
+   height and corner, so the bottom band reads as one control area. */
+.foundry-status { position: absolute; z-index: 4; left: 16px; bottom: var(--dock-bottom); height: var(--dock-h); display: flex; align-items: stretch; gap: 8px; pointer-events: none; }
+.foundry-status > * { box-sizing: border-box; display: flex; flex-direction: column; justify-content: center; gap: 3px; min-width: 150px; margin: 0; padding: 0 16px; pointer-events: auto;
+  border: 1px solid rgba(200, 218, 197, 0.2); border-radius: 14px; background: linear-gradient(125deg, rgba(12, 18, 15, 0.9), rgba(6, 11, 9, 0.78)); backdrop-filter: blur(18px) saturate(0.8); box-shadow: 0 16px 45px #0006, inset 0 1px 0 #ffffff0a; }
+.foundry-deliveries span { color: #8fa5ac; font-size: 8.5px; text-transform: uppercase; letter-spacing: .14em; white-space: nowrap; }
+.foundry-deliveries p { display: flex; align-items: baseline; gap: 10px; margin: 0; white-space: nowrap; }
+.foundry-deliveries strong { color: #c2d6df; font-size: 15px; font-weight: 600; font-variant-numeric: tabular-nums; }
+.foundry-deliveries small { color: #8b9993; font-size: 10px; font-variant-numeric: tabular-nums; }
+/* Minimized, the pill and the cards keep the one-row height at every width. */
+.foundry-dock.is-minimized { --dock-h: 62px; container-type: normal; }
+@container foundry (width < 820px) {
+  .foundry-page > * { --dock-w: calc(100% - 24px); --dock-bottom: 12px; }
+  .foundry-orbit { width: 24px; height: 48px; margin-top: -24px; }
+}
+
+/* ---- View control: one compact dial on the dock's baseline (a north-up map of the eight viewpoints) ---- */
+.foundry-nav { position: absolute; z-index: 4; right: 16px; bottom: var(--dock-bottom); width: var(--nav-size); height: var(--nav-size); }
+/* The dial is drawn in SVG (a round face needs no CSS corner); its shadow follows the circle. */
+.foundry-nav-dial { --camera: 60.8deg; position: absolute; inset: 0; display: block; overflow: visible; pointer-events: none; filter: drop-shadow(0 10px 18px rgba(0, 0, 0, 0.45)); }
+.foundry-nav-face { stroke: rgba(200, 218, 197, 0.22); stroke-width: 1; }
+.foundry-nav-tick { stroke: rgba(200, 218, 197, 0.34); stroke-width: 1.2; stroke-linecap: round; }
+.foundry-nav-tick.is-active { stroke: rgba(230, 236, 224, 0.8); }
+.foundry-nav-camera { fill: #f1f4ee; transform: rotate(var(--camera)); transform-origin: 31px 31px; }
+.foundry-nav-north { fill: rgba(200, 218, 197, 0.6); font-size: 6.8px; font-weight: 700; letter-spacing: 0.04em; }
+.foundry-nav-target { fill: none; stroke: var(--f-dim); stroke-width: 1.2; transition: stroke 120ms ease; }
+.foundry-nav-step, .foundry-nav-reset { position: absolute; display: grid; place-items: center; padding: 0; border: 0; background: transparent; color: var(--f-dim); transition: color 120ms ease; }
+.foundry-nav-step { width: 20px; height: 20px; }
+.foundry-nav-step:hover, .foundry-nav-step:focus-visible { color: var(--f-ink); }
+.foundry-nav-step.is-up { left: 21px; top: 9px; }
+.foundry-nav-step.is-down { left: 21px; bottom: 9px; }
+.foundry-nav-step.is-left { top: 21px; left: 9px; }
+.foundry-nav-step.is-right { top: 21px; right: 9px; }
+.foundry-nav-reset { left: 24px; top: 24px; width: 14px; height: 14px; }
+.foundry-nav:has(.foundry-nav-reset:hover) .foundry-nav-target, .foundry-nav:has(.foundry-nav-reset:focus-visible) .foundry-nav-target { stroke: var(--f-ink); }
+
+/* ---- Minimize: the controls never hide on a timer; the reader folds them ---- */
+.foundry-minimize, .foundry-mini-restore { display: grid; place-items: center; width: 28px; height: 28px; padding: 0; border: 1px solid transparent; background: transparent; color: var(--f-dim); transition: color 120ms ease, background-color 120ms ease; }
+.foundry-minimize:hover, .foundry-mini-restore:hover { color: var(--f-ink); background: rgba(255, 255, 255, 0.07); }
+.foundry-dock.is-minimized { left: auto; right: 16px; width: auto; margin: 0; }
+.foundry-page.has-nav .foundry-dock.is-minimized { right: calc(16px + var(--nav-size) + 10px); }
+.foundry-mini { display: flex; align-items: center; gap: 12px; padding: 0 10px 0 10px; }
+.foundry-mini-forecast { font-size: 8.5px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--f-accent); }
+.foundry-mini strong { font-size: 13px; font-weight: 600; font-variant-numeric: tabular-nums; letter-spacing: 0.02em; }
+
+/* ---- Company capacity readout: on the shop roof below the hall; label, TPM, TPY stacked ---- */
+.foundry-capacity {
+  position: absolute; z-index: 1; transform: translate(-50%, -50%);
+  display: flex; flex-direction: column; align-items: center; gap: 1px; padding: 4px 9px 5px; white-space: nowrap; text-align: center;
+  background: rgba(8, 13, 10, 0.78); border: 1px solid var(--f-line);
+  font-size: 10px; line-height: 14px; color: var(--f-ink); pointer-events: auto; cursor: help;
+}
+.foundry-capacity span { font-size: 8.5px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--f-faint); }
+.foundry-capacity strong { font-weight: 600; font-variant-numeric: tabular-nums; letter-spacing: 0.02em; }
+.foundry-capacity.is-projected { border-style: dashed; }
+.foundry-capacity.is-pinned { transform: translate(-50%, calc(-100% - 22px)); padding: 4px 8px 5px; background: rgba(8, 13, 10, 0.72); backdrop-filter: blur(10px); }
+.foundry-capacity.is-pinned::after { content: ""; position: absolute; left: 50%; top: 100%; width: 1px; height: 21px; background: rgba(214, 222, 210, 0.42); }
+.foundry-capacity.is-pinned::before { content: ""; position: absolute; left: calc(50% - 2px); top: calc(100% + 19px); width: 5px; height: 5px; background: rgba(214, 222, 210, 0.75); }
+.foundry-capacity.is-projected strong { color: var(--f-dim); }
+
+/* ---- Forecast: past the last reported day, everything reads as planned ---- */
+/* The scene stays alive in the forecast: only a breath of desaturation; the dock and labels say "Forecast". */
+.foundry-page.is-forecast .foundry-scene { filter: saturate(0.9); }
+.foundry-schematic.is-forecast svg { filter: saturate(0.5); }
+.foundry-schematic.is-forecast .sch-parcel { opacity: 0.32; }
+.foundry-schematic.is-forecast header span { color: var(--f-accent); }
+.foundry-forecast-zone { position: absolute; top: 12px; right: 0; bottom: 0; pointer-events: none; border-left: 1px dashed rgba(255, 255, 255, 0.38);
+  background: repeating-linear-gradient(135deg, rgba(255, 255, 255, 0.035) 0 3px, transparent 3px 7px); }
+.foundry-months span.is-year { color: var(--f-dim); font-weight: 600; }
+.foundry-date small.is-forecast { color: var(--f-accent); }
+/* Planned and scenario events: hollow, dashed markers that never read as recorded facts. */
+.foundry-marker.is-planned { background: transparent; border: 1px dashed var(--f-dim); }
+.foundry-marker.is-planned.is-facility, .foundry-marker.is-planned.is-material, .foundry-marker.is-planned.is-accounting { background: transparent; }
+.foundry-span.is-planned { opacity: 0.35; }

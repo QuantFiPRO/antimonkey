@@ -1,0 +1,211 @@
+{
+  "source": {
+    "retrievedAt": "2026-10-27T03:28:43.463605+00:00",
+    "dailyUrl": "https://query1.finance.yahoo.com/v8/finance/chart/UAMY?interval=1d&range=5d&includePrePost=false",
+    "minuteUrl": "https://query1.finance.yahoo.com/v8/finance/chart/UAMY?interval=1m&range=5d&includePrePost=true",
+    "fullCaptureSha256": "5d487ca84c5d735ebeaaae1bbcfad93f29704900966394c8320bfc15726df0a7"
+  },
+  "daily": {
+    "chart": {
+      "result": [
+        {
+          "meta": {
+            "symbol": "UAMY",
+            "regularMarketTime": 1793044803,
+            "regularMarketPrice": 2.85,
+            "regularMarketDayHigh": 3.05,
+            "regularMarketDayLow": 2.85,
+            "chartPreviousClose": 3.1,
+            "priceHint": 4,
+            "currentTradingPeriod": {
+              "pre": {
+                "timezone": "EDT",
+                "end": 1793021400,
+                "start": 1793001600,
+                "gmtoffset": -14400
+              },
+              "regular": {
+                "timezone": "EDT",
+                "end": 1793044800,
+                "start": 1793021400,
+                "gmtoffset": -14400
+              },
+              "post": {
+                "timezone": "EDT",
+                "end": 1793059200,
+                "start": 1793044800,
+                "gmtoffset": -14400
+              }
+            },
+            "dataGranularity": "1d"
+          },
+          "timestamp": [
+            1792503000,
+            1792589400,
+            1792675800,
+            1792762200,
+            1793021400
+          ],
+          "indicators": {
+            "quote": [
+              {
+                "high": [
+                  3.240000009536743,
+                  3.369999885559082,
+                  3.2100000381469727,
+                  3.1500000953674316,
+                  3.049999952316284
+                ],
+                "open": [
+                  3.059999942779541,
+                  3.25,
+                  3.1500000953674316,
+                  3.0799999237060547,
+                  3.0199999809265137
+                ],
+                "volume": [
+                  5670200,
+                  6201400,
+                  5898300,
+                  4108800,
+                  5264200
+                ],
+                "low": [
+                  2.9700000286102295,
+                  3.140000104904175,
+                  3.0399999618530273,
+                  3.0299999713897705,
+                  2.8499999046325684
+                ],
+                "close": [
+                  3.119999885559082,
+                  3.2899999618530273,
+                  3.0999999046325684,
+                  3.059999942779541,
+                  2.8499999046325684
+                ]
+              }
+            ],
+            "adjclose": [
+              {
+                "adjclose": [
+                  3.119999885559082,
+                  3.2899999618530273,
+                  3.0999999046325684,
+                  3.059999942779541,
+                  2.8499999046325684
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "error": null
+    }
+  },
+  "minute": {
+    "chart": {
+      "result": [
+        {
+          "meta": {
+            "symbol": "UAMY",
+            "regularMarketTime": 1793044803,
+            "regularMarketPrice": 2.85,
+            "regularMarketDayHigh": 3.05,
+            "regularMarketDayLow": 2.85,
+            "chartPreviousClose": 3.1,
+            "previousClose": 3.06,
+            "priceHint": 4,
+            "currentTradingPeriod": {
+              "pre": {
+                "timezone": "EDT",
+                "start": 1793001600,
+                "end": 1793021400,
+                "gmtoffset": -14400
+              },
+              "regular": {
+                "timezone": "EDT",
+                "start": 1793021400,
+                "end": 1793044800,
+                "gmtoffset": -14400
+              },
+              "post": {
+                "timezone": "EDT",
+                "start": 1793044800,
+                "end": 1793059200,
+                "gmtoffset": -14400
+              }
+            },
+            "dataGranularity": "1m"
+          },
+          "timestamp": [
+            1793044680,
+            1793044740,
+            1793044800,
+            1793044860,
+            1793058900,
+            1793059080,
+            1793059140,
+            1793059177
+          ],
+          "indicators": {
+            "quote": [
+              {
+                "low": [
+                  2.859999895095825,
+                  2.8550000190734863,
+                  2.85,
+                  2.85,
+                  2.89,
+                  2.9,
+                  2.9098,
+                  2.9098
+                ],
+                "open": [
+                  2.865000009536743,
+                  2.865000009536743,
+                  2.85,
+                  2.85,
+                  2.89,
+                  2.9,
+                  2.9098,
+                  2.9098
+                ],
+                "high": [
+                  2.869999885559082,
+                  2.869999885559082,
+                  2.85,
+                  2.9,
+                  2.89,
+                  2.9,
+                  2.9098,
+                  2.9098
+                ],
+                "close": [
+                  2.865000009536743,
+                  2.865000009536743,
+                  2.85,
+                  2.8987,
+                  2.89,
+                  2.9,
+                  2.9098,
+                  2.9098
+                ],
+                "volume": [
+                  35595,
+                  147885,
+                  435655,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

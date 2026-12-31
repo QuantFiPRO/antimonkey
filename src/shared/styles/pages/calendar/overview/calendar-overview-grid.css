@@ -1,0 +1,216 @@
+/* ========== CALENDAR PAGE ==========
+   The Twitter page reuses the page, overview, month-nav, zoomed-grid, day-cell
+   and spotlight classes below (Twitter.tsx, TwitterDayCell.tsx), so every
+   shared rule has to read right on both pages. */
+.calendar-page {
+  height: 100%;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.calendar-container {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  overflow: visible;
+}
+
+/* Shared Calendar: keep days readable in split windows and tablet panes. Keep all seven
+ * days in the DOM so records, day selection and export retain their source. */
+.calendar-responsive { container: event-calendar / inline-size; }
+.cal-agenda-weekday { display: none; }
+.cal-nav-arrow.cal-mobile-next { display: none; }
+@container event-calendar (max-width: 1100px) {
+  .calendar-responsive :is(.cal-zoom-day-headers, .cal-zoom-grid, .cal-day-headers, .cal-days) {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+  }
+  .cal-zoom-day-headers > :nth-child(7n + 1), .cal-zoom-day-headers > :nth-child(7n),
+  .cal-zoom-grid > :nth-child(7n + 1), .cal-zoom-grid > :nth-child(7n),
+  .cal-day-headers > :nth-child(7n + 1), .cal-day-headers > :nth-child(7n),
+  .cal-days > :nth-child(7n + 1), .cal-days > :nth-child(7n) { display: none; }
+  /* Also outrank the phone agenda's visible-day display rule. */
+  .calendar-responsive .cal-zoom-grid > .cal-zoom-cell:not(.cal-zoom-blank):nth-child(7n + 1),
+  .calendar-responsive .cal-zoom-grid > .cal-zoom-cell:not(.cal-zoom-blank):nth-child(7n) { display: none; }
+  .cal-zoom-grid > .cal-zoom-cell:nth-child(7n + 6) { border-right-width: 0; }
+  .calendar-responsive .cal-zoom-grid { grid-template-rows: repeat(var(--cal-weekday-rows), 1fr); }
+}
+
+/* Phone: one readable day at a time instead of five squeezed columns.
+   This class is removed from export clones so PNGs keep the month grid. */
+@media (max-width: 760px) {
+  .cal-events-toolbar .cal-month-nav-centered { left: 50% !important; visibility: visible !important; gap: 0; }
+  .cal-events-toolbar .cal-nav-arrow { display: none; }
+  .cal-events-toolbar .cal-mobile-next { display: inline-flex; }
+  .cal-events-toolbar .cal-month-nav .container-title { min-width: 0; font-size: 13px; }
+  .cal-events-toolbar .cal-back-btn { padding-inline: 4px; }
+  .cal-mobile-agenda .cal-zoom-day-headers { display: none; }
+  .cal-mobile-agenda .cal-zoom-grid { display: flex; flex-direction: column; overflow-y: auto; }
+  .cal-mobile-agenda .cal-zoom-grid > .cal-zoom-cell:not(.cal-zoom-blank) {
+    display: flex; flex: none; min-height: 66px; padding: 10px; border-width: 0 0 1px;
+  }
+  .cal-mobile-agenda .cal-zoom-grid > .cal-zoom-cell:last-child { border-bottom-width: 0; }
+  .cal-mobile-agenda .cal-zoom-grid > .cal-zoom-blank { display: none; }
+  .cal-mobile-agenda .cal-zoom-cell-top { gap: 8px; min-height: 24px; }
+  .cal-mobile-agenda .cal-agenda-weekday { display: inline; color: var(--text-muted); font-size: var(--fs-dense); }
+  .cal-mobile-agenda .cal-zoom-cell-center { position: static; transform: none; margin-left: auto; }
+  .cal-mobile-agenda .cal-zoom-pct-chip { margin-left: 0; }
+  .cal-mobile-agenda .cal-zoom-events { flex: none; overflow: visible; gap: 6px; }
+  .cal-mobile-agenda .cal-zoom-event-with-image { flex: none; }
+  .cal-mobile-agenda .cal-zoom-image-wrap { flex: none; height: 150px; }
+  .cal-mobile-agenda .cal-zoom-today-chip,
+  .cal-mobile-agenda .cal-zoom-cell > .cal-zoom-opex { position: static; transform: none; align-self: flex-start; margin-top: 6px; }
+  .cal-mobile-agenda .cal-zoom-cell[data-opex-stacked] .cal-zoom-cell-top { min-height: 24px; align-items: center; }
+  .calendar-responsive .cal-grid-scroll { grid-template-columns: minmax(0, 1fr); }
+}
+
+.calendar-placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 1;
+  min-height: 300px;
+}
+
+/* ─── All Months overview ───
+   Months sit straight on the page, no card: a title row ruled off under it,
+   then the mini grid. A whole month is one click target, so the block takes
+   the hover wash; its 8px padding puts the month titles on the same 8px
+   inset as the page title above. Each month is backed in the page's own
+   black, so it still sits straight on the page but the particles pass behind
+   its days instead of through them. */
+.cal-grid-scroll {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  margin: 0;
+  padding-bottom: 8px;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(248px, 1fr));
+  gap: 12px 8px;
+  align-content: start;
+}
+
+.container-header + .cal-grid-scroll {
+  margin-top: -8px;
+}
+
+.cal-month {
+  padding: 8px;
+  cursor: pointer;
+  background-color: var(--bg-primary);
+  transition: background-color 0.12s ease;
+}
+
+/* The hover wash flattened onto that black: 4% white over #000 is #0a0a0a,
+   the secondary surface, so the lift reads the same and stays opaque. */
+.cal-month:hover {
+  background-color: var(--bg-secondary);
+}
+
+/* Dims the month's contents, not the block, so its backing stays opaque. */
+.cal-month-empty > * {
+  opacity: 0.4;
+}
+
+.cal-month-header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+  padding-bottom: 6px;
+  margin-bottom: 6px;
+  border-bottom: 1px solid var(--line);
+  font-size: var(--fs-title);
+  font-weight: 600;
+  line-height: 1.2;
+  color: var(--text-primary);
+  white-space: nowrap;
+}
+
+/* The month's event count: a figure beside the title, not a pill. */
+.cal-month-badge {
+  margin-left: 8px;
+  font-size: var(--fs-dense);
+  font-weight: 400;
+  color: var(--text-tertiary);
+  font-variant-numeric: tabular-nums;
+}
+
+.cal-day-headers {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 2px;
+  margin-bottom: 2px;
+}
+
+.cal-day-header {
+  padding: 2px 0;
+  font-size: var(--fs-caption);
+  font-weight: 700;
+  letter-spacing: var(--tracking-caps);
+  line-height: 1.2;
+  text-transform: uppercase;
+  text-align: left;
+  overflow: hidden;
+  color: var(--text-muted);
+}
+
+.cal-days {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 2px;
+}
+
+.cal-day {
+  aspect-ratio: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.12s ease;
+}
+
+.cal-day-blank {
+  background: transparent;
+}
+
+.cal-day-num {
+  font-size: var(--fs-dense);
+  line-height: 1;
+  color: var(--text-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Weekends step back so the trading week is the block that reads. The blanks
+   are real cells, so columns 1 and 7 are always Sunday and Saturday. */
+.cal-days > .cal-day:nth-child(7n + 1):not(.cal-day-has-event) .cal-day-num,
+.cal-days > .cal-day:nth-child(7n):not(.cal-day-has-event) .cal-day-num {
+  color: var(--text-faint);
+}
+
+.cal-day-has-event {
+  background: var(--wash-selected);
+  cursor: pointer;
+}
+
+.cal-day-has-event:hover {
+  background: rgba(255, 255, 255, 0.12);
+}
+
+.cal-day-has-event .cal-day-num {
+  color: var(--text-primary);
+  font-weight: 600;
+}
+
+.cal-day-dots {
+  display: flex;
+  gap: 2px;
+  margin-top: 2px;
+}
+
+.cal-day-dot {
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+}

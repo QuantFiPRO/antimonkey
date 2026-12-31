@@ -1,0 +1,219 @@
+/* ───── Settings modal ─────
+   Chrome comes from the shared `am-modal*` primitives; only the width and the
+   body's own rhythm are specific to this modal. */
+.checklist-modal {
+  width: min(620px, 92vw);
+  max-height: 84vh;
+}
+
+.checklist-modal-close {
+  margin-left: auto;
+  font-size: 16px;
+  line-height: 1;
+}
+
+.checklist-modal-body {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+/* ───── Settings list ───── */
+.checklist-settings-groups {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.checklist-settings-group-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  height: 24px;
+  margin-bottom: 2px;
+}
+
+.checklist-settings-group-title {
+  font-size: var(--fs-meta);
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-tertiary);
+}
+
+.checklist-settings-group-time {
+  font-size: var(--fs-meta);
+  color: var(--text-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.checklist-settings-add {
+  margin-left: auto;
+  height: 22px;
+  padding: 0 8px;
+  font-size: var(--fs-meta);
+}
+
+.checklist-settings-empty {
+  margin: 0;
+  padding: 4px 6px;
+  font-size: var(--fs-dense);
+  color: var(--text-muted);
+}
+
+.checklist-settings-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  border-top: 1px solid var(--line-soft);
+}
+
+.checklist-settings-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 28px;
+  padding: 0 2px 0 6px;
+  border-bottom: 1px solid var(--line-soft);
+  transition: background-color 0.1s ease;
+}
+
+.checklist-settings-row:hover {
+  background-color: var(--wash-hover);
+}
+
+.checklist-settings-row-label {
+  font-size: var(--fs-body);
+  color: var(--text-secondary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.checklist-settings-row-rule {
+  margin-left: auto;
+  font-size: var(--fs-dense);
+  color: var(--text-muted);
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.checklist-settings-icon {
+  width: 22px;
+  height: 22px;
+  flex-shrink: 0;
+}
+
+.checklist-settings-icon svg {
+  width: 13px;
+  height: 13px;
+}
+
+.checklist-settings-icon-danger:hover {
+  color: #ff6b6b;
+  background-color: var(--wash-accent);
+}
+
+/* ───── Edit form ───── */
+.checklist-form-row {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  min-width: 0;
+}
+
+.checklist-form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.checklist-form-label {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+  font-size: var(--fs-caption);
+  font-weight: 700;
+  letter-spacing: var(--tracking-caps);
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+.checklist-form-hint {
+  font-size: var(--fs-caption);
+  font-weight: 400;
+  letter-spacing: 0.02em;
+  text-transform: none;
+  color: var(--text-muted);
+}
+
+.checklist-form-input,
+.checklist-form-select,
+.checklist-form-number {
+  width: 100%;
+  font-size: var(--fs-body);
+}
+
+/* These options are phrases ("Any day in the period"), not mode labels, so
+   they keep sentence case instead of the bridge's caps. */
+.checklist-form-segmented .ant-segmented-item-label {
+  font-size: var(--fs-dense);
+  font-weight: 600;
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+.checklist-weekday-row {
+  display: flex;
+  gap: 4px;
+}
+
+.checklist-weekday {
+  width: 26px;
+  height: 26px;
+  padding: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: var(--fs-dense);
+  font-weight: 700;
+  color: var(--text-muted);
+  background: none;
+  border: 1px solid var(--line);
+  border-radius: 0;
+  cursor: pointer;
+  transition: color 0.12s ease, background-color 0.12s ease, border-color 0.12s ease;
+}
+
+.checklist-weekday:hover {
+  color: var(--text-primary);
+  border-color: var(--line-strong);
+}
+
+.checklist-weekday.is-on {
+  color: var(--accent-green);
+  border-color: rgba(52, 211, 153, 0.6);
+  background-color: rgba(52, 211, 153, 0.1);
+}
+
+/* ───── Actions ───── */
+.checklist-modal-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding-top: 12px;
+}
+
+.checklist-modal-actions .checklist-modal-save {
+  margin-left: auto;
+}
+
+/* The reset arms on the first click; armed, it reads as destructive. */
+.checklist-modal-reset.is-armed,
+.checklist-modal-reset.is-armed:hover {
+  color: #ff6b6b;
+  border-color: rgba(200, 0, 0, 0.6);
+  background: var(--wash-accent);
+}

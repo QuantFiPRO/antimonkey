@@ -1,0 +1,177 @@
+.note-table-scroll {
+  width: 100%;
+  overflow-x: auto;
+  margin-block: 0.75em;
+}
+
+.content-markdown .note-table-scroll table,
+.content-mdx-body table {
+  display: table;
+  table-layout: auto;
+  width: max-content;
+  min-width: 100%;
+  max-width: none;
+  height: auto;
+  border-collapse: separate;
+  border-spacing: 0;
+  margin: 0;
+  font: inherit;
+}
+
+.content-markdown :is(th, td),
+.content-mdx-body :is(th, td):not([data-tool-cell="true"]) {
+  padding: 6px 8px;
+  overflow-wrap: normal;
+  word-break: normal;
+  white-space: nowrap;
+  text-align: left;
+  vertical-align: top;
+  border: 0;
+  border-right: 1px solid var(--border-color);
+  border-bottom: 1px solid var(--border-color);
+}
+
+.content-mdx-body th:not([data-tool-cell="true"]) {
+  background: #1b1b1b;
+  color: var(--text-primary);
+  font-weight: 600;
+}
+
+.content-mdx-body td > div > p, .content-mdx-body th > div > p {
+  margin: 0;
+}
+
+.content-mdx-body [data-tool-cell="true"] {
+  padding: 0;
+  width: var(--ctl-h);
+}
+
+.content-markdown.content-mdx-body {
+  padding: 0;
+  margin: 0;
+  max-width: none;
+  min-height: 100%;
+  font-size: var(--fs-body);
+}
+
+.content-mdx [class*="_rootContentEditableWrapper"] {
+  overflow: auto;
+  min-width: 0;
+}
+
+.content-idea-modal.content-spotlight-editor {
+  width: 100%;
+  max-width: none;
+  height: 100%;
+  max-height: none;
+  border: 0;
+  box-shadow: none;
+}
+
+.content-idea-modal .content-idea-body {
+  padding: var(--note-document-pad, 24px);
+  gap: 12px;
+}
+
+.content-idea-modal .content-title-input {
+  padding: 0;
+  height: var(--ctl-h-lg);
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+  font-size: var(--fs-title);
+}
+
+.content-idea-modal .content-mdx {
+  border: 0;
+}
+
+.content-idea-modal .content-idea-foot {
+  padding-inline: var(--note-document-pad, 24px);
+}
+
+.content-editor-attachments {
+  margin-right: auto;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.content-editor-attachments .content-public-toggle {
+  align-self: center;
+}
+
+.content-editor-attachments .content-attach-btn {
+  width: var(--ctl-h-lg);
+  height: var(--ctl-h-lg);
+  padding: 0;
+  justify-content: center;
+}
+
+.content-mdx [class*="_imageWrapper"] {
+  max-width: 100%;
+  vertical-align: top;
+}
+
+.content-mdx [class*="_imageResizerN_"], .content-mdx [class*="_imageResizerE_"],
+.content-mdx [class*="_imageResizerS_"], .content-mdx [class*="_imageResizerW_"] {
+  display: none;
+}
+
+.content-mdx [class*="_editImageToolbar"] {
+  opacity: 0;
+  pointer-events: none;
+}
+
+.content-mdx [class*="_imageWrapper"]:is(:focus-within, [draggable="true"]) [class*="_editImageToolbar"] {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.note-image-drop-indicator {
+  position: fixed;
+  z-index: 1200;
+  height: 2px;
+  background: var(--accent-green);
+  pointer-events: none;
+}
+
+.content-markdown :is(a, a:hover, a:visited, a:focus) {
+  text-decoration: none;
+}
+
+.content-markdown a:focus-visible, .note-table-scroll:focus-visible {
+  outline: 1px solid var(--text-primary);
+  outline-offset: 2px;
+}
+
+
+@media (max-width: 760px) {.content-idea-modal {
+  width: calc(100vw - 32px);
+}
+
+.content-spotlight {
+  --note-document-pad: 16px;
+}
+
+.content-toolbar-boundary {
+  grid-template-columns: auto minmax(0, 1fr) auto;
+}
+
+.content-toolbar-boundary .content-search {
+  width: 100%;
+  min-width: 0;
+}
+
+.content-toolbar-boundary .content-kbd {
+  display: none;
+}
+
+
+}
+
+/* The editor writes inline dimensions after resize. Responsive width changes
+   must retain the image's aspect ratio instead of leaving that old height. */
+.content-mdx-body img {
+  height: auto !important;
+}

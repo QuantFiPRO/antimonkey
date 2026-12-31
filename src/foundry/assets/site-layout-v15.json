@@ -1,0 +1,363 @@
+{
+  "version": 16,
+  "frame": "glTF metres: x east, y up, z south (Blender y = -z). Ground points are [x, z].",
+  "source": "frontAirialWithWater.png; camera fitted to the USAC process building and the upper-slope hut (references/thompson-falls/blender-v15/analysis/front-camera-fit.json)",
+  "edits": [
+    {
+      "id": "front-shed",
+      "nodes": ["Legacy_SmallEastServiceShed"],
+      "hide": true,
+      "why": "Not in the front aerial; it sat across the entrance in front of the USAC gable."
+    },
+    {
+      "id": "feed-store",
+      "nodes": ["Legacy_Feedstock_StorageShed", "Legacy_Storage_MonitorVent"],
+      "pivot": [-24.4, 3.8, -76],
+      "scale": [0.6, 1, 0.75],
+      "translate": [4.1, 0, -11],
+      "why": "Front-right feed store as photographed: a 12 m door face turned ~16 degrees toward the bag yard, inside the loop road. Its ridge vent (Legacy_Storage_MonitorVent) is a sibling node, not a child, so it is named here to move with the roof (V15 left it floating 13 m up at the old ridge).",
+      "rotate": -16
+    },
+    {
+      "id": "end-store",
+      "nodes": ["Legacy_Feedstock_EndStorage", "Legacy_Feedstock_FarWestStorage"],
+      "translate": [0, 0, -5],
+      "why": "Opens the lane between the central buildings and the rear stores."
+    },
+    {
+      "id": "silo",
+      "nodes": ["Visible_Pale_Silo", "Visible_Silo_ConcreteFooting", "Visible_Silo_PlateSeams_TopPort"],
+      "translate": [4.3, 0, -6.7],
+      "why": "Silo at the road edge of the bag yard."
+    },
+    {
+      "id": "bag-yard",
+      "within": {
+        "root": "10_Storage_ROOT",
+        "min": [-8.2, -77.2],
+        "max": [-0.2, -56.4],
+        "prefix": "Storage_Bag"
+      },
+      "translate": [0, 0, -17],
+      "why": "Bag field in front of the feed store door, between the internal road and the loop road.",
+      "occlusion": false
+    },
+    {
+      "id": "bag-yard-2",
+      "within": {
+        "root": "10_Storage_ROOT",
+        "min": [-8.2, -67],
+        "max": [-0.2, -56.4],
+        "prefix": "Storage_Bag"
+      },
+      "clone": true,
+      "translate": [13.8, 0, -18],
+      "occlusion": false
+    },
+    {
+      "id": "bag-row",
+      "within": {
+        "root": "10_Storage_ROOT",
+        "min": [3, -78],
+        "max": [22, -76],
+        "prefix": "Storage_Bag"
+      },
+      "translate": [-13, 0, 4],
+      "occlusion": false
+    },
+    {
+      "id": "tarp-pallets",
+      "nodes": ["Storage_BlueTarp_DrapedCloth", "Storage_TarpPallets_Underneath"],
+      "translate": [14.6, 0, -14.7],
+      "occlusion": false
+    },
+    {
+      "id": "drums",
+      "nodes": ["Storage_Drum_00", "Storage_Drum_01", "Storage_Drum_02", "Storage_Drum_03", "Storage_Drum_04", "Storage_Drum_05"],
+      "translate": [-0.5, 0, -10],
+      "occlusion": false
+    },
+    {
+      "id": "pallet-stack",
+      "nodes": ["Storage_ActualSlattedPalletStack"],
+      "translate": [9.6, 0, -14.6],
+      "occlusion": false
+    },
+    {
+      "id": "incline",
+      "nodes": ["Legacy_DiagonalUpslope_ASSEMBLY"],
+      "pivot": [40, 3.98, -37],
+      "scale": [1, 0.68, 1],
+      "shearYZ": 0.0938,
+      "why": "The hillside incline reads as a long low shed dug into the slope, not a tall barn: heights above the slope line scaled to 68 %.",
+      "occlusion": false
+    },
+    {
+      "id": "incline-vessel",
+      "nodes": ["Visible_Upslope_RustVessel", "Visible_Upslope_RustPanelJoints_UpperProjection"],
+      "pivot": [45.85, 14.78, -0.94],
+      "scale": [0.55, 0.5, 0.6],
+      "why": "The rust-brown box at the top of the incline is a small headframe box, not a 17 m tower.",
+      "occlusion": false
+    },
+    {
+      "id": "tank",
+      "nodes": ["Visible_Horizontal_WhiteTank"],
+      "pivot": [37, 3.85, -44.5],
+      "rotate": -81,
+      "translate": [-57, 0, 23],
+      "why": "The white horizontal tanks stand behind the central buildings, not across the entrance."
+    },
+    {
+      "id": "tank-2",
+      "nodes": ["Visible_Horizontal_WhiteTank"],
+      "clone": true,
+      "pivot": [37, 3.85, -44.5],
+      "rotate": -81,
+      "translate": [-56.5, 0, 19.5]
+    },
+    {
+      "id": "drain-line",
+      "nodes": ["Visible_BasinBank_DrainLine_Study"],
+      "pivot": [14.2, -4.59, -120.6],
+      "scale": [0.78, 0.78, 0.78],
+      "occlusion": false,
+      "why": "The bank drain now starts below the loop road (it ran under the new road edge)."
+    },
+    {
+      "id": "replaced",
+      "nodes": ["Utility_OverheadCableNetwork", "Utility_Pole_00", "Utility_Pole_01", "Utility_Pole_02", "Utility_Pole_03", "Utility_Pole_04", "Road_Rear_Service"],
+      "hide": true,
+      "why": "Old service line and the tight loop road; replaced by the photographed service line and Loop_Road.",
+      "occlusion": false
+    }
+  ],
+  "lanes": [
+    {
+      "name": "Rear_Service",
+      "replaces": "Road_Rear_Service",
+      "width": 6.8,
+      "points": [
+        [65, -55],
+        [61, -64],
+        [54, -68],
+        [47, -72],
+        [39, -76],
+        [33, -79],
+        [25.5, -84.6],
+        [18, -90],
+        [8, -95.4],
+        [-3.5, -98.8],
+        [-14, -99.4],
+        [-23, -99.6],
+        [-31, -99],
+        [-37, -98.2],
+        [-46, -94],
+        [-53, -90.6],
+        [-59.5, -86.8],
+        [-65, -82.4],
+        [-71, -76.4],
+        [-80, -67.6],
+        [-90, -60]
+      ]
+    },
+    {
+      "name": "Yard_Internal",
+      "width": 7,
+      "points": [
+        [38, -77.6],
+        [33, -71.6],
+        [22, -68.4],
+        [8, -67.9],
+        [-6, -67.9],
+        [-17, -67],
+        [-25, -64]
+      ]
+    },
+    {
+      "name": "Expansion_Link",
+      "width": 6,
+      "points": [
+        [-25, -64],
+        [-27.5, -59.2],
+        [-31.5, -55.3],
+        [-46, -54.8],
+        [-55, -52],
+        [-58.2, -45],
+        [-58.2, -36],
+        [-57, -30.8]
+      ]
+    },
+    {
+      "name": "Entrance_Branch",
+      "replaces": "Road_Through_Fork_Connector",
+      "width": 4.6,
+      "why": "V16: the left arm of the main-entrance Y in the front aerial. From junction J1 it runs between the USAC process building and the upper shed, past the baghouse and the white tanks, onto Legacy_Yard_Lane toward the red barns and the expansion. Traced from frontAirialWithWater.png through the fitted camera; it replaces V11's Through_Fork_Connector, a flat stub that ran into the trees beside the incline.",
+      "points": [
+        [65, -55],
+        [63.08, -56.51],
+        [61.12, -57.64],
+        [58.92, -58.18],
+        [56.66, -58.08],
+        [54.52, -57.36],
+        [44.8, -52.3],
+        [38.8, -48.4],
+        [32.5, -45.9],
+        [26.2, -43.2],
+        [20.4, -39.6],
+        [13.7, -35.4],
+        [7.3, -30.8],
+        [1.4, -26.7],
+        [-3.8, -22],
+        [-8.3, -17.8],
+        [-13.2, -15.3]
+      ]
+    }
+  ],
+  "power": {
+    "poleSource": "Utility_Pole_00",
+    "poles": [
+      {
+        "id": "P1",
+        "at": [96, -27],
+        "yaw": 58
+      },
+      {
+        "id": "P2",
+        "at": [72, -43],
+        "yaw": 52
+      },
+      {
+        "id": "P3",
+        "at": [47, -60.5],
+        "yaw": 40
+      },
+      {
+        "id": "P4",
+        "at": [22.5, -73.8],
+        "yaw": 10
+      }
+    ],
+    "spans": [
+      {
+        "from": "P1",
+        "to": "P2"
+      },
+      {
+        "from": "P2",
+        "to": "P3"
+      },
+      {
+        "from": "P3",
+        "to": "P4"
+      },
+      {
+        "from": "P2",
+        "toPoint": [40.2, 32.4, 5],
+        "service": true
+      },
+      {
+        "from": "P3",
+        "toPoint": [33.9, 12.2, -59.5],
+        "service": true
+      }
+    ]
+  },
+  "equipment": [
+    {
+      "id": "baghouse-shell",
+      "shape": "cylinder",
+      "at": [5.4, 3.8, -41.2],
+      "radius": 1.7,
+      "height": 9.2,
+      "lift": 2.4,
+      "material": "Galvanized_Trim"
+    },
+    {
+      "id": "baghouse-hopper",
+      "shape": "cone",
+      "at": [5.4, 3.8, -41.2],
+      "radius": 1.7,
+      "height": 2.2,
+      "lift": 0.25,
+      "flip": true,
+      "material": "Galvanized_Trim"
+    },
+    {
+      "id": "baghouse-legs",
+      "shape": "box",
+      "at": [5.4, 3.8, -41.2],
+      "size": [3.2, 2.5, 3.2],
+      "lift": 0,
+      "material": "Dark_EquipmentSteel",
+      "frame": true
+    },
+    {
+      "id": "baghouse-cap",
+      "shape": "cylinder",
+      "at": [5.4, 3.8, -41.2],
+      "radius": 1.85,
+      "height": 0.35,
+      "lift": 11.6,
+      "material": "Dark_EquipmentSteel"
+    },
+    {
+      "id": "filter-box",
+      "shape": "box",
+      "at": [9.4, 3.8, -38.4],
+      "size": [3.1, 6.4, 2.6],
+      "lift": 1.2,
+      "material": "V7_PBR_Exhaust_FilterWeathering"
+    },
+    {
+      "id": "filter-duct",
+      "shape": "duct",
+      "from": [5.4, 10.4, -41.2],
+      "to": [3.4, 10.4, -43.6],
+      "radius": 0.45,
+      "material": "Galvanized_Trim"
+    },
+    {
+      "id": "filter-duct-2",
+      "shape": "duct",
+      "from": [9.4, 7.4, -38.4],
+      "to": [5.4, 7.4, -41.2],
+      "radius": 0.38,
+      "material": "Galvanized_Trim"
+    },
+    {
+      "id": "fan-unit",
+      "shape": "box",
+      "at": [11.2, 3.8, -40.7],
+      "why": "V16: moved 3.7 m off the photographed entrance branch, against the filter box's north face.",
+      "size": [2.6, 1.9, 1.8],
+      "lift": 0,
+      "material": "Dark_EquipmentSteel"
+    },
+    {
+      "id": "hvac-1",
+      "shape": "box",
+      "at": [-6, 3.8, -34.2],
+      "size": [2.4, 1.6, 1.6],
+      "lift": 0,
+      "material": "Galvanized_Trim"
+    },
+    {
+      "id": "hvac-2",
+      "shape": "box",
+      "at": [-9.2, 3.8, -34.2],
+      "size": [2.4, 1.6, 1.6],
+      "lift": 0,
+      "material": "Galvanized_Trim"
+    },
+    {
+      "id": "process-tank",
+      "shape": "cylinder",
+      "at": [-1.6, 3.8, -33.6],
+      "radius": 1.3,
+      "height": 5.2,
+      "lift": 0,
+      "material": "V7_PBR_Exhaust_FilterWeathering"
+    }
+  ]
+}

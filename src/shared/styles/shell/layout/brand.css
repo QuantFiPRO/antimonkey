@@ -1,0 +1,35 @@
+.app-brand { display: flex; align-items: center; gap: 8px; flex-shrink: 0; min-width: 0; }
+.app-brand-image { display: block; width: 28px; height: 28px; object-fit: contain; flex: none; user-select: none; }
+
+/* The wordmark, set the same in both builds: ANTI in the primary ink, MONKEY in
+   red, at the size of the UAMY ticker under it (sidebar.css). Tracking is
+   tighter than the ticker's so it fits the expanded rail: measured from the
+   bundled TTF, 19px at 0.08em is 145.7px against the 152px the header row
+   leaves between the mascot and the collapse control (240 − 14 − 8 padding,
+   28 + 8 mascot, 8 + 22 toggle). */
+.app-brand-wordmark {
+  font-family: "Black Ops One", var(--font-ui);
+  font-size: 19px;
+  font-weight: 400;
+  letter-spacing: 0.08em;
+  line-height: 1;
+  white-space: nowrap;
+  color: var(--text-primary);
+}
+
+.app-brand-wordmark span {
+  color: var(--accent-red);
+}
+
+/* Opted into only by the narrow web rail; the regular brand stays intact. */
+.app-brand-monogram {
+  display: none;
+  font-family: "Black Ops One", var(--font-ui);
+  font-size: 26px;
+  font-weight: 400;
+  line-height: 1;
+  color: #fff;
+  white-space: nowrap;
+}
+
+.app-brand-monogram span { color: var(--accent-red); }

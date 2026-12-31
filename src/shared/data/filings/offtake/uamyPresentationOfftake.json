@@ -1,0 +1,137 @@
+{
+  "updates": [
+    {
+      "collection": "uamy_offtake",
+      "id": "4xrumuyvisjrv7e",
+      "set": {
+        "Business_Name": "Americas Gold and Silver",
+        "UAMY_Relevance": "Confirmed Idaho hydromet JV with USAC: 51% Americas / 49% USAC, USAC managing member. Proposed plant at the Galena Complex in Silver Valley, Idaho. Galena antimony is sold into the JV on market terms; facility remains planned."
+      },
+      "expected": {
+        "Business_Name": "Americas Silver",
+        "UAMY_Relevance": "CONFIRMED TOLLBOOTH TEMPLATE. Galena Complex tetrahedrite (Cu-Sb sulfide) concentrate → Thompson Falls hydromet. Cut out Teck middleman. Polymetallic sulfide, >90% Sb recovery in met tests. THIS IS the model all other candidates are scored against."
+      },
+      "append": {
+        "field": "UAMY_Relevance",
+        "text": "Slide 6: planned commercial hydromet facility at the Idaho JV; 120,000 sq ft design and 1,000 source tons/month of 99%-pure Sb target. February 10 JV disclosures establish 51% Americas / 49% USAC and USAC as managing member. No current production or third-party feed contract is inferred. Sources: https://usantimony.com/wp-content/uploads/gravity_forms/5-bb2404d2e0871868d6eaff6d8ea5afba/2026/08/UAMY-Investor-Presentation_2026-0812.pdf#page=6"
+      }
+    }
+  ],
+  "records": [
+    {
+      "collection": "uamy_offtake",
+      "slug": "offtake:dla",
+      "payload": {
+        "Business_Name": "Defense Logistics Agency",
+        "Country": "USA",
+        "Primary_Minerals": "Antimony metal",
+        "Projects_Asset": "Sole-source multi-year IDIQ, $245M ceiling",
+        "Region_District": "United States",
+        "Relationship": [
+          "Confirmed Partner"
+        ],
+        "UAMY_Relevance": "$245M ceiling is not guaranteed revenue or a single delivery order. The August deck confirms the strategic contract. Existing delivery and later order updates remain separate. As of August 12, 2026. Source: https://usantimony.com/wp-content/uploads/gravity_forms/5-bb2404d2e0871868d6eaff6d8ea5afba/2026/08/UAMY-Investor-Presentation_2026-0812.pdf#page=19",
+        "Link": "https://usantimony.com/wp-content/uploads/gravity_forms/5-bb2404d2e0871868d6eaff6d8ea5afba/2026/08/UAMY-Investor-Presentation_2026-0812.pdf#page=19",
+        "DoD": true,
+        "Offtake": "Downstream"
+      },
+      "identity": {
+        "field": "UAMY_Relevance",
+        "value": "https://usantimony.com/wp-content/uploads/gravity_forms/5-bb2404d2e0871868d6eaff6d8ea5afba/2026/08/UAMY-Investor-Presentation_2026-0812.pdf#page=19"
+      },
+      "id": "593c5f1b8667f70"
+    },
+    {
+      "collection": "uamy_offtake",
+      "slug": "offtake:fabric",
+      "payload": {
+        "Business_Name": "Undisclosed U.S. industrial fabric manufacturer",
+        "Country": "USA",
+        "Primary_Minerals": "Antimony trioxide",
+        "Projects_Asset": "Corporate supply contract described at $106.7M",
+        "Region_District": "United States",
+        "Relationship": [
+          "Confirmed Partner"
+        ],
+        "UAMY_Relevance": "Purchase of antimony trioxide for flame-retardant materials. Customer identity, exact site and fulfillment are not disclosed; contract value is not recognized revenue. As of August 12, 2026. Source: https://usantimony.com/wp-content/uploads/gravity_forms/5-bb2404d2e0871868d6eaff6d8ea5afba/2026/08/UAMY-Investor-Presentation_2026-0812.pdf#page=19",
+        "Link": "https://usantimony.com/wp-content/uploads/gravity_forms/5-bb2404d2e0871868d6eaff6d8ea5afba/2026/08/UAMY-Investor-Presentation_2026-0812.pdf#page=19",
+        "DoD": false,
+        "Offtake": "Downstream"
+      },
+      "identity": {
+        "field": "UAMY_Relevance",
+        "value": "https://usantimony.com/wp-content/uploads/gravity_forms/5-bb2404d2e0871868d6eaff6d8ea5afba/2026/08/UAMY-Investor-Presentation_2026-0812.pdf#page=19"
+      },
+      "id": "578f3000a8163f0"
+    },
+    {
+      "collection": "uamy_offtake",
+      "slug": "offtake:canada-supply",
+      "payload": {
+        "Business_Name": "Undisclosed Canadian sodium-antimonate supplier",
+        "Country": "Canada",
+        "Primary_Minerals": "Sodium antimonate",
+        "Projects_Asset": "Canadian procurement supply agreement",
+        "Region_District": "Canada · supplier location undisclosed",
+        "Relationship": [
+          "Confirmed Partner"
+        ],
+        "UAMY_Relevance": "Slide 9 states receipt of 120 source tons/month of sodium antimonate. This is compound feedstock, not 120 tons of elemental Sb or finished metal. The deck does not name the supplier; no attribution to Teck is inferred. As of August 12, 2026. Source: https://usantimony.com/wp-content/uploads/gravity_forms/5-bb2404d2e0871868d6eaff6d8ea5afba/2026/08/UAMY-Investor-Presentation_2026-0812.pdf#page=9",
+        "Link": "https://usantimony.com/wp-content/uploads/gravity_forms/5-bb2404d2e0871868d6eaff6d8ea5afba/2026/08/UAMY-Investor-Presentation_2026-0812.pdf#page=9",
+        "DoD": false,
+        "Offtake": "Feedstock"
+      },
+      "identity": {
+        "field": "UAMY_Relevance",
+        "value": "https://usantimony.com/wp-content/uploads/gravity_forms/5-bb2404d2e0871868d6eaff6d8ea5afba/2026/08/UAMY-Investor-Presentation_2026-0812.pdf#page=9"
+      },
+      "id": "c926809e98e084d"
+    },
+    {
+      "collection": "uamy_offtake",
+      "slug": "offtake:bolivia-supply",
+      "payload": {
+        "Business_Name": "Undisclosed Bolivian antimony counterparties",
+        "Country": "Bolivia",
+        "Primary_Minerals": "Antimony flake",
+        "Projects_Asset": "Existing supply plus additional negotiations",
+        "Region_District": "Bolivia · partner locations undisclosed",
+        "Relationship": [
+          "Confirmed Partner"
+        ],
+        "UAMY_Relevance": "Initial 15 metric tons were scheduled for June and a ramp to 150 metric tons/month was planned. The August 11 call reports first cargo on the water. Additional sources were in negotiations and 18 metric tons of test material were expected in port end-October 2026. Forecast dates are not confirmed receipt. As of August 12, 2026. Source: https://usantimony.com/wp-content/uploads/gravity_forms/5-bb2404d2e0871868d6eaff6d8ea5afba/2026/08/UAMY-Investor-Presentation_2026-0812.pdf#page=9",
+        "Link": "https://usantimony.com/wp-content/uploads/gravity_forms/5-bb2404d2e0871868d6eaff6d8ea5afba/2026/08/UAMY-Investor-Presentation_2026-0812.pdf#page=9",
+        "DoD": false,
+        "Offtake": "Feedstock"
+      },
+      "identity": {
+        "field": "UAMY_Relevance",
+        "value": "https://usantimony.com/wp-content/uploads/gravity_forms/5-bb2404d2e0871868d6eaff6d8ea5afba/2026/08/UAMY-Investor-Presentation_2026-0812.pdf#page=9"
+      },
+      "id": "2924efefd14dc41"
+    },
+    {
+      "collection": "uamy_offtake",
+      "slug": "offtake:chad-supply",
+      "payload": {
+        "Business_Name": "Undisclosed Chadian antimony supplier",
+        "Country": "Chad",
+        "Primary_Minerals": "Antimony-bearing feedstock",
+        "Projects_Asset": "International procurement supply contract",
+        "Region_District": "Chad · mine and counterparty undisclosed",
+        "Relationship": [
+          "Confirmed Partner"
+        ],
+        "UAMY_Relevance": "Deck describes contracts finalized, initial 400-metric-ton delivery started November 2025, >100 metric tons/month anticipated thereafter and 60%+ Sb material. These are disclosed procurement quantities/expectations, not an identified mine resource or current guaranteed shipment rate. As of August 12, 2026. Source: https://usantimony.com/wp-content/uploads/gravity_forms/5-bb2404d2e0871868d6eaff6d8ea5afba/2026/08/UAMY-Investor-Presentation_2026-0812.pdf#page=9",
+        "Link": "https://usantimony.com/wp-content/uploads/gravity_forms/5-bb2404d2e0871868d6eaff6d8ea5afba/2026/08/UAMY-Investor-Presentation_2026-0812.pdf#page=9",
+        "DoD": false,
+        "Offtake": "Feedstock"
+      },
+      "identity": {
+        "field": "UAMY_Relevance",
+        "value": "https://usantimony.com/wp-content/uploads/gravity_forms/5-bb2404d2e0871868d6eaff6d8ea5afba/2026/08/UAMY-Investor-Presentation_2026-0812.pdf#page=9"
+      },
+      "id": "0798a68c9f7dbba"
+    }
+  ]
+}

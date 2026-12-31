@@ -1,0 +1,25 @@
+/* Give title text space before removing its other metadata. */
+.transcripts-grid .transcript-card-title-text { white-space: nowrap; }
+.transcripts-grid[data-title-fit="compact-length"] { --transcript-length: 54px; }
+.transcripts-grid[data-title-fit="compact-length"] :is(.transcript-word-label, .transcript-word-bar) { display: none; }
+.transcripts-grid[data-title-fit="compact-length"] .transcript-word-section { grid-template-columns: minmax(0, 1fr); }
+.transcripts-grid[data-title-fit="compact-length"] .transcript-length-heading { display: flex; justify-content: flex-end; }
+
+.transcripts-grid:is([data-title-fit="no-length"], [data-title-fit="plain"], [data-title-fit="price-hidden"]) {
+  --transcript-length: 0px;
+}
+.transcripts-grid:is([data-title-fit="no-length"], [data-title-fit="plain"], [data-title-fit="price-hidden"])
+  :is(.transcript-word-section, .transcript-length-heading) { display: none; }
+
+/* On a pane narrower than the longest title, preserve its text with a scroller. */
+.transcripts-grid[data-title-scroll] { overflow-x: auto; }
+.transcripts-grid[data-title-scroll] :is(.transcripts-cols, .transcript-card) {
+  min-width: calc(var(--transcript-title-width) + 500px);
+}
+
+/* Phones never scroll sideways: a title too long for one line ends in an ellipsis. */
+@container (max-width: 560px) {
+  .transcripts-grid .transcript-card-title-text { overflow: hidden; text-overflow: ellipsis; }
+  .transcripts-grid[data-title-scroll] { overflow-x: hidden; }
+  .transcripts-grid[data-title-scroll] :is(.transcripts-cols, .transcript-card) { min-width: 0; }
+}

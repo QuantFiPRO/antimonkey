@@ -1,0 +1,169 @@
+/* ---- Dedication ----------------------------------------------------------
+   A quiet acknowledgement: the memorial with a soft glow behind it, a hairline,
+   then a small caps heading and one sentence. Neutral greys only; the one serif
+   in the app lives here, falling back through the system's own serif faces. */
+.sidebar-dedication {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 auto;
+  width: 28px;
+  height: 28px;
+  margin-right: 8px;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  color: var(--text-muted);
+  cursor: pointer;
+  transition: color 0.12s ease, background-color 0.12s ease;
+}
+
+.sidebar-dedication:hover {
+  color: var(--text-primary);
+  background-color: var(--wash-hover);
+}
+
+.dedication {
+  --dedication-serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, "Times New Roman", serif;
+  position: relative;
+  width: min(480px, calc(100vw - 32px));
+  padding: clamp(40px, 9vw, 60px) clamp(24px, 8vw, 56px) clamp(36px, 8vw, 52px);
+  text-align: center;
+  border-radius: 12px;
+  background: var(--surface-raised);
+  overflow-y: auto;
+}
+
+.dedication-close {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  z-index: 2;
+  color: var(--text-muted);
+}
+
+.dedication-close:hover { color: var(--text-primary); }
+
+.dedication-heading {
+  margin: 0 0 18px;
+  font-size: var(--fs-meta);
+  font-weight: 600;
+  letter-spacing: 0.32em;
+  /* The tracking trails the last letter; pad the start so the centring is true. */
+  padding-left: 0.32em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+.dedication-people {
+  margin: 0 auto;
+  /* Two even lines: the last name never lands alone on a third. */
+  text-wrap: balance;
+  font-size: var(--fs-title);
+  line-height: 1.75;
+  color: var(--text-tertiary);
+}
+
+.dedication-rule {
+  width: 100%;
+  height: 0;
+  margin: clamp(36px, 8vw, 52px) 0;
+  border: 0;
+  border-top: 1px solid var(--line-soft);
+}
+
+.dedication-memorial {
+  position: relative;
+  isolation: isolate;
+}
+
+/* The glow reaches past the text so it never reads as a box. */
+.dedication-memorial::before {
+  content: "";
+  position: absolute;
+  inset: -64px -48px;
+  z-index: -1;
+  pointer-events: none;
+  background: radial-gradient(ellipse at center, rgba(255, 255, 255, 0.075) 0%, rgba(255, 255, 255, 0.03) 38%, transparent 70%);
+}
+
+/* The quiet strip: full-bleed, a hair lighter than the panel, small muted type. */
+.dedication-foot {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  margin: clamp(30px, 7vw, 44px) calc(-1 * clamp(24px, 8vw, 56px)) calc(-1 * clamp(36px, 8vw, 52px));
+  padding: 20px clamp(24px, 8vw, 56px) 24px;
+  border-top: 1px solid var(--line-soft);
+  background: rgba(255, 255, 255, 0.015);
+}
+
+.dedication-note {
+  margin: 0;
+  text-wrap: balance;
+  font-size: var(--fs-dense);
+  line-height: 1.5;
+  color: var(--text-muted);
+}
+
+.dedication-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: var(--fs-dense);
+  color: var(--text-tertiary);
+  text-decoration: none;
+  transition: color 0.12s ease;
+}
+
+.dedication-link:hover { color: var(--text-primary); }
+.dedication-link:hover span { text-decoration: underline; text-underline-offset: 3px; text-decoration-color: var(--line-strong); }
+.dedication-link svg { flex: none; opacity: 0.85; }
+.dedication-link em { font-style: normal; color: var(--text-faint); }
+
+/* The QuantFiPRO mark stays grey until the link is hovered or focused. */
+.dedication-qfp {
+  flex: none;
+  filter: grayscale(1) brightness(1.15);
+  opacity: 0.8;
+  transition: filter 0.15s ease, opacity 0.15s ease;
+}
+
+.dedication-link:hover .dedication-qfp,
+.dedication-link:focus-visible .dedication-qfp { filter: none; opacity: 1; }
+
+.dedication-memory {
+  margin: 0 0 12px;
+  font-size: var(--fs-dense);
+  letter-spacing: 0.08em;
+  color: var(--text-muted);
+}
+
+.dedication-name {
+  margin: 0;
+  font-family: var(--dedication-serif);
+  font-size: clamp(26px, 7.5vw, 36px);
+  font-weight: 400;
+  line-height: 1.15;
+  letter-spacing: 0.01em;
+  color: var(--text-primary);
+}
+
+.dedication-quote {
+  margin: 20px 0 0;
+  font-family: var(--dedication-serif);
+  font-size: 16px;
+  font-style: italic;
+  line-height: 1.5;
+  color: var(--text-tertiary);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .dedication-mask { animation: dedication-fade 320ms ease-out both; }
+  .dedication { animation: dedication-rise 420ms cubic-bezier(0.2, 0, 0, 1) both; }
+}
+
+@keyframes dedication-fade { from { opacity: 0; } }
+@keyframes dedication-rise { from { opacity: 0; transform: translateY(8px); } }

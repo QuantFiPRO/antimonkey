@@ -1,0 +1,26 @@
+.notes-public-page { height: 100%; overflow-y: auto; }
+.notes-public-grid { padding-bottom: 32px; }
+.notes-public-card { touch-action: pan-y; cursor: pointer; }
+.notes-public-card img { -webkit-user-drag: none; }
+.notes-public-card:focus-visible { outline: 1px solid #bdbdbd; outline-offset: 3px; }
+.notes-public-empty { padding: 32px; color: var(--text-secondary); text-align: center; }
+.notes-reader-panel { width: min(1280px, calc(100vw - 128px)); background: #0b0b0b; border: 1px solid #292929; padding: 24px; }
+.notes-reader-head { display: flex; align-items: center; justify-content: space-between; gap: 24px; margin-bottom: 20px; }
+.notes-reader-head h2 { margin: 0; font-size: 18px; color: #e8e8e8; }
+.notes-public-reader { max-height: 72vh; overflow-y: auto; font-size: 15px; line-height: 1.75; }
+.notes-public-image { display: block; width: 100%; height: auto; margin: 0 0 20px; }
+.notes-public-reader pre { overflow: auto; }
+@media (max-width: 760px) {
+  .notes-public-grid { grid-template-columns: repeat(12, 1fr); grid-auto-rows: minmax(260px, auto); gap: 16px; }
+  .notes-public-card { grid-column: 1 / -1 !important; grid-row: auto !important; min-height: 260px; }
+  .notes-reader-panel { width: calc(100vw - 32px); padding: 16px; }
+}
+
+.notes-public-reader > .content-markdown { padding: 0; margin: 0; max-width: none; font-size: var(--fs-body); }
+
+/* A note that is only a picture: the reader wraps the picture instead of sitting around it. */
+.notes-reader-single { width: fit-content; min-width: min(560px, calc(100vw - 32px)); max-width: min(1280px, calc(100vw - 128px)); }
+.notes-reader-single .notes-public-reader { display: flex; flex-direction: column; align-items: center; }
+.notes-reader-single .note-media-row { display: block; margin: 0 0 12px; }
+.notes-reader-single .content-md-image { display: block; width: auto; max-width: 100%; height: auto; max-height: 66vh; margin: 0 auto; object-fit: contain; }
+@media (max-width: 760px) { .notes-reader-single { max-width: calc(100vw - 32px); min-width: 0; } }

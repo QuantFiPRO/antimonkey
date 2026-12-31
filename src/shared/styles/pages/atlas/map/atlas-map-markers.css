@@ -1,0 +1,217 @@
+/* ---- Markers ---- */
+.atlas-marker {
+  cursor: pointer;
+}
+
+.atlas-marker.home {
+  color: #f01414;
+}
+
+.atlas-marker.peer {
+  color: #b8b8b8;
+}
+
+.atlas-marker.home:hover,
+.atlas-marker.home.hovered {
+  color: #ff4040;
+}
+
+.atlas-marker.peer:hover,
+.atlas-marker.peer.hovered,
+.atlas-marker.peer.selected {
+  color: #ffffff;
+}
+
+/* Smelters: one neutral industrial silhouette whoever runs them, so a UAMY
+   smelter is no longer a block of red. Ownership is the furnace mouth — dark
+   for a peer, UAMY red for UAMY — and a UAMY body sits a step brighter. */
+.atlas-marker.kind-smelter.peer { color: #a8a8a8; }
+.atlas-marker.kind-smelter.home { color: #e4e4e4; }
+
+.atlas-marker.kind-smelter:hover,
+.atlas-marker.kind-smelter.hovered,
+.atlas-marker.kind-smelter.selected {
+  color: #ffffff;
+}
+
+.atlas-furnace-mouth {
+  fill: var(--bg-primary);
+}
+
+.atlas-marker.home .atlas-furnace-mouth,
+.atlas-glyph-icon.home .atlas-furnace-mouth {
+  fill: #f01414;
+}
+
+.atlas-glyph-icon.home.kind-smelter {
+  color: #e4e4e4;
+}
+
+/* With a site picked, everything not it, its operator's other sites or its
+   flows steps back, so the selection reads first. */
+.atlas-map.has-selection .atlas-marker:not(.selected):not(.related):not(.hovered):not(:hover) {
+  opacity: 0.45;
+}
+
+.atlas-map.has-selection .atlas-marker.dormant:not(.selected):not(.related):not(.hovered):not(:hover) {
+  opacity: 0.3;
+}
+
+.atlas-map.has-selection .atlas-label:not(.selected) {
+  opacity: 0.55;
+}
+
+.atlas-hit {
+  fill: transparent;
+}
+
+/* A black keyline keeps a solid glyph readable where it sits on a border;
+   the HQ ring gets a black plate instead (see AtlasGlyph). */
+.atlas-marker rect.atlas-glyph-shape,
+.atlas-marker polygon.atlas-glyph-shape,
+.atlas-marker path.atlas-glyph-shape {
+  vector-effect: non-scaling-stroke;
+  stroke: rgba(0, 0, 0, 0.85);
+  stroke-width: 1.5px;
+  paint-order: stroke;
+}
+
+.atlas-glyph-plate {
+  fill: none;
+}
+
+.atlas-marker .atlas-glyph-plate {
+  fill: rgba(0, 0, 0, 0.85);
+}
+
+.atlas-marker-halo {
+  fill: none;
+  stroke: none;
+}
+
+.atlas-marker:hover .atlas-marker-halo,
+.atlas-marker.hovered .atlas-marker-halo {
+  stroke: var(--line-strong);
+  stroke-width: 1px;
+}
+
+/* The selected site's operator, everywhere else on the map. */
+.atlas-marker.related .atlas-marker-halo {
+  stroke: rgba(255, 255, 255, 0.4);
+  stroke-width: 1px;
+  stroke-dasharray: 2 2;
+}
+
+.atlas-marker.dormant,
+.atlas-glyph-icon.dormant {
+  opacity: 0.58;
+}
+
+.atlas-marker circle.atlas-glyph-shape {
+  stroke: currentColor;
+  stroke-width: 1.3px;
+}
+
+.atlas-marker.dormant rect.atlas-glyph-shape,
+.atlas-marker.dormant polygon.atlas-glyph-shape,
+.atlas-marker.dormant path.atlas-glyph-shape,
+.atlas-glyph-icon.dormant rect.atlas-glyph-shape,
+.atlas-glyph-icon.dormant polygon.atlas-glyph-shape,
+.atlas-glyph-icon.dormant path.atlas-glyph-shape {
+  fill: var(--bg-primary);
+  stroke: currentColor;
+  stroke-width: 1.5px;
+  stroke-dasharray: 2 1;
+}
+
+.atlas-marker.dormant:hover,
+.atlas-marker.dormant.hovered,
+.atlas-marker.dormant.selected {
+  opacity: 1;
+}
+
+.atlas-reticle path {
+  fill: none;
+  stroke: #ffffff;
+  stroke-width: 1.5px;
+}
+
+.atlas-marker.planned .atlas-glyph-shape {
+  fill: var(--bg-primary);
+  stroke: currentColor;
+  stroke-dasharray: 3 2;
+  stroke-width: 1.5px;
+}
+.atlas-link.planned { stroke-dasharray: 3 6; opacity: 0.4; animation: none; }
+.atlas-link.historic { stroke-dasharray: 1 5; opacity: 0.2; animation: none; }
+
+/* ---- Region and count badges ---- */
+.atlas-badge {
+  cursor: pointer;
+}
+
+.atlas-badge-box {
+  fill: rgba(0, 0, 0, 0.82);
+  stroke: var(--line-strong);
+  stroke-width: 1px;
+}
+
+.atlas-badge.home .atlas-badge-box {
+  stroke: rgba(240, 20, 20, 0.85);
+}
+
+.atlas-badge:hover .atlas-badge-box {
+  stroke: var(--text-primary);
+}
+
+.atlas-badge-count {
+  font-family: var(--font-ui);
+  font-size: 10px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  fill: var(--text-primary);
+  text-anchor: middle;
+  dominant-baseline: central;
+}
+
+.atlas-badge-label {
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  fill: var(--text-tertiary);
+  dominant-baseline: central;
+  paint-order: stroke;
+  stroke: rgba(0, 0, 0, 0.9);
+  stroke-width: 3px;
+  stroke-linejoin: bevel;
+}
+
+.atlas-badge:hover .atlas-badge-label {
+  fill: var(--text-primary);
+}
+
+/* ---- Labels ---- */
+/* Peers in regular weight and the tertiary ink; UAMY's own sites a step
+   brighter in bold; the selection brightest. Three levels, so a dense region
+   reads as a hierarchy instead of a wall of equal labels. */
+.atlas-label {
+  font-size: 10px;
+  font-weight: 400;
+  fill: var(--text-tertiary);
+  dominant-baseline: central;
+  paint-order: stroke;
+  stroke: rgba(0, 0, 0, 0.9);
+  stroke-width: 3px;
+  stroke-linejoin: bevel;
+  pointer-events: none;
+}
+
+.atlas-label.home {
+  font-weight: 600;
+  fill: var(--text-secondary);
+}
+
+.atlas-label.selected {
+  font-weight: 600;
+  fill: var(--text-primary);
+}

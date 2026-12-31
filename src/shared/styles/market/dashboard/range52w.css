@@ -1,0 +1,17 @@
+/* The full red → amber → green ramp is revealed up to the close's position. */
+.r52-track {
+  position: relative;
+  display: block;
+  height: 6px;
+  background: rgba(255, 255, 255, 0.07);
+  border-radius: 0;
+}
+
+.r52-fill {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, var(--accent-red) 0%, var(--accent-amber) 50%, var(--accent-green) 100%);
+  border-radius: 0;
+}
+
+.r52-none { color: var(--text-faint); }

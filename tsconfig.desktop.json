@@ -1,0 +1,4 @@
+{
+  "extends": "./tsconfig.json",
+  "include": ["src/desktop/main.tsx", "src/shared/support/model/vite-env.d.ts"]
+}

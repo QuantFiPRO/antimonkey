@@ -1,0 +1,149 @@
+/* A description line, when a record carries one, sits under its title. */
+.transcript-card:has(> .transcript-card-range) {
+  padding-block: 9px;
+  row-gap: 4px;
+}
+
+.transcript-card-range {
+  grid-column: 5;
+  grid-row: 2;
+  min-width: 0;
+  font-size: var(--fs-dense);
+  color: var(--text-muted);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.transcript-type-chip {
+  flex: none;
+  max-width: 40%;
+  padding-inline: 6px;
+  text-transform: none;
+  white-space: nowrap;
+  color: var(--transcript-type-color);
+  border-color: color-mix(in srgb, var(--transcript-type-color) 30%, #050607);
+  border-top-color: color-mix(in srgb, var(--transcript-type-color) 24%, #050607);
+}
+
+.transcript-type-chip > span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.transcript-type-chip.type-default {
+  --transcript-type-color: #e68a00;
+}
+
+.transcript-type-chip.type-video {
+  --transcript-type-color: #60a5fa;
+}
+
+.transcript-word-section {
+  grid-column: 6;
+  grid-row: 1;
+  display: grid;
+  grid-template-columns: 66px minmax(0, 1fr) 48px;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+  padding: 0 4px;
+  font-variant-numeric: tabular-nums;
+}
+
+.transcript-word-label {
+  flex: none;
+  font-size: var(--fs-dense);
+  color: var(--text-muted);
+  text-align: right;
+  white-space: nowrap;
+}
+
+.transcript-word-bar {
+  width: 100%;
+  height: 6px;
+  background: var(--line);
+  border-radius: 0;
+  overflow: hidden;
+}
+
+.transcript-word-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #365760, #88b8c4);
+  border-radius: 0;
+  transform-origin: left;
+  animation: transcript-progress 420ms ease both;
+}
+
+.transcript-word-count {
+  flex: none;
+  min-width: 3.5ch;
+  font-size: var(--fs-dense);
+  color: var(--text-tertiary);
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+}
+
+.transcript-match-count {
+  grid-column: 7;
+  grid-row: 1;
+  display: flex;
+  align-items: baseline;
+  justify-content: flex-end;
+  gap: 4px;
+  white-space: nowrap;
+}
+
+.transcript-match-number {
+  font-size: var(--fs-body);
+  font-weight: 700;
+  color: var(--accent-red);
+  font-variant-numeric: tabular-nums;
+}
+
+.transcript-match-label {
+  font-size: var(--fs-meta);
+  color: var(--text-muted);
+}
+
+/* No hits while searching: recede, and step out of the pointer's way. */
+.transcript-card-dimmed {
+  --transcript-opacity: 0.3;
+  opacity: 0.3;
+  pointer-events: none;
+}
+
+/* ---- Empty / loading / not-yet-uploaded ------------------------------------ */
+.transcript-coming-soon {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  padding: 32px 16px;
+  color: var(--text-muted);
+  text-align: center;
+}
+
+.transcripts-page > .transcript-coming-soon {
+  flex: 1;
+}
+
+.transcript-coming-soon > svg {
+  width: 28px;
+  height: 28px;
+  margin-bottom: 4px;
+  opacity: 0.4;
+}
+
+.transcript-coming-title {
+  font-size: var(--fs-body);
+  font-weight: 600;
+  color: var(--text-secondary);
+}
+
+.transcript-coming-desc {
+  max-width: 320px;
+  font-size: var(--fs-dense);
+  line-height: 1.5;
+  color: var(--text-muted);
+}

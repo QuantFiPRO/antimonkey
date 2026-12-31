@@ -1,0 +1,50 @@
+.startup-root, .startup-app { width: 100%; height: 100%; }
+.startup-screen {
+  position: fixed;
+  inset: 0;
+  z-index: 2147483647;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  overflow: hidden;
+  isolation: isolate;
+  background: #000;
+  color: #e8e8e8;
+  font-family: "Black Ops One", var(--font-ui, 'Segoe UI', system-ui, sans-serif);
+  font-size: clamp(16px, 3.5vw, 52px);
+  font-weight: 400;
+  letter-spacing: 0.015em;
+  line-height: 1.2;
+  clip-path: inset(0% 0% 0% 0%);
+}
+.startup-greeting { position: relative; z-index: 1; display: flex; flex-direction: column; align-items: center; gap: 12px; text-shadow: 0 0 24px #ffffff14; }
+.startup-mascot { display: block; width: clamp(160px, 30vmin, 320px); aspect-ratio: 1; object-fit: contain; user-select: none; }
+.startup-skip { position: absolute; inset: 0; z-index: 2; width: 100%; height: 100%; padding: 0; border: 0; background: transparent; cursor: pointer; }
+.startup-skip:focus-visible { outline: 1px solid #ffffff40; outline-offset: -8px; }
+.startup-atmosphere { position: absolute; inset: 0; pointer-events: none; }
+.startup-haze {
+  position: absolute;
+  inset: -25%;
+  opacity: 0;
+  background: radial-gradient(ellipse at 35% 52%, #ffffff0e, #92929205 25%, transparent 55%);
+  filter: blur(38px);
+  animation: startup-drift-far 9s ease-in-out both;
+}
+.startup-haze-near {
+  background: radial-gradient(ellipse at 63% 54%, #d6d6d60c, #79797904 23%, transparent 48%);
+  animation: startup-drift-near 8s ease-in-out both;
+}
+@keyframes startup-drift-far {
+  0% { opacity: 0; transform: translate(-6%, 4%) scale(0.9); }
+  25% { opacity: 0.7; }
+  75% { opacity: 1; }
+  100% { opacity: 0.6; transform: translate(7%, -4%) scale(1.15); }
+}
+@keyframes startup-drift-near {
+  0% { opacity: 0; transform: translate(5%, -2%) scale(1.1); }
+  35% { opacity: 0.8; }
+  100% { opacity: 0.5; transform: translate(-6%, 5%) scale(0.95); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .startup-haze { animation: none; opacity: 0.5; transform: none; }
+}

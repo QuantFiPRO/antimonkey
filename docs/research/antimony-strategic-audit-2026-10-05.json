@@ -1,0 +1,4473 @@
+{
+  "checked": "2026-10-05",
+  "baselineCommit": "1776b0c",
+  "reviewedExistingNodes": 75,
+  "addedNodes": 14,
+  "actionCounts": {
+    "UPDATE": 31,
+    "DEFAULT-HIDE": 15,
+    "KEEP": 29,
+    "ADD": 14
+  },
+  "siteCount": 4040,
+  "defaultSiteCount": 74,
+  "archiveNodes": 3955,
+  "adjacentNodes": 11,
+  "note": "Complete disposition of the 75 pre-existing curated rows, including four curated archival records, plus additions. KEEP is a decision to retain existing dated evidence, not a claim that all facts were newly published in 2026. Source captured/check dates and measurement asOf remain distinct. No nodes deleted or physically merged in this pass.",
+  "nodes": [
+    {
+      "id": "thompson-falls",
+      "operator": "United States Antimony Corp.",
+      "country": "US",
+      "role": "refinery",
+      "status": "Operating / expansion ramp-up",
+      "operatingState": "ramp-up",
+      "capacity": {
+        "value": 230,
+        "unit": "source-tons-products-month",
+        "status": "nameplate",
+        "product": "New nine-furnace plant; product mix not defined",
+        "source": "uamy-q1-2026-call",
+        "asOf": "2026-05-14",
+        "note": "Management's source tons, not asserted metric tonnes. Legacy 75 tons/month was to be refurbished; the two figures are not added. Q2 expansion substantially completed; Q3 ramp expected, actual output unverified."
+      },
+      "capacityUnit": "source-tons-products-month",
+      "capacityBasis": "nameplate",
+      "additionalCapacities": [],
+      "sources": [
+        {
+          "id": "uamy-q1-2026-call",
+          "title": "US Antimony Q1 2026 management transcript (SEC)",
+          "ref": "https://www.sec.gov/Archives/edgar/data/101538/000110465926062742/tm2614820d1_ex99-1.htm",
+          "captured": "2026-05-14",
+          "checked": "2026-10-05",
+          "legacy": false
+        },
+        {
+          "id": "strategy-uamy-q2",
+          "title": "UAMY Q2 2026 results",
+          "ref": "https://usantimony.com/wp-content/uploads/gravity_forms/2-dbc5eb4a0dee7afbc4a7138457de0fdb/2026/08/Q2_2026_EPR_8.11.26-AsFiled.pdf",
+          "captured": "2026-08-11",
+          "checked": "2026-10-05",
+          "legacy": false
+        },
+        {
+          "id": "strategy-uamy-deck",
+          "title": "UAMY August 2026 operating-facility presentation",
+          "ref": "https://usantimony.com/wp-content/uploads/gravity_forms/5-bb2404d2e0871868d6eaff6d8ea5afba/2026/08/UAMY-Investor-Presentation_2026-0812.pdf",
+          "captured": "2026-08-12",
+          "checked": "2026-10-05",
+          "legacy": false
+        }
+      ],
+      "measurementEvidence": {
+        "grade": {
+          "text": "N/A · facility",
+          "basis": "not-applicable",
+          "source": "https://www.sec.gov/Archives/edgar/data/101538/000110465926062742/tm2614820d1_ex99-1.htm",
+          "note": "Facility node: an in-ground ore grade and contained mineral resource do not apply. Processing capacity and product purity are different measurements."
+        },
+        "amount": {
+          "text": "N/A · no in-ground deposit",
+          "basis": "not-applicable",
+          "source": "https://www.sec.gov/Archives/edgar/data/101538/000110465926062742/tm2614820d1_ex99-1.htm",
+          "note": "Facility node: an in-ground ore grade and contained mineral resource do not apply. Processing capacity and product purity are different measurements."
+        }
+      },
+      "strategicTier": "system-critical",
+      "feedChemistry": null,
+      "defaultLayer": "strategic",
+      "locationPrecision": "approximate",
+      "locationNote": null,
+      "action": "UPDATE",
+      "reason": "Replace old feed grade and nominal annual throughput with 230 source tons/month new-plant nameplate. Legacy 75 is retained in historical source code and notes, never added to current output. Legacy map position retained but now explicitly labelled approximate; no surveyed entrance precision is implied.",
+      "previousStatus": "Operating",
+      "previousKind": "smelter"
+    },
+    {
+      "id": "stibnite-hill",
+      "operator": "United States Antimony Corp.",
+      "country": "US",
+      "role": "mine",
+      "status": "Active seasonal mining",
+      "operatingState": "operating",
+      "capacity": null,
+      "capacityUnit": null,
+      "capacityBasis": null,
+      "additionalCapacities": [],
+      "sources": [
+        {
+          "id": "strategy-stibnite-hill",
+          "title": "UAMY Stibnite Hill hauled-ore batch and processing route (SEC)",
+          "ref": "https://www.sec.gov/Archives/edgar/data/101538/000110465926100539/tm2623553d2_ex99-1.htm",
+          "captured": "2026-08-25",
+          "checked": "2026-10-05",
+          "legacy": false
+        }
+      ],
+      "measurementEvidence": {
+        "grade": {
+          "text": "≈10% Sb · hauled ore",
+          "basis": "shipment",
+          "source": "https://www.sec.gov/Archives/edgar/data/101538/000110465926100539/tm2623553d2_ex99-1.htm",
+          "asOf": "2026-08-25",
+          "note": "Average of a 42-truck, approximately 576-short-ton shipment. This is shipment grade, not a remaining deposit resource grade."
+        },
+        "amount": {
+          "text": "Resource not reported",
+          "basis": "not-reported",
+          "source": "https://www.sec.gov/Archives/edgar/data/101538/000110465926100539/tm2623553d2_ex99-1.htm",
+          "note": "No contained-antimony mineral resource has been verified from this source. Sample grades do not determine deposit size."
+        }
+      },
+      "strategicTier": "regional",
+      "feedChemistry": null,
+      "defaultLayer": "strategic",
+      "locationPrecision": "approximate",
+      "locationNote": null,
+      "action": "UPDATE",
+      "reason": "Active mining: August disclosure describes 42 truckloads carrying approximately 576 short tons, with about 10% Sb in the hauled material. Legacy map position retained but now explicitly labelled approximate; no surveyed entrance precision is implied.",
+      "previousStatus": "Development",
+      "previousKind": "mine"
+    },
+    {
+      "id": "bear-river-zeolite",
+      "operator": "United States Antimony Corp.",
+      "country": "US",
+      "role": "processing",
+      "status": "Not reported",
+      "operatingState": "unverified",
+      "capacity": null,
+      "capacityUnit": null,
+      "capacityBasis": null,
+      "additionalCapacities": [],
+      "sources": [
+        {
+          "id": "world",
+          "title": "UAMY world index",
+          "ref": "dp.gg/pages/uamy/index.html",
+          "captured": "2025-11-25",
+          "legacy": true
+        },
+        {
+          "id": "sites-draft",
+          "title": "UAMY sites draft",
+          "ref": "dp.gg/assets/uamy-sites-info.json",
+          "captured": "2025-11-09",
+          "legacy": true
+        }
+      ],
+      "measurementEvidence": {
+        "grade": {
+          "text": "N/A · facility",
+          "basis": "not-applicable",
+          "note": "Facility node: an in-ground ore grade and contained mineral resource do not apply. Processing capacity and product purity are different measurements."
+        },
+        "amount": {
+          "text": "N/A · no in-ground deposit",
+          "basis": "not-applicable",
+          "note": "Facility node: an in-ground ore grade and contained mineral resource do not apply. Processing capacity and product purity are different measurements."
+        }
+      },
+      "strategicTier": "minor",
+      "feedChemistry": null,
+      "defaultLayer": "adjacent",
+      "locationPrecision": "approximate",
+      "locationNote": null,
+      "action": "DEFAULT-HIDE",
+      "reason": "Adjacent/non-Sb-primary or administrative asset retained in optional layer. Does not compete with antimony supply nodes by default. Legacy map position retained but now explicitly labelled approximate; no surveyed entrance precision is implied."
+    },
+    {
+      "id": "dallas-hq",
+      "operator": "United States Antimony Corp.",
+      "country": "US",
+      "role": "hq",
+      "status": "Not reported",
+      "operatingState": "unverified",
+      "capacity": null,
+      "capacityUnit": null,
+      "capacityBasis": null,
+      "additionalCapacities": [],
+      "sources": [
+        {
+          "id": "world",
+          "title": "UAMY world index",
+          "ref": "dp.gg/pages/uamy/index.html",
+          "captured": "2025-11-25",
+          "legacy": true
+        },
+        {
+          "id": "canada",
+          "title": "Canada antimony map",
+          "ref": "dp.gg/pages/uamy/regions/canada.html",
+          "captured": "2025-11-17",
+          "legacy": true
+        }
+      ],
+      "measurementEvidence": {
+        "grade": {
+          "text": "N/A · facility",
+          "basis": "not-applicable",
+          "note": "Facility node: an in-ground ore grade and contained mineral resource do not apply. Processing capacity and product purity are different measurements."
+        },
+        "amount": {
+          "text": "N/A · no in-ground deposit",
+          "basis": "not-applicable",
+          "note": "Facility node: an in-ground ore grade and contained mineral resource do not apply. Processing capacity and product purity are different measurements."
+        }
+      },
+      "strategicTier": "minor",
+      "feedChemistry": null,
+      "defaultLayer": "adjacent",
+      "locationPrecision": "approximate",
+      "locationNote": null,
+      "action": "DEFAULT-HIDE",
+      "reason": "Adjacent/non-Sb-primary or administrative asset retained in optional layer. Does not compete with antimony supply nodes by default. Legacy map position retained but now explicitly labelled approximate; no surveyed entrance precision is implied."
+    },
+    {
+      "id": "madero",
+      "operator": "United States Antimony Corp.",
+      "country": "MX",
+      "role": "smelter",
+      "status": "Operating",
+      "operatingState": "operating",
+      "capacity": {
+        "value": 200,
+        "unit": "source-tons-products-month",
+        "status": "nameplate",
+        "product": "Antimony products",
+        "source": "strategy-uamy-deck",
+        "asOf": "2026-08-12",
+        "note": "Presentation uses tons/month; metric basis is not specified. The Q1 225 tons/month figure describes delivered feed, not finished output."
+      },
+      "capacityUnit": "source-tons-products-month",
+      "capacityBasis": "nameplate",
+      "additionalCapacities": [],
+      "sources": [
+        {
+          "id": "strategy-uamy-deck",
+          "title": "UAMY August 2026 operating-facility presentation",
+          "ref": "https://usantimony.com/wp-content/uploads/gravity_forms/5-bb2404d2e0871868d6eaff6d8ea5afba/2026/08/UAMY-Investor-Presentation_2026-0812.pdf",
+          "captured": "2026-08-12",
+          "checked": "2026-10-05",
+          "legacy": false
+        },
+        {
+          "id": "uamy-q1-2026-call",
+          "title": "US Antimony Q1 2026 management transcript (SEC)",
+          "ref": "https://www.sec.gov/Archives/edgar/data/101538/000110465926062742/tm2614820d1_ex99-1.htm",
+          "captured": "2026-05-14",
+          "checked": "2026-10-05",
+          "legacy": false
+        }
+      ],
+      "measurementEvidence": {
+        "grade": {
+          "text": "N/A · facility",
+          "basis": "not-applicable",
+          "source": "https://usantimony.com/wp-content/uploads/gravity_forms/5-bb2404d2e0871868d6eaff6d8ea5afba/2026/08/UAMY-Investor-Presentation_2026-0812.pdf",
+          "note": "Facility node: an in-ground ore grade and contained mineral resource do not apply. Processing capacity and product purity are different measurements."
+        },
+        "amount": {
+          "text": "N/A · no in-ground deposit",
+          "basis": "not-applicable",
+          "source": "https://usantimony.com/wp-content/uploads/gravity_forms/5-bb2404d2e0871868d6eaff6d8ea5afba/2026/08/UAMY-Investor-Presentation_2026-0812.pdf",
+          "note": "Facility node: an in-ground ore grade and contained mineral resource do not apply. Processing capacity and product purity are different measurements."
+        }
+      },
+      "strategicTier": "major",
+      "feedChemistry": {
+        "material": "concentrate",
+        "complexFeedCapable": true,
+        "arsenic": {
+          "level": "unknown"
+        },
+        "iron": {
+          "level": "unknown"
+        },
+        "compatibility": "unknown",
+        "source": "uamy-q1-2026-call",
+        "asOf": "2026-05-14",
+        "note": "Management disclosed specialized As/Fe removal methods. No quantitative feed assays or universal acceptance claim."
+      },
+      "defaultLayer": "strategic",
+      "locationPrecision": "approximate",
+      "locationNote": null,
+      "action": "UPDATE",
+      "reason": "Operating Mexican smelter; stated 200 source tons/month capacity. Specialized arsenic and iron removal methods disclosed by management. Legacy map position retained but now explicitly labelled approximate; no surveyed entrance precision is implied.",
+      "previousStatus": "Operating",
+      "previousKind": "smelter"
+    },
+    {
+      "id": "fostung",
+      "operator": "United States Antimony Corp.",
+      "country": "CA",
+      "role": "project",
+      "status": "Early-stage / Acquired 2025",
+      "operatingState": "exploration",
+      "capacity": null,
+      "capacityUnit": null,
+      "capacityBasis": null,
+      "additionalCapacities": [],
+      "sources": [
+        {
+          "id": "world",
+          "title": "UAMY world index",
+          "ref": "dp.gg/pages/uamy/index.html",
+          "captured": "2025-11-25",
+          "legacy": true
+        }
+      ],
+      "measurementEvidence": {
+        "grade": {
+          "text": "No Sb grade reported",
+          "basis": "not-applicable",
+          "note": "This is an adjacent non-antimony asset in the operator's footprint; no antimony assay or resource is asserted."
+        },
+        "amount": {
+          "text": "No Sb resource reported",
+          "basis": "not-applicable",
+          "note": "This is an adjacent non-antimony asset in the operator's footprint; no antimony assay or resource is asserted."
+        }
+      },
+      "strategicTier": "minor",
+      "feedChemistry": null,
+      "defaultLayer": "adjacent",
+      "locationPrecision": "approximate",
+      "locationNote": null,
+      "action": "DEFAULT-HIDE",
+      "reason": "Adjacent/non-Sb-primary or administrative asset retained in optional layer. Does not compete with antimony supply nodes by default. Legacy map position retained but now explicitly labelled approximate; no surveyed entrance precision is implied."
+    },
+    {
+      "id": "sudbury-cobalt",
+      "operator": "United States Antimony Corp.",
+      "country": "CA",
+      "role": "project",
+      "status": "Exploration",
+      "operatingState": "exploration",
+      "capacity": null,
+      "capacityUnit": null,
+      "capacityBasis": null,
+      "additionalCapacities": [],
+      "sources": [
+        {
+          "id": "world",
+          "title": "UAMY world index",
+          "ref": "dp.gg/pages/uamy/index.html",
+          "captured": "2025-11-25",
+          "legacy": true
+        }
+      ],
+      "measurementEvidence": {
+        "grade": {
+          "text": "No Sb grade reported",
+          "basis": "not-applicable",
+          "note": "This is an adjacent non-antimony asset in the operator's footprint; no antimony assay or resource is asserted."
+        },
+        "amount": {
+          "text": "No Sb resource reported",
+          "basis": "not-applicable",
+          "note": "This is an adjacent non-antimony asset in the operator's footprint; no antimony assay or resource is asserted."
+        }
+      },
+      "strategicTier": "minor",
+      "feedChemistry": null,
+      "defaultLayer": "adjacent",
+      "locationPrecision": "approximate",
+      "locationNote": null,
+      "action": "DEFAULT-HIDE",
+      "reason": "Adjacent/non-Sb-primary or administrative asset retained in optional layer. Does not compete with antimony supply nodes by default. Legacy map position retained but now explicitly labelled approximate; no surveyed entrance precision is implied."
+    },
+    {
+      "id": "ester-dome",
+      "operator": "United States Antimony Corp.",
+      "country": "US",
+      "role": "project",
+      "status": "Explorer",
+      "operatingState": "exploration",
+      "capacity": null,
+      "capacityUnit": null,
+      "capacityBasis": null,
+      "additionalCapacities": [],
+      "sources": [
+        {
+          "id": "alaska",
+          "title": "Alaska antimony map",
+          "ref": "dp.gg/pages/uamy/regions/alaska.html",
+          "captured": "2025-12-30",
+          "legacy": true
+        }
+      ],
+      "measurementEvidence": {
+        "grade": {
+          "text": "Grade not reported",
+          "basis": "not-reported",
+          "note": "No elemental-antimony grade has been verified. Record-quality ratings and recovery percentages are not ore grades."
+        },
+        "amount": {
+          "text": "Resource not reported",
+          "basis": "not-reported",
+          "note": "No contained-antimony mineral resource has been verified; absence of a figure does not imply zero antimony."
+        }
+      },
+      "strategicTier": "minor",
+      "feedChemistry": null,
+      "defaultLayer": "adjacent",
+      "locationPrecision": "approximate",
+      "locationNote": null,
+      "action": "DEFAULT-HIDE",
+      "reason": "Adjacent/non-Sb-primary or administrative asset retained in optional layer. Does not compete with antimony supply nodes by default. Legacy map position retained but now explicitly labelled approximate; no surveyed entrance precision is implied."
+    },
+    {
+      "id": "stibnite-creek",
+      "operator": "United States Antimony Corp.",
+      "country": "US",
+      "role": "project",
+      "status": "Claims",
+      "operatingState": "exploration",
+      "capacity": null,
+      "capacityUnit": null,
+      "capacityBasis": null,
+      "additionalCapacities": [],
+      "sources": [
+        {
+          "id": "uamy-10k-2025",
+          "title": "US Antimony 2025 10-K",
+          "ref": "https://www.sec.gov/Archives/edgar/data/101538/000110465926032049/uamy-20251231x10k.htm",
+          "captured": "2026-09-20",
+          "legacy": false
+        }
+      ],
+      "measurementEvidence": {
+        "grade": {
+          "text": "Grade not reported",
+          "basis": "not-reported",
+          "source": "https://mrdata.usgs.gov/mrds/show-mrds.php?dep_id=10112594",
+          "note": "No elemental-antimony grade has been verified. Record-quality ratings and recovery percentages are not ore grades."
+        },
+        "amount": {
+          "text": "Resource not reported",
+          "basis": "not-reported",
+          "source": "https://mrdata.usgs.gov/mrds/show-mrds.php?dep_id=10112594",
+          "note": "No contained-antimony mineral resource has been verified; absence of a figure does not imply zero antimony."
+        }
+      },
+      "strategicTier": "minor",
+      "feedChemistry": null,
+      "defaultLayer": "strategic",
+      "locationPrecision": "stored coordinate",
+      "locationNote": null,
+      "action": "KEEP",
+      "reason": "Tok District already reconciled to current UAMY claim name; proposed feed remains planned, not operating route."
+    },
+    {
+      "id": "maclaren-river",
+      "operator": "United States Antimony Corp.",
+      "country": "US",
+      "role": "project",
+      "status": "Explorer",
+      "operatingState": "exploration",
+      "capacity": null,
+      "capacityUnit": null,
+      "capacityBasis": null,
+      "additionalCapacities": [],
+      "sources": [
+        {
+          "id": "alaska",
+          "title": "Alaska antimony map",
+          "ref": "dp.gg/pages/uamy/regions/alaska.html",
+          "captured": "2025-12-30",
+          "legacy": true
+        }
+      ],
+      "measurementEvidence": {
+        "grade": {
+          "text": "Grade not reported",
+          "basis": "not-reported",
+          "note": "No elemental-antimony grade has been verified. Record-quality ratings and recovery percentages are not ore grades."
+        },
+        "amount": {
+          "text": "Resource not reported",
+          "basis": "not-reported",
+          "note": "No contained-antimony mineral resource has been verified; absence of a figure does not imply zero antimony."
+        }
+      },
+      "strategicTier": "minor",
+      "feedChemistry": null,
+      "defaultLayer": "adjacent",
+      "locationPrecision": "approximate",
+      "locationNote": null,
+      "action": "DEFAULT-HIDE",
+      "reason": "Adjacent/non-Sb-primary or administrative asset retained in optional layer. Does not compete with antimony supply nodes by default. Legacy map position retained but now explicitly labelled approximate; no surveyed entrance precision is implied."
+    },
+    {
+      "id": "galena",
+      "operator": "Americas Gold & Silver",
+      "country": "US",
+      "role": "concentrator",
+      "status": "Operating / payable antimony byproduct",
+      "operatingState": "operating",
+      "capacity": null,
+      "capacityUnit": null,
+      "capacityBasis": null,
+      "additionalCapacities": [],
+      "sources": [
+        {
+          "id": "strategy-galena",
+          "title": "Americas Galena antimony production",
+          "ref": "https://americas-gold.com/operations/galena-complex/antimony-production/",
+          "captured": "2026-10-05",
+          "checked": "2026-10-05",
+          "legacy": false
+        }
+      ],
+      "measurementEvidence": {
+        "grade": {
+          "text": "Grade not reported",
+          "basis": "not-reported",
+          "source": "https://mrdata.usgs.gov/mrds/show-mrds.php?dep_id=10078343",
+          "note": "No elemental-antimony grade has been verified. Record-quality ratings and recovery percentages are not ore grades."
+        },
+        "amount": {
+          "text": "Resource not reported",
+          "basis": "not-reported",
+          "source": "https://mrdata.usgs.gov/mrds/show-mrds.php?dep_id=10078343",
+          "note": "No contained-antimony mineral resource has been verified; absence of a figure does not imply zero antimony."
+        }
+      },
+      "strategicTier": "minor",
+      "feedChemistry": null,
+      "defaultLayer": "strategic",
+      "locationPrecision": "approximate",
+      "locationNote": null,
+      "action": "UPDATE",
+      "reason": "Americas' operating Galena mine complex produces silver-copper concentrate with payable antimony. The separate JV refinery remains planned. Legacy map position retained but now explicitly labelled approximate; no surveyed entrance precision is implied.",
+      "previousStatus": "Developer",
+      "previousKind": "project"
+    },
+    {
+      "id": "stibnite-gold",
+      "operator": "Perpetua Resources",
+      "country": "US",
+      "role": "project",
+      "status": "Construction / early works",
+      "operatingState": "construction",
+      "capacity": null,
+      "capacityUnit": null,
+      "capacityBasis": null,
+      "additionalCapacities": [],
+      "sources": [
+        {
+          "id": "strategy-perpetua",
+          "title": "Perpetua advances Stibnite construction",
+          "ref": "https://www.investors.perpetuaresources.com/investors/news/perpetua-resources-advances-construction-of-the-stibnite-gold-project",
+          "captured": "2026-06-01",
+          "checked": "2026-10-05",
+          "legacy": false
+        },
+        {
+          "id": "western-us",
+          "title": "Western US antimony map",
+          "ref": "dp.gg/pages/uamy/regions/western-us.html",
+          "captured": "2025-11-30",
+          "legacy": true
+        }
+      ],
+      "measurementEvidence": {
+        "grade": {
+          "text": "0.06% Sb · reserve",
+          "basis": "reserve",
+          "source": "https://perpetuaresources.com/wp-content/uploads/Perpetua-Resources_Investor-Presentation_August-2023.pdf",
+          "asOf": "2020-12",
+          "note": "2020 feasibility-study global P&P reserve grade, repeated in the August 2023 presentation; not the higher-grade antimony subdomain."
+        },
+        "amount": {
+          "text": "148M lb Sb · ≈67,100 t reserve",
+          "basis": "reserve",
+          "source": "https://perpetuaresources.com/project/gold-antimony/",
+          "note": "Reported contained antimony in reserves. Pounds converted to metric tonnes using 0.45359237 kg/lb and rounded; not added to inclusive mineral resources."
+        }
+      },
+      "strategicTier": "minor",
+      "feedChemistry": null,
+      "defaultLayer": "strategic",
+      "locationPrecision": "approximate",
+      "locationNote": null,
+      "action": "UPDATE",
+      "reason": "Early works began October 2025; critical-path construction advanced in 2026. Commercial operations remain future. Legacy map position retained but now explicitly labelled approximate; no surveyed entrance precision is implied.",
+      "previousStatus": "Developer",
+      "previousKind": "project"
+    },
+    {
+      "id": "limo-butte",
+      "operator": "NevGold",
+      "country": "US",
+      "role": "project",
+      "status": "Explorer",
+      "operatingState": "exploration",
+      "capacity": null,
+      "capacityUnit": null,
+      "capacityBasis": null,
+      "additionalCapacities": [],
+      "sources": [
+        {
+          "id": "western-us",
+          "title": "Western US antimony map",
+          "ref": "dp.gg/pages/uamy/regions/western-us.html",
+          "captured": "2025-11-30",
+          "legacy": true
+        }
+      ],
+      "measurementEvidence": {
+        "grade": {
+          "text": "0.21% M&I · 0.09% Inferred",
+          "basis": "resource",
+          "source": "https://nev-gold.com/nevgold-announces-mineral-resource-antimony-of-29600-tonnes-measured-indicated-0-26-and-48100-tonnes-inferred-0-18-100-oxide-gold-of-181400-ozs-measured-indicated-and-1203500-oz/",
+          "asOf": "2026-07-15",
+          "note": "Global base-case MRE. The 0.1% Sb subdomain (29,600 t M&I and 48,100 t Inferred) is a subset, not additional metal. Gold-only Northern Zones are not assumed to contain antimony."
+        },
+        "amount": {
+          "text": "31,800 t M&I · 75,700 t Inferred",
+          "basis": "resource",
+          "source": "https://nev-gold.com/nevgold-announces-mineral-resource-antimony-of-29600-tonnes-measured-indicated-0-26-and-48100-tonnes-inferred-0-18-100-oxide-gold-of-181400-ozs-measured-indicated-and-1203500-oz/",
+          "asOf": "2026-07-15",
+          "note": "Global base-case MRE. The 0.1% Sb subdomain (29,600 t M&I and 48,100 t Inferred) is a subset, not additional metal. Gold-only Northern Zones are not assumed to contain antimony."
+        }
+      },
+      "strategicTier": "minor",
+      "feedChemistry": null,
+      "defaultLayer": "strategic",
+      "locationPrecision": "approximate",
+      "locationNote": null,
+      "action": "UPDATE",
+      "reason": "July 2026 global base-case resource retained, not added to the nested 0.1% Sb subdomain. Legacy map position retained but now explicitly labelled approximate; no surveyed entrance precision is implied.",
+      "previousStatus": "Explorer",
+      "previousKind": "project"
+    },
+    {
+      "id": "antimony-canyon",
+      "operator": "American Tungsten & Antimony (formerly Trigg Minerals)",
+      "country": "US",
+      "role": "project",
+      "status": "Explorer",
+      "operatingState": "exploration",
+      "capacity": null,
+      "capacityUnit": null,
+      "capacityBasis": null,
+      "additionalCapacities": [],
+      "sources": [
+        {
+          "id": "western-us",
+          "title": "Western US antimony map",
+          "ref": "dp.gg/pages/uamy/regions/western-us.html",
+          "captured": "2025-11-30",
+          "legacy": true
+        }
+      ],
+      "measurementEvidence": {
+        "grade": {
+          "text": "33.2% Sb · selected samples",
+          "basis": "sample",
+          "source": "https://ataa.com/projects/antimony-canyon/",
+          "note": "Exploration testing of feeder zones, not an average deposit grade; historic production is not remaining resource."
+        },
+        "amount": {
+          "text": "Resource not reported",
+          "basis": "not-reported",
+          "source": "https://ataa.com/projects/antimony-canyon/",
+          "note": "No contained-antimony mineral resource has been verified from this source. Sample grades do not determine deposit size."
+        }
+      },
+      "strategicTier": "minor",
+      "feedChemistry": null,
+      "defaultLayer": "strategic",
+      "locationPrecision": "approximate",
+      "locationNote": null,
+      "action": "UPDATE",
+      "reason": "49 unpatented lode claims; updated target 12.8–15.6 Mt @ 0.75–1.5% Sb; channel samples up to 33.2% Sb. Legacy map position retained but now explicitly labelled approximate; no surveyed entrance precision is implied.",
+      "previousStatus": "Explorer",
+      "previousKind": "project"
+    },
+    {
+      "id": "central-idaho",
+      "operator": "American Tungsten & Antimony (formerly Trigg Minerals)",
+      "country": "US",
+      "role": "project",
+      "status": "Explorer",
+      "operatingState": "exploration",
+      "capacity": null,
+      "capacityUnit": null,
+      "capacityBasis": null,
+      "additionalCapacities": [],
+      "sources": [
+        {
+          "id": "western-us",
+          "title": "Western US antimony map",
+          "ref": "dp.gg/pages/uamy/regions/western-us.html",
+          "captured": "2025-11-30",
+          "legacy": true
+        }
+      ],
+      "measurementEvidence": {
+        "grade": {
+          "text": "Grade not reported",
+          "basis": "not-reported",
+          "note": "No elemental-antimony grade has been verified. Record-quality ratings and recovery percentages are not ore grades."
+        },
+        "amount": {
+          "text": "Resource not reported",
+          "basis": "not-reported",
+          "note": "No contained-antimony mineral resource has been verified; absence of a figure does not imply zero antimony."
+        }
+      },
+      "strategicTier": "minor",
+      "feedChemistry": null,
+      "defaultLayer": "strategic",
+      "locationPrecision": "approximate",
+      "locationNote": null,
+      "action": "UPDATE",
+      "reason": "52 unpatented claims in dropped-fault graben; Sb-Au shoots along NW–SE structures. Legacy map position retained but now explicitly labelled approximate; no surveyed entrance precision is implied.",
+      "previousStatus": "Explorer",
+      "previousKind": "project"
+    },
+    {
+      "id": "silver-dollar",
+      "operator": "Red Mountain Mining",
+      "country": "US",
+      "role": "project",
+      "status": "Explorer",
+      "operatingState": "exploration",
+      "capacity": null,
+      "capacityUnit": null,
+      "capacityBasis": null,
+      "additionalCapacities": [],
+      "sources": [
+        {
+          "id": "western-us",
+          "title": "Western US antimony map",
+          "ref": "dp.gg/pages/uamy/regions/western-us.html",
+          "captured": "2025-11-30",
+          "legacy": true
+        }
+      ],
+      "measurementEvidence": {
+        "grade": {
+          "text": "17.7% Sb · historic mined ore",
+          "basis": "historic-grade",
+          "source": "https://www.redmountainmining.com.au/projects/usa/silver-dollar/",
+          "note": "Historical 1940s production grade; not a current mineral resource grade."
+        },
+        "amount": {
+          "text": "Resource not reported",
+          "basis": "not-reported",
+          "source": "https://www.redmountainmining.com.au/projects/usa/silver-dollar/",
+          "note": "No contained-antimony mineral resource has been verified from this source. Sample grades do not determine deposit size."
+        }
+      },
+      "strategicTier": "minor",
+      "feedChemistry": null,
+      "defaultLayer": "strategic",
+      "locationPrecision": "approximate",
+      "locationNote": null,
+      "action": "UPDATE",
+      "reason": "Historic wartime ore grade is retained as historic-grade; no current operating mine inferred from the name. Legacy map position retained but now explicitly labelled approximate; no surveyed entrance precision is implied.",
+      "previousStatus": "Explorer",
+      "previousKind": "project"
+    },
+    {
+      "id": "horse-heaven",
+      "operator": "Resolution Minerals",
+      "country": "US",
+      "role": "project",
+      "status": "Exploration / metallurgy and drilling",
+      "operatingState": "exploration",
+      "capacity": null,
+      "capacityUnit": null,
+      "capacityBasis": null,
+      "additionalCapacities": [],
+      "sources": [
+        {
+          "id": "strategy-horse-heaven",
+          "title": "Resolution Horse Heaven metallurgy / antimony exploration",
+          "ref": "https://resolutionminerals.com/investor-centre/antimony-ridge-metallurgy-advancing-with-antimony-trioxide-produced/",
+          "captured": "2026-04-14",
+          "checked": "2026-10-05",
+          "legacy": false
+        }
+      ],
+      "measurementEvidence": {
+        "grade": {
+          "text": "48.7% Sb · grab sample 732005",
+          "basis": "sample",
+          "source": "https://resolutionminerals.com/investor-centre/resolution-reports-new-high-grade-antimony-and-silver-samples-at-antimony-ridge/",
+          "asOf": "2026-01-14",
+          "note": "Selected samples are exploration results, not a representative deposit grade."
+        },
+        "amount": {
+          "text": "Resource not reported",
+          "basis": "not-reported",
+          "source": "https://resolutionminerals.com/investor-centre/resolution-reports-new-high-grade-antimony-and-silver-samples-at-antimony-ridge/",
+          "note": "No contained-antimony mineral resource has been verified from this source. Sample grades do not determine deposit size."
+        }
+      },
+      "strategicTier": "minor",
+      "feedChemistry": null,
+      "defaultLayer": "strategic",
+      "locationPrecision": "approximate",
+      "locationNote": null,
+      "action": "UPDATE",
+      "reason": "Resolution's Horse Heaven project is undergoing antimony metallurgy and drilling. Produced test-work trioxide is not commercial mine/refinery production. Legacy map position retained but now explicitly labelled approximate; no surveyed entrance precision is implied.",
+      "previousStatus": "Explorer",
+      "previousKind": "project"
+    },
+    {
+      "id": "treasure-creek",
+      "operator": "Felix Gold",
+      "country": "US",
+      "role": "project",
+      "status": "Exploration / pilot processing development",
+      "operatingState": "exploration",
+      "capacity": null,
+      "capacityUnit": null,
+      "capacityBasis": null,
+      "additionalCapacities": [],
+      "sources": [
+        {
+          "id": "strategy-treasure",
+          "title": "Felix Gold current Treasure Creek / antimony pilot development",
+          "ref": "https://www.felixgold.com.au/treasure-creek-antimony-project",
+          "captured": "2026-10-05",
+          "checked": "2026-10-05",
+          "legacy": false
+        }
+      ],
+      "measurementEvidence": {
+        "grade": {
+          "text": "50.26% Sb over 3 m · intercept",
+          "basis": "intercept",
+          "source": "https://www.frontierantimony.com/",
+          "asOf": "2025-02-12",
+          "note": "Reported true-width antimony intercept; no JORC antimony resource or reserve declared."
+        },
+        "amount": {
+          "text": "Resource not reported",
+          "basis": "not-reported",
+          "source": "https://www.frontierantimony.com/",
+          "note": "No contained-antimony mineral resource has been verified from this source. Sample grades do not determine deposit size."
+        }
+      },
+      "strategicTier": "minor",
+      "feedChemistry": null,
+      "defaultLayer": "strategic",
+      "locationPrecision": "approximate",
+      "locationNote": null,
+      "action": "UPDATE",
+      "reason": "Treasure Creek antimony exploration and pilot-development project. August 2026 DOE selection concerns award negotiations; no achieved commercial production is asserted. Legacy map position retained but now explicitly labelled approximate; no surveyed entrance precision is implied.",
+      "previousStatus": "Developer",
+      "previousKind": "project"
+    },
+    {
+      "id": "grant-mine",
+      "operator": "Felix Gold",
+      "country": "US",
+      "role": "project",
+      "status": "Explorer",
+      "operatingState": "exploration",
+      "capacity": null,
+      "capacityUnit": null,
+      "capacityBasis": null,
+      "additionalCapacities": [],
+      "sources": [
+        {
+          "id": "alaska",
+          "title": "Alaska antimony map",
+          "ref": "dp.gg/pages/uamy/regions/alaska.html",
+          "captured": "2025-12-30",
+          "legacy": true
+        }
+      ],
+      "measurementEvidence": {
+        "grade": {
+          "text": "Grade not reported",
+          "basis": "not-reported",
+          "note": "No elemental-antimony grade has been verified. Record-quality ratings and recovery percentages are not ore grades."
+        },
+        "amount": {
+          "text": "Resource not reported",
+          "basis": "not-reported",
+          "note": "No contained-antimony mineral resource has been verified; absence of a figure does not imply zero antimony."
+        }
+      },
+      "strategicTier": "minor",
+      "feedChemistry": null,
+      "defaultLayer": "strategic",
+      "locationPrecision": "approximate",
+      "locationNote": null,
+      "action": "UPDATE",
+      "reason": "Gold-primary exploration node; district Sb grades are context, not site assays or production. No Sb mineral resource asserted. Legacy map position retained but now explicitly labelled approximate; no surveyed entrance precision is implied.",
+      "previousStatus": "Explorer",
+      "previousKind": "project"
+    },
+    {
+      "id": "estelle",
+      "operator": "Nova Minerals Corp.",
+      "country": "US",
+      "role": "project",
+      "status": "Exploration / antimony chain development",
+      "operatingState": "exploration",
+      "capacity": null,
+      "capacityUnit": null,
+      "capacityBasis": null,
+      "additionalCapacities": [],
+      "sources": [
+        {
+          "id": "strategy-estelle",
+          "title": "Nova Minerals FY2026 SEC report: exploration and future antimony chain",
+          "ref": "https://www.sec.gov/Archives/edgar/data/1852551/000149315226045120/form10-k.htm",
+          "captured": "2026-09-30",
+          "checked": "2026-10-05",
+          "legacy": false
+        }
+      ],
+      "measurementEvidence": {
+        "grade": {
+          "text": "Up to 56.7% Sb · rock samples",
+          "basis": "sample",
+          "source": "https://novaminerals.com.au/wp-content/uploads/2024/12/nova-minerals-finds-antimony-up-to-56-7-from.pdf",
+          "asOf": "2024-12-05",
+          "note": "Selected rock samples from the Stibium prospect within the Estelle district. Estelle's gold resources are not antimony tonnage; no Sb resource is inferred from the gold MRE."
+        },
+        "amount": {
+          "text": "Resource not reported",
+          "basis": "not-reported",
+          "source": "https://novaminerals.com.au/wp-content/uploads/2024/12/nova-minerals-finds-antimony-up-to-56-7-from.pdf",
+          "note": "No contained-antimony mineral resource has been verified from this source. Sample grades do not determine deposit size."
+        }
+      },
+      "strategicTier": "minor",
+      "feedChemistry": null,
+      "defaultLayer": "strategic",
+      "locationPrecision": "approximate",
+      "locationNote": null,
+      "action": "UPDATE",
+      "reason": "Nova's Estelle project remains in exploration and development. FY2026 SEC reporting describes drilling and technical work; processing/refining equipment delivery is not operating mine production. Legacy map position retained but now explicitly labelled approximate; no surveyed entrance precision is implied.",
+      "previousStatus": "Developer",
+      "previousKind": "project"
+    },
+    {
+      "id": "red-mountain",
+      "operator": "Silver47 Exploration",
+      "country": "US",
+      "role": "project",
+      "status": "Exploration / 2026 drilling",
+      "operatingState": "exploration",
+      "capacity": null,
+      "capacityUnit": null,
+      "capacityBasis": null,
+      "additionalCapacities": [],
+      "sources": [
+        {
+          "id": "strategy-red-mountain",
+          "title": "Silver47 Red Mountain 2026 drill campaign",
+          "ref": "https://silver-47.com/silver47-set-to-commence-fully-funded-10000-meter-drill-program-at-the-red-mountain/",
+          "captured": "2026-06-04",
+          "checked": "2026-10-05",
+          "legacy": false
+        }
+      ],
+      "measurementEvidence": {
+        "grade": {
+          "text": "Up to 0.623% Sb · selected samples",
+          "basis": "sample",
+          "source": "https://silver47.ca/silver47-and-summa-silver-announce-merger/",
+          "asOf": "2025",
+          "note": "Dry Creek critical-mineral exploration assays, not the antimony grade of Red Mountain's gold-silver mineral resource."
+        },
+        "amount": {
+          "text": "Resource not reported",
+          "basis": "not-reported",
+          "source": "https://silver47.ca/silver47-and-summa-silver-announce-merger/",
+          "note": "No contained-antimony mineral resource has been verified from this source. Sample grades do not determine deposit size."
+        }
+      },
+      "strategicTier": "minor",
+      "feedChemistry": null,
+      "defaultLayer": "strategic",
+      "locationPrecision": "approximate",
+      "locationNote": null,
+      "action": "UPDATE",
+      "reason": "Silver47's Red Mountain polymetallic project is in a 2026 drill campaign. Silver-equivalent resources and geological Sb associations do not establish antimony production or high contaminant feed. Legacy map position retained but now explicitly labelled approximate; no surveyed entrance precision is implied.",
+      "previousStatus": "Developer",
+      "previousKind": "project"
+    },
+    {
+      "id": "maxus",
+      "operator": "Maxus Mining",
+      "country": "CA",
+      "role": "project",
+      "status": "Exploration",
+      "operatingState": "exploration",
+      "capacity": null,
+      "capacityUnit": null,
+      "capacityBasis": null,
+      "additionalCapacities": [],
+      "sources": [
+        {
+          "id": "maxus-alturas",
+          "title": "Maxus: Alturas Antimony Project",
+          "ref": "https://maxusmining.com/alturas-antimony-project/",
+          "captured": "2026-10-05",
+          "legacy": false
+        }
+      ],
+      "measurementEvidence": {
+        "grade": {
+          "text": "Up to 69.98% Sb · selected sample",
+          "basis": "sample",
+          "source": "https://maxusmining.com/maxus-mining-highlights-strong-polymetallic-results-at-the-alturas-west-property-in-british-columbia-canada/",
+          "asOf": "2026-02-11",
+          "note": "Alturas selected antimony sample, originally reported November 2024; not a resource grade. Lotto's tungsten assay belongs to a different property."
+        },
+        "amount": {
+          "text": "Resource not reported",
+          "basis": "not-reported",
+          "source": "https://maxusmining.com/maxus-mining-highlights-strong-polymetallic-results-at-the-alturas-west-property-in-british-columbia-canada/",
+          "note": "No contained-antimony mineral resource has been verified from this source. Sample grades do not determine deposit size."
+        }
+      },
+      "strategicTier": "minor",
+      "feedChemistry": null,
+      "defaultLayer": "strategic",
+      "locationPrecision": "approximate",
+      "locationNote": null,
+      "action": "KEEP",
+      "reason": "Alturas remains a named project rather than a company-level pin; selected samples and past mine output remain exploration evidence."
+    },
+    {
+      "id": "antimony-resources",
+      "operator": "Antimony Resources",
+      "country": "CA",
+      "role": "project",
+      "status": "Exploration",
+      "operatingState": "exploration",
+      "capacity": null,
+      "capacityUnit": null,
+      "capacityBasis": null,
+      "additionalCapacities": [],
+      "sources": [
+        {
+          "id": "bald-hill-technical",
+          "title": "Bald Hill NI 43-101 report: property coordinates, p. 13",
+          "ref": "https://img1.wsimg.com/blobby/go/d9169a57-8ac7-4fb2-968a-3bf5e2de5d96/Bald%20Hill%202025%2043-101-Final%20MAR_2_2026.pdf",
+          "captured": "2026-10-05",
+          "legacy": false
+        }
+      ],
+      "measurementEvidence": {
+        "grade": {
+          "text": "3–4% Sb · conceptual target",
+          "basis": "exploration-target",
+          "source": "https://img1.wsimg.com/blobby/go/d9169a57-8ac7-4fb2-968a-3bf5e2de5d96/Bald%20Hill%202025%2043-101-Final%20MAR_2_2026.pdf",
+          "asOf": "2026-03-02",
+          "note": "Exploration target only: 2.7 Mt at 3–4% Sb. Quantity and grade are conceptual; insufficient exploration to define a mineral resource."
+        },
+        "amount": {
+          "text": "80,000–106,000 t Sb · target",
+          "basis": "exploration-target",
+          "source": "https://img1.wsimg.com/blobby/go/d9169a57-8ac7-4fb2-968a-3bf5e2de5d96/Bald%20Hill%202025%2043-101-Final%20MAR_2_2026.pdf",
+          "asOf": "2026-03-02",
+          "note": "Conceptual exploration target, NOT a mineral resource or reserve; uncertain whether further exploration will define a resource."
+        }
+      },
+      "strategicTier": "minor",
+      "feedChemistry": null,
+      "defaultLayer": "strategic",
+      "locationPrecision": "stored coordinate",
+      "locationNote": null,
+      "action": "KEEP",
+      "reason": "Bald Hill technical-report work-area coordinates retained. 80–106 kt is an exploration target, not a mineral resource."
+    },
+    {
+      "id": "churchill",
+      "operator": "Churchill Resources",
+      "country": "CA",
+      "role": "project",
+      "status": "Exploration",
+      "operatingState": "exploration",
+      "capacity": null,
+      "capacityUnit": null,
+      "capacityBasis": null,
+      "additionalCapacities": [],
+      "sources": [
+        {
+          "id": "churchill-black-raven",
+          "title": "Churchill: Black Raven / Frost Cove",
+          "ref": "https://www.churchillresources.com/projects/black-raven",
+          "captured": "2026-10-05",
+          "legacy": false
+        }
+      ],
+      "measurementEvidence": {
+        "grade": {
+          "text": "35.1% Sb · selected sample",
+          "basis": "sample",
+          "source": "https://www.churchillresources.com/projects/black-raven",
+          "note": "Selected samples are exploration results, not a representative deposit grade."
+        },
+        "amount": {
+          "text": "Resource not reported",
+          "basis": "not-reported",
+          "source": "https://www.churchillresources.com/projects/black-raven",
+          "note": "No contained-antimony mineral resource has been verified from this source. Sample grades do not determine deposit size."
+        }
+      },
+      "strategicTier": "minor",
+      "feedChemistry": null,
+      "defaultLayer": "strategic",
+      "locationPrecision": "approximate",
+      "locationNote": null,
+      "action": "KEEP",
+      "reason": "Black Raven / Frost Cove property retained. Historic workings are not an operating mine."
+    },
+    {
+      "id": "new-age-metals",
+      "operator": "New Age Metals",
+      "country": "CA",
+      "role": "project",
+      "status": "Exploration",
+      "operatingState": "exploration",
+      "capacity": null,
+      "capacityUnit": null,
+      "capacityBasis": null,
+      "additionalCapacities": [],
+      "sources": [
+        {
+          "id": "nam-antimony-ridge",
+          "title": "New Age Metals: Antimony Ridge field results, Feb 27, 2026",
+          "ref": "https://newagemetals.com/new-age-metals-reports-up-to-51-9-antimony-and-46-2-g-t-gold-from-phase-2-exploration-at-st-albans-newfoundland/",
+          "captured": "2026-10-05",
+          "legacy": false
+        },
+        {
+          "id": "nam-sentinel",
+          "title": "New Age Metals: Antimony Ridge and Sentinel fieldwork, July 2026",
+          "ref": "https://newagemetals.com/new-age-metals-commences-2026-fieldwork-on-newfoundland-au-sb-portfolio-trenching-underway-at-antimony-ridge-golden-grit-and-large-tdem-conductor-identified-along-strike-of-the-beave/",
+          "captured": "2026-10-05",
+          "legacy": false
+        }
+      ],
+      "measurementEvidence": {
+        "grade": {
+          "text": "51.9% Sb · float sample 445127",
+          "basis": "sample",
+          "source": "https://newagemetals.com/new-age-metals-reports-up-to-51-9-antimony-and-46-2-g-t-gold-from-phase-2-exploration-at-st-albans-newfoundland/",
+          "asOf": "2026-02-27",
+          "note": "Selected samples are exploration results, not a representative deposit grade."
+        },
+        "amount": {
+          "text": "Resource not reported",
+          "basis": "not-reported",
+          "source": "https://newagemetals.com/new-age-metals-reports-up-to-51-9-antimony-and-46-2-g-t-gold-from-phase-2-exploration-at-st-albans-newfoundland/",
+          "note": "No contained-antimony mineral resource has been verified from this source. Sample grades do not determine deposit size."
+        }
+      },
+      "strategicTier": "minor",
+      "feedChemistry": null,
+      "defaultLayer": "strategic",
+      "locationPrecision": "approximate",
+      "locationNote": null,
+      "action": "KEEP",
+      "reason": "Antimony Ridge / Golden Grit retained as sampling exploration; gold and selected Sb samples do not establish contained Sb resource."
+    },
+    {
+      "id": "west-gore",
+      "operator": "Military Metals Corp.",
+      "country": "CA",
+      "role": "project",
+      "status": "Exploration",
+      "operatingState": "exploration",
+      "capacity": null,
+      "capacityUnit": null,
+      "capacityBasis": null,
+      "additionalCapacities": [],
+      "sources": [
+        {
+          "id": "military-west-gore",
+          "title": "Military Metals: West Gore",
+          "ref": "https://www.militarymetalscorp.com/west-gore/",
+          "captured": "2026-10-05",
+          "legacy": false
+        }
+      ],
+      "measurementEvidence": {
+        "grade": {
+          "text": "46% Sb · historic concentrate",
+          "basis": "historic-grade",
+          "source": "https://www.militarymetalscorp.com/west-gore/",
+          "note": "1914–1917 concentrate grade, not in-ground ore grade. Historical concentrate production is not remaining contained metal."
+        },
+        "amount": {
+          "text": "Resource not reported",
+          "basis": "not-reported",
+          "source": "https://www.militarymetalscorp.com/west-gore/",
+          "note": "No contained-antimony mineral resource has been verified from this source. Sample grades do not determine deposit size."
+        }
+      },
+      "strategicTier": "minor",
+      "feedChemistry": null,
+      "defaultLayer": "strategic",
+      "locationPrecision": "approximate",
+      "locationNote": null,
+      "action": "KEEP",
+      "reason": "Historic production grade retained as historical; no remaining tonnage invented."
+    },
+    {
+      "id": "hillgrove",
+      "operator": "Larvotto Resources Limited",
+      "country": "AU",
+      "role": "concentrator",
+      "status": "Operating / concentrate ramp-up",
+      "operatingState": "ramp-up",
+      "capacity": {
+        "value": 4900,
+        "unit": "t-sb-content-y",
+        "status": "target",
+        "product": "Antimony contained in concentrate",
+        "source": "strategy-hillgrove",
+        "asOf": "2026-09-21",
+        "note": "Forecast annual antimony production; not actual output or finished metal."
+      },
+      "capacityUnit": "t-sb-content-y",
+      "capacityBasis": "target",
+      "additionalCapacities": [],
+      "sources": [
+        {
+          "id": "strategy-hillgrove",
+          "title": "Larvotto first Hillgrove concentrate",
+          "ref": "https://www.larvottoresources.com/wp-content/uploads/2026/09/61344620.pdf",
+          "captured": "2026-09-21",
+          "checked": "2026-10-05",
+          "legacy": false
+        },
+        {
+          "id": "australia",
+          "title": "Australia antimony map",
+          "ref": "dp.gg/pages/uamy/regions/australia.html",
+          "captured": "2025-11-23",
+          "legacy": true
+        }
+      ],
+      "measurementEvidence": {
+        "grade": {
+          "text": "1.1% Sb · total resource",
+          "basis": "resource",
+          "source": "https://www.larvottoresources.com/wp-content/uploads/2025/11/61297710.pdf",
+          "asOf": "2025-05",
+          "note": "JORC resource: 8.766 Mt. M&I and Inferred combined; inclusive of ore reserves. May 2025 estimate repeated in the November presentation."
+        },
+        "amount": {
+          "text": "96,000 t Sb",
+          "basis": "resource",
+          "source": "https://www.larvottoresources.com/wp-content/uploads/2025/11/61297710.pdf",
+          "asOf": "2025-05",
+          "note": "JORC resource: 8.766 Mt. M&I and Inferred combined; inclusive of ore reserves. May 2025 estimate repeated in the November presentation."
+        }
+      },
+      "strategicTier": "major",
+      "feedChemistry": null,
+      "defaultLayer": "strategic",
+      "locationPrecision": "approximate",
+      "locationNote": null,
+      "action": "UPDATE",
+      "reason": "Mining commenced August 2026 and first concentrate was produced September 2026. Forecast annual Sb production is approximately 4,900 t, not achieved annual output. Legacy map position retained but now explicitly labelled approximate; no surveyed entrance precision is implied.",
+      "previousStatus": "Developer",
+      "previousKind": "project"
+    },
+    {
+      "id": "wild-cattle-creek",
+      "operator": "American Tungsten & Antimony (formerly Trigg Minerals)",
+      "country": "AU",
+      "role": "project",
+      "status": "Developer",
+      "operatingState": "exploration",
+      "capacity": null,
+      "capacityUnit": null,
+      "capacityBasis": null,
+      "additionalCapacities": [],
+      "sources": [
+        {
+          "id": "ataa-achilles",
+          "title": "American Tungsten & Antimony: Achilles",
+          "ref": "https://ataa.com/projects/achilles-antimony/",
+          "captured": "2026-10-05",
+          "legacy": false
+        }
+      ],
+      "measurementEvidence": {
+        "grade": {
+          "text": "1.97% Sb",
+          "basis": "resource",
+          "source": "https://ataa.com/projects/achilles-antimony/",
+          "note": "JORC 2012 resource; operator reports 1.52 Mt of ore. Contained metal is the reported figure, not recomputed from rounded tonnage and grade."
+        },
+        "amount": {
+          "text": "29,902 t Sb",
+          "basis": "resource",
+          "source": "https://ataa.com/projects/achilles-antimony/",
+          "note": "JORC 2012 resource; operator reports 1.52 Mt of ore. Contained metal is the reported figure, not recomputed from rounded tonnage and grade."
+        }
+      },
+      "strategicTier": "minor",
+      "feedChemistry": null,
+      "defaultLayer": "strategic",
+      "locationPrecision": "approximate",
+      "locationNote": null,
+      "action": "KEEP",
+      "reason": "Achilles/Wild Cattle Creek defined resource retained; deposit name and operator project name are aliases of one property."
+    },
+    {
+      "id": "bukkulla",
+      "operator": "American Tungsten & Antimony (formerly Trigg Minerals)",
+      "country": "AU",
+      "role": "project",
+      "status": "Exploration",
+      "operatingState": "exploration",
+      "capacity": null,
+      "capacityUnit": null,
+      "capacityBasis": null,
+      "additionalCapacities": [],
+      "sources": [
+        {
+          "id": "trigg-nsw-2025",
+          "title": "Trigg NSW portfolio and Bukkulla workings, Feb 4, 2025",
+          "ref": "https://wcsecure.weblink.com.au/clients/triggminerals/headline.aspx?headlineid=61249885",
+          "captured": "2026-10-05",
+          "legacy": false
+        },
+        {
+          "id": "trigg-annual-2025",
+          "title": "Trigg 2025 annual report: NSW tenement register",
+          "ref": "https://announcements.asx.com.au/asxpdf/20250930/pdf/06pxfyv6v8wbdb.pdf",
+          "captured": "2026-10-05",
+          "legacy": false
+        }
+      ],
+      "measurementEvidence": {
+        "grade": {
+          "text": "22.9% Sb · historic dump sample",
+          "basis": "sample",
+          "source": "https://wcsecure.weblink.com.au/clients/triggminerals/headline.aspx?headlineid=61249885",
+          "asOf": "2025-02-04",
+          "note": "Selected samples are exploration results, not a representative deposit grade."
+        },
+        "amount": {
+          "text": "Resource not reported",
+          "basis": "not-reported",
+          "source": "https://wcsecure.weblink.com.au/clients/triggminerals/headline.aspx?headlineid=61249885",
+          "note": "No contained-antimony mineral resource has been verified from this source. Sample grades do not determine deposit size."
+        }
+      },
+      "strategicTier": "minor",
+      "feedChemistry": null,
+      "defaultLayer": "strategic",
+      "locationPrecision": "approximate",
+      "locationNote": null,
+      "action": "KEEP",
+      "reason": "Historic dump-sample grade is not resource grade; source datum is AMG84, so rounded approximate coordinates retained."
+    },
+    {
+      "id": "mt-carbine",
+      "operator": "EQ Resources",
+      "country": "AU",
+      "role": "mine",
+      "status": "Operating",
+      "operatingState": "unverified",
+      "capacity": null,
+      "capacityUnit": null,
+      "capacityBasis": null,
+      "additionalCapacities": [],
+      "sources": [
+        {
+          "id": "australia",
+          "title": "Australia antimony map",
+          "ref": "dp.gg/pages/uamy/regions/australia.html",
+          "captured": "2025-11-23",
+          "legacy": true
+        }
+      ],
+      "measurementEvidence": {
+        "grade": {
+          "text": "No Sb grade reported",
+          "basis": "not-applicable",
+          "note": "This is an adjacent non-antimony asset in the operator's footprint; no antimony assay or resource is asserted."
+        },
+        "amount": {
+          "text": "No Sb resource reported",
+          "basis": "not-applicable",
+          "note": "This is an adjacent non-antimony asset in the operator's footprint; no antimony assay or resource is asserted."
+        }
+      },
+      "strategicTier": "minor",
+      "feedChemistry": null,
+      "defaultLayer": "adjacent",
+      "locationPrecision": "approximate",
+      "locationNote": null,
+      "action": "DEFAULT-HIDE",
+      "reason": "Adjacent/non-Sb-primary or administrative asset retained in optional layer. Does not compete with antimony supply nodes by default. Legacy map position retained but now explicitly labelled approximate; no surveyed entrance precision is implied."
+    },
+    {
+      "id": "bolivia-hydromet",
+      "operator": "United States Antimony Corp.",
+      "country": "BO",
+      "role": "hydromet",
+      "status": "Commissioned / ramp-up",
+      "operatingState": "ramp-up",
+      "capacity": {
+        "value": 150,
+        "unit": "source-tons-products-month",
+        "status": "target",
+        "product": "Metallic antimony flake",
+        "source": "strategy-uamy-q2-call",
+        "asOf": "2026-08-11",
+        "note": "Ultimate expected rate; not actual output. Source ton basis unspecified."
+      },
+      "capacityUnit": "source-tons-products-month",
+      "capacityBasis": "target",
+      "additionalCapacities": [],
+      "sources": [
+        {
+          "id": "strategy-uamy-q2-call",
+          "title": "UAMY Q2 management transcript (republication)",
+          "ref": "https://www.webull.com/news/15426393301033984",
+          "captured": "2026-08-11",
+          "checked": "2026-10-05",
+          "legacy": false
+        }
+      ],
+      "measurementEvidence": {
+        "grade": {
+          "text": "N/A · facility",
+          "basis": "not-applicable",
+          "source": "https://www.webull.com/news/15426393301033984",
+          "note": "Facility node: an in-ground ore grade and contained mineral resource do not apply. Processing capacity and product purity are different measurements."
+        },
+        "amount": {
+          "text": "N/A · no in-ground deposit",
+          "basis": "not-applicable",
+          "source": "https://www.webull.com/news/15426393301033984",
+          "note": "Facility node: an in-ground ore grade and contained mineral resource do not apply. Processing capacity and product purity are different measurements."
+        }
+      },
+      "strategicTier": "major",
+      "feedChemistry": null,
+      "defaultLayer": "strategic",
+      "locationPrecision": "approximate",
+      "locationNote": "Bolivia country-level illustrative position; partner and facility coordinates undisclosed.",
+      "action": "UPDATE",
+      "reason": "Country-level illustrative location, anonymous partner retained; no tie to EMUSA inferred. Shipment in transit is not confirmed delivery or achieved nameplate. Legacy map position retained but now explicitly labelled approximate; no surveyed entrance precision is implied.",
+      "previousStatus": "Development",
+      "previousKind": "processing"
+    },
+    {
+      "id": "radersburg-mill",
+      "operator": "United States Antimony Corp.",
+      "country": "US",
+      "role": "flotation",
+      "status": "Operating / daily ore feed",
+      "operatingState": "operating",
+      "capacity": null,
+      "capacityUnit": null,
+      "capacityBasis": null,
+      "additionalCapacities": [],
+      "sources": [
+        {
+          "id": "strategy-uamy-q2",
+          "title": "UAMY Q2 2026 results",
+          "ref": "https://usantimony.com/wp-content/uploads/gravity_forms/2-dbc5eb4a0dee7afbc4a7138457de0fdb/2026/08/Q2_2026_EPR_8.11.26-AsFiled.pdf",
+          "captured": "2026-08-11",
+          "checked": "2026-10-05",
+          "legacy": false
+        },
+        {
+          "id": "strategy-uamy-q2-call",
+          "title": "UAMY Q2 management transcript (republication)",
+          "ref": "https://www.webull.com/news/15426393301033984",
+          "captured": "2026-08-11",
+          "checked": "2026-10-05",
+          "legacy": false
+        },
+        {
+          "id": "strategy-stibnite-hill",
+          "title": "UAMY Stibnite Hill hauled-ore batch and processing route (SEC)",
+          "ref": "https://www.sec.gov/Archives/edgar/data/101538/000110465926100539/tm2623553d2_ex99-1.htm",
+          "captured": "2026-08-25",
+          "checked": "2026-10-05",
+          "legacy": false
+        }
+      ],
+      "measurementEvidence": {
+        "grade": {
+          "text": "N/A · facility",
+          "basis": "not-applicable",
+          "source": "https://usantimony.com/wp-content/uploads/gravity_forms/2-dbc5eb4a0dee7afbc4a7138457de0fdb/2026/08/Q2_2026_EPR_8.11.26-AsFiled.pdf",
+          "note": "Facility node: an in-ground ore grade and contained mineral resource do not apply. Processing capacity and product purity are different measurements."
+        },
+        "amount": {
+          "text": "N/A · no in-ground deposit",
+          "basis": "not-applicable",
+          "source": "https://usantimony.com/wp-content/uploads/gravity_forms/2-dbc5eb4a0dee7afbc4a7138457de0fdb/2026/08/Q2_2026_EPR_8.11.26-AsFiled.pdf",
+          "note": "Facility node: an in-ground ore grade and contained mineral resource do not apply. Processing capacity and product purity are different measurements."
+        }
+      },
+      "strategicTier": "major",
+      "feedChemistry": null,
+      "defaultLayer": "strategic",
+      "locationPrecision": "stored coordinate",
+      "locationNote": null,
+      "action": "UPDATE",
+      "reason": "Commissioned flotation facility receiving daily ore feed; laboratory installation reported complete in the August Q2 update.",
+      "previousStatus": "Acquired",
+      "previousKind": "processing"
+    },
+    {
+      "id": "fox-logistics",
+      "operator": "United States Antimony Corp.",
+      "country": "US",
+      "role": "logistics",
+      "status": "Logistics",
+      "operatingState": "unverified",
+      "capacity": null,
+      "capacityUnit": null,
+      "capacityBasis": null,
+      "additionalCapacities": [],
+      "sources": [
+        {
+          "id": "uamy-operations",
+          "title": "US Antimony operations",
+          "ref": "https://usantimony.com/operations/",
+          "captured": "2026-09-20",
+          "legacy": false
+        }
+      ],
+      "measurementEvidence": {
+        "grade": {
+          "text": "N/A · facility",
+          "basis": "not-applicable",
+          "source": "https://usantimony.com/operations/",
+          "note": "Facility node: an in-ground ore grade and contained mineral resource do not apply. Processing capacity and product purity are different measurements."
+        },
+        "amount": {
+          "text": "N/A · no in-ground deposit",
+          "basis": "not-applicable",
+          "source": "https://usantimony.com/operations/",
+          "note": "Facility node: an in-ground ore grade and contained mineral resource do not apply. Processing capacity and product purity are different measurements."
+        }
+      },
+      "strategicTier": "minor",
+      "feedChemistry": null,
+      "defaultLayer": "adjacent",
+      "locationPrecision": "stored coordinate",
+      "locationNote": null,
+      "action": "DEFAULT-HIDE",
+      "reason": "Adjacent/non-Sb-primary or administrative asset retained in optional layer. Does not compete with antimony supply nodes by default."
+    },
+    {
+      "id": "nolan-creek",
+      "operator": "United States Antimony Corp.",
+      "country": "US",
+      "role": "project",
+      "status": "Exploration",
+      "operatingState": "exploration",
+      "capacity": null,
+      "capacityUnit": null,
+      "capacityBasis": null,
+      "additionalCapacities": [],
+      "sources": [
+        {
+          "id": "uamy-10q-2026q2",
+          "title": "US Antimony 10-Q, quarter ended Jun 30, 2026",
+          "ref": "https://www.sec.gov/Archives/edgar/data/101538/000110465926094035/uamy-20260630x10q.htm",
+          "captured": "2026-09-18",
+          "legacy": false
+        }
+      ],
+      "measurementEvidence": {
+        "grade": {
+          "text": "Grade not reported",
+          "basis": "not-reported",
+          "source": "https://www.sec.gov/Archives/edgar/data/101538/000110465926094035/uamy-20260630x10q.htm",
+          "note": "No elemental-antimony grade has been verified. Record-quality ratings and recovery percentages are not ore grades."
+        },
+        "amount": {
+          "text": "Resource not reported",
+          "basis": "not-reported",
+          "source": "https://www.sec.gov/Archives/edgar/data/101538/000110465926094035/uamy-20260630x10q.htm",
+          "note": "No contained-antimony mineral resource has been verified; absence of a figure does not imply zero antimony."
+        }
+      },
+      "strategicTier": "minor",
+      "feedChemistry": null,
+      "defaultLayer": "strategic",
+      "locationPrecision": "stored coordinate",
+      "locationNote": null,
+      "action": "KEEP",
+      "reason": "Current acquired claim footprint retained as exploration; old district grades are not a deposit resource."
+    },
+    {
+      "id": "true-north-claims",
+      "operator": "United States Antimony Corp.",
+      "country": "US",
+      "role": "project",
+      "status": "Exploration",
+      "operatingState": "exploration",
+      "capacity": null,
+      "capacityUnit": null,
+      "capacityBasis": null,
+      "additionalCapacities": [],
+      "sources": [
+        {
+          "id": "uamy-10k-2025",
+          "title": "US Antimony 2025 10-K",
+          "ref": "https://www.sec.gov/Archives/edgar/data/101538/000110465926032049/uamy-20251231x10k.htm",
+          "captured": "2026-09-20",
+          "legacy": false
+        }
+      ],
+      "measurementEvidence": {
+        "grade": {
+          "text": "Grade not reported",
+          "basis": "not-reported",
+          "source": "https://www.sec.gov/Archives/edgar/data/101538/000110465926032049/uamy-20251231x10k.htm",
+          "note": "No elemental-antimony grade has been verified. Record-quality ratings and recovery percentages are not ore grades."
+        },
+        "amount": {
+          "text": "Resource not reported",
+          "basis": "not-reported",
+          "source": "https://www.sec.gov/Archives/edgar/data/101538/000110465926032049/uamy-20251231x10k.htm",
+          "note": "No contained-antimony mineral resource has been verified; absence of a figure does not imply zero antimony."
+        }
+      },
+      "strategicTier": "minor",
+      "feedChemistry": null,
+      "defaultLayer": "adjacent",
+      "locationPrecision": "stored coordinate",
+      "locationNote": null,
+      "action": "DEFAULT-HIDE",
+      "reason": "Adjacent/non-Sb-primary or administrative asset retained in optional layer. Does not compete with antimony supply nodes by default."
+    },
+    {
+      "id": "dome-creek-placer",
+      "operator": "United States Antimony Corp.",
+      "country": "US",
+      "role": "project",
+      "status": "Placer asset",
+      "operatingState": "exploration",
+      "capacity": null,
+      "capacityUnit": null,
+      "capacityBasis": null,
+      "additionalCapacities": [],
+      "sources": [
+        {
+          "id": "uamy-10k-2025",
+          "title": "US Antimony 2025 10-K",
+          "ref": "https://www.sec.gov/Archives/edgar/data/101538/000110465926032049/uamy-20251231x10k.htm",
+          "captured": "2026-09-20",
+          "legacy": false
+        }
+      ],
+      "measurementEvidence": {
+        "grade": {
+          "text": "Grade not reported",
+          "basis": "not-reported",
+          "source": "https://www.sec.gov/Archives/edgar/data/101538/000110465926032049/uamy-20251231x10k.htm",
+          "note": "No elemental-antimony grade has been verified. Record-quality ratings and recovery percentages are not ore grades."
+        },
+        "amount": {
+          "text": "Resource not reported",
+          "basis": "not-reported",
+          "source": "https://www.sec.gov/Archives/edgar/data/101538/000110465926032049/uamy-20251231x10k.htm",
+          "note": "No contained-antimony mineral resource has been verified; absence of a figure does not imply zero antimony."
+        }
+      },
+      "strategicTier": "minor",
+      "feedChemistry": null,
+      "defaultLayer": "adjacent",
+      "locationPrecision": "stored coordinate",
+      "locationNote": null,
+      "action": "DEFAULT-HIDE",
+      "reason": "Adjacent/non-Sb-primary or administrative asset retained in optional layer. Does not compete with antimony supply nodes by default."
+    },
+    {
+      "id": "puerto-blanco",
+      "operator": "United States Antimony Corp.",
+      "country": "MX",
+      "role": "flotation",
+      "status": "Dormant",
+      "operatingState": "dormant",
+      "capacity": null,
+      "capacityUnit": null,
+      "capacityBasis": null,
+      "additionalCapacities": [],
+      "sources": [
+        {
+          "id": "uamy-10k-2025",
+          "title": "US Antimony 2025 10-K",
+          "ref": "https://www.sec.gov/Archives/edgar/data/101538/000110465926032049/uamy-20251231x10k.htm",
+          "captured": "2026-09-20",
+          "legacy": false
+        }
+      ],
+      "measurementEvidence": {
+        "grade": {
+          "text": "N/A · facility",
+          "basis": "not-applicable",
+          "source": "https://www.sec.gov/Archives/edgar/data/101538/000110465926032049/uamy-20251231x10k.htm",
+          "note": "Facility node: an in-ground ore grade and contained mineral resource do not apply. Processing capacity and product purity are different measurements."
+        },
+        "amount": {
+          "text": "N/A · no in-ground deposit",
+          "basis": "not-applicable",
+          "source": "https://www.sec.gov/Archives/edgar/data/101538/000110465926032049/uamy-20251231x10k.htm",
+          "note": "Facility node: an in-ground ore grade and contained mineral resource do not apply. Processing capacity and product purity are different measurements."
+        }
+      },
+      "strategicTier": "minor",
+      "feedChemistry": null,
+      "defaultLayer": "strategic",
+      "locationPrecision": "stored coordinate",
+      "locationNote": null,
+      "action": "UPDATE",
+      "reason": "UAMY mill in Guanajuato, retained as an inactive/dormant facility.",
+      "previousStatus": "Dormant",
+      "previousKind": "processing"
+    },
+    {
+      "id": "antimony-jv",
+      "operator": "United States Antimony Corp.",
+      "country": "US",
+      "role": "hydromet",
+      "status": "Planned hydromet refinery / 2028 target",
+      "operatingState": "planned",
+      "capacity": {
+        "value": 1000,
+        "unit": "source-tons-products-month",
+        "status": "target",
+        "product": "High-purity antimony metal",
+        "source": "uamy-q1-2026-call",
+        "asOf": "2026-05-14",
+        "note": "Target by 2028; not installed or operating capacity. Source tons not defined as metric."
+      },
+      "capacityUnit": "source-tons-products-month",
+      "capacityBasis": "target",
+      "additionalCapacities": [],
+      "sources": [
+        {
+          "id": "uamy-q1-2026-call",
+          "title": "US Antimony Q1 2026 management transcript (SEC)",
+          "ref": "https://www.sec.gov/Archives/edgar/data/101538/000110465926062742/tm2614820d1_ex99-1.htm",
+          "captured": "2026-05-14",
+          "checked": "2026-10-05",
+          "legacy": false
+        },
+        {
+          "id": "usas-jv-release",
+          "title": "Americas Gold and Silver JV release, Feb 10, 2026",
+          "ref": "https://www.newsfilecorp.com/release/283399/Americas-Gold-and-Silver-Signs-Joint-Venture-Agreement-with-US-Antimony-to-Construct-Antimony-Processing-Facility-in-Idahos-Silver-Valley-Unlocking-Value-from-Its-Antimony-Production-and-Strengthening-U.S.-Critical-Mineral-Security",
+          "captured": "2026-09-18",
+          "legacy": false
+        },
+        {
+          "id": "uamy-10q-2026q2",
+          "title": "US Antimony 10-Q, quarter ended Jun 30, 2026",
+          "ref": "https://www.sec.gov/Archives/edgar/data/101538/000110465926094035/uamy-20260630x10q.htm",
+          "captured": "2026-09-18",
+          "legacy": false
+        }
+      ],
+      "measurementEvidence": {
+        "grade": {
+          "text": "N/A · facility",
+          "basis": "not-applicable",
+          "source": "https://www.sec.gov/Archives/edgar/data/101538/000110465926062742/tm2614820d1_ex99-1.htm",
+          "note": "Facility node: an in-ground ore grade and contained mineral resource do not apply. Processing capacity and product purity are different measurements."
+        },
+        "amount": {
+          "text": "N/A · no in-ground deposit",
+          "basis": "not-applicable",
+          "source": "https://www.sec.gov/Archives/edgar/data/101538/000110465926062742/tm2614820d1_ex99-1.htm",
+          "note": "Facility node: an in-ground ore grade and contained mineral resource do not apply. Processing capacity and product purity are different measurements."
+        }
+      },
+      "strategicTier": "major",
+      "feedChemistry": {
+        "material": "tetrahedrite",
+        "complexFeedCapable": true,
+        "compatibility": "unknown",
+        "source": "uamy-q1-2026-call",
+        "asOf": "2026-05-14",
+        "note": "Design contemplates stibnite and tetrahedrite concentrates, complex metallic concentrates and high-grade ores. Design capability is future; feed-specific acceptance remains unverified."
+      },
+      "defaultLayer": "strategic",
+      "locationPrecision": "stored coordinate",
+      "locationNote": null,
+      "action": "UPDATE",
+      "reason": "Future hydromet metal-conversion facility; share approximate Galena footprint because precise new-plant geography is undisclosed. Separate mine and proposed facility roles are intentional, not duplicate operating capacity.",
+      "previousStatus": "Planned",
+      "previousKind": "processing"
+    },
+    {
+      "id": "costerfield",
+      "operator": "Alkane Resources",
+      "country": "AU",
+      "role": "concentrator",
+      "status": "Operating",
+      "operatingState": "operating",
+      "capacity": {
+        "value": 1298,
+        "unit": "t-sb-content-y",
+        "status": "actual",
+        "product": "FY2026 antimony production in concentrate",
+        "source": "strategy-costerfield",
+        "asOf": "2026-06-30",
+        "note": "Fiscal-year actual production, not installed metal-refining capacity."
+      },
+      "capacityUnit": "t-sb-content-y",
+      "capacityBasis": "actual",
+      "additionalCapacities": [],
+      "sources": [
+        {
+          "id": "strategy-costerfield",
+          "title": "Alkane Costerfield FY2026 production and mine profile",
+          "ref": "https://alkres.com/projects/costerfield/",
+          "captured": "2026-10-05",
+          "checked": "2026-10-05",
+          "legacy": false
+        },
+        {
+          "id": "alkane-costerfield",
+          "title": "Alkane: Costerfield gold-antimony operation",
+          "ref": "https://alkres.com/projects/costerfield/",
+          "captured": "2026-10-05",
+          "legacy": false
+        }
+      ],
+      "measurementEvidence": {
+        "grade": {
+          "text": "2.1% M&I · 1.3% Inferred",
+          "basis": "resource",
+          "source": "https://alkres.com/projects/costerfield/",
+          "asOf": "2026-06-30",
+          "note": "Separate resource categories: 1.993 Mt M&I and 0.969 Mt Inferred. Ore reserves of 15,000 t Sb are included in resources and must not be added again."
+        },
+        "amount": {
+          "text": "42,000 t M&I · 12,900 t Inferred",
+          "basis": "resource",
+          "source": "https://alkres.com/projects/costerfield/",
+          "asOf": "2026-06-30",
+          "note": "Separate resource categories: 1.993 Mt M&I and 0.969 Mt Inferred. Ore reserves of 15,000 t Sb are included in resources and must not be added again."
+        }
+      },
+      "strategicTier": "regional",
+      "feedChemistry": null,
+      "defaultLayer": "strategic",
+      "locationPrecision": "approximate",
+      "locationNote": null,
+      "action": "UPDATE",
+      "reason": "Alkane's operating mine and concentrator; FY2026 actual antimony production was 1,298 t. Historical peak output is not used for sizing.",
+      "previousStatus": "Operating",
+      "previousKind": "mine"
+    },
+    {
+      "id": "taylors-arm",
+      "operator": "American Tungsten & Antimony (formerly Trigg Minerals)",
+      "country": "AU",
+      "role": "project",
+      "status": "Exploration · 2025 tenure snapshot",
+      "operatingState": "exploration",
+      "capacity": null,
+      "capacityUnit": null,
+      "capacityBasis": null,
+      "additionalCapacities": [],
+      "sources": [
+        {
+          "id": "trigg-nsw-map",
+          "title": "Trigg NSW project location map, 2024",
+          "ref": "https://ataa.com/wp-content/uploads/2024/10/2024-10-23_11-37-45.jpg",
+          "captured": "2026-10-05",
+          "legacy": false
+        },
+        {
+          "id": "trigg-annual-2025",
+          "title": "Trigg 2025 annual report: NSW tenement register",
+          "ref": "https://announcements.asx.com.au/asxpdf/20250930/pdf/06pxfyv6v8wbdb.pdf",
+          "captured": "2026-10-05",
+          "legacy": false
+        }
+      ],
+      "measurementEvidence": {
+        "grade": {
+          "text": "Grade not reported",
+          "basis": "not-reported",
+          "source": "https://ataa.com/wp-content/uploads/2024/10/2024-10-23_11-37-45.jpg",
+          "note": "No elemental-antimony grade has been verified. Record-quality ratings and recovery percentages are not ore grades."
+        },
+        "amount": {
+          "text": "Resource not reported",
+          "basis": "not-reported",
+          "source": "https://ataa.com/wp-content/uploads/2024/10/2024-10-23_11-37-45.jpg",
+          "note": "No contained-antimony mineral resource has been verified; absence of a figure does not imply zero antimony."
+        }
+      },
+      "strategicTier": "minor",
+      "feedChemistry": null,
+      "defaultLayer": "strategic",
+      "locationPrecision": "approximate",
+      "locationNote": null,
+      "action": "KEEP",
+      "reason": "NSW antimony exploration portfolio; EL 9772 Taylors Arm South granted in the 2025 register. Retained as a dated not-reported/not-reported snapshot; no new operating capacity or resource inferred."
+    },
+    {
+      "id": "spartan",
+      "operator": "American Tungsten & Antimony (formerly Trigg Minerals)",
+      "country": "AU",
+      "role": "project",
+      "status": "Exploration · 2025 tenure snapshot",
+      "operatingState": "exploration",
+      "capacity": null,
+      "capacityUnit": null,
+      "capacityBasis": null,
+      "additionalCapacities": [],
+      "sources": [
+        {
+          "id": "trigg-nsw-map",
+          "title": "Trigg NSW project location map, 2024",
+          "ref": "https://ataa.com/wp-content/uploads/2024/10/2024-10-23_11-37-45.jpg",
+          "captured": "2026-10-05",
+          "legacy": false
+        },
+        {
+          "id": "trigg-annual-2025",
+          "title": "Trigg 2025 annual report: NSW tenement register",
+          "ref": "https://announcements.asx.com.au/asxpdf/20250930/pdf/06pxfyv6v8wbdb.pdf",
+          "captured": "2026-10-05",
+          "legacy": false
+        }
+      ],
+      "measurementEvidence": {
+        "grade": {
+          "text": "Grade not reported",
+          "basis": "not-reported",
+          "source": "https://ataa.com/wp-content/uploads/2024/10/2024-10-23_11-37-45.jpg",
+          "note": "No elemental-antimony grade has been verified. Record-quality ratings and recovery percentages are not ore grades."
+        },
+        "amount": {
+          "text": "Resource not reported",
+          "basis": "not-reported",
+          "source": "https://ataa.com/wp-content/uploads/2024/10/2024-10-23_11-37-45.jpg",
+          "note": "No contained-antimony mineral resource has been verified; absence of a figure does not imply zero antimony."
+        }
+      },
+      "strategicTier": "minor",
+      "feedChemistry": null,
+      "defaultLayer": "strategic",
+      "locationPrecision": "approximate",
+      "locationNote": null,
+      "action": "KEEP",
+      "reason": "Antimony exploration ground north of Armidale; EL 9776 granted in the 2025 register. Retained as a dated not-reported/not-reported snapshot; no new operating capacity or resource inferred."
+    },
+    {
+      "id": "nundle-north",
+      "operator": "American Tungsten & Antimony (formerly Trigg Minerals)",
+      "country": "AU",
+      "role": "project",
+      "status": "Exploration · 2025 tenure snapshot",
+      "operatingState": "exploration",
+      "capacity": null,
+      "capacityUnit": null,
+      "capacityBasis": null,
+      "additionalCapacities": [],
+      "sources": [
+        {
+          "id": "trigg-nsw-2025",
+          "title": "Trigg NSW portfolio and Bukkulla workings, Feb 4, 2025",
+          "ref": "https://wcsecure.weblink.com.au/clients/triggminerals/headline.aspx?headlineid=61249885",
+          "captured": "2026-10-05",
+          "legacy": false
+        },
+        {
+          "id": "trigg-annual-2025",
+          "title": "Trigg 2025 annual report: NSW tenement register",
+          "ref": "https://announcements.asx.com.au/asxpdf/20250930/pdf/06pxfyv6v8wbdb.pdf",
+          "captured": "2026-10-05",
+          "legacy": false
+        }
+      ],
+      "measurementEvidence": {
+        "grade": {
+          "text": "Grade not reported",
+          "basis": "not-reported",
+          "source": "https://wcsecure.weblink.com.au/clients/triggminerals/headline.aspx?headlineid=61249885",
+          "note": "No elemental-antimony grade has been verified. Record-quality ratings and recovery percentages are not ore grades."
+        },
+        "amount": {
+          "text": "Resource not reported",
+          "basis": "not-reported",
+          "source": "https://wcsecure.weblink.com.au/clients/triggminerals/headline.aspx?headlineid=61249885",
+          "note": "No contained-antimony mineral resource has been verified; absence of a figure does not imply zero antimony."
+        }
+      },
+      "strategicTier": "minor",
+      "feedChemistry": null,
+      "defaultLayer": "strategic",
+      "locationPrecision": "approximate",
+      "locationNote": null,
+      "action": "KEEP",
+      "reason": "Exploration tenure along the Peel Fault / northern Nundle Goldfield extension; EL 9777 granted in 2025. Retained as a dated not-reported/not-reported snapshot; no new operating capacity or resource inferred."
+    },
+    {
+      "id": "tia",
+      "operator": "American Tungsten & Antimony (formerly Trigg Minerals)",
+      "country": "AU",
+      "role": "project",
+      "status": "Exploration · 2025 tenure snapshot",
+      "operatingState": "exploration",
+      "capacity": null,
+      "capacityUnit": null,
+      "capacityBasis": null,
+      "additionalCapacities": [],
+      "sources": [
+        {
+          "id": "trigg-nsw-2025",
+          "title": "Trigg NSW portfolio and Bukkulla workings, Feb 4, 2025",
+          "ref": "https://wcsecure.weblink.com.au/clients/triggminerals/headline.aspx?headlineid=61249885",
+          "captured": "2026-10-05",
+          "legacy": false
+        },
+        {
+          "id": "trigg-annual-2025",
+          "title": "Trigg 2025 annual report: NSW tenement register",
+          "ref": "https://announcements.asx.com.au/asxpdf/20250930/pdf/06pxfyv6v8wbdb.pdf",
+          "captured": "2026-10-05",
+          "legacy": false
+        }
+      ],
+      "measurementEvidence": {
+        "grade": {
+          "text": "Grade not reported",
+          "basis": "not-reported",
+          "source": "https://wcsecure.weblink.com.au/clients/triggminerals/headline.aspx?headlineid=61249885",
+          "note": "No elemental-antimony grade has been verified. Record-quality ratings and recovery percentages are not ore grades."
+        },
+        "amount": {
+          "text": "Resource not reported",
+          "basis": "not-reported",
+          "source": "https://wcsecure.weblink.com.au/clients/triggminerals/headline.aspx?headlineid=61249885",
+          "note": "No contained-antimony mineral resource has been verified; absence of a figure does not imply zero antimony."
+        }
+      },
+      "strategicTier": "minor",
+      "feedChemistry": null,
+      "defaultLayer": "strategic",
+      "locationPrecision": "approximate",
+      "locationNote": null,
+      "action": "KEEP",
+      "reason": "Early exploration ground along the Tia Fault, east-southeast of Tamworth; EL 9778 granted in 2025. Retained as a dated not-reported/not-reported snapshot; no new operating capacity or resource inferred."
+    },
+    {
+      "id": "armidale",
+      "operator": "Red Mountain Mining",
+      "country": "AU",
+      "role": "project",
+      "status": "Exploration",
+      "operatingState": "exploration",
+      "capacity": null,
+      "capacityUnit": null,
+      "capacityBasis": null,
+      "additionalCapacities": [],
+      "sources": [
+        {
+          "id": "rmx-armidale",
+          "title": "Red Mountain: Armidale gold-antimony project",
+          "ref": "https://www.redmountainmining.com.au/projects/australia/armidale-antimony-gold/",
+          "captured": "2026-10-05",
+          "legacy": false
+        }
+      ],
+      "measurementEvidence": {
+        "grade": {
+          "text": "19.5% Sb · historic rock sample",
+          "basis": "sample",
+          "source": "https://www.redmountainmining.com.au/projects/australia/armidale-antimony-gold/",
+          "note": "Selected samples are exploration results, not a representative deposit grade."
+        },
+        "amount": {
+          "text": "Resource not reported",
+          "basis": "not-reported",
+          "source": "https://www.redmountainmining.com.au/projects/australia/armidale-antimony-gold/",
+          "note": "No contained-antimony mineral resource has been verified from this source. Sample grades do not determine deposit size."
+        }
+      },
+      "strategicTier": "minor",
+      "feedChemistry": null,
+      "defaultLayer": "strategic",
+      "locationPrecision": "approximate",
+      "locationNote": null,
+      "action": "KEEP",
+      "reason": "Red Mountain's Southern New England Orogen exploration project, approximately 100 km west of Hillgrove. Retained as a dated sample/not-reported snapshot; no new operating capacity or resource inferred."
+    },
+    {
+      "id": "hurley",
+      "operator": "Maxus Mining",
+      "country": "CA",
+      "role": "project",
+      "status": "Exploration",
+      "operatingState": "exploration",
+      "capacity": null,
+      "capacityUnit": null,
+      "capacityBasis": null,
+      "additionalCapacities": [],
+      "sources": [
+        {
+          "id": "maxus-hurley",
+          "title": "Maxus: Hurley Antimony Project",
+          "ref": "https://maxusmining.com/hurley-antimony-project/",
+          "captured": "2026-10-05",
+          "legacy": false
+        }
+      ],
+      "measurementEvidence": {
+        "grade": {
+          "text": "Grade not reported",
+          "basis": "not-reported",
+          "source": "https://maxusmining.com/hurley-antimony-project/",
+          "note": "No elemental-antimony grade has been verified. Record-quality ratings and recovery percentages are not ore grades."
+        },
+        "amount": {
+          "text": "Resource not reported",
+          "basis": "not-reported",
+          "source": "https://maxusmining.com/hurley-antimony-project/",
+          "note": "No contained-antimony mineral resource has been verified; absence of a figure does not imply zero antimony."
+        }
+      },
+      "strategicTier": "minor",
+      "feedChemistry": null,
+      "defaultLayer": "strategic",
+      "locationPrecision": "approximate",
+      "locationNote": null,
+      "action": "KEEP",
+      "reason": "Separate Maxus property; do not transfer nearby project assays."
+    },
+    {
+      "id": "quarry",
+      "operator": "Maxus Mining",
+      "country": "CA",
+      "role": "project",
+      "status": "Exploration",
+      "operatingState": "exploration",
+      "capacity": null,
+      "capacityUnit": null,
+      "capacityBasis": null,
+      "additionalCapacities": [],
+      "sources": [
+        {
+          "id": "maxus-quarry",
+          "title": "Maxus: Quarry Antimony Project",
+          "ref": "https://maxusmining.com/quarry-antimony-project/",
+          "captured": "2026-10-05",
+          "legacy": false
+        }
+      ],
+      "measurementEvidence": {
+        "grade": {
+          "text": "20% Sb · historic selected sample",
+          "basis": "sample",
+          "source": "https://maxusmining.com/quarry-antimony-project/",
+          "note": "Historical 1990s polymetallic sample. The property's historical Pb-Zn estimates are not an antimony resource."
+        },
+        "amount": {
+          "text": "Resource not reported",
+          "basis": "not-reported",
+          "source": "https://maxusmining.com/quarry-antimony-project/",
+          "note": "No contained-antimony mineral resource has been verified from this source. Sample grades do not determine deposit size."
+        }
+      },
+      "strategicTier": "minor",
+      "feedChemistry": null,
+      "defaultLayer": "strategic",
+      "locationPrecision": "approximate",
+      "locationNote": null,
+      "action": "KEEP",
+      "reason": "Historic production and selected samples do not establish remaining Sb tonnes."
+    },
+    {
+      "id": "new-polaris",
+      "operator": "Canagold Resources",
+      "country": "CA",
+      "role": "project",
+      "status": "Development / Permitting",
+      "operatingState": "exploration",
+      "capacity": null,
+      "capacityUnit": null,
+      "capacityBasis": null,
+      "additionalCapacities": [],
+      "sources": [
+        {
+          "id": "canagold-new-polaris",
+          "title": "Canagold: New Polaris gold-antimony project",
+          "ref": "https://canagoldresources.com/project/new-polaris/snapshot/",
+          "captured": "2026-10-05",
+          "legacy": false
+        }
+      ],
+      "measurementEvidence": {
+        "grade": {
+          "text": "0.65% Indicated · 1.2% Inferred",
+          "basis": "resource",
+          "source": "https://canagoldresources.com/wp-content/uploads/2026/01/Q3-2025.pdf",
+          "asOf": "2025-01-22",
+          "note": "Sb-bearing subset of the 4 g/t gold-cutoff resource: 860,000 t Indicated and 100,000 t Inferred. The full gold resource must not be multiplied by these antimony grades."
+        },
+        "amount": {
+          "text": "5,630 t Indicated · 1,195 t Inferred",
+          "basis": "resource",
+          "source": "https://canagoldresources.com/wp-content/uploads/2026/01/Q3-2025.pdf",
+          "asOf": "2025-01-22",
+          "note": "Sb-bearing subset of the 4 g/t gold-cutoff resource: 860,000 t Indicated and 100,000 t Inferred. The full gold resource must not be multiplied by these antimony grades."
+        }
+      },
+      "strategicTier": "minor",
+      "feedChemistry": null,
+      "defaultLayer": "strategic",
+      "locationPrecision": "approximate",
+      "locationNote": null,
+      "action": "KEEP",
+      "reason": "Development/permitting and Sb-bearing resource subset retained. Full gold MRE is not multiplied by a subset Sb grade."
+    },
+    {
+      "id": "beaver-brook",
+      "operator": "Beaver Brook Antimony Mine Inc.",
+      "country": "CA",
+      "role": "mine",
+      "status": "Idled · Fall 2025 government snapshot",
+      "operatingState": "dormant",
+      "capacity": null,
+      "capacityUnit": null,
+      "capacityBasis": null,
+      "additionalCapacities": [],
+      "sources": [
+        {
+          "id": "beaver-brook-2025",
+          "title": "Newfoundland government mining review, Fall 2025: Beaver Brook idled",
+          "ref": "https://www.gov.nl.ca/em/files/Mining-in-Newfoundland-and-Labrador-2025.pdf",
+          "captured": "2026-10-05",
+          "legacy": false
+        },
+        {
+          "id": "nam-sentinel",
+          "title": "New Age Metals: Antimony Ridge and Sentinel fieldwork, July 2026",
+          "ref": "https://newagemetals.com/new-age-metals-commences-2026-fieldwork-on-newfoundland-au-sb-portfolio-trenching-underway-at-antimony-ridge-golden-grit-and-large-tdem-conductor-identified-along-strike-of-the-beave/",
+          "captured": "2026-10-05",
+          "legacy": false
+        }
+      ],
+      "measurementEvidence": {
+        "grade": {
+          "text": "3.99% Sb · historic resource",
+          "basis": "historic-resource",
+          "source": "https://newagemetals.com/new-age-metals-commences-2026-fieldwork-on-newfoundland-au-sb-portfolio-trenching-underway-at-antimony-ridge-golden-grit-and-large-tdem-conductor-identified-along-strike-of-the-beave/",
+          "note": "Historical 2.2 Mt resource cited from Morrissy & House (1998) and Sandeman et al. (2018); not a current resource."
+        },
+        "amount": {
+          "text": "≈87,800 t Sb · historic estimate",
+          "basis": "historic-resource",
+          "source": "https://newagemetals.com/new-age-metals-commences-2026-fieldwork-on-newfoundland-au-sb-portfolio-trenching-underway-at-antimony-ridge-golden-grit-and-large-tdem-conductor-identified-along-strike-of-the-beave/",
+          "note": "Calculated from rounded historical ore tonnage × Sb grade; does not adjust for historic mining or depletion.",
+          "oreTonnes": 2200000,
+          "gradePct": 3.99,
+          "containedTonnes": 87780,
+          "calculated": true
+        }
+      },
+      "strategicTier": "minor",
+      "feedChemistry": null,
+      "defaultLayer": "strategic",
+      "locationPrecision": "approximate",
+      "locationNote": null,
+      "action": "UPDATE",
+      "reason": "Retain Fall 2025 government idled status and historical-resource basis; do not claim current output.",
+      "previousStatus": "Idled · Fall 2025 government snapshot",
+      "previousKind": "mine"
+    },
+    {
+      "id": "nam-sentinel",
+      "operator": "New Age Metals",
+      "country": "CA",
+      "role": "project",
+      "status": "Exploration",
+      "operatingState": "exploration",
+      "capacity": null,
+      "capacityUnit": null,
+      "capacityBasis": null,
+      "additionalCapacities": [],
+      "sources": [
+        {
+          "id": "nam-sentinel",
+          "title": "New Age Metals: Antimony Ridge and Sentinel fieldwork, July 2026",
+          "ref": "https://newagemetals.com/new-age-metals-commences-2026-fieldwork-on-newfoundland-au-sb-portfolio-trenching-underway-at-antimony-ridge-golden-grit-and-large-tdem-conductor-identified-along-strike-of-the-beave/",
+          "captured": "2026-10-05",
+          "legacy": false
+        }
+      ],
+      "measurementEvidence": {
+        "grade": {
+          "text": "Grade not reported",
+          "basis": "not-reported",
+          "source": "https://newagemetals.com/new-age-metals-commences-2026-fieldwork-on-newfoundland-au-sb-portfolio-trenching-underway-at-antimony-ridge-golden-grit-and-large-tdem-conductor-identified-along-strike-of-the-beave/",
+          "note": "No elemental-antimony grade has been verified. Record-quality ratings and recovery percentages are not ore grades."
+        },
+        "amount": {
+          "text": "Resource not reported",
+          "basis": "not-reported",
+          "source": "https://newagemetals.com/new-age-metals-commences-2026-fieldwork-on-newfoundland-au-sb-portfolio-trenching-underway-at-antimony-ridge-golden-grit-and-large-tdem-conductor-identified-along-strike-of-the-beave/",
+          "note": "No contained-antimony mineral resource has been verified; absence of a figure does not imply zero antimony."
+        }
+      },
+      "strategicTier": "minor",
+      "feedChemistry": null,
+      "defaultLayer": "strategic",
+      "locationPrecision": "approximate",
+      "locationNote": null,
+      "action": "KEEP",
+      "reason": "Keep separate Sentinel corridor; do not borrow Antimony Ridge assays for this property."
+    },
+    {
+      "id": "last-chance",
+      "operator": "Military Metals Corp.",
+      "country": "US",
+      "role": "project",
+      "status": "Exploration",
+      "operatingState": "exploration",
+      "capacity": null,
+      "capacityUnit": null,
+      "capacityBasis": null,
+      "additionalCapacities": [],
+      "sources": [
+        {
+          "id": "military-last-chance",
+          "title": "Military Metals: Last Chance",
+          "ref": "https://www.militarymetalscorp.com/last-chance/",
+          "captured": "2026-10-05",
+          "legacy": false
+        }
+      ],
+      "measurementEvidence": {
+        "grade": {
+          "text": "29% Sb · historic sorted ore",
+          "basis": "historic-grade",
+          "source": "https://www.militarymetalscorp.com/last-chance/",
+          "note": "Reported 1917–1965 sorted production grade. Historical recovered metal does not establish remaining resources."
+        },
+        "amount": {
+          "text": "Resource not reported",
+          "basis": "not-reported",
+          "source": "https://www.militarymetalscorp.com/last-chance/",
+          "note": "No contained-antimony mineral resource has been verified from this source. Sample grades do not determine deposit size."
+        }
+      },
+      "strategicTier": "minor",
+      "feedChemistry": null,
+      "defaultLayer": "strategic",
+      "locationPrecision": "approximate",
+      "locationNote": null,
+      "action": "KEEP",
+      "reason": "Exploration property, not operating historic mine."
+    },
+    {
+      "id": "rmx-thompson-falls",
+      "operator": "Red Mountain Mining",
+      "country": "US",
+      "role": "project",
+      "status": "Exploration",
+      "operatingState": "exploration",
+      "capacity": null,
+      "capacityUnit": null,
+      "capacityBasis": null,
+      "additionalCapacities": [],
+      "sources": [
+        {
+          "id": "rmx-thompson-falls",
+          "title": "Red Mountain: Thompson Falls exploration project",
+          "ref": "https://www.redmountainmining.com.au/projects/usa/thompson-falls-antimony/",
+          "captured": "2026-10-05",
+          "legacy": false
+        }
+      ],
+      "measurementEvidence": {
+        "grade": {
+          "text": "Up to 36.5% Sb · rock samples",
+          "basis": "sample",
+          "source": "https://www.redmountainmining.com.au/projects/usa/thompson-falls-antimony/",
+          "note": "Selected samples are exploration results, not a representative deposit grade."
+        },
+        "amount": {
+          "text": "Resource not reported",
+          "basis": "not-reported",
+          "source": "https://www.redmountainmining.com.au/projects/usa/thompson-falls-antimony/",
+          "note": "No contained-antimony mineral resource has been verified from this source. Sample grades do not determine deposit size."
+        }
+      },
+      "strategicTier": "minor",
+      "feedChemistry": null,
+      "defaultLayer": "strategic",
+      "locationPrecision": "approximate",
+      "locationNote": null,
+      "action": "KEEP",
+      "reason": "Red Mountain exploration property is distinct from UAMY's Thompson Falls smelter; no name-based merge."
+    },
+    {
+      "id": "yellow-pine",
+      "operator": "Red Mountain Mining",
+      "country": "US",
+      "role": "project",
+      "status": "Exploration",
+      "operatingState": "exploration",
+      "capacity": null,
+      "capacityUnit": null,
+      "capacityBasis": null,
+      "additionalCapacities": [],
+      "sources": [
+        {
+          "id": "rmx-yellow-pine",
+          "title": "Red Mountain: Yellow Pine exploration project",
+          "ref": "https://www.redmountainmining.com.au/projects/usa/yellow-pine-project/",
+          "captured": "2026-10-05",
+          "legacy": false
+        }
+      ],
+      "measurementEvidence": {
+        "grade": {
+          "text": "Grade not reported",
+          "basis": "not-reported",
+          "source": "https://www.redmountainmining.com.au/projects/usa/yellow-pine-project/",
+          "note": "No elemental-antimony grade has been verified. Record-quality ratings and recovery percentages are not ore grades."
+        },
+        "amount": {
+          "text": "Resource not reported",
+          "basis": "not-reported",
+          "source": "https://www.redmountainmining.com.au/projects/usa/yellow-pine-project/",
+          "note": "No contained-antimony mineral resource has been verified; absence of a figure does not imply zero antimony."
+        }
+      },
+      "strategicTier": "minor",
+      "feedChemistry": null,
+      "defaultLayer": "strategic",
+      "locationPrecision": "approximate",
+      "locationNote": null,
+      "action": "KEEP",
+      "reason": "Red Mountain's Yellow Pine exploration property near Stibnite; not Perpetua's Stibnite Gold project. Retained as a dated not-reported/not-reported snapshot; no new operating capacity or resource inferred."
+    },
+    {
+      "id": "trojarova",
+      "operator": "Military Metals Corp.",
+      "country": "SK",
+      "role": "project",
+      "status": "Inferred resource / exploration",
+      "operatingState": "exploration",
+      "capacity": null,
+      "capacityUnit": null,
+      "capacityBasis": null,
+      "additionalCapacities": [],
+      "sources": [
+        {
+          "id": "military-europe",
+          "title": "Military Metals: Trojarová and Tiennesgrund",
+          "ref": "https://www.militarymetalscorp.com/european/",
+          "captured": "2026-10-05",
+          "legacy": false
+        }
+      ],
+      "measurementEvidence": {
+        "grade": {
+          "text": "1.02% Sb · Inferred",
+          "basis": "resource",
+          "source": "https://www.militarymetalscorp.com/military-metals-reports-maiden-inferred-resource-estimate-containing-67000-tonnes-of-antimony-and-222000-ounces-of-gold-at-flagship-trojarova-project-europe/",
+          "asOf": "2026-04-06",
+          "note": "Maiden CIM/NI 43-101 Inferred resource: 6.5 Mt. Source figures are rounded; mineral resources are not mineral reserves."
+        },
+        "amount": {
+          "text": "67,000 t Sb · Inferred",
+          "basis": "resource",
+          "source": "https://www.militarymetalscorp.com/military-metals-reports-maiden-inferred-resource-estimate-containing-67000-tonnes-of-antimony-and-222000-ounces-of-gold-at-flagship-trojarova-project-europe/",
+          "asOf": "2026-04-06",
+          "note": "Maiden CIM/NI 43-101 Inferred resource: 6.5 Mt. Source figures are rounded; mineral resources are not mineral reserves."
+        }
+      },
+      "strategicTier": "regional",
+      "feedChemistry": null,
+      "defaultLayer": "strategic",
+      "locationPrecision": "approximate",
+      "locationNote": null,
+      "action": "UPDATE",
+      "reason": "April 2026 maiden Inferred Sb resource retained and status clarified. May technical-report filing does not turn resources into reserves.",
+      "previousStatus": "Exploration / Resource delineation",
+      "previousKind": "project"
+    },
+    {
+      "id": "tiennesgrund",
+      "operator": "Military Metals Corp.",
+      "country": "SK",
+      "role": "project",
+      "status": "Exploration",
+      "operatingState": "exploration",
+      "capacity": null,
+      "capacityUnit": null,
+      "capacityBasis": null,
+      "additionalCapacities": [],
+      "sources": [
+        {
+          "id": "military-europe",
+          "title": "Military Metals: Trojarová and Tiennesgrund",
+          "ref": "https://www.militarymetalscorp.com/european/",
+          "captured": "2026-10-05",
+          "legacy": false
+        }
+      ],
+      "measurementEvidence": {
+        "grade": {
+          "text": "Grade not reported",
+          "basis": "not-reported",
+          "source": "https://www.militarymetalscorp.com/european/",
+          "note": "No elemental-antimony grade has been verified. Record-quality ratings and recovery percentages are not ore grades."
+        },
+        "amount": {
+          "text": "Resource not reported",
+          "basis": "not-reported",
+          "source": "https://www.militarymetalscorp.com/european/",
+          "note": "No contained-antimony mineral resource has been verified; absence of a figure does not imply zero antimony."
+        }
+      },
+      "strategicTier": "minor",
+      "feedChemistry": null,
+      "defaultLayer": "strategic",
+      "locationPrecision": "approximate",
+      "locationNote": null,
+      "action": "KEEP",
+      "reason": "Distinct eastern Slovak prospect; not the Trojarova resource."
+    },
+    {
+      "id": "sohar-antimony",
+      "operator": "Strategic & Precious Metals Processing",
+      "country": "OM",
+      "role": "integrated",
+      "status": "Producer per company; utilization unverified",
+      "operatingState": "unverified",
+      "capacity": {
+        "value": 20000,
+        "unit": "t-antimony-products-y",
+        "status": "nameplate",
+        "product": "Mixed antimony metal + trioxide",
+        "source": "strategy-sohar",
+        "asOf": "Undated; checked 2026-10-05",
+        "note": "Full-capacity company statement; not verified current annual production or 20,000 t metal."
+      },
+      "capacityUnit": "t-antimony-products-y",
+      "capacityBasis": "nameplate",
+      "additionalCapacities": [],
+      "sources": [
+        {
+          "id": "strategy-sohar",
+          "title": "SPMP producer and stated capacity (undated; checked October 5)",
+          "ref": "https://www.spmp.co.om/what-we-do",
+          "captured": "2026-10-05",
+          "checked": "2026-10-05",
+          "legacy": false
+        }
+      ],
+      "measurementEvidence": {
+        "grade": {
+          "text": "N/A · facility",
+          "basis": "not-applicable",
+          "source": "https://www.spmp.co.om/what-we-do",
+          "note": "Facility node: an in-ground ore grade and contained mineral resource do not apply. Processing capacity and product purity are different measurements."
+        },
+        "amount": {
+          "text": "N/A · no in-ground deposit",
+          "basis": "not-applicable",
+          "source": "https://www.spmp.co.om/what-we-do",
+          "note": "Facility node: an in-ground ore grade and contained mineral resource do not apply. Processing capacity and product purity are different measurements."
+        }
+      },
+      "strategicTier": "system-critical",
+      "feedChemistry": null,
+      "defaultLayer": "strategic",
+      "locationPrecision": "approximate",
+      "locationNote": null,
+      "action": "UPDATE",
+      "reason": "SPMP's current official site presents a producer with 20,000 t/y mixed antimony-products capacity. Current utilization is unverified.",
+      "previousStatus": "Processing facility",
+      "previousKind": "smelter"
+    },
+    {
+      "id": "halikoy-emirli",
+      "operator": "Eti Bakır / Cengiz Holding",
+      "country": "TR",
+      "role": "concentrator",
+      "status": "Operating",
+      "operatingState": "operating",
+      "capacity": null,
+      "capacityUnit": null,
+      "capacityBasis": null,
+      "additionalCapacities": [],
+      "sources": [
+        {
+          "id": "eti-halikoy",
+          "title": "Eti Bakır: Halıköy / Emirli antimony operation",
+          "ref": "https://www.etibakir.com.tr/halikoy-isletmesi",
+          "captured": "2026-10-05",
+          "legacy": false
+        }
+      ],
+      "measurementEvidence": {
+        "grade": {
+          "text": "Grade not reported",
+          "basis": "not-reported",
+          "source": "https://www.etibakir.com.tr/halikoy-isletmesi",
+          "note": "No elemental-antimony grade has been verified. Record-quality ratings and recovery percentages are not ore grades."
+        },
+        "amount": {
+          "text": "Resource not reported",
+          "basis": "not-reported",
+          "source": "https://www.etibakir.com.tr/halikoy-isletmesi",
+          "note": "No contained-antimony mineral resource has been verified; absence of a figure does not imply zero antimony."
+        }
+      },
+      "strategicTier": "regional",
+      "feedChemistry": null,
+      "defaultLayer": "strategic",
+      "locationPrecision": "approximate",
+      "locationNote": null,
+      "action": "UPDATE",
+      "reason": "Eti Bakır's underground Emirli antimony mine and Halıköy concentrate operation.",
+      "previousStatus": "Operating",
+      "previousKind": "mine"
+    },
+    {
+      "id": "jijikrut-anzob",
+      "operator": "Anzob LLC / Comsup Commodities",
+      "country": "TJ",
+      "role": "concentrator",
+      "status": "Producer · USGS 2024 snapshot",
+      "operatingState": "operating",
+      "capacity": null,
+      "capacityUnit": null,
+      "capacityBasis": null,
+      "additionalCapacities": [],
+      "sources": [
+        {
+          "id": "usgs-tajikistan",
+          "title": "USGS: Tajikistan mineral industry, 2024",
+          "ref": "https://www.usgs.gov/centers/national-minerals-information-center/tajikistan",
+          "captured": "2026-10-05",
+          "legacy": false
+        },
+        {
+          "id": "usgs-facility-coordinates",
+          "title": "USGS mineral facilities database: Jijikrut coordinates (historical)",
+          "ref": "https://pubs.usgs.gov/of/2010/1255/pdf/USGS_ofr2010_1255_table.pdf",
+          "captured": "2026-10-05",
+          "legacy": false
+        }
+      ],
+      "measurementEvidence": {
+        "grade": {
+          "text": "Grade not reported",
+          "basis": "not-reported",
+          "source": "https://www.usgs.gov/centers/national-minerals-information-center/tajikistan",
+          "note": "No elemental-antimony grade has been verified. Record-quality ratings and recovery percentages are not ore grades."
+        },
+        "amount": {
+          "text": "Resource not reported",
+          "basis": "not-reported",
+          "source": "https://www.usgs.gov/centers/national-minerals-information-center/tajikistan",
+          "note": "No contained-antimony mineral resource has been verified; absence of a figure does not imply zero antimony."
+        }
+      },
+      "strategicTier": "major",
+      "feedChemistry": null,
+      "defaultLayer": "strategic",
+      "locationPrecision": "approximate",
+      "locationNote": null,
+      "action": "UPDATE",
+      "reason": "Antimony-mercury mine operated by Anzob LLC; a major Tajik antimony source in the USGS country review.",
+      "previousStatus": "Producer · USGS 2024 snapshot",
+      "previousKind": "mine"
+    },
+    {
+      "id": "konchoch",
+      "operator": "TALCO / Konchoch complex",
+      "country": "TJ",
+      "role": "integrated",
+      "status": "Metal plant commissioned July 2026",
+      "operatingState": "operating",
+      "capacity": {
+        "value": 5000,
+        "unit": "t-sb-metal-y",
+        "status": "nameplate",
+        "product": "Metallic antimony",
+        "source": "strategy-talco",
+        "asOf": "2026-07-07",
+        "note": "Government-reported annual capability, not verified output."
+      },
+      "capacityUnit": "t-sb-metal-y",
+      "capacityBasis": "nameplate",
+      "additionalCapacities": [],
+      "sources": [
+        {
+          "id": "strategy-talco",
+          "title": "Tajik government: July 7 TALCO Gold metal plant inauguration",
+          "ref": "https://www.mvd.tj/8590-president-emomali-rahmon-inaugurates-antimony-metallurgical-plant-in-ayni-district.html",
+          "captured": "2026-07-07",
+          "checked": "2026-10-05",
+          "legacy": false
+        }
+      ],
+      "measurementEvidence": {
+        "grade": {
+          "text": "N/A · facility",
+          "basis": "not-applicable",
+          "source": "https://www.mvd.tj/8590-president-emomali-rahmon-inaugurates-antimony-metallurgical-plant-in-ayni-district.html",
+          "note": "Facility node: an in-ground ore grade and contained mineral resource do not apply. Processing capacity and product purity are different measurements."
+        },
+        "amount": {
+          "text": "N/A · no in-ground deposit",
+          "basis": "not-applicable",
+          "source": "https://www.mvd.tj/8590-president-emomali-rahmon-inaugurates-antimony-metallurgical-plant-in-ayni-district.html",
+          "note": "Facility node: an in-ground ore grade and contained mineral resource do not apply. Processing capacity and product purity are different measurements."
+        }
+      },
+      "strategicTier": "major",
+      "feedChemistry": null,
+      "defaultLayer": "strategic",
+      "locationPrecision": "approximate",
+      "locationNote": "Integrated Konchoch/Ayni-area footprint. Separate metal-plant coordinates not established; no duplicate pin.",
+      "action": "UPDATE",
+      "reason": "Integrated mine plus 2026 metal plant. No separate plant pin fabricated; July government deposit estimate has unreconciled classification and is not production.",
+      "previousStatus": "Producer · USGS 2024 snapshot",
+      "previousKind": "processing"
+    },
+    {
+      "id": "cons-murch",
+      "operator": "Stibium Mining",
+      "country": "ZA",
+      "role": "mine",
+      "status": "Antimony production ceased (2024 directory)",
+      "operatingState": "dormant",
+      "capacity": null,
+      "capacityUnit": null,
+      "capacityBasis": null,
+      "additionalCapacities": [],
+      "sources": [
+        {
+          "id": "dmre-antimony-2024",
+          "title": "South African DMRE: 2024 non-ferrous producers directory",
+          "ref": "https://www.dmre.gov.za/Portals/0/Resources/Publications/Mineral%20Economics/Directories/D10%202024%20Producers%20of%20Non-ferrous%20Metal%20Commodities%20in%20SA.pdf",
+          "captured": "2026-10-05",
+          "legacy": false
+        }
+      ],
+      "measurementEvidence": {
+        "grade": {
+          "text": "Grade not reported",
+          "basis": "not-reported",
+          "source": "https://www.dmre.gov.za/Portals/0/Resources/Publications/Mineral%20Economics/Directories/D10%202024%20Producers%20of%20Non-ferrous%20Metal%20Commodities%20in%20SA.pdf",
+          "note": "No elemental-antimony grade has been verified. Record-quality ratings and recovery percentages are not ore grades."
+        },
+        "amount": {
+          "text": "Resource not reported",
+          "basis": "not-reported",
+          "source": "https://www.dmre.gov.za/Portals/0/Resources/Publications/Mineral%20Economics/Directories/D10%202024%20Producers%20of%20Non-ferrous%20Metal%20Commodities%20in%20SA.pdf",
+          "note": "No contained-antimony mineral resource has been verified; absence of a figure does not imply zero antimony."
+        }
+      },
+      "strategicTier": "minor",
+      "feedChemistry": null,
+      "defaultLayer": "strategic",
+      "locationPrecision": "approximate",
+      "locationNote": null,
+      "action": "UPDATE",
+      "reason": "Antimony ceased in 2024 directory; gold operation is separate. Dormant treatment retained.",
+      "previousStatus": "Antimony ceased · 2024 directory",
+      "previousKind": "mine"
+    },
+    {
+      "id": "campine-beerse",
+      "operator": "Campine NV",
+      "country": "BE",
+      "role": "recycler",
+      "status": "Operating / expansion planned",
+      "operatingState": "operating",
+      "capacity": null,
+      "capacityUnit": null,
+      "capacityBasis": null,
+      "additionalCapacities": [
+        {
+          "value": 800,
+          "unit": "t-sb-metal-y",
+          "status": "target",
+          "product": "Additional recycled commercial-grade antimony metal",
+          "source": "strategy-campine",
+          "asOf": "2025-12-18",
+          "note": "Third-generation recycling expansion expected online mid-2027. Not current output or total installed capacity.",
+          "maximum": 1000,
+          "scope": "additional"
+        }
+      ],
+      "sources": [
+        {
+          "id": "strategy-campine",
+          "title": "Campine additional metal recycling plant approved; online mid-2027",
+          "ref": "https://www.campine.com/wp-content/uploads/2025/12/251218share.pdf",
+          "captured": "2025-12-18",
+          "checked": "2026-10-05",
+          "legacy": false
+        },
+        {
+          "id": "strategy-campine-current",
+          "title": "Campine H1 2026 regulatory operating report",
+          "ref": "https://www.campine.com/wp-content/uploads/2026/09/26-rep-half-eng.pdf",
+          "captured": "2026-09-01",
+          "checked": "2026-10-05",
+          "legacy": false
+        }
+      ],
+      "measurementEvidence": {
+        "grade": {
+          "text": "N/A · facility",
+          "basis": "not-applicable",
+          "source": "https://www.campine.com/wp-content/uploads/2025/12/251218share.pdf",
+          "note": "Facility node: an in-ground ore grade and contained mineral resource do not apply. Processing capacity and product purity are different measurements."
+        },
+        "amount": {
+          "text": "N/A · no in-ground deposit",
+          "basis": "not-applicable",
+          "source": "https://www.campine.com/wp-content/uploads/2025/12/251218share.pdf",
+          "note": "Facility node: an in-ground ore grade and contained mineral resource do not apply. Processing capacity and product purity are different measurements."
+        }
+      },
+      "strategicTier": "major",
+      "feedChemistry": null,
+      "defaultLayer": "strategic",
+      "locationPrecision": "approximate",
+      "locationNote": null,
+      "action": "UPDATE",
+      "reason": "Active antimony-products recycler. Approved expansion adds 800–1,000 t/y recycled metal capability, expected mid-2027; this is not current full-year output.",
+      "previousStatus": "Operating",
+      "previousKind": "processing"
+    },
+    {
+      "id": "kadamzhay",
+      "operator": "Kadamzhay Antimony Plant / Duvatash LLC (2024 USGS operator)",
+      "country": "KG",
+      "role": "smelter",
+      "status": "Restarted / modernization (April 2026 report)",
+      "operatingState": "operating",
+      "capacity": null,
+      "capacityUnit": null,
+      "capacityBasis": null,
+      "additionalCapacities": [],
+      "sources": [
+        {
+          "id": "strategy-duvatash",
+          "title": "USGS Kyrgyzstan: 2024 operations under Duvatash",
+          "ref": "https://www.usgs.gov/centers/national-minerals-information-center/kyrgyzstan",
+          "captured": "2026-10-05",
+          "checked": "2026-10-05",
+          "legacy": false
+        },
+        {
+          "id": "strategy-kadamzhay",
+          "title": "Kadamzhay restart and stable operation; consulate statement reported April 16",
+          "ref": "https://open.kg/en/news/local-news/91896-oao-kadamzhajskij-surmjanyj-kombinat-prohodit-jekologicheskuju-modernizaciju.html",
+          "captured": "2026-04-16",
+          "checked": "2026-10-05",
+          "legacy": false
+        }
+      ],
+      "measurementEvidence": {
+        "grade": {
+          "text": "N/A · facility",
+          "basis": "not-applicable",
+          "source": "https://www.usgs.gov/centers/national-minerals-information-center/kyrgyzstan",
+          "note": "Facility node: an in-ground ore grade and contained mineral resource do not apply. Processing capacity and product purity are different measurements."
+        },
+        "amount": {
+          "text": "N/A · no in-ground deposit",
+          "basis": "not-applicable",
+          "source": "https://www.usgs.gov/centers/national-minerals-information-center/kyrgyzstan",
+          "note": "Facility node: an in-ground ore grade and contained mineral resource do not apply. Processing capacity and product purity are different measurements."
+        }
+      },
+      "strategicTier": "major",
+      "feedChemistry": null,
+      "defaultLayer": "strategic",
+      "locationPrecision": "approximate",
+      "locationNote": null,
+      "action": "UPDATE",
+      "reason": "USGS reports 2024 operations under Duvatash LLC. April 2026 reporting of a consulate statement describes restarted production, modernization and stable operation.",
+      "previousStatus": "Modernization · USGS 2022 snapshot",
+      "previousKind": "smelter"
+    },
+    {
+      "id": "lucette",
+      "operator": "AMG Antimony",
+      "country": "FR",
+      "role": "processing",
+      "status": "Historic French footprint / current activity unverified",
+      "operatingState": "unverified",
+      "capacity": null,
+      "capacityUnit": null,
+      "capacityBasis": null,
+      "additionalCapacities": [],
+      "sources": [
+        {
+          "id": "ineris-french-antimony",
+          "title": "INERIS: French antimony trioxide processing sites",
+          "ref": "https://substances.ineris.fr/substance/7647-18-9",
+          "captured": "2026-10-05",
+          "legacy": false
+        },
+        {
+          "id": "strategy-amg",
+          "title": "AMG 2025 annual report / current French antimony operation",
+          "ref": "https://reports.amg-nv.com/",
+          "captured": "2026-03-17",
+          "checked": "2026-10-05",
+          "legacy": false
+        }
+      ],
+      "measurementEvidence": {
+        "grade": {
+          "text": "N/A · facility",
+          "basis": "not-applicable",
+          "source": "https://substances.ineris.fr/substance/7647-18-9",
+          "note": "Facility node: an in-ground ore grade and contained mineral resource do not apply. Processing capacity and product purity are different measurements."
+        },
+        "amount": {
+          "text": "N/A · no in-ground deposit",
+          "basis": "not-applicable",
+          "source": "https://substances.ineris.fr/substance/7647-18-9",
+          "note": "Facility node: an in-ground ore grade and contained mineral resource do not apply. Processing capacity and product purity are different measurements."
+        }
+      },
+      "strategicTier": "minor",
+      "feedChemistry": null,
+      "defaultLayer": "adjacent",
+      "locationPrecision": "approximate",
+      "locationNote": null,
+      "action": "DEFAULT-HIDE",
+      "reason": "Distinct Le Genest-Saint-Isle footprint, hundreds of km from Chauny. Current production not verified; keep history off by default. No physical merge justified."
+    },
+    {
+      "id": "sica-chauny",
+      "operator": "AMG Antimony",
+      "country": "FR",
+      "role": "chemical",
+      "status": "AMG current antimony operation",
+      "operatingState": "operating",
+      "capacity": null,
+      "capacityUnit": null,
+      "capacityBasis": null,
+      "additionalCapacities": [],
+      "sources": [
+        {
+          "id": "strategy-amg",
+          "title": "AMG 2025 annual report / current French antimony operation",
+          "ref": "https://reports.amg-nv.com/",
+          "captured": "2026-03-17",
+          "checked": "2026-10-05",
+          "legacy": false
+        },
+        {
+          "id": "ineris-french-antimony",
+          "title": "INERIS: French antimony trioxide processing sites",
+          "ref": "https://substances.ineris.fr/substance/7647-18-9",
+          "captured": "2026-10-05",
+          "legacy": false
+        }
+      ],
+      "measurementEvidence": {
+        "grade": {
+          "text": "N/A · facility",
+          "basis": "not-applicable",
+          "source": "https://reports.amg-nv.com/",
+          "note": "Facility node: an in-ground ore grade and contained mineral resource do not apply. Processing capacity and product purity are different measurements."
+        },
+        "amount": {
+          "text": "N/A · no in-ground deposit",
+          "basis": "not-applicable",
+          "source": "https://reports.amg-nv.com/",
+          "note": "Facility node: an in-ground ore grade and contained mineral resource do not apply. Processing capacity and product purity are different measurements."
+        }
+      },
+      "strategicTier": "major",
+      "feedChemistry": null,
+      "defaultLayer": "strategic",
+      "locationPrecision": "approximate",
+      "locationNote": null,
+      "action": "UPDATE",
+      "reason": "Current AMG footprint retained. Lucette is a distinct location, not an alias at these coordinates; no duplicate merge.",
+      "previousStatus": "Processing site · INERIS record",
+      "previousKind": "processing"
+    },
+    {
+      "id": "nagambie",
+      "operator": "Nagambie Resources / Alkane earn-in",
+      "country": "AU",
+      "role": "project",
+      "status": "Resource / Alkane earn-in",
+      "operatingState": "exploration",
+      "capacity": null,
+      "capacityUnit": null,
+      "capacityBasis": null,
+      "additionalCapacities": [],
+      "sources": [
+        {
+          "id": "nagambie-resource",
+          "title": "Nagambie: November 2024 antimony-gold resource and 2026 earn-in",
+          "ref": "https://www.nagambieresources.com.au/projects/antimony-gold-project",
+          "captured": "2026-10-05",
+          "legacy": false
+        },
+        {
+          "id": "nagambie-coordinates",
+          "title": "Nagambie NAD056 drill-collar coordinates, April 2025",
+          "ref": "https://announcements.asx.com.au/asxpdf/20250414/pdf/06hpjrmlnb77lv.pdf",
+          "captured": "2026-10-05",
+          "legacy": false
+        }
+      ],
+      "measurementEvidence": {
+        "grade": {
+          "text": "3.9% Sb · Inferred",
+          "basis": "resource",
+          "source": "https://www.nagambieresources.com.au/projects/antimony-gold-project",
+          "asOf": "2024-11-15",
+          "note": "JORC Inferred resource: 539,000 t of ore. Reported contained metal retained rather than recalculated from rounded grade."
+        },
+        "amount": {
+          "text": "20,800 t Sb · Inferred",
+          "basis": "resource",
+          "source": "https://www.nagambieresources.com.au/projects/antimony-gold-project",
+          "asOf": "2024-11-15",
+          "note": "JORC Inferred resource: 539,000 t of ore. Reported contained metal retained rather than recalculated from rounded grade."
+        }
+      },
+      "strategicTier": "minor",
+      "feedChemistry": null,
+      "defaultLayer": "strategic",
+      "locationPrecision": "approximate",
+      "locationNote": null,
+      "action": "KEEP",
+      "reason": "November 2024 Inferred resource and 2026 Alkane earn-in retained; resource metal is not production."
+    },
+    {
+      "id": "ricciardo",
+      "operator": "Capricorn Metals (acquired Warriedar)",
+      "country": "AU",
+      "role": "project",
+      "status": "Resource / Development",
+      "operatingState": "exploration",
+      "capacity": null,
+      "capacityUnit": null,
+      "capacityBasis": null,
+      "additionalCapacities": [],
+      "sources": [
+        {
+          "id": "ricciardo-resource",
+          "title": "Ricciardo maiden antimony MRE, May 1, 2025",
+          "ref": "https://announcements.asx.com.au/asxpdf/20250501/pdf/06j8xtjplgr9lq.pdf",
+          "captured": "2026-10-05",
+          "legacy": false
+        },
+        {
+          "id": "ricciardo-owner",
+          "title": "Capricorn / Latitude 66: Ricciardo ownership, August 2026",
+          "ref": "https://capmetals.com.au/wp-content/uploads/2026/08/072r4pxr5vwf74.pdf",
+          "captured": "2026-10-05",
+          "legacy": false
+        }
+      ],
+      "measurementEvidence": {
+        "grade": {
+          "text": "0.5% Sb · total resource",
+          "basis": "resource",
+          "source": "https://announcements.asx.com.au/asxpdf/20250501/pdf/06j8xtjplgr9lq.pdf",
+          "asOf": "2025-05-01",
+          "note": "12.2 Mt antimony resource shell, open-pit plus underground, across M&I and Inferred categories; not the larger gold-only shell or silver/gold-equivalent grade."
+        },
+        "amount": {
+          "text": "60,300 t Sb · total resource",
+          "basis": "resource",
+          "source": "https://announcements.asx.com.au/asxpdf/20250501/pdf/06j8xtjplgr9lq.pdf",
+          "asOf": "2025-05-01",
+          "note": "12.2 Mt antimony resource shell, open-pit plus underground, across M&I and Inferred categories; not the larger gold-only shell or silver/gold-equivalent grade."
+        }
+      },
+      "strategicTier": "minor",
+      "feedChemistry": null,
+      "defaultLayer": "strategic",
+      "locationPrecision": "approximate",
+      "locationNote": null,
+      "action": "KEEP",
+      "reason": "Capricorn after Warriedar acquisition already reconciled; Sb-resource shell not total gold-project tonnes."
+    },
+    {
+      "id": "crucero",
+      "operator": "GoldMining Inc.",
+      "country": "PE",
+      "role": "project",
+      "status": "Resource",
+      "operatingState": "exploration",
+      "capacity": null,
+      "capacityUnit": null,
+      "capacityBasis": null,
+      "additionalCapacities": [],
+      "sources": [
+        {
+          "id": "crucero-resource",
+          "title": "GoldMining: Crucero February 2026 resource and property coordinates",
+          "ref": "https://www.goldmining.com/projects/peru/crucero-project/",
+          "captured": "2026-10-05",
+          "legacy": false
+        }
+      ],
+      "measurementEvidence": {
+        "grade": {
+          "text": "0.12% Indicated · 0.11% Inferred",
+          "basis": "resource",
+          "source": "https://www.goldmining.com/projects/peru/crucero-project/",
+          "asOf": "2026-02-04",
+          "note": "NI 43-101 resource at 0.3 g/t AuEq cutoff: 42.707 Mt Indicated and 34.882 Mt Inferred. Gold equivalent is not antimony grade."
+        },
+        "amount": {
+          "text": "51,000 t Indicated · 37,000 t Inferred",
+          "basis": "resource",
+          "source": "https://www.goldmining.com/projects/peru/crucero-project/",
+          "asOf": "2026-02-04",
+          "note": "NI 43-101 resource at 0.3 g/t AuEq cutoff: 42.707 Mt Indicated and 34.882 Mt Inferred. Gold equivalent is not antimony grade."
+        }
+      },
+      "strategicTier": "minor",
+      "feedChemistry": null,
+      "defaultLayer": "strategic",
+      "locationPrecision": "approximate",
+      "locationNote": null,
+      "action": "KEEP",
+      "reason": "February 2026 resource categories retained separately; no resource/reserve double counting."
+    },
+    {
+      "id": "zopkhito",
+      "operator": "Krakatoa Resources",
+      "country": "GE",
+      "role": "project",
+      "status": "Drilling / Foreign-estimate conversion",
+      "operatingState": "exploration",
+      "capacity": null,
+      "capacityUnit": null,
+      "capacityBasis": null,
+      "additionalCapacities": [],
+      "sources": [
+        {
+          "id": "zopkhito-foreign",
+          "title": "Krakatoa: Zopkhito foreign estimate and drilling, September 2025",
+          "ref": "https://announcements.asx.com.au/asxpdf/20250912/pdf/06p4c0tp1cssx4.pdf",
+          "captured": "2026-10-05",
+          "legacy": false
+        },
+        {
+          "id": "zopkhito-coordinates",
+          "title": "USGS Caucasus mineral deposit database: Zopkhito locality",
+          "ref": "https://pubs.usgs.gov/of/2005/1294/d/of2005-1294d.pdf",
+          "captured": "2026-10-05",
+          "legacy": false
+        }
+      ],
+      "measurementEvidence": {
+        "grade": {
+          "text": "11.6% Sb · foreign estimate",
+          "basis": "historic-resource",
+          "source": "https://announcements.asx.com.au/asxpdf/20250912/pdf/06p4c0tp1cssx4.pdf",
+          "note": "Historical foreign estimate: 225,000 t antimony ore; conversion to a JORC estimate is still being tested. Separate 7.1 Mt gold estimate is not Sb tonnage."
+        },
+        "amount": {
+          "text": "26,000 t Sb · foreign estimate",
+          "basis": "historic-resource",
+          "source": "https://announcements.asx.com.au/asxpdf/20250912/pdf/06p4c0tp1cssx4.pdf",
+          "note": "Historical foreign estimate; not a current JORC resource or reserve."
+        }
+      },
+      "strategicTier": "minor",
+      "feedChemistry": null,
+      "defaultLayer": "strategic",
+      "locationPrecision": "approximate",
+      "locationNote": null,
+      "action": "KEEP",
+      "reason": "Foreign historical estimate under conversion; not current JORC. Approximate historical deposit locality retained."
+    },
+    {
+      "id": "maverick-springs",
+      "operator": "Sun Silver",
+      "country": "US",
+      "role": "project",
+      "status": "Exploration / Sb resource not yet reported",
+      "operatingState": "exploration",
+      "capacity": null,
+      "capacityUnit": null,
+      "capacityBasis": null,
+      "additionalCapacities": [],
+      "sources": [
+        {
+          "id": "maverick-silver",
+          "title": "Sun Silver: Maverick Springs silver-gold-antimony project",
+          "ref": "https://www.sunsilver.com.au/maverick-silver",
+          "captured": "2026-10-05",
+          "legacy": false
+        },
+        {
+          "id": "maverick-coordinates",
+          "title": "USGS MRDS 10310453: Maverick Springs project locality",
+          "ref": "https://mrdata.usgs.gov/mrds/show-mrds.php?dep_id=10310453",
+          "captured": "2026-10-05",
+          "legacy": false
+        }
+      ],
+      "measurementEvidence": {
+        "grade": {
+          "text": "0.10% Sb over 86.9 m · intercept",
+          "basis": "intercept",
+          "source": "https://www.prnewswire.com/news-releases/further-high-grade-silver-discovered-beyond-current-mre--sun-silver-asx-ss1--otcqx-sslvf-302854851.html",
+          "asOf": "2026-08-19",
+          "note": "Issuer drill disclosure, not an antimony resource grade. Silver-gold mineral resources do not establish an Sb resource."
+        },
+        "amount": {
+          "text": "Resource not reported",
+          "basis": "not-reported",
+          "source": "https://www.sunsilver.com.au/maverick-silver",
+          "note": "No contained-antimony mineral resource has been verified from this source. Sample grades do not determine deposit size."
+        }
+      },
+      "strategicTier": "minor",
+      "feedChemistry": null,
+      "defaultLayer": "strategic",
+      "locationPrecision": "approximate",
+      "locationNote": null,
+      "action": "KEEP",
+      "reason": "Gold-silver MRE does not establish a contained-Sb resource; retain exploration only."
+    },
+    {
+      "id": "port-pirie-antimony",
+      "operator": "Nyrstar / Trafigura",
+      "country": "AU",
+      "role": "refinery",
+      "status": "Operating / antimony ramp-up",
+      "operatingState": "ramp-up",
+      "capacity": {
+        "value": 2000,
+        "unit": "t-sb-metal-y",
+        "status": "target",
+        "product": "Antimony metal",
+        "source": "strategy-port-pirie",
+        "asOf": "2026-02-17",
+        "note": "Ramp objective for end-2026; not historical output."
+      },
+      "capacityUnit": "t-sb-metal-y",
+      "capacityBasis": "target",
+      "additionalCapacities": [
+        {
+          "value": 5000,
+          "unit": "t-sb-metal-y",
+          "status": "potential",
+          "product": "Antimony metal",
+          "source": "strategy-port-pirie",
+          "asOf": "2026-02-17",
+          "note": "Potential 2028 scale subject to investment; replaces rather than adds to 2,000 t/y objective."
+        }
+      ],
+      "sources": [
+        {
+          "id": "strategy-port-pirie",
+          "title": "Nyrstar first commercial Port Pirie antimony shipment",
+          "ref": "https://www.nyrstar.com/resource-center/press-releases/nyrstar-marks-port-piries-first-shipment-of-australian-produced-antimony-metal",
+          "captured": "2026-02-17",
+          "checked": "2026-10-05",
+          "legacy": false
+        }
+      ],
+      "measurementEvidence": {
+        "grade": {
+          "text": "N/A · facility",
+          "basis": "not-applicable",
+          "source": "https://www.nyrstar.com/resource-center/press-releases/nyrstar-marks-port-piries-first-shipment-of-australian-produced-antimony-metal",
+          "note": "Facility node: an in-ground ore grade and contained mineral resource do not apply. Processing capacity and product purity are different measurements."
+        },
+        "amount": {
+          "text": "N/A · no in-ground deposit",
+          "basis": "not-applicable",
+          "source": "https://www.nyrstar.com/resource-center/press-releases/nyrstar-marks-port-piries-first-shipment-of-australian-produced-antimony-metal",
+          "note": "Facility node: an in-ground ore grade and contained mineral resource do not apply. Processing capacity and product purity are different measurements."
+        }
+      },
+      "strategicTier": "major",
+      "feedChemistry": null,
+      "defaultLayer": "strategic",
+      "locationPrecision": "approximate",
+      "locationNote": null,
+      "action": "UPDATE",
+      "reason": "Nyrstar cast first antimony metal November 2025 and shipped commercial metal February 2026. 2,000 t/y is a ramp target; 5,000 t/y is conditional future potential.",
+      "previousStatus": "Operating · first shipment February 2026",
+      "previousKind": "processing"
+    },
+    {
+      "id": "sunday-creek",
+      "operator": "Southern Cross Gold Consolidated",
+      "country": "AU",
+      "role": "project",
+      "status": "Exploration target / Drilling",
+      "operatingState": "exploration",
+      "capacity": null,
+      "capacityUnit": null,
+      "capacityBasis": null,
+      "additionalCapacities": [],
+      "sources": [
+        {
+          "id": "sunday-creek-target",
+          "title": "Southern Cross Gold: August 2026 Sunday Creek exploration target",
+          "ref": "https://www.southerncrossgold.com/projects/sunday-creek",
+          "captured": "2026-10-05",
+          "legacy": false
+        },
+        {
+          "id": "sunday-creek-map",
+          "title": "Southern Cross Gold: published WGS84 tenement map",
+          "ref": "https://cdn.prod.website-files.com/6164f987875e8708b1b1401f/679db45c19105e88b2d02ae5_EL008626%20Tenement%20Map.webp",
+          "captured": "2026-10-05",
+          "legacy": false
+        }
+      ],
+      "measurementEvidence": {
+        "grade": {
+          "text": "0.6–0.8% Sb · conceptual target",
+          "basis": "exploration-target",
+          "source": "https://www.southerncrossgold.com/projects/sunday-creek",
+          "asOf": "2026-08",
+          "note": "10.4–11.9 Mt exploration target. Conceptual quantity and grade; insufficient exploration to define a mineral resource."
+        },
+        "amount": {
+          "text": "63,000–95,000 t Sb · target",
+          "basis": "exploration-target",
+          "source": "https://www.southerncrossgold.com/projects/sunday-creek",
+          "asOf": "2026-08",
+          "note": "Exploration target only, not a mineral resource or reserve. Source's rounded contained-metal bounds retained."
+        }
+      },
+      "strategicTier": "minor",
+      "feedChemistry": null,
+      "defaultLayer": "strategic",
+      "locationPrecision": "approximate",
+      "locationNote": null,
+      "action": "KEEP",
+      "reason": "August 2026 conceptual exploration target retained explicitly as target; no resource invented."
+    },
+    {
+      "id": "reliance",
+      "operator": "Endurance Gold",
+      "country": "CA",
+      "role": "project",
+      "status": "Gold resource / Sb evaluation",
+      "operatingState": "exploration",
+      "capacity": null,
+      "capacityUnit": null,
+      "capacityBasis": null,
+      "additionalCapacities": [],
+      "sources": [
+        {
+          "id": "reliance-sb",
+          "title": "Endurance: Reliance gold-antimony drilling and resource boundaries",
+          "ref": "https://endurancegold.com/projects/reliance-gold-project-b.c/overview/",
+          "captured": "2026-10-05",
+          "legacy": false
+        },
+        {
+          "id": "reliance-coordinates",
+          "title": "BC Geological Survey ARIS 40859: Reliance locality",
+          "ref": "https://apps.nrs.gov.bc.ca/pub/aris/Detail/40859",
+          "captured": "2026-10-05",
+          "legacy": false
+        }
+      ],
+      "measurementEvidence": {
+        "grade": {
+          "text": "5.12% Sb over 3.3 m · intercept",
+          "basis": "intercept",
+          "source": "https://endurancegold.com/projects/reliance-gold-project-b.c/overview/",
+          "asOf": "2025",
+          "note": "Reported 2025 drilling; downhole length, not asserted true width. Gold mineral resource does not establish Sb tonnage."
+        },
+        "amount": {
+          "text": "Resource not reported",
+          "basis": "not-reported",
+          "source": "https://endurancegold.com/projects/reliance-gold-project-b.c/overview/",
+          "note": "No contained-antimony mineral resource has been verified from this source. Sample grades do not determine deposit size."
+        }
+      },
+      "strategicTier": "minor",
+      "feedChemistry": null,
+      "defaultLayer": "strategic",
+      "locationPrecision": "approximate",
+      "locationNote": null,
+      "action": "KEEP",
+      "reason": "Sb drill intercept retained; gold resource is not an antimony resource."
+    },
+    {
+      "id": "margeries-dal-north",
+      "operator": "Historic / unverified operator",
+      "country": "GL",
+      "role": "project",
+      "status": "Unexploited · historic resource",
+      "operatingState": "exploration",
+      "capacity": null,
+      "capacityUnit": null,
+      "capacityBasis": null,
+      "additionalCapacities": [],
+      "sources": [
+        {
+          "id": "greenland-sb",
+          "title": "GEUS MiMa 2023/1: Greenland antimony resources and coordinates",
+          "ref": "https://data.geus.dk/pure-pdf/MiMa-R_2023_1_web.pdf",
+          "captured": "2026-10-05",
+          "legacy": false
+        }
+      ],
+      "measurementEvidence": {
+        "grade": {
+          "text": "3.5% Sb · historic resource",
+          "basis": "historic-resource",
+          "source": "https://data.geus.dk/pure-pdf/MiMa-R_2023_1_web.pdf",
+          "note": "Historical 108,000 t resource estimated by Nordisk Mineselskab, quoted in GEUS MiMa 2023/1; non-compliant with current reporting standards."
+        },
+        "amount": {
+          "text": "3,780 t Sb · historic resource",
+          "basis": "historic-resource",
+          "source": "https://data.geus.dk/pure-pdf/MiMa-R_2023_1_web.pdf",
+          "note": "GEUS's reported contained antimony, also repeated in GSEU's 2024 European inventory. Original historical estimate, not a new compliant resource."
+        }
+      },
+      "strategicTier": "archive",
+      "feedChemistry": null,
+      "defaultLayer": "archive",
+      "locationPrecision": "approximate",
+      "locationNote": null,
+      "action": "DEFAULT-HIDE",
+      "reason": "Historic/unverified geological inventory: retained in archive and CSV, excluded by default from draws, clustering and list count."
+    },
+    {
+      "id": "qila-abdullah",
+      "operator": "Historic / unverified operator",
+      "country": "PK",
+      "role": "project",
+      "status": "Historic prospects · current status unverified",
+      "operatingState": "exploration",
+      "capacity": null,
+      "capacityUnit": null,
+      "capacityBasis": null,
+      "additionalCapacities": [],
+      "sources": [
+        {
+          "id": "pakistan-sb",
+          "title": "USGS / Geological Survey of Pakistan OFR 75-161: Quetta-Pishin antimony",
+          "ref": "https://pubs.usgs.gov/of/1975/0161/report.pdf",
+          "captured": "2026-10-05",
+          "legacy": false
+        }
+      ],
+      "measurementEvidence": {
+        "grade": {
+          "text": "7–19% Sb · historic pit samples",
+          "basis": "historic-grade",
+          "source": "https://pubs.usgs.gov/of/1975/0161/report.pdf",
+          "asOf": "1962",
+          "note": "Geological Survey of Pakistan assays of exposed vein samples from pits 5 and 1 respectively. Not the theoretical 71.7% Sb content of pure stibnite or stibnite by-volume estimates."
+        },
+        "amount": {
+          "text": "Resource not reported",
+          "basis": "not-reported",
+          "source": "https://pubs.usgs.gov/of/1975/0161/report.pdf",
+          "note": "No contained-antimony mineral resource has been verified from this source. Sample grades do not determine deposit size."
+        }
+      },
+      "strategicTier": "archive",
+      "feedChemistry": null,
+      "defaultLayer": "archive",
+      "locationPrecision": "approximate",
+      "locationNote": null,
+      "action": "DEFAULT-HIDE",
+      "reason": "Historic/unverified geological inventory: retained in archive and CSV, excluded by default from draws, clustering and list count."
+    },
+    {
+      "id": "haji-sardar",
+      "operator": "Historic / unverified operator",
+      "country": "PK",
+      "role": "project",
+      "status": "Historic prospects · current status unverified",
+      "operatingState": "exploration",
+      "capacity": null,
+      "capacityUnit": null,
+      "capacityBasis": null,
+      "additionalCapacities": [],
+      "sources": [
+        {
+          "id": "pakistan-sb",
+          "title": "USGS / Geological Survey of Pakistan OFR 75-161: Quetta-Pishin antimony",
+          "ref": "https://pubs.usgs.gov/of/1975/0161/report.pdf",
+          "captured": "2026-10-05",
+          "legacy": false
+        }
+      ],
+      "measurementEvidence": {
+        "grade": {
+          "text": "Grade not reported",
+          "basis": "not-reported",
+          "source": "https://pubs.usgs.gov/of/1975/0161/report.pdf",
+          "note": "No elemental-antimony grade has been verified. Record-quality ratings and recovery percentages are not ore grades."
+        },
+        "amount": {
+          "text": "Resource not reported",
+          "basis": "not-reported",
+          "source": "https://pubs.usgs.gov/of/1975/0161/report.pdf",
+          "note": "No contained-antimony mineral resource has been verified; absence of a figure does not imply zero antimony."
+        }
+      },
+      "strategicTier": "archive",
+      "feedChemistry": null,
+      "defaultLayer": "archive",
+      "locationPrecision": "approximate",
+      "locationNote": null,
+      "action": "DEFAULT-HIDE",
+      "reason": "Historic/unverified geological inventory: retained in archive and CSV, excluded by default from draws, clustering and list count."
+    },
+    {
+      "id": "spintangi",
+      "operator": "Historic / unverified operator",
+      "country": "PK",
+      "role": "occurrence",
+      "status": "Historic occurrence · current status unverified",
+      "operatingState": "unverified",
+      "capacity": null,
+      "capacityUnit": null,
+      "capacityBasis": null,
+      "additionalCapacities": [],
+      "sources": [
+        {
+          "id": "pakistan-sb",
+          "title": "USGS / Geological Survey of Pakistan OFR 75-161: Quetta-Pishin antimony",
+          "ref": "https://pubs.usgs.gov/of/1975/0161/report.pdf",
+          "captured": "2026-10-05",
+          "legacy": false
+        }
+      ],
+      "measurementEvidence": {
+        "grade": {
+          "text": "Grade not reported",
+          "basis": "not-reported",
+          "source": "https://pubs.usgs.gov/of/1975/0161/report.pdf",
+          "note": "No elemental-antimony grade has been verified. Record-quality ratings and recovery percentages are not ore grades."
+        },
+        "amount": {
+          "text": "Resource not reported",
+          "basis": "not-reported",
+          "source": "https://pubs.usgs.gov/of/1975/0161/report.pdf",
+          "note": "No contained-antimony mineral resource has been verified; absence of a figure does not imply zero antimony."
+        }
+      },
+      "strategicTier": "archive",
+      "feedChemistry": null,
+      "defaultLayer": "archive",
+      "locationPrecision": "approximate",
+      "locationNote": null,
+      "action": "DEFAULT-HIDE",
+      "reason": "Historic/unverified geological inventory: retained in archive and CSV, excluded by default from draws, clustering and list count."
+    },
+    {
+      "id": "hsikwangshan-mine",
+      "operator": "Hsikwangshan Twinkling Star Antimony",
+      "country": "CN",
+      "role": "mine",
+      "status": "Operating mine (USGS facility snapshot)",
+      "operatingState": "operating",
+      "capacity": {
+        "value": 600000,
+        "unit": "t-ore-y",
+        "status": "nameplate",
+        "product": "Ore throughput",
+        "source": "strategy-china-usgs",
+        "asOf": "2023",
+        "note": "USGS table 600 thousand metric tonnes ore/year. Not contained antimony."
+      },
+      "capacityUnit": "t-ore-y",
+      "capacityBasis": "nameplate",
+      "additionalCapacities": [],
+      "sources": [
+        {
+          "id": "strategy-china-usgs",
+          "title": "USGS 2026 China facilities, 2023 capacity snapshot (tables in thousand metric tonnes)",
+          "ref": "https://pubs.usgs.gov/publication/ofr20261018/full",
+          "captured": "2026-06-12",
+          "checked": "2026-10-05",
+          "legacy": false
+        },
+        {
+          "id": "strategy-twinkling-current",
+          "title": "Twinkling Star 2026 mining, smelting and fine-metallurgy operating update",
+          "ref": "https://hksts.com/gsgk_17758/tpxw/202604/t20260429_315197.html",
+          "captured": "2026-04-29",
+          "checked": "2026-10-05",
+          "legacy": false
+        }
+      ],
+      "measurementEvidence": {
+        "grade": {
+          "text": "Grade not reported",
+          "basis": "not-reported",
+          "source": "https://pubs.usgs.gov/publication/ofr20261018/full",
+          "note": "No elemental-antimony grade has been verified. Record-quality ratings and recovery percentages are not ore grades."
+        },
+        "amount": {
+          "text": "Resource not reported",
+          "basis": "not-reported",
+          "source": "https://pubs.usgs.gov/publication/ofr20261018/full",
+          "note": "No contained-antimony mineral resource has been verified; absence of a figure does not imply zero antimony."
+        }
+      },
+      "strategicTier": "major",
+      "feedChemistry": null,
+      "defaultLayer": "strategic",
+      "locationPrecision": "stored coordinate",
+      "locationNote": null,
+      "action": "ADD",
+      "reason": "China's strategic antimony mine; ore capacity is separate from the nearby Twinkling Star metal plant."
+    },
+    {
+      "id": "hsikwangshan-plant",
+      "operator": "Hsikwangshan Twinkling Star Antimony",
+      "country": "CN",
+      "role": "integrated",
+      "status": "Operating plant (USGS facility snapshot)",
+      "operatingState": "operating",
+      "capacity": {
+        "value": 40000,
+        "unit": "t-sb-metal-intermediate-y",
+        "status": "nameplate",
+        "product": "Metal including intermediates",
+        "source": "strategy-china-usgs",
+        "asOf": "2023",
+        "note": "USGS table 40 thousand metric tonnes/year. Not a verified 40,000 t finished-metal output."
+      },
+      "capacityUnit": "t-sb-metal-intermediate-y",
+      "capacityBasis": "nameplate",
+      "additionalCapacities": [],
+      "sources": [
+        {
+          "id": "strategy-china-usgs",
+          "title": "USGS 2026 China facilities, 2023 capacity snapshot (tables in thousand metric tonnes)",
+          "ref": "https://pubs.usgs.gov/publication/ofr20261018/full",
+          "captured": "2026-06-12",
+          "checked": "2026-10-05",
+          "legacy": false
+        },
+        {
+          "id": "strategy-twinkling-current",
+          "title": "Twinkling Star 2026 mining, smelting and fine-metallurgy operating update",
+          "ref": "https://hksts.com/gsgk_17758/tpxw/202604/t20260429_315197.html",
+          "captured": "2026-04-29",
+          "checked": "2026-10-05",
+          "legacy": false
+        }
+      ],
+      "measurementEvidence": {
+        "grade": {
+          "text": "N/A · facility",
+          "basis": "not-applicable",
+          "source": "https://pubs.usgs.gov/publication/ofr20261018/full",
+          "note": "Facility node: an in-ground ore grade and contained mineral resource do not apply. Processing capacity and product purity are different measurements."
+        },
+        "amount": {
+          "text": "N/A · no in-ground deposit",
+          "basis": "not-applicable",
+          "source": "https://pubs.usgs.gov/publication/ofr20261018/full",
+          "note": "Facility node: an in-ground ore grade and contained mineral resource do not apply. Processing capacity and product purity are different measurements."
+        }
+      },
+      "strategicTier": "system-critical",
+      "feedChemistry": null,
+      "defaultLayer": "strategic",
+      "locationPrecision": "stored coordinate",
+      "locationNote": null,
+      "action": "ADD",
+      "reason": "Major Chinese conversion hub. Mine ore tonnage and metal/intermediate capacity are different bases and are never summed."
+    },
+    {
+      "id": "hunan-gold-chenzhou",
+      "operator": "Hunan Gold / Chenzhou Mining",
+      "country": "CN",
+      "role": "integrated",
+      "status": "Operating integrated antimony business",
+      "operatingState": "operating",
+      "capacity": {
+        "value": 25000,
+        "unit": "t-sb-metal-y",
+        "status": "nameplate",
+        "product": "Refined-antimony line (Hunan Gold group)",
+        "source": "strategy-hunan-report",
+        "asOf": "2025",
+        "note": "Group total, not a verified isolated Chenzhou furnace capacity.",
+        "scope": "operator"
+      },
+      "capacityUnit": "t-sb-metal-y",
+      "capacityBasis": "nameplate",
+      "additionalCapacities": [
+        {
+          "value": 8000,
+          "unit": "t-concentrate-y",
+          "status": "nameplate",
+          "product": "Chenzhou mine concentrate",
+          "source": "strategy-china-usgs",
+          "asOf": "2023"
+        },
+        {
+          "value": 40000,
+          "unit": "t-antimony-products-y",
+          "status": "nameplate",
+          "product": "Diversified products line (group)",
+          "source": "strategy-hunan-report",
+          "asOf": "2025",
+          "note": "Not additive to refined metal line.",
+          "scope": "operator"
+        },
+        {
+          "value": 22998,
+          "unit": "t-antimony-products-y",
+          "status": "actual",
+          "product": "FY2025 antimony products (group)",
+          "source": "strategy-hunan-report",
+          "asOf": "2025",
+          "note": "Product mix includes different forms; not finished-metal refinery throughput.",
+          "scope": "operator"
+        }
+      ],
+      "sources": [
+        {
+          "id": "strategy-china-usgs",
+          "title": "USGS 2026 China facilities, 2023 capacity snapshot (tables in thousand metric tonnes)",
+          "ref": "https://pubs.usgs.gov/publication/ofr20261018/full",
+          "captured": "2026-06-12",
+          "checked": "2026-10-05",
+          "legacy": false
+        },
+        {
+          "id": "strategy-hunan-report",
+          "title": "Hunan Gold 2025 annual report",
+          "ref": "https://static.cninfo.com.cn/finalpage/2026-04-10/1225089229.PDF",
+          "captured": "2026-04-10",
+          "checked": "2026-10-05",
+          "legacy": false
+        },
+        {
+          "id": "strategy-chenzhou-location",
+          "title": "Yuanling government: Chenzhou integrated operation",
+          "ref": "https://www.yuanling.gov.cn/yuanling/c128251/singleArticle2020.shtml",
+          "captured": "2025-04-07",
+          "checked": "2026-10-05",
+          "legacy": false
+        }
+      ],
+      "measurementEvidence": {
+        "grade": {
+          "text": "N/A · facility",
+          "basis": "not-applicable",
+          "source": "https://pubs.usgs.gov/publication/ofr20261018/full",
+          "note": "Facility node: an in-ground ore grade and contained mineral resource do not apply. Processing capacity and product purity are different measurements."
+        },
+        "amount": {
+          "text": "N/A · no in-ground deposit",
+          "basis": "not-applicable",
+          "source": "https://pubs.usgs.gov/publication/ofr20261018/full",
+          "note": "Facility node: an in-ground ore grade and contained mineral resource do not apply. Processing capacity and product purity are different measurements."
+        }
+      },
+      "strategicTier": "system-critical",
+      "feedChemistry": null,
+      "defaultLayer": "strategic",
+      "locationPrecision": "approximate",
+      "locationNote": "USGS mine coordinates; integrated Guanzhuang footprint from government source. Separate refinery geography not established. Group capacities are explicitly operator totals.",
+      "action": "ADD",
+      "reason": "Integrated Chenzhou mine/refining footprint. The annual report's 25 kt refined line, 40 kt products line and 22,998 t actual products are separate operator-level measures, not additive facility capacities."
+    },
+    {
+      "id": "zhaxikang",
+      "operator": "Tibet Huayu Mining",
+      "country": "CN",
+      "role": "mine",
+      "status": "Operating mine (USGS facility snapshot)",
+      "operatingState": "operating",
+      "capacity": {
+        "value": 8000,
+        "unit": "t-sb-content-y",
+        "status": "nameplate",
+        "product": "Antimony content",
+        "source": "strategy-china-usgs",
+        "asOf": "2023",
+        "note": "USGS table 8 thousand metric tonnes Sb content/year; not metal refining."
+      },
+      "capacityUnit": "t-sb-content-y",
+      "capacityBasis": "nameplate",
+      "additionalCapacities": [],
+      "sources": [
+        {
+          "id": "strategy-china-usgs",
+          "title": "USGS 2026 China facilities, 2023 capacity snapshot (tables in thousand metric tonnes)",
+          "ref": "https://pubs.usgs.gov/publication/ofr20261018/full",
+          "captured": "2026-06-12",
+          "checked": "2026-10-05",
+          "legacy": false
+        },
+        {
+          "id": "strategy-huayu-current",
+          "title": "Tibet Huayu H1 2026 regulatory report: Zhaxikang producing mine",
+          "ref": "https://static.cninfo.com.cn/finalpage/2026-08-28/1225518715.PDF",
+          "captured": "2026-08-28",
+          "checked": "2026-10-05",
+          "legacy": false
+        }
+      ],
+      "measurementEvidence": {
+        "grade": {
+          "text": "Grade not reported",
+          "basis": "not-reported",
+          "source": "https://pubs.usgs.gov/publication/ofr20261018/full",
+          "note": "No elemental-antimony grade has been verified. Record-quality ratings and recovery percentages are not ore grades."
+        },
+        "amount": {
+          "text": "Resource not reported",
+          "basis": "not-reported",
+          "source": "https://pubs.usgs.gov/publication/ofr20261018/full",
+          "note": "No contained-antimony mineral resource has been verified; absence of a figure does not imply zero antimony."
+        }
+      },
+      "strategicTier": "major",
+      "feedChemistry": null,
+      "defaultLayer": "strategic",
+      "locationPrecision": "stored coordinate",
+      "locationNote": null,
+      "action": "ADD",
+      "reason": "Curated Tibetan antimony mine. Geological lead/zinc association is not evidence of high lead in refinery feed."
+    },
+    {
+      "id": "sentachan",
+      "operator": "Gornorudny Mining (formerly GeoProMining Yakutia)",
+      "country": "RU",
+      "role": "concentrator",
+      "status": "Operating",
+      "operatingState": "operating",
+      "capacity": null,
+      "capacityUnit": null,
+      "capacityBasis": null,
+      "additionalCapacities": [],
+      "sources": [
+        {
+          "id": "strategy-russia-output",
+          "title": "Yakutia ministry figures: combined Sentachan/Sarylakh 2025 output",
+          "ref": "https://nedradv.ru/nedradv/ru/page_news?obj=c4dbb4042229a2558a64ad3aef7880c1",
+          "captured": "2026-02-02",
+          "checked": "2026-10-05",
+          "legacy": false
+        },
+        {
+          "id": "strategy-russia-owner",
+          "title": "Yakut assets consolidated as Gornorudny Mining",
+          "ref": "https://nedradv.ru/nedradv/ru/page_news?obj=6b251448ec61f886898749f87977da87",
+          "captured": "2026-04-27",
+          "checked": "2026-10-05",
+          "legacy": false
+        },
+        {
+          "id": "strategy-sentachan-location",
+          "title": "USGS Northeast Asia deposit coordinates, historical geography only",
+          "ref": "https://www.geokniga.org/bookfiles/geokniga-ofr2005-1294d.pdf",
+          "captured": "2005-01-01",
+          "checked": "2026-10-05",
+          "legacy": false
+        }
+      ],
+      "measurementEvidence": {
+        "grade": {
+          "text": "Grade not reported",
+          "basis": "not-reported",
+          "source": "https://nedradv.ru/nedradv/ru/page_news?obj=c4dbb4042229a2558a64ad3aef7880c1",
+          "note": "No elemental-antimony grade has been verified. Record-quality ratings and recovery percentages are not ore grades."
+        },
+        "amount": {
+          "text": "Resource not reported",
+          "basis": "not-reported",
+          "source": "https://nedradv.ru/nedradv/ru/page_news?obj=c4dbb4042229a2558a64ad3aef7880c1",
+          "note": "No contained-antimony mineral resource has been verified; absence of a figure does not imply zero antimony."
+        }
+      },
+      "strategicTier": "major",
+      "feedChemistry": null,
+      "defaultLayer": "strategic",
+      "locationPrecision": "approximate",
+      "locationNote": null,
+      "action": "ADD",
+      "reason": "Operating Yakut mine/concentrator. The reported 15 kt antimony in 2025 is combined with Sarylakh, not a site-specific metal capacity."
+    },
+    {
+      "id": "sarylakh",
+      "operator": "Gornorudny Mining (formerly GeoProMining Yakutia)",
+      "country": "RU",
+      "role": "concentrator",
+      "status": "Operating",
+      "operatingState": "operating",
+      "capacity": null,
+      "capacityUnit": null,
+      "capacityBasis": null,
+      "additionalCapacities": [],
+      "sources": [
+        {
+          "id": "strategy-russia-output",
+          "title": "Yakutia ministry figures: combined Sentachan/Sarylakh 2025 output",
+          "ref": "https://nedradv.ru/nedradv/ru/page_news?obj=c4dbb4042229a2558a64ad3aef7880c1",
+          "captured": "2026-02-02",
+          "checked": "2026-10-05",
+          "legacy": false
+        },
+        {
+          "id": "strategy-russia-owner",
+          "title": "Yakut assets consolidated as Gornorudny Mining",
+          "ref": "https://nedradv.ru/nedradv/ru/page_news?obj=6b251448ec61f886898749f87977da87",
+          "captured": "2026-04-27",
+          "checked": "2026-10-05",
+          "legacy": false
+        },
+        {
+          "id": "strategy-sarylakh-location",
+          "title": "Mindat Sarylakh locality coordinates; geography only",
+          "ref": "https://www.mindat.org/feature-2121492.html",
+          "captured": "2026-10-05",
+          "checked": "2026-10-05",
+          "legacy": false
+        }
+      ],
+      "measurementEvidence": {
+        "grade": {
+          "text": "Grade not reported",
+          "basis": "not-reported",
+          "source": "https://nedradv.ru/nedradv/ru/page_news?obj=c4dbb4042229a2558a64ad3aef7880c1",
+          "note": "No elemental-antimony grade has been verified. Record-quality ratings and recovery percentages are not ore grades."
+        },
+        "amount": {
+          "text": "Resource not reported",
+          "basis": "not-reported",
+          "source": "https://nedradv.ru/nedradv/ru/page_news?obj=c4dbb4042229a2558a64ad3aef7880c1",
+          "note": "No contained-antimony mineral resource has been verified; absence of a figure does not imply zero antimony."
+        }
+      },
+      "strategicTier": "major",
+      "feedChemistry": null,
+      "defaultLayer": "strategic",
+      "locationPrecision": "approximate",
+      "locationNote": null,
+      "action": "ADD",
+      "reason": "Operating Yakut mine/concentrator; combined production context is carried by the operator and is not arbitrarily allocated to either mine."
+    },
+    {
+      "id": "sunshine-antimony",
+      "operator": "Sunshine Silver Mining & Refining Co.",
+      "country": "US",
+      "role": "refinery",
+      "status": "Under evaluation / feasibility underway",
+      "operatingState": "planned",
+      "capacity": {
+        "value": 15649,
+        "unit": "t-sb-metal-y",
+        "status": "potential",
+        "product": "Finished antimony",
+        "source": "strategy-sunshine",
+        "asOf": "2026-06-30",
+        "note": "34.5 million lb/year converted to metric tonnes (rounded). Proposed nameplate, not installed capacity or production. Study completion targeted early 2027."
+      },
+      "capacityUnit": "t-sb-metal-y",
+      "capacityBasis": "potential",
+      "additionalCapacities": [],
+      "sources": [
+        {
+          "id": "strategy-sunshine",
+          "title": "Sunshine SEC June 2026 report: proposed antimony refinery evaluation",
+          "ref": "https://www.sec.gov/Archives/edgar/data/2091017/000162828026056217/ssmr-20260630.htm",
+          "captured": "2026-08-12",
+          "checked": "2026-10-05",
+          "legacy": false
+        }
+      ],
+      "measurementEvidence": {
+        "grade": {
+          "text": "N/A · facility",
+          "basis": "not-applicable",
+          "source": "https://www.sec.gov/Archives/edgar/data/2091017/000162828026056217/ssmr-20260630.htm",
+          "note": "Facility node: an in-ground ore grade and contained mineral resource do not apply. Processing capacity and product purity are different measurements."
+        },
+        "amount": {
+          "text": "N/A · no in-ground deposit",
+          "basis": "not-applicable",
+          "source": "https://www.sec.gov/Archives/edgar/data/2091017/000162828026056217/ssmr-20260630.htm",
+          "note": "Facility node: an in-ground ore grade and contained mineral resource do not apply. Processing capacity and product purity are different measurements."
+        }
+      },
+      "strategicTier": "major",
+      "feedChemistry": null,
+      "defaultLayer": "strategic",
+      "locationPrecision": "approximate",
+      "locationNote": null,
+      "action": "ADD",
+      "reason": "Proposed refinery under evaluation. SEC filing contemplates Sunshine concentrate and potential third-party toll feed; feasibility targeted early 2027."
+    },
+    {
+      "id": "umicore-hoboken",
+      "operator": "Umicore",
+      "country": "BE",
+      "role": "recycler",
+      "status": "Operating secondary polymetallic refinery",
+      "operatingState": "operating",
+      "capacity": null,
+      "capacityUnit": null,
+      "capacityBasis": null,
+      "additionalCapacities": [],
+      "sources": [
+        {
+          "id": "strategy-umicore",
+          "title": "Umicore Hoboken recycling / special metals process",
+          "ref": "https://www.umicore.com/en/about/recycling/precious-metals-refining/process",
+          "captured": "2026-10-05",
+          "checked": "2026-10-05",
+          "legacy": false
+        }
+      ],
+      "measurementEvidence": {
+        "grade": {
+          "text": "N/A · facility",
+          "basis": "not-applicable",
+          "source": "https://www.umicore.com/en/about/recycling/precious-metals-refining/process",
+          "note": "Facility node: an in-ground ore grade and contained mineral resource do not apply. Processing capacity and product purity are different measurements."
+        },
+        "amount": {
+          "text": "N/A · no in-ground deposit",
+          "basis": "not-applicable",
+          "source": "https://www.umicore.com/en/about/recycling/precious-metals-refining/process",
+          "note": "Facility node: an in-ground ore grade and contained mineral resource do not apply. Processing capacity and product purity are different measurements."
+        }
+      },
+      "strategicTier": "major",
+      "feedChemistry": {
+        "material": "secondary",
+        "compatibility": "unknown",
+        "source": "strategy-umicore",
+        "asOf": "Undated; checked 2026-10-05",
+        "note": "Special-metals recovery from the lead-refining chain; not proof of unrestricted primary stibnite-feed compatibility."
+      },
+      "defaultLayer": "strategic",
+      "locationPrecision": "approximate",
+      "locationNote": null,
+      "action": "ADD",
+      "reason": "Umicore's lead/special-metals chain recovers antimony as antimonate. Secondary polymetallic refining, not a primary antimony mine or conventional stibnite smelter."
+    },
+    {
+      "id": "teck-trail",
+      "operator": "Teck Resources",
+      "country": "CA",
+      "role": "integrated",
+      "status": "Operating / strategic metals expansion proposed",
+      "operatingState": "operating",
+      "capacity": null,
+      "capacityUnit": null,
+      "capacityBasis": null,
+      "additionalCapacities": [],
+      "sources": [
+        {
+          "id": "strategy-trail",
+          "title": "Teck / CGF / NRCan Trail strategic metals expansion agreement",
+          "ref": "https://www.teck.com/news/news-releases/2026/teck%2C-canada-growth-fund-and-canada-critical-minerals-accelerator-sign-agreement-to-support-strategic-metals-production-at-trail-smelter",
+          "captured": "2026-07-07",
+          "checked": "2026-10-05",
+          "legacy": false
+        }
+      ],
+      "measurementEvidence": {
+        "grade": {
+          "text": "N/A · facility",
+          "basis": "not-applicable",
+          "source": "https://www.teck.com/news/news-releases/2026/teck%2C-canada-growth-fund-and-canada-critical-minerals-accelerator-sign-agreement-to-support-strategic-metals-production-at-trail-smelter",
+          "note": "Facility node: an in-ground ore grade and contained mineral resource do not apply. Processing capacity and product purity are different measurements."
+        },
+        "amount": {
+          "text": "N/A · no in-ground deposit",
+          "basis": "not-applicable",
+          "source": "https://www.teck.com/news/news-releases/2026/teck%2C-canada-growth-fund-and-canada-critical-minerals-accelerator-sign-agreement-to-support-strategic-metals-production-at-trail-smelter",
+          "note": "Facility node: an in-ground ore grade and contained mineral resource do not apply. Processing capacity and product purity are different measurements."
+        }
+      },
+      "strategicTier": "major",
+      "feedChemistry": null,
+      "defaultLayer": "strategic",
+      "locationPrecision": "approximate",
+      "locationNote": null,
+      "action": "ADD",
+      "reason": "Integrated polymetallic smelting/refining. July 2026 agreement supports strategic metals expansion that could double antimony capacity; baseline Sb tonnage is not disclosed."
+    },
+    {
+      "id": "nihon-seiko-nakase",
+      "operator": "Nihon Seiko",
+      "country": "JP",
+      "role": "chemical",
+      "status": "Operating antimony-products refinery",
+      "operatingState": "operating",
+      "capacity": {
+        "value": 4800,
+        "unit": "t-ato-y",
+        "status": "nameplate",
+        "product": "Oxidation / volatilization furnace (ATO)",
+        "source": "strategy-nakase",
+        "asOf": "2026-05",
+        "note": "Product-guide process-stage capacity, not total refinery capacity."
+      },
+      "capacityUnit": "t-ato-y",
+      "capacityBasis": "nameplate",
+      "additionalCapacities": [
+        {
+          "value": 2200,
+          "unit": "t-ato-y",
+          "status": "nameplate",
+          "product": "Catalyst furnace (ATO)",
+          "source": "strategy-nakase",
+          "asOf": "2026-05",
+          "note": "Separate process-stage label. Do not sum sequential/alternative process capacities."
+        },
+        {
+          "value": 300,
+          "unit": "t-sb-metal-y",
+          "status": "nameplate",
+          "product": "Shot / crushing plant",
+          "source": "strategy-nakase",
+          "asOf": "2026-05",
+          "note": "Product finishing process, not independent upstream smelting capacity."
+        }
+      ],
+      "sources": [
+        {
+          "id": "strategy-nakase",
+          "title": "Nihon Seiko May 2026 product guide, process capacities p.14",
+          "ref": "https://www.nihonseiko.co.jp/application/files/8117/7994/9262/products2605.pdf",
+          "captured": "2026-05-01",
+          "checked": "2026-10-05",
+          "legacy": false
+        },
+        {
+          "id": "strategy-nakase-location",
+          "title": "Nihon Seiko Nakase refinery address",
+          "ref": "https://www.nihonseiko.co.jp/en/company/profile/factory/",
+          "captured": "2026-10-05",
+          "checked": "2026-10-05",
+          "legacy": false
+        }
+      ],
+      "measurementEvidence": {
+        "grade": {
+          "text": "N/A · facility",
+          "basis": "not-applicable",
+          "source": "https://www.nihonseiko.co.jp/application/files/8117/7994/9262/products2605.pdf",
+          "note": "Facility node: an in-ground ore grade and contained mineral resource do not apply. Processing capacity and product purity are different measurements."
+        },
+        "amount": {
+          "text": "N/A · no in-ground deposit",
+          "basis": "not-applicable",
+          "source": "https://www.nihonseiko.co.jp/application/files/8117/7994/9262/products2605.pdf",
+          "note": "Facility node: an in-ground ore grade and contained mineral resource do not apply. Processing capacity and product purity are different measurements."
+        }
+      },
+      "strategicTier": "major",
+      "feedChemistry": null,
+      "defaultLayer": "strategic",
+      "locationPrecision": "approximate",
+      "locationNote": null,
+      "action": "ADD",
+      "reason": "Active multi-product antimony refinery. May 2026 guide labels individual process stages; their tonnages are not summed into a fictitious site total."
+    },
+    {
+      "id": "turhal-antimony",
+      "operator": "Özdemir Antimuan / Türk Altın Holding",
+      "country": "TR",
+      "role": "flotation",
+      "status": "Operating mine / flotation",
+      "operatingState": "operating",
+      "capacity": null,
+      "capacityUnit": null,
+      "capacityBasis": null,
+      "additionalCapacities": [],
+      "sources": [
+        {
+          "id": "strategy-turhal",
+          "title": "Özdemir Turhal operating mine and flotation",
+          "ref": "https://antimuan.com/operasyonlar/turhal-antimuan-madeni",
+          "captured": "2026-10-05",
+          "checked": "2026-10-05",
+          "legacy": false
+        }
+      ],
+      "measurementEvidence": {
+        "grade": {
+          "text": "Grade not reported",
+          "basis": "not-reported",
+          "source": "https://antimuan.com/operasyonlar/turhal-antimuan-madeni",
+          "note": "No elemental-antimony grade has been verified. Record-quality ratings and recovery percentages are not ore grades."
+        },
+        "amount": {
+          "text": "Resource not reported",
+          "basis": "not-reported",
+          "source": "https://antimuan.com/operasyonlar/turhal-antimuan-madeni",
+          "note": "No contained-antimony mineral resource has been verified; absence of a figure does not imply zero antimony."
+        }
+      },
+      "strategicTier": "regional",
+      "feedChemistry": null,
+      "defaultLayer": "strategic",
+      "locationPrecision": "approximate",
+      "locationNote": null,
+      "action": "ADD",
+      "reason": "Current operator describes mining and flotation producing minimum 69% Sb concentrate. Product grade is not deposit grade; cumulative 2016–2025 concentrate output is not annual capacity."
+    },
+    {
+      "id": "odas-suda",
+      "operator": "Suda Maden / ODAŞ",
+      "country": "TR",
+      "role": "integrated",
+      "status": "Active antimony products (company statement)",
+      "operatingState": "operating",
+      "capacity": null,
+      "capacityUnit": null,
+      "capacityBasis": null,
+      "additionalCapacities": [],
+      "sources": [
+        {
+          "id": "strategy-odas",
+          "title": "ODAŞ current antimony and ATO production / regional licenses",
+          "ref": "https://www.odas.com.tr/en/mining",
+          "captured": "2026-10-05",
+          "checked": "2026-10-05",
+          "legacy": false
+        },
+        {
+          "id": "strategy-odas-location",
+          "title": "ODAŞ regulated report: Gediz antimony enrichment facility license; geography only",
+          "ref": "https://www.odas.com.tr/uploads/2024012215422711808.pdf",
+          "captured": "2024-01-22",
+          "checked": "2026-10-05",
+          "legacy": false
+        }
+      ],
+      "measurementEvidence": {
+        "grade": {
+          "text": "N/A · facility",
+          "basis": "not-applicable",
+          "source": "https://www.odas.com.tr/en/mining",
+          "note": "Facility node: an in-ground ore grade and contained mineral resource do not apply. Processing capacity and product purity are different measurements."
+        },
+        "amount": {
+          "text": "N/A · no in-ground deposit",
+          "basis": "not-applicable",
+          "source": "https://www.odas.com.tr/en/mining",
+          "note": "Facility node: an in-ground ore grade and contained mineral resource do not apply. Processing capacity and product purity are different measurements."
+        }
+      },
+      "strategicTier": "regional",
+      "feedChemistry": null,
+      "defaultLayer": "strategic",
+      "locationPrecision": "approximate",
+      "locationNote": "Regional representation only; current company identifies Kütahya–Uşak licenses including Karaağaç. Exact antimony furnace location not established.",
+      "action": "ADD",
+      "reason": "ODAŞ currently presents Suda antimony, ingot and ATO production. Regional approximate node; unperiodized website quantities are not treated as annual capacity."
+    },
+    {
+      "id": "anadolu-antimon",
+      "operator": "Anadolu Antimon Maden Sanayi ve Ticaret",
+      "country": "TR",
+      "role": "chemical",
+      "status": "Producer per company; expansion permit unconfirmed",
+      "operatingState": "unverified",
+      "capacity": null,
+      "capacityUnit": null,
+      "capacityBasis": null,
+      "additionalCapacities": [],
+      "sources": [
+        {
+          "id": "strategy-anadolu",
+          "title": "Anadolu Antimon current production and Adana address",
+          "ref": "https://anadoluantimon.com/kurumsal",
+          "captured": "2026-10-05",
+          "checked": "2026-10-05",
+          "legacy": false
+        },
+        {
+          "id": "strategy-anadolu-location",
+          "title": "Anadolu Adana plant EIA notice (expansion process terminated May 2025)",
+          "ref": "https://ced.csb.gov.tr/ced-surecinin-sonlandirilmasi-28.05.2025-duyuru-460239",
+          "captured": "2025-05-28",
+          "checked": "2026-10-05",
+          "legacy": false
+        }
+      ],
+      "measurementEvidence": {
+        "grade": {
+          "text": "N/A · facility",
+          "basis": "not-applicable",
+          "source": "https://anadoluantimon.com/kurumsal",
+          "note": "Facility node: an in-ground ore grade and contained mineral resource do not apply. Processing capacity and product purity are different measurements."
+        },
+        "amount": {
+          "text": "N/A · no in-ground deposit",
+          "basis": "not-applicable",
+          "source": "https://anadoluantimon.com/kurumsal",
+          "note": "Facility node: an in-ground ore grade and contained mineral resource do not apply. Processing capacity and product purity are different measurements."
+        }
+      },
+      "strategicTier": "regional",
+      "feedChemistry": null,
+      "defaultLayer": "strategic",
+      "locationPrecision": "approximate",
+      "locationNote": "Approximate Adana industrial-zone address, not surveyed plant coordinates.",
+      "action": "ADD",
+      "reason": "Company reports antimony products; government locates the Adana operation. May 2025 ATO-addition EIA process was terminated, so expansion completion is not asserted."
+    },
+    {
+      "id": "kayah-antimony-cluster",
+      "operator": "Kayah artisanal operators (not individually established)",
+      "country": "MM",
+      "role": "mine",
+      "status": "Artisanal mining region (USGS 2024 snapshot)",
+      "operatingState": "unverified",
+      "capacity": null,
+      "capacityUnit": null,
+      "capacityBasis": null,
+      "additionalCapacities": [],
+      "sources": [
+        {
+          "id": "strategy-kayah",
+          "title": "USGS Burma 2024 country report: antimony extraction in Kayah and other states",
+          "ref": "https://www.usgs.gov/centers/national-minerals-information-center/burma",
+          "captured": "2026-10-05",
+          "checked": "2026-10-05",
+          "legacy": false
+        }
+      ],
+      "measurementEvidence": {
+        "grade": {
+          "text": "Grade not reported",
+          "basis": "not-reported",
+          "source": "https://www.usgs.gov/centers/national-minerals-information-center/burma",
+          "note": "No elemental-antimony grade has been verified. Record-quality ratings and recovery percentages are not ore grades."
+        },
+        "amount": {
+          "text": "Resource not reported",
+          "basis": "not-reported",
+          "source": "https://www.usgs.gov/centers/national-minerals-information-center/burma",
+          "note": "No contained-antimony mineral resource has been verified; absence of a figure does not imply zero antimony."
+        }
+      },
+      "strategicTier": "regional",
+      "feedChemistry": null,
+      "defaultLayer": "strategic",
+      "locationPrecision": "approximate",
+      "locationNote": "Illustrative state-level position only. No precise working locations, operator identities or 2026 site activity are established.",
+      "action": "ADD",
+      "reason": "Current USGS country reporting establishes artisanal antimony extraction in Kayah. Regional representation only; national output and exports are not assigned to this cluster."
+    }
+  ],
+  "candidatesNotAdded": [
+    {
+      "name": "Olimpiada",
+      "action": "WITHHOLD",
+      "reason": "Polyus FY2024 disclosure says antimony-containing mining completed and antimony-rich flotation credit was expected absent in 2025. March 16, 2026 FY2025 update checked; current material Sb recovery not established. Do not reuse old 27 kt estimate.",
+      "sources": [
+        "https://polyus.com/en/media/press-releases/financial-results-for-the-second-half-of-2024-and-full-year-2024/",
+        "https://polyus.com/en/media/press-releases/proizvodstvennye-i-finansovye-rezultaty-za-2-polugodie-2025-i-2025-god/"
+      ]
+    },
+    {
+      "name": "Udereyskoye",
+      "action": "WITHHOLD",
+      "reason": "Secondary industry table identifies an operation, but current operator/status and material Sb recovery were not independently verified.",
+      "sources": [
+        "https://www.scribd.com/document/903857725/Rfc-Ambrian-Antimony-Report-February-2025-New"
+      ]
+    },
+    {
+      "name": "Banpo / Guizhou Dongfeng; Yunnan Muli; Tonkeng-Changpo; Banxi / Taojiang Jiutong; Nandan Zhenghua; Guangxi Huayuan / Hechi",
+      "action": "WITHHOLD",
+      "reason": "Secondary facility table is insufficient to establish current site-specific product capacity, activity and defensible plant geography. No inferred exact pins or combined capacity sums.",
+      "sources": [
+        "https://www.scribd.com/document/903857725/Rfc-Ambrian-Antimony-Report-February-2025-New"
+      ]
+    },
+    {
+      "name": "Yiyang Huachang",
+      "action": "WITHHOLD",
+      "reason": "Current company page supplies a high-rise office address and conflicting 16 kt / 20 kt claims; factory addresses differ in directories. Current facility geography and comparable capacity not reconciled.",
+      "sources": [
+        "https://www.yyhcato.com/about-us",
+        "https://www.juyuanep.com/"
+      ]
+    },
+    {
+      "name": "Lepoteknik",
+      "action": "WITHHOLD",
+      "reason": "Company presents an antimony producer, but current plant address not verified. A registry branch or HQ address alone does not justify a furnace pin.",
+      "sources": [
+        "https://lepoteknik.com/",
+        "https://lepoteknik.com/contact/"
+      ]
+    },
+    {
+      "name": "Caracota / EMUSA / St. Louis Group",
+      "action": "WITHHOLD",
+      "reason": "Historic industry/geological reports and March 2026 registered thesis title establish an EMUSA association, not current ownership, operating plant geography or a verified St. Louis chain. No connection to UAMY's anonymous Bolivia partner inferred.",
+      "sources": [
+        "https://pubs.usgs.gov/myb/vol3/2019/myb3-2019-latin-america-canada.pdf",
+        "https://www.senapi.gob.bo/sites/default/files/senapi/gaceta/gaceta-65-dautor-20260522.pdf"
+      ]
+    },
+    {
+      "name": "Thabyu / Lebyin / Natsan / Painchit precise mine pins",
+      "action": "WITHHOLD",
+      "reason": "USGS 2024 reporting supports state-level artisanal supply in Kayah, not four verified 2026 mine/operator coordinates. One approximate Kayah regional node is added; no national output is allocated to it.",
+      "sources": [
+        "https://www.usgs.gov/centers/national-minerals-information-center/burma"
+      ]
+    },
+    {
+      "name": "Separate Konchoch metal plant / separate Chenzhou refinery pin",
+      "action": "INTEGRATE",
+      "reason": "Integrated operation represented once because separate facility geography is not established. Chenzhou company lines remain operator totals. No copy of a mine coordinate masquerades as a second plant.",
+      "sources": [
+        "https://www.mvd.tj/8590-president-emomali-rahmon-inaugurates-antimony-metallurgical-plant-in-ayni-district.html",
+        "https://www.yuanling.gov.cn/yuanling/c128251/singleArticle2020.shtml"
+      ]
+    }
+  ]
+}

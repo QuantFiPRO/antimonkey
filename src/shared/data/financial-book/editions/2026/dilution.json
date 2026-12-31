@@ -1,0 +1,2400 @@
+{
+ "schemaVersion": 1,
+ "edition": 2026,
+ "symbol": "UAMY",
+ "cutoff": "2026-10-14",
+ "generatedAt": "2026-10-14T07:07:07.569Z",
+ "source": {
+  "publisher": "QuantFiPRO",
+  "collections": [
+   "dilution_quarterly",
+   "financials_quarterly"
+  ],
+  "readAt": "2026-10-14T07:07:07.569Z",
+  "qfpModules": {
+   "src/shared/lib/ownership-contract.ts": "72728f130d9357dd05684de5c05c2e073b60dccb7c7614273b7ba8f7f09edf85",
+   "src/shared/components/stock-page/institutional-ownership-history.ts": "c772c1432123debbb548b99de7fc9f0d040903a9989c3e5837b3130fdfd5a1c6",
+   "src/shared/components/stock-page/ownership-basis.ts": "7d9883682d8a824d506bd90eae53c5af406d6567d766519f5199d825ea6b95fa",
+   "src/shared/components/stock-page/ownership-dates.ts": "5b1ef0443875d4e9eb57908f58cd1ffd857c0657a676f9a15dae46967295d6da",
+   "src/shared/components/stock-page/ownership-partial.ts": "7a2db8ab52e2b0c7fafde9f137fd47c3ae39bc8a66cc8cea478cc1b20219bc93",
+   "src/shared/components/stock-page/institution-name.ts": "5bc6e474481530d3c79fda9511c7f4b24c47134348af309de64c035d5ab61dc8",
+   "src/shared/components/stock-page/institution-filer-family.ts": "00f34ff4af2be158b0d1454a27a8fff2a954e2c889c98322b7a124f8256e65f6",
+   "src/shared/components/stock-page/share-bridge/share-bridge-model.ts": "6d907823deb63a900b3ae50bd8873d6c78f5311b2f995ac02d60fa6d9cff6ec0"
+  },
+  "primary": "SEC XBRL company facts: CommonStockSharesOutstanding, CommonStockSharesIssued, TreasuryStockCommonShares and the StockIssuedDuringPeriod rollforward, as filed",
+  "reconciledAgainst": "src/shared/data/financial-book/uamy.v1.json quarterly shares_outstanding (SEC)"
+ },
+ "methodology": {
+  "identity": "Beginning shares + gross issuance − retirements − treasury additions + residual = ending shares. The residual is the filer's own unattributed movement, shown rather than absorbed.",
+  "buybacks": "Buyback and withheld-share counts are labels for reductions already inside retirements and treasury changes; they are never added as separate bars.",
+  "issuance": "Issuance sources are tagged as shares where the filer tags them, otherwise as dollar value; the two are not converted into each other.",
+  "rates": "Q/Q = net change ÷ beginning shares. Y/Y = change in ending shares against the same quarter a year earlier. Split-sized steps suppress both.",
+  "cumulative": "Cumulative dilution chains each quarter's own step from the first quarter shown.",
+  "treasury": "Treasury share additions are net of reissues. QuantFiPRO classifies UAMY's reacquisitions as equity-compensation settlement (buyback class equity_comp), not a repurchase program."
+ },
+ "quarters": [
+  {
+   "quarter": "q4_2010",
+   "periodEnd": "2010-12-31",
+   "sharesBegin": null,
+   "sharesEnd": 56307382,
+   "netChange": null,
+   "qoqPct": null,
+   "yoyPct": null,
+   "cumulativePct": 0,
+   "grossIssued": null,
+   "retired": null,
+   "treasuryDelta": null,
+   "residual": null,
+   "withheldShares": 0,
+   "buybackShares": 0,
+   "steps": [],
+   "reconciles": false,
+   "reconciliationDifference": null,
+   "issuance": [
+    {
+     "key": "offering",
+     "label": "ATM / public offering",
+     "shares": null,
+     "value": 517705
+    }
+   ],
+   "quality": "drift_only",
+   "splitSuspect": false,
+   "splitLabel": null,
+   "buybackClass": "equity_comp",
+   "sharesSource": "fq_series",
+   "secSnapshotShares": null,
+   "matchesSecSnapshot": null
+  },
+  {
+   "quarter": "q2_2011",
+   "periodEnd": "2011-06-30",
+   "sharesBegin": 57164492,
+   "sharesEnd": 59349300,
+   "netChange": 2184808,
+   "qoqPct": 3.822,
+   "yoyPct": null,
+   "cumulativePct": 3.822,
+   "grossIssued": 3041918,
+   "retired": 0,
+   "treasuryDelta": 0,
+   "residual": 0,
+   "withheldShares": 0,
+   "buybackShares": 0,
+   "steps": [
+    {
+     "kind": "issuance",
+     "label": "Gross issuance",
+     "amount": 3041918
+    }
+   ],
+   "reconciles": false,
+   "reconciliationDifference": -857110,
+   "issuance": [
+    {
+     "key": "offering",
+     "label": "ATM / public offering",
+     "shares": null,
+     "value": 379778
+    }
+   ],
+   "quality": "full",
+   "splitSuspect": false,
+   "splitLabel": null,
+   "buybackClass": "equity_comp",
+   "sharesSource": "fq_series",
+   "secSnapshotShares": null,
+   "matchesSecSnapshot": null
+  },
+  {
+   "quarter": "q3_2011",
+   "periodEnd": "2011-09-30",
+   "sharesBegin": 59349300,
+   "sharesEnd": 59349300,
+   "netChange": 0,
+   "qoqPct": 0,
+   "yoyPct": null,
+   "cumulativePct": 3.822,
+   "grossIssued": 0,
+   "retired": 0,
+   "treasuryDelta": 0,
+   "residual": 0,
+   "withheldShares": 0,
+   "buybackShares": 0,
+   "steps": [
+    {
+     "kind": "issuance",
+     "label": "Gross issuance",
+     "amount": 0
+    }
+   ],
+   "reconciles": true,
+   "reconciliationDifference": 0,
+   "issuance": [],
+   "quality": "full",
+   "splitSuspect": false,
+   "splitLabel": null,
+   "buybackClass": "equity_comp",
+   "sharesSource": "fq_series",
+   "secSnapshotShares": null,
+   "matchesSecSnapshot": null
+  },
+  {
+   "quarter": "q4_2011",
+   "periodEnd": "2011-12-31",
+   "sharesBegin": 59349300,
+   "sharesEnd": 59349300,
+   "netChange": 0,
+   "qoqPct": 0,
+   "yoyPct": 5.4023,
+   "cumulativePct": 3.822,
+   "grossIssued": 0,
+   "retired": 0,
+   "treasuryDelta": 0,
+   "residual": 0,
+   "withheldShares": 0,
+   "buybackShares": 0,
+   "steps": [
+    {
+     "kind": "issuance",
+     "label": "Gross issuance",
+     "amount": 0
+    }
+   ],
+   "reconciles": true,
+   "reconciliationDifference": 0,
+   "issuance": [],
+   "quality": "full",
+   "splitSuspect": false,
+   "splitLabel": null,
+   "buybackClass": "equity_comp",
+   "sharesSource": "fq_series",
+   "secSnapshotShares": null,
+   "matchesSecSnapshot": null
+  },
+  {
+   "quarter": "q1_2012",
+   "periodEnd": "2012-03-31",
+   "sharesBegin": 59349300,
+   "sharesEnd": 59349300,
+   "netChange": 0,
+   "qoqPct": 0,
+   "yoyPct": 3.822,
+   "cumulativePct": 3.822,
+   "grossIssued": 1454710,
+   "retired": null,
+   "treasuryDelta": null,
+   "residual": -1454710,
+   "withheldShares": 0,
+   "buybackShares": 0,
+   "steps": [
+    {
+     "kind": "issuance",
+     "label": "Gross issuance",
+     "amount": 1454710
+    },
+    {
+     "kind": "residual",
+     "label": "Unexplained",
+     "amount": -1454710
+    }
+   ],
+   "reconciles": true,
+   "reconciliationDifference": 0,
+   "issuance": [
+    {
+     "key": "offering",
+     "label": "ATM / public offering",
+     "shares": null,
+     "value": 2462404
+    }
+   ],
+   "quality": "partial",
+   "splitSuspect": false,
+   "splitLabel": null,
+   "buybackClass": "equity_comp",
+   "sharesSource": "fq_series",
+   "secSnapshotShares": null,
+   "matchesSecSnapshot": null
+  },
+  {
+   "quarter": "q2_2012",
+   "periodEnd": "2012-06-30",
+   "sharesBegin": 59349300,
+   "sharesEnd": 61803109,
+   "netChange": 2453809,
+   "qoqPct": 4.1345,
+   "yoyPct": 4.1345,
+   "cumulativePct": 8.1145,
+   "grossIssued": null,
+   "retired": null,
+   "treasuryDelta": null,
+   "residual": null,
+   "withheldShares": 0,
+   "buybackShares": 0,
+   "steps": [],
+   "reconciles": false,
+   "reconciliationDifference": null,
+   "issuance": [
+    {
+     "key": "offering",
+     "label": "ATM / public offering",
+     "shares": null,
+     "value": 2249438
+    }
+   ],
+   "quality": "drift_only",
+   "splitSuspect": false,
+   "splitLabel": null,
+   "buybackClass": "equity_comp",
+   "sharesSource": "fq_series",
+   "secSnapshotShares": null,
+   "matchesSecSnapshot": null
+  },
+  {
+   "quarter": "q3_2012",
+   "periodEnd": "2012-09-30",
+   "sharesBegin": 61803109,
+   "sharesEnd": 61786822,
+   "netChange": -16287,
+   "qoqPct": -0.0264,
+   "yoyPct": 4.1071,
+   "cumulativePct": 8.086,
+   "grossIssued": null,
+   "retired": null,
+   "treasuryDelta": null,
+   "residual": null,
+   "withheldShares": 0,
+   "buybackShares": 0,
+   "steps": [],
+   "reconciles": false,
+   "reconciliationDifference": null,
+   "issuance": [],
+   "quality": "drift_only",
+   "splitSuspect": false,
+   "splitLabel": null,
+   "buybackClass": "equity_comp",
+   "sharesSource": "fq_series",
+   "secSnapshotShares": null,
+   "matchesSecSnapshot": null
+  },
+  {
+   "quarter": "q4_2012",
+   "periodEnd": "2012-12-31",
+   "sharesBegin": 61786822,
+   "sharesEnd": 61896726,
+   "netChange": 109904,
+   "qoqPct": 0.1779,
+   "yoyPct": 4.2923,
+   "cumulativePct": 8.2783,
+   "grossIssued": 109904,
+   "retired": 0,
+   "treasuryDelta": 0,
+   "residual": 0,
+   "withheldShares": 0,
+   "buybackShares": 0,
+   "steps": [
+    {
+     "kind": "issuance",
+     "label": "Gross issuance",
+     "amount": 109904
+    }
+   ],
+   "reconciles": true,
+   "reconciliationDifference": 0,
+   "issuance": [],
+   "quality": "full",
+   "splitSuspect": false,
+   "splitLabel": null,
+   "buybackClass": "equity_comp",
+   "sharesSource": "fq_series",
+   "secSnapshotShares": null,
+   "matchesSecSnapshot": null
+  },
+  {
+   "quarter": "q1_2013",
+   "periodEnd": "2013-03-31",
+   "sharesBegin": 61896726,
+   "sharesEnd": 61896726,
+   "netChange": 0,
+   "qoqPct": 0,
+   "yoyPct": 4.2923,
+   "cumulativePct": 8.2783,
+   "grossIssued": 0,
+   "retired": 0,
+   "treasuryDelta": 0,
+   "residual": 0,
+   "withheldShares": 0,
+   "buybackShares": 0,
+   "steps": [
+    {
+     "kind": "issuance",
+     "label": "Gross issuance",
+     "amount": 0
+    }
+   ],
+   "reconciles": true,
+   "reconciliationDifference": 0,
+   "issuance": [],
+   "quality": "full",
+   "splitSuspect": false,
+   "splitLabel": null,
+   "buybackClass": "equity_comp",
+   "sharesSource": "fq_series",
+   "secSnapshotShares": null,
+   "matchesSecSnapshot": null
+  },
+  {
+   "quarter": "q2_2013",
+   "periodEnd": "2013-06-30",
+   "sharesBegin": 61896726,
+   "sharesEnd": 62621726,
+   "netChange": 725000,
+   "qoqPct": 1.1713,
+   "yoyPct": 1.3246,
+   "cumulativePct": 9.5465,
+   "grossIssued": 725000,
+   "retired": 0,
+   "treasuryDelta": 0,
+   "residual": 0,
+   "withheldShares": 0,
+   "buybackShares": 0,
+   "steps": [
+    {
+     "kind": "issuance",
+     "label": "Gross issuance",
+     "amount": 725000
+    }
+   ],
+   "reconciles": true,
+   "reconciliationDifference": 0,
+   "issuance": [],
+   "quality": "full",
+   "splitSuspect": false,
+   "splitLabel": null,
+   "buybackClass": "equity_comp",
+   "sharesSource": "fq_series",
+   "secSnapshotShares": null,
+   "matchesSecSnapshot": null
+  },
+  {
+   "quarter": "q3_2013",
+   "periodEnd": "2013-09-30",
+   "sharesBegin": 62621726,
+   "sharesEnd": 62621726,
+   "netChange": 0,
+   "qoqPct": 0,
+   "yoyPct": 1.3513,
+   "cumulativePct": 9.5465,
+   "grossIssued": 0,
+   "retired": 0,
+   "treasuryDelta": 0,
+   "residual": 0,
+   "withheldShares": 0,
+   "buybackShares": 0,
+   "steps": [
+    {
+     "kind": "issuance",
+     "label": "Gross issuance",
+     "amount": 0
+    }
+   ],
+   "reconciles": true,
+   "reconciliationDifference": 0,
+   "issuance": [],
+   "quality": "full",
+   "splitSuspect": false,
+   "splitLabel": null,
+   "buybackClass": "equity_comp",
+   "sharesSource": "fq_series",
+   "secSnapshotShares": null,
+   "matchesSecSnapshot": null
+  },
+  {
+   "quarter": "q4_2013",
+   "periodEnd": "2013-12-31",
+   "sharesBegin": 62621726,
+   "sharesEnd": 63156206,
+   "netChange": 534480,
+   "qoqPct": 0.8535,
+   "yoyPct": 2.0348,
+   "cumulativePct": 10.4815,
+   "grossIssued": 534480,
+   "retired": 0,
+   "treasuryDelta": 0,
+   "residual": 0,
+   "withheldShares": 0,
+   "buybackShares": 0,
+   "steps": [
+    {
+     "kind": "issuance",
+     "label": "Gross issuance",
+     "amount": 534480
+    }
+   ],
+   "reconciles": true,
+   "reconciliationDifference": 0,
+   "issuance": [],
+   "quality": "full",
+   "splitSuspect": false,
+   "splitLabel": null,
+   "buybackClass": "equity_comp",
+   "sharesSource": "fq_series",
+   "secSnapshotShares": null,
+   "matchesSecSnapshot": null
+  },
+  {
+   "quarter": "q1_2014",
+   "periodEnd": "2014-03-31",
+   "sharesBegin": 63156206,
+   "sharesEnd": 63281206,
+   "netChange": 125000,
+   "qoqPct": 0.1979,
+   "yoyPct": 2.2368,
+   "cumulativePct": 10.7002,
+   "grossIssued": 125000,
+   "retired": 0,
+   "treasuryDelta": 0,
+   "residual": 0,
+   "withheldShares": 0,
+   "buybackShares": 0,
+   "steps": [
+    {
+     "kind": "issuance",
+     "label": "Gross issuance",
+     "amount": 125000
+    }
+   ],
+   "reconciles": true,
+   "reconciliationDifference": 0,
+   "issuance": [
+    {
+     "key": "offering",
+     "label": "ATM / public offering",
+     "shares": null,
+     "value": 170000
+    }
+   ],
+   "quality": "full",
+   "splitSuspect": false,
+   "splitLabel": null,
+   "buybackClass": "equity_comp",
+   "sharesSource": "fq_series",
+   "secSnapshotShares": null,
+   "matchesSecSnapshot": null
+  },
+  {
+   "quarter": "q2_2014",
+   "periodEnd": "2014-06-30",
+   "sharesBegin": 63281206,
+   "sharesEnd": 65015453,
+   "netChange": 1734247,
+   "qoqPct": 2.7405,
+   "yoyPct": 3.8225,
+   "cumulativePct": 13.734,
+   "grossIssued": 1734247,
+   "retired": 0,
+   "treasuryDelta": 0,
+   "residual": 0,
+   "withheldShares": 0,
+   "buybackShares": 0,
+   "steps": [
+    {
+     "kind": "issuance",
+     "label": "Gross issuance",
+     "amount": 1734247
+    }
+   ],
+   "reconciles": true,
+   "reconciliationDifference": 0,
+   "issuance": [
+    {
+     "key": "offering",
+     "label": "ATM / public offering",
+     "shares": null,
+     "value": 1767165
+    }
+   ],
+   "quality": "full",
+   "splitSuspect": false,
+   "splitLabel": null,
+   "buybackClass": "equity_comp",
+   "sharesSource": "fq_series",
+   "secSnapshotShares": null,
+   "matchesSecSnapshot": null
+  },
+  {
+   "quarter": "q3_2014",
+   "periodEnd": "2014-09-30",
+   "sharesBegin": 65015453,
+   "sharesEnd": 66027453,
+   "netChange": 1012000,
+   "qoqPct": 1.5566,
+   "yoyPct": 5.4386,
+   "cumulativePct": 15.5043,
+   "grossIssued": 1012000,
+   "retired": 0,
+   "treasuryDelta": 0,
+   "residual": 0,
+   "withheldShares": 0,
+   "buybackShares": 0,
+   "steps": [
+    {
+     "kind": "issuance",
+     "label": "Gross issuance",
+     "amount": 1012000
+    }
+   ],
+   "reconciles": true,
+   "reconciliationDifference": 0,
+   "issuance": [
+    {
+     "key": "offering",
+     "label": "ATM / public offering",
+     "shares": null,
+     "value": 1132969
+    },
+    {
+     "key": "other",
+     "label": "Other issuance",
+     "shares": 19200,
+     "value": null
+    }
+   ],
+   "quality": "full",
+   "splitSuspect": false,
+   "splitLabel": null,
+   "buybackClass": "equity_comp",
+   "sharesSource": "fq_series",
+   "secSnapshotShares": null,
+   "matchesSecSnapshot": null
+  },
+  {
+   "quarter": "q4_2014",
+   "periodEnd": "2014-12-31",
+   "sharesBegin": 66027453,
+   "sharesEnd": 66027453,
+   "netChange": 0,
+   "qoqPct": 0,
+   "yoyPct": 4.5463,
+   "cumulativePct": 15.5043,
+   "grossIssued": 0,
+   "retired": 0,
+   "treasuryDelta": 0,
+   "residual": 0,
+   "withheldShares": 0,
+   "buybackShares": 0,
+   "steps": [
+    {
+     "kind": "issuance",
+     "label": "Gross issuance",
+     "amount": 0
+    }
+   ],
+   "reconciles": true,
+   "reconciliationDifference": 0,
+   "issuance": [],
+   "quality": "full",
+   "splitSuspect": false,
+   "splitLabel": null,
+   "buybackClass": "equity_comp",
+   "sharesSource": "fq_series",
+   "secSnapshotShares": null,
+   "matchesSecSnapshot": null
+  },
+  {
+   "quarter": "q1_2015",
+   "periodEnd": "2015-03-31",
+   "sharesBegin": 66027453,
+   "sharesEnd": 66216278,
+   "netChange": 188825,
+   "qoqPct": 0.286,
+   "yoyPct": 4.6381,
+   "cumulativePct": 15.8346,
+   "grossIssued": 188825,
+   "retired": 0,
+   "treasuryDelta": 0,
+   "residual": 0,
+   "withheldShares": 0,
+   "buybackShares": 0,
+   "steps": [
+    {
+     "kind": "issuance",
+     "label": "Gross issuance",
+     "amount": 188825
+    }
+   ],
+   "reconciles": true,
+   "reconciliationDifference": 0,
+   "issuance": [
+    {
+     "key": "other",
+     "label": "Other issuance",
+     "shares": 2950,
+     "value": null
+    }
+   ],
+   "quality": "full",
+   "splitSuspect": false,
+   "splitLabel": null,
+   "buybackClass": "equity_comp",
+   "sharesSource": "fq_series",
+   "secSnapshotShares": null,
+   "matchesSecSnapshot": null
+  },
+  {
+   "quarter": "q2_2015",
+   "periodEnd": "2015-06-30",
+   "sharesBegin": 66216278,
+   "sharesEnd": 66216278,
+   "netChange": 0,
+   "qoqPct": 0,
+   "yoyPct": 1.847,
+   "cumulativePct": 15.8346,
+   "grossIssued": 0,
+   "retired": 0,
+   "treasuryDelta": 0,
+   "residual": 0,
+   "withheldShares": 0,
+   "buybackShares": 0,
+   "steps": [
+    {
+     "kind": "issuance",
+     "label": "Gross issuance",
+     "amount": 0
+    }
+   ],
+   "reconciles": true,
+   "reconciliationDifference": 0,
+   "issuance": [],
+   "quality": "full",
+   "splitSuspect": false,
+   "splitLabel": null,
+   "buybackClass": "equity_comp",
+   "sharesSource": "fq_series",
+   "secSnapshotShares": null,
+   "matchesSecSnapshot": null
+  },
+  {
+   "quarter": "q3_2015",
+   "periodEnd": "2015-09-30",
+   "sharesBegin": 66216278,
+   "sharesEnd": 66316278,
+   "netChange": 100000,
+   "qoqPct": 0.151,
+   "yoyPct": 0.4374,
+   "cumulativePct": 16.0096,
+   "grossIssued": 100000,
+   "retired": 0,
+   "treasuryDelta": 0,
+   "residual": 0,
+   "withheldShares": 0,
+   "buybackShares": 0,
+   "steps": [
+    {
+     "kind": "issuance",
+     "label": "Gross issuance",
+     "amount": 100000
+    }
+   ],
+   "reconciles": true,
+   "reconciliationDifference": 0,
+   "issuance": [],
+   "quality": "full",
+   "splitSuspect": false,
+   "splitLabel": null,
+   "buybackClass": "equity_comp",
+   "sharesSource": "fq_series",
+   "secSnapshotShares": null,
+   "matchesSecSnapshot": null
+  },
+  {
+   "quarter": "q4_2015",
+   "periodEnd": "2015-12-31",
+   "sharesBegin": 66316278,
+   "sharesEnd": 66316278,
+   "netChange": 0,
+   "qoqPct": 0,
+   "yoyPct": 0.4374,
+   "cumulativePct": 16.0096,
+   "grossIssued": 0,
+   "retired": 0,
+   "treasuryDelta": 0,
+   "residual": 0,
+   "withheldShares": 0,
+   "buybackShares": 0,
+   "steps": [
+    {
+     "kind": "issuance",
+     "label": "Gross issuance",
+     "amount": 0
+    }
+   ],
+   "reconciles": true,
+   "reconciliationDifference": 0,
+   "issuance": [],
+   "quality": "full",
+   "splitSuspect": false,
+   "splitLabel": null,
+   "buybackClass": "equity_comp",
+   "sharesSource": "fq_series",
+   "secSnapshotShares": null,
+   "matchesSecSnapshot": null
+  },
+  {
+   "quarter": "q1_2016",
+   "periodEnd": "2016-03-31",
+   "sharesBegin": 66316278,
+   "sharesEnd": 66866278,
+   "netChange": 550000,
+   "qoqPct": 0.8294,
+   "yoyPct": 0.9816,
+   "cumulativePct": 16.9717,
+   "grossIssued": 550000,
+   "retired": 0,
+   "treasuryDelta": 0,
+   "residual": 0,
+   "withheldShares": 0,
+   "buybackShares": 0,
+   "steps": [
+    {
+     "kind": "issuance",
+     "label": "Gross issuance",
+     "amount": 550000
+    }
+   ],
+   "reconciles": true,
+   "reconciliationDifference": 0,
+   "issuance": [],
+   "quality": "full",
+   "splitSuspect": false,
+   "splitLabel": null,
+   "buybackClass": "equity_comp",
+   "sharesSource": "fq_series",
+   "secSnapshotShares": null,
+   "matchesSecSnapshot": null
+  },
+  {
+   "quarter": "q2_2016",
+   "periodEnd": "2016-06-30",
+   "sharesBegin": 66866278,
+   "sharesEnd": 66866278,
+   "netChange": 0,
+   "qoqPct": 0,
+   "yoyPct": 0.9816,
+   "cumulativePct": 16.9717,
+   "grossIssued": 0,
+   "retired": 0,
+   "treasuryDelta": 0,
+   "residual": 0,
+   "withheldShares": 0,
+   "buybackShares": 0,
+   "steps": [
+    {
+     "kind": "issuance",
+     "label": "Gross issuance",
+     "amount": 0
+    }
+   ],
+   "reconciles": true,
+   "reconciliationDifference": 0,
+   "issuance": [],
+   "quality": "full",
+   "splitSuspect": false,
+   "splitLabel": null,
+   "buybackClass": "equity_comp",
+   "sharesSource": "fq_series",
+   "secSnapshotShares": null,
+   "matchesSecSnapshot": null
+  },
+  {
+   "quarter": "q3_2016",
+   "periodEnd": "2016-09-30",
+   "sharesBegin": 66866278,
+   "sharesEnd": 66866278,
+   "netChange": 0,
+   "qoqPct": 0,
+   "yoyPct": 0.8294,
+   "cumulativePct": 16.9717,
+   "grossIssued": 0,
+   "retired": 0,
+   "treasuryDelta": 0,
+   "residual": 0,
+   "withheldShares": 0,
+   "buybackShares": 0,
+   "steps": [
+    {
+     "kind": "issuance",
+     "label": "Gross issuance",
+     "amount": 0
+    }
+   ],
+   "reconciles": true,
+   "reconciliationDifference": 0,
+   "issuance": [],
+   "quality": "full",
+   "splitSuspect": false,
+   "splitLabel": null,
+   "buybackClass": "equity_comp",
+   "sharesSource": "fq_series",
+   "secSnapshotShares": null,
+   "matchesSecSnapshot": null
+  },
+  {
+   "quarter": "q4_2016",
+   "periodEnd": "2016-12-31",
+   "sharesBegin": 66866278,
+   "sharesEnd": 67066278,
+   "netChange": 200000,
+   "qoqPct": 0.2991,
+   "yoyPct": 1.1309,
+   "cumulativePct": 17.3216,
+   "grossIssued": 200000,
+   "retired": 0,
+   "treasuryDelta": 0,
+   "residual": 0,
+   "withheldShares": 0,
+   "buybackShares": 0,
+   "steps": [
+    {
+     "kind": "issuance",
+     "label": "Gross issuance",
+     "amount": 200000
+    }
+   ],
+   "reconciles": true,
+   "reconciliationDifference": 0,
+   "issuance": [],
+   "quality": "full",
+   "splitSuspect": false,
+   "splitLabel": null,
+   "buybackClass": "equity_comp",
+   "sharesSource": "fq_series",
+   "secSnapshotShares": null,
+   "matchesSecSnapshot": null
+  },
+  {
+   "quarter": "q1_2017",
+   "periodEnd": "2017-03-31",
+   "sharesBegin": 67066278,
+   "sharesEnd": 67488063,
+   "netChange": 421785,
+   "qoqPct": 0.6289,
+   "yoyPct": 0.9299,
+   "cumulativePct": 18.0594,
+   "grossIssued": 421785,
+   "retired": 0,
+   "treasuryDelta": 0,
+   "residual": 0,
+   "withheldShares": 0,
+   "buybackShares": 0,
+   "steps": [
+    {
+     "kind": "issuance",
+     "label": "Gross issuance",
+     "amount": 421785
+    }
+   ],
+   "reconciles": true,
+   "reconciliationDifference": 0,
+   "issuance": [],
+   "quality": "full",
+   "splitSuspect": false,
+   "splitLabel": null,
+   "buybackClass": "equity_comp",
+   "sharesSource": "fq_series",
+   "secSnapshotShares": null,
+   "matchesSecSnapshot": null
+  },
+  {
+   "quarter": "q2_2017",
+   "periodEnd": "2017-06-30",
+   "sharesBegin": 67488063,
+   "sharesEnd": 67488153,
+   "netChange": 90,
+   "qoqPct": 0.0001,
+   "yoyPct": 0.93,
+   "cumulativePct": 18.0596,
+   "grossIssued": 90,
+   "retired": 0,
+   "treasuryDelta": 0,
+   "residual": 0,
+   "withheldShares": 0,
+   "buybackShares": 0,
+   "steps": [
+    {
+     "kind": "issuance",
+     "label": "Gross issuance",
+     "amount": 90
+    }
+   ],
+   "reconciles": true,
+   "reconciliationDifference": 0,
+   "issuance": [],
+   "quality": "full",
+   "splitSuspect": false,
+   "splitLabel": null,
+   "buybackClass": "equity_comp",
+   "sharesSource": "fq_series",
+   "secSnapshotShares": null,
+   "matchesSecSnapshot": null
+  },
+  {
+   "quarter": "q3_2017",
+   "periodEnd": "2017-09-30",
+   "sharesBegin": 67488153,
+   "sharesEnd": 67488153,
+   "netChange": 0,
+   "qoqPct": 0,
+   "yoyPct": 0.93,
+   "cumulativePct": 18.0596,
+   "grossIssued": 0,
+   "retired": 0,
+   "treasuryDelta": 0,
+   "residual": 0,
+   "withheldShares": 0,
+   "buybackShares": 0,
+   "steps": [
+    {
+     "kind": "issuance",
+     "label": "Gross issuance",
+     "amount": 0
+    }
+   ],
+   "reconciles": true,
+   "reconciliationDifference": 0,
+   "issuance": [],
+   "quality": "full",
+   "splitSuspect": false,
+   "splitLabel": null,
+   "buybackClass": "equity_comp",
+   "sharesSource": "fq_series",
+   "secSnapshotShares": null,
+   "matchesSecSnapshot": null
+  },
+  {
+   "quarter": "q4_2017",
+   "periodEnd": "2017-12-31",
+   "sharesBegin": 67488153,
+   "sharesEnd": 67488153,
+   "netChange": 0,
+   "qoqPct": 0,
+   "yoyPct": 0.629,
+   "cumulativePct": 18.0596,
+   "grossIssued": 0,
+   "retired": 0,
+   "treasuryDelta": 0,
+   "residual": 0,
+   "withheldShares": 0,
+   "buybackShares": 0,
+   "steps": [
+    {
+     "kind": "issuance",
+     "label": "Gross issuance",
+     "amount": 0
+    }
+   ],
+   "reconciles": true,
+   "reconciliationDifference": 0,
+   "issuance": [],
+   "quality": "full",
+   "splitSuspect": false,
+   "splitLabel": null,
+   "buybackClass": "equity_comp",
+   "sharesSource": "fq_series",
+   "secSnapshotShares": null,
+   "matchesSecSnapshot": null
+  },
+  {
+   "quarter": "q1_2018",
+   "periodEnd": "2018-03-31",
+   "sharesBegin": 67488153,
+   "sharesEnd": 67488063,
+   "netChange": -90,
+   "qoqPct": -0.0001,
+   "yoyPct": 0,
+   "cumulativePct": 18.0594,
+   "grossIssued": 0,
+   "retired": 0,
+   "treasuryDelta": 0,
+   "residual": -90,
+   "withheldShares": 0,
+   "buybackShares": 0,
+   "steps": [
+    {
+     "kind": "issuance",
+     "label": "Gross issuance",
+     "amount": 0
+    },
+    {
+     "kind": "residual",
+     "label": "Residual",
+     "amount": -90
+    }
+   ],
+   "reconciles": true,
+   "reconciliationDifference": 0,
+   "issuance": [],
+   "quality": "full",
+   "splitSuspect": false,
+   "splitLabel": null,
+   "buybackClass": "equity_comp",
+   "sharesSource": "fq_series",
+   "secSnapshotShares": null,
+   "matchesSecSnapshot": null
+  },
+  {
+   "quarter": "q2_2018",
+   "periodEnd": "2018-06-30",
+   "sharesBegin": 67488063,
+   "sharesEnd": 68227171,
+   "netChange": 739108,
+   "qoqPct": 1.0952,
+   "yoyPct": 1.095,
+   "cumulativePct": 19.3524,
+   "grossIssued": 739108,
+   "retired": 0,
+   "treasuryDelta": 0,
+   "residual": 0,
+   "withheldShares": 0,
+   "buybackShares": 0,
+   "steps": [
+    {
+     "kind": "issuance",
+     "label": "Gross issuance",
+     "amount": 739108
+    }
+   ],
+   "reconciles": true,
+   "reconciliationDifference": 0,
+   "issuance": [
+    {
+     "key": "other",
+     "label": "Other issuance",
+     "shares": null,
+     "value": 175000
+    }
+   ],
+   "quality": "full",
+   "splitSuspect": false,
+   "splitLabel": null,
+   "buybackClass": "equity_comp",
+   "sharesSource": "fq_series",
+   "secSnapshotShares": null,
+   "matchesSecSnapshot": null
+  },
+  {
+   "quarter": "q3_2018",
+   "periodEnd": "2018-09-30",
+   "sharesBegin": 68227171,
+   "sharesEnd": 68227171,
+   "netChange": 0,
+   "qoqPct": 0,
+   "yoyPct": 1.095,
+   "cumulativePct": 19.3524,
+   "grossIssued": 0,
+   "retired": 0,
+   "treasuryDelta": 0,
+   "residual": 0,
+   "withheldShares": 0,
+   "buybackShares": 0,
+   "steps": [
+    {
+     "kind": "issuance",
+     "label": "Gross issuance",
+     "amount": 0
+    }
+   ],
+   "reconciles": true,
+   "reconciliationDifference": 0,
+   "issuance": [],
+   "quality": "full",
+   "splitSuspect": false,
+   "splitLabel": null,
+   "buybackClass": "equity_comp",
+   "sharesSource": "fq_series",
+   "secSnapshotShares": null,
+   "matchesSecSnapshot": null
+  },
+  {
+   "quarter": "q4_2018",
+   "periodEnd": "2018-12-31",
+   "sharesBegin": 68227171,
+   "sharesEnd": 68227171,
+   "netChange": 0,
+   "qoqPct": 0,
+   "yoyPct": 1.095,
+   "cumulativePct": 19.3524,
+   "grossIssued": 0,
+   "retired": 0,
+   "treasuryDelta": 0,
+   "residual": 0,
+   "withheldShares": 0,
+   "buybackShares": 0,
+   "steps": [
+    {
+     "kind": "issuance",
+     "label": "Gross issuance",
+     "amount": 0
+    }
+   ],
+   "reconciles": true,
+   "reconciliationDifference": 0,
+   "issuance": [],
+   "quality": "full",
+   "splitSuspect": false,
+   "splitLabel": null,
+   "buybackClass": "equity_comp",
+   "sharesSource": "fq_series",
+   "secSnapshotShares": null,
+   "matchesSecSnapshot": null
+  },
+  {
+   "quarter": "q1_2019",
+   "periodEnd": "2019-03-31",
+   "sharesBegin": 68227171,
+   "sharesEnd": 68427171,
+   "netChange": 200000,
+   "qoqPct": 0.2931,
+   "yoyPct": 1.3915,
+   "cumulativePct": 19.7022,
+   "grossIssued": 200000,
+   "retired": 0,
+   "treasuryDelta": 0,
+   "residual": 0,
+   "withheldShares": 0,
+   "buybackShares": 0,
+   "steps": [
+    {
+     "kind": "issuance",
+     "label": "Gross issuance",
+     "amount": 200000
+    }
+   ],
+   "reconciles": true,
+   "reconciliationDifference": 0,
+   "issuance": [
+    {
+     "key": "other",
+     "label": "Other issuance",
+     "shares": null,
+     "value": 136000
+    }
+   ],
+   "quality": "full",
+   "splitSuspect": false,
+   "splitLabel": null,
+   "buybackClass": "equity_comp",
+   "sharesSource": "fq_series",
+   "secSnapshotShares": null,
+   "matchesSecSnapshot": null
+  },
+  {
+   "quarter": "q2_2019",
+   "periodEnd": "2019-06-30",
+   "sharesBegin": 68427171,
+   "sharesEnd": 68757354,
+   "netChange": 330183,
+   "qoqPct": 0.4825,
+   "yoyPct": 0.7771,
+   "cumulativePct": 20.2798,
+   "grossIssued": 330183,
+   "retired": 0,
+   "treasuryDelta": 0,
+   "residual": 0,
+   "withheldShares": 0,
+   "buybackShares": 0,
+   "steps": [
+    {
+     "kind": "issuance",
+     "label": "Gross issuance",
+     "amount": 330183
+    }
+   ],
+   "reconciles": true,
+   "reconciliationDifference": 0,
+   "issuance": [
+    {
+     "key": "other",
+     "label": "Other issuance",
+     "shares": null,
+     "value": 175000
+    }
+   ],
+   "quality": "full",
+   "splitSuspect": false,
+   "splitLabel": null,
+   "buybackClass": "equity_comp",
+   "sharesSource": "fq_series",
+   "secSnapshotShares": null,
+   "matchesSecSnapshot": null
+  },
+  {
+   "quarter": "q3_2019",
+   "periodEnd": "2019-09-30",
+   "sharesBegin": 68757354,
+   "sharesEnd": 69661436,
+   "netChange": 904082,
+   "qoqPct": 1.3149,
+   "yoyPct": 2.1022,
+   "cumulativePct": 21.8614,
+   "grossIssued": 904082,
+   "retired": 0,
+   "treasuryDelta": 0,
+   "residual": 0,
+   "withheldShares": 0,
+   "buybackShares": 0,
+   "steps": [
+    {
+     "kind": "issuance",
+     "label": "Gross issuance",
+     "amount": 904082
+    }
+   ],
+   "reconciles": true,
+   "reconciliationDifference": 0,
+   "issuance": [
+    {
+     "key": "offering",
+     "label": "ATM / public offering",
+     "shares": null,
+     "value": 431322
+    }
+   ],
+   "quality": "full",
+   "splitSuspect": false,
+   "splitLabel": null,
+   "buybackClass": "equity_comp",
+   "sharesSource": "fq_series",
+   "secSnapshotShares": null,
+   "matchesSecSnapshot": null
+  },
+  {
+   "quarter": "q4_2019",
+   "periodEnd": "2019-12-31",
+   "sharesBegin": 69661436,
+   "sharesEnd": 69661436,
+   "netChange": 0,
+   "qoqPct": 0,
+   "yoyPct": 2.1022,
+   "cumulativePct": 21.8614,
+   "grossIssued": 0,
+   "retired": 0,
+   "treasuryDelta": 0,
+   "residual": 0,
+   "withheldShares": 0,
+   "buybackShares": 0,
+   "steps": [
+    {
+     "kind": "issuance",
+     "label": "Gross issuance",
+     "amount": 0
+    }
+   ],
+   "reconciles": true,
+   "reconciliationDifference": 0,
+   "issuance": [],
+   "quality": "full",
+   "splitSuspect": false,
+   "splitLabel": null,
+   "buybackClass": "equity_comp",
+   "sharesSource": "fq_series",
+   "secSnapshotShares": null,
+   "matchesSecSnapshot": null
+  },
+  {
+   "quarter": "q1_2020",
+   "periodEnd": "2020-03-31",
+   "sharesBegin": 69661436,
+   "sharesEnd": 69911436,
+   "netChange": 250000,
+   "qoqPct": 0.3589,
+   "yoyPct": 2.1691,
+   "cumulativePct": 22.2987,
+   "grossIssued": 250000,
+   "retired": 0,
+   "treasuryDelta": 0,
+   "residual": 0,
+   "withheldShares": 0,
+   "buybackShares": 0,
+   "steps": [
+    {
+     "kind": "issuance",
+     "label": "Gross issuance",
+     "amount": 250000
+    }
+   ],
+   "reconciles": true,
+   "reconciliationDifference": 0,
+   "issuance": [
+    {
+     "key": "convertibles",
+     "label": "Convertibles",
+     "shares": null,
+     "value": 62500
+    }
+   ],
+   "quality": "full",
+   "splitSuspect": false,
+   "splitLabel": null,
+   "buybackClass": "equity_comp",
+   "sharesSource": "fq_series",
+   "secSnapshotShares": 69911436,
+   "matchesSecSnapshot": true
+  },
+  {
+   "quarter": "q2_2020",
+   "periodEnd": "2020-06-30",
+   "sharesBegin": 69911436,
+   "sharesEnd": 70206899,
+   "netChange": 295463,
+   "qoqPct": 0.4226,
+   "yoyPct": 2.1082,
+   "cumulativePct": 22.8156,
+   "grossIssued": 295463,
+   "retired": 0,
+   "treasuryDelta": 0,
+   "residual": 0,
+   "withheldShares": 0,
+   "buybackShares": 0,
+   "steps": [
+    {
+     "kind": "issuance",
+     "label": "Gross issuance",
+     "amount": 295463
+    }
+   ],
+   "reconciles": true,
+   "reconciliationDifference": 0,
+   "issuance": [
+    {
+     "key": "other",
+     "label": "Other issuance",
+     "shares": null,
+     "value": 130483
+    }
+   ],
+   "quality": "full",
+   "splitSuspect": false,
+   "splitLabel": null,
+   "buybackClass": "equity_comp",
+   "sharesSource": "fq_series",
+   "secSnapshotShares": 70206899,
+   "matchesSecSnapshot": true
+  },
+  {
+   "quarter": "q3_2020",
+   "periodEnd": "2020-09-30",
+   "sharesBegin": 70206899,
+   "sharesEnd": 75949757,
+   "netChange": 5742858,
+   "qoqPct": 8.1799,
+   "yoyPct": 9.027,
+   "cumulativePct": 32.8618,
+   "grossIssued": 5742858,
+   "retired": 0,
+   "treasuryDelta": 0,
+   "residual": 0,
+   "withheldShares": 0,
+   "buybackShares": 0,
+   "steps": [
+    {
+     "kind": "issuance",
+     "label": "Gross issuance",
+     "amount": 5742858
+    }
+   ],
+   "reconciles": true,
+   "reconciliationDifference": 0,
+   "issuance": [
+    {
+     "key": "offering",
+     "label": "ATM / public offering",
+     "shares": null,
+     "value": 2010000
+    }
+   ],
+   "quality": "full",
+   "splitSuspect": false,
+   "splitLabel": null,
+   "buybackClass": "equity_comp",
+   "sharesSource": "fq_series",
+   "secSnapshotShares": 75949757,
+   "matchesSecSnapshot": true
+  },
+  {
+   "quarter": "q4_2020",
+   "periodEnd": "2020-12-31",
+   "sharesBegin": 75949757,
+   "sharesEnd": 75949757,
+   "netChange": 0,
+   "qoqPct": 0,
+   "yoyPct": 9.027,
+   "cumulativePct": 32.8618,
+   "grossIssued": 0,
+   "retired": 0,
+   "treasuryDelta": 0,
+   "residual": 0,
+   "withheldShares": 0,
+   "buybackShares": 0,
+   "steps": [
+    {
+     "kind": "issuance",
+     "label": "Gross issuance",
+     "amount": 0
+    }
+   ],
+   "reconciles": true,
+   "reconciliationDifference": 0,
+   "issuance": [],
+   "quality": "full",
+   "splitSuspect": false,
+   "splitLabel": null,
+   "buybackClass": "equity_comp",
+   "sharesSource": "fq_series",
+   "secSnapshotShares": 75949757,
+   "matchesSecSnapshot": true
+  },
+  {
+   "quarter": "q1_2021",
+   "periodEnd": "2021-03-31",
+   "sharesBegin": 75949757,
+   "sharesEnd": 105963567,
+   "netChange": 30013810,
+   "qoqPct": 39.518,
+   "yoyPct": 51.5683,
+   "cumulativePct": 85.3661,
+   "grossIssued": 30013810,
+   "retired": 0,
+   "treasuryDelta": 0,
+   "residual": 0,
+   "withheldShares": 0,
+   "buybackShares": 0,
+   "steps": [
+    {
+     "kind": "issuance",
+     "label": "Gross issuance",
+     "amount": 30013810
+    }
+   ],
+   "reconciles": true,
+   "reconciliationDifference": 0,
+   "issuance": [
+    {
+     "key": "offering",
+     "label": "ATM / public offering",
+     "shares": 41667,
+     "value": 24997000
+    },
+    {
+     "key": "warrants",
+     "label": "Warrants / options",
+     "shares": null,
+     "value": 1763619
+    }
+   ],
+   "quality": "full",
+   "splitSuspect": false,
+   "splitLabel": null,
+   "buybackClass": "equity_comp",
+   "sharesSource": "fq_series",
+   "secSnapshotShares": 105963567,
+   "matchesSecSnapshot": true
+  },
+  {
+   "quarter": "q2_2021",
+   "periodEnd": "2021-06-30",
+   "sharesBegin": 105963567,
+   "sharesEnd": 106005234,
+   "netChange": 41667,
+   "qoqPct": 0.0393,
+   "yoyPct": 50.9898,
+   "cumulativePct": 85.439,
+   "grossIssued": 41667,
+   "retired": 0,
+   "treasuryDelta": 0,
+   "residual": 0,
+   "withheldShares": 0,
+   "buybackShares": 0,
+   "steps": [
+    {
+     "kind": "issuance",
+     "label": "Gross issuance",
+     "amount": 41667
+    }
+   ],
+   "reconciles": true,
+   "reconciliationDifference": 0,
+   "issuance": [
+    {
+     "key": "offering",
+     "label": "ATM / public offering",
+     "shares": 3723810,
+     "value": null
+    },
+    {
+     "key": "warrants",
+     "label": "Warrants / options",
+     "shares": null,
+     "value": 27084
+    }
+   ],
+   "quality": "full",
+   "splitSuspect": false,
+   "splitLabel": null,
+   "buybackClass": "equity_comp",
+   "sharesSource": "fq_series",
+   "secSnapshotShares": 106005234,
+   "matchesSecSnapshot": true
+  },
+  {
+   "quarter": "q3_2021",
+   "periodEnd": "2021-09-30",
+   "sharesBegin": 106005234,
+   "sharesEnd": 106117844,
+   "netChange": 112610,
+   "qoqPct": 0.1062,
+   "yoyPct": 39.7211,
+   "cumulativePct": 85.6359,
+   "grossIssued": 112610,
+   "retired": 0,
+   "treasuryDelta": 0,
+   "residual": 0,
+   "withheldShares": 0,
+   "buybackShares": 0,
+   "steps": [
+    {
+     "kind": "issuance",
+     "label": "Gross issuance",
+     "amount": 112610
+    }
+   ],
+   "reconciles": true,
+   "reconciliationDifference": 0,
+   "issuance": [
+    {
+     "key": "other",
+     "label": "Other issuance",
+     "shares": null,
+     "value": 110000
+    }
+   ],
+   "quality": "full",
+   "splitSuspect": false,
+   "splitLabel": null,
+   "buybackClass": "equity_comp",
+   "sharesSource": "fq_series",
+   "secSnapshotShares": 106117844,
+   "matchesSecSnapshot": true
+  },
+  {
+   "quarter": "q4_2021",
+   "periodEnd": "2021-12-31",
+   "sharesBegin": 106117844,
+   "sharesEnd": 106240361,
+   "netChange": 122517,
+   "qoqPct": 0.1155,
+   "yoyPct": 39.8824,
+   "cumulativePct": 85.8503,
+   "grossIssued": 122517,
+   "retired": 0,
+   "treasuryDelta": 0,
+   "residual": 0,
+   "withheldShares": 0,
+   "buybackShares": 0,
+   "steps": [
+    {
+     "kind": "issuance",
+     "label": "Gross issuance",
+     "amount": 122517
+    }
+   ],
+   "reconciles": true,
+   "reconciliationDifference": 0,
+   "issuance": [
+    {
+     "key": "warrants",
+     "label": "Warrants / options",
+     "shares": null,
+     "value": 2
+    }
+   ],
+   "quality": "full",
+   "splitSuspect": false,
+   "splitLabel": null,
+   "buybackClass": "equity_comp",
+   "sharesSource": "fq_series",
+   "secSnapshotShares": 106240361,
+   "matchesSecSnapshot": true
+  },
+  {
+   "quarter": "q1_2022",
+   "periodEnd": "2022-03-31",
+   "sharesBegin": 106240361,
+   "sharesEnd": 106240361,
+   "netChange": 0,
+   "qoqPct": 0,
+   "yoyPct": 0.2612,
+   "cumulativePct": 85.8503,
+   "grossIssued": 0,
+   "retired": 0,
+   "treasuryDelta": 0,
+   "residual": 0,
+   "withheldShares": 0,
+   "buybackShares": 0,
+   "steps": [
+    {
+     "kind": "issuance",
+     "label": "Gross issuance",
+     "amount": 0
+    }
+   ],
+   "reconciles": true,
+   "reconciliationDifference": 0,
+   "issuance": [],
+   "quality": "full",
+   "splitSuspect": false,
+   "splitLabel": null,
+   "buybackClass": "equity_comp",
+   "sharesSource": "fq_series",
+   "secSnapshotShares": 106240361,
+   "matchesSecSnapshot": true
+  },
+  {
+   "quarter": "q2_2022",
+   "periodEnd": "2022-06-30",
+   "sharesBegin": 106240361,
+   "sharesEnd": 106240361,
+   "netChange": 0,
+   "qoqPct": 0,
+   "yoyPct": 0.2218,
+   "cumulativePct": 85.8503,
+   "grossIssued": 0,
+   "retired": 0,
+   "treasuryDelta": 0,
+   "residual": 0,
+   "withheldShares": 0,
+   "buybackShares": 0,
+   "steps": [
+    {
+     "kind": "issuance",
+     "label": "Gross issuance",
+     "amount": 0
+    }
+   ],
+   "reconciles": true,
+   "reconciliationDifference": 0,
+   "issuance": [],
+   "quality": "full",
+   "splitSuspect": false,
+   "splitLabel": null,
+   "buybackClass": "equity_comp",
+   "sharesSource": "fq_series",
+   "secSnapshotShares": 106240361,
+   "matchesSecSnapshot": true
+  },
+  {
+   "quarter": "q3_2022",
+   "periodEnd": "2022-09-30",
+   "sharesBegin": 106240361,
+   "sharesEnd": 106373341,
+   "netChange": 132980,
+   "qoqPct": 0.1252,
+   "yoyPct": 0.2408,
+   "cumulativePct": 86.0829,
+   "grossIssued": 132980,
+   "retired": 0,
+   "treasuryDelta": 0,
+   "residual": 0,
+   "withheldShares": 0,
+   "buybackShares": 0,
+   "steps": [
+    {
+     "kind": "issuance",
+     "label": "Gross issuance",
+     "amount": 132980
+    }
+   ],
+   "reconciles": true,
+   "reconciliationDifference": 0,
+   "issuance": [],
+   "quality": "full",
+   "splitSuspect": false,
+   "splitLabel": null,
+   "buybackClass": "equity_comp",
+   "sharesSource": "fq_series",
+   "secSnapshotShares": 106373341,
+   "matchesSecSnapshot": true
+  },
+  {
+   "quarter": "q4_2022",
+   "periodEnd": "2022-12-31",
+   "sharesBegin": 106373341,
+   "sharesEnd": 106373341,
+   "netChange": 0,
+   "qoqPct": 0,
+   "yoyPct": 0.1252,
+   "cumulativePct": 86.0829,
+   "grossIssued": 0,
+   "retired": 0,
+   "treasuryDelta": 0,
+   "residual": 0,
+   "withheldShares": 0,
+   "buybackShares": 0,
+   "steps": [
+    {
+     "kind": "issuance",
+     "label": "Gross issuance",
+     "amount": 0
+    }
+   ],
+   "reconciles": true,
+   "reconciliationDifference": 0,
+   "issuance": [],
+   "quality": "full",
+   "splitSuspect": false,
+   "splitLabel": null,
+   "buybackClass": "equity_comp",
+   "sharesSource": "fq_series",
+   "secSnapshotShares": 106373341,
+   "matchesSecSnapshot": true
+  },
+  {
+   "quarter": "q1_2023",
+   "periodEnd": "2023-03-31",
+   "sharesBegin": 106373341,
+   "sharesEnd": 107647317,
+   "netChange": 1273976,
+   "qoqPct": 1.1976,
+   "yoyPct": 1.3243,
+   "cumulativePct": 88.3115,
+   "grossIssued": 1273976,
+   "retired": 0,
+   "treasuryDelta": 0,
+   "residual": 0,
+   "withheldShares": 0,
+   "buybackShares": 0,
+   "steps": [
+    {
+     "kind": "issuance",
+     "label": "Gross issuance",
+     "amount": 1273976
+    }
+   ],
+   "reconciles": true,
+   "reconciliationDifference": 0,
+   "issuance": [
+    {
+     "key": "convertibles",
+     "label": "Convertibles",
+     "shares": null,
+     "value": 16926
+    }
+   ],
+   "quality": "full",
+   "splitSuspect": false,
+   "splitLabel": null,
+   "buybackClass": "equity_comp",
+   "sharesSource": "fq_series",
+   "secSnapshotShares": 107647317,
+   "matchesSecSnapshot": true
+  },
+  {
+   "quarter": "q2_2023",
+   "periodEnd": "2023-06-30",
+   "sharesBegin": 107647317,
+   "sharesEnd": 107647317,
+   "netChange": 0,
+   "qoqPct": 0,
+   "yoyPct": 1.3243,
+   "cumulativePct": 88.3115,
+   "grossIssued": 0,
+   "retired": 0,
+   "treasuryDelta": 0,
+   "residual": 0,
+   "withheldShares": 0,
+   "buybackShares": 0,
+   "steps": [
+    {
+     "kind": "issuance",
+     "label": "Gross issuance",
+     "amount": 0
+    }
+   ],
+   "reconciles": true,
+   "reconciliationDifference": 0,
+   "issuance": [
+    {
+     "key": "convertibles",
+     "label": "Convertibles",
+     "shares": null,
+     "value": 1
+    }
+   ],
+   "quality": "full",
+   "splitSuspect": false,
+   "splitLabel": null,
+   "buybackClass": "equity_comp",
+   "sharesSource": "fq_series",
+   "secSnapshotShares": 107647317,
+   "matchesSecSnapshot": true
+  },
+  {
+   "quarter": "q3_2023",
+   "periodEnd": "2023-09-30",
+   "sharesBegin": 107647317,
+   "sharesEnd": 107647317,
+   "netChange": 0,
+   "qoqPct": 0,
+   "yoyPct": 1.1976,
+   "cumulativePct": 88.3115,
+   "grossIssued": 0,
+   "retired": 0,
+   "treasuryDelta": 0,
+   "residual": 0,
+   "withheldShares": 0,
+   "buybackShares": 0,
+   "steps": [
+    {
+     "kind": "issuance",
+     "label": "Gross issuance",
+     "amount": 0
+    }
+   ],
+   "reconciles": true,
+   "reconciliationDifference": 0,
+   "issuance": [],
+   "quality": "full",
+   "splitSuspect": false,
+   "splitLabel": null,
+   "buybackClass": "equity_comp",
+   "sharesSource": "fq_series",
+   "secSnapshotShares": 107647317,
+   "matchesSecSnapshot": true
+  },
+  {
+   "quarter": "q4_2023",
+   "periodEnd": "2023-12-31",
+   "sharesBegin": 107647317,
+   "sharesEnd": 107647317,
+   "netChange": 0,
+   "qoqPct": 0,
+   "yoyPct": 1.1976,
+   "cumulativePct": 88.3115,
+   "grossIssued": 0,
+   "retired": 0,
+   "treasuryDelta": 0,
+   "residual": 0,
+   "withheldShares": 0,
+   "buybackShares": 0,
+   "steps": [
+    {
+     "kind": "issuance",
+     "label": "Gross issuance",
+     "amount": 0
+    }
+   ],
+   "reconciles": true,
+   "reconciliationDifference": 0,
+   "issuance": [],
+   "quality": "full",
+   "splitSuspect": false,
+   "splitLabel": null,
+   "buybackClass": "equity_comp",
+   "sharesSource": "fq_series",
+   "secSnapshotShares": 107647317,
+   "matchesSecSnapshot": true
+  },
+  {
+   "quarter": "q1_2024",
+   "periodEnd": "2024-03-31",
+   "sharesBegin": 107647317,
+   "sharesEnd": 108438984,
+   "netChange": 791667,
+   "qoqPct": 0.7354,
+   "yoyPct": 0.7354,
+   "cumulativePct": 89.6964,
+   "grossIssued": 791667,
+   "retired": 0,
+   "treasuryDelta": 0,
+   "residual": 0,
+   "withheldShares": 0,
+   "buybackShares": 0,
+   "steps": [
+    {
+     "kind": "issuance",
+     "label": "Gross issuance",
+     "amount": 791667
+    }
+   ],
+   "reconciles": true,
+   "reconciliationDifference": 0,
+   "issuance": [
+    {
+     "key": "sbc",
+     "label": "Stock-based compensation",
+     "shares": null,
+     "value": 205925
+    },
+    {
+     "key": "offering",
+     "label": "ATM / public offering",
+     "shares": 791667,
+     "value": null
+    }
+   ],
+   "quality": "full",
+   "splitSuspect": false,
+   "splitLabel": null,
+   "buybackClass": "equity_comp",
+   "sharesSource": "fq_series",
+   "secSnapshotShares": 108438984,
+   "matchesSecSnapshot": true
+  },
+  {
+   "quarter": "q2_2024",
+   "periodEnd": "2024-06-30",
+   "sharesBegin": 108438984,
+   "sharesEnd": 108438984,
+   "netChange": 0,
+   "qoqPct": 0,
+   "yoyPct": 0.7354,
+   "cumulativePct": 89.6964,
+   "grossIssued": 0,
+   "retired": 0,
+   "treasuryDelta": 0,
+   "residual": 0,
+   "withheldShares": 0,
+   "buybackShares": 0,
+   "steps": [
+    {
+     "kind": "issuance",
+     "label": "Gross issuance",
+     "amount": 0
+    }
+   ],
+   "reconciles": true,
+   "reconciliationDifference": 0,
+   "issuance": [
+    {
+     "key": "sbc",
+     "label": "Stock-based compensation",
+     "shares": null,
+     "value": 94922
+    }
+   ],
+   "quality": "full",
+   "splitSuspect": false,
+   "splitLabel": null,
+   "buybackClass": "equity_comp",
+   "sharesSource": "fq_series",
+   "secSnapshotShares": 108438984,
+   "matchesSecSnapshot": true
+  },
+  {
+   "quarter": "q3_2024",
+   "periodEnd": "2024-09-30",
+   "sharesBegin": 108438984,
+   "sharesEnd": 108438984,
+   "netChange": 0,
+   "qoqPct": 0,
+   "yoyPct": 0.7354,
+   "cumulativePct": 89.6964,
+   "grossIssued": 0,
+   "retired": 0,
+   "treasuryDelta": 0,
+   "residual": 0,
+   "withheldShares": 0,
+   "buybackShares": 0,
+   "steps": [
+    {
+     "kind": "issuance",
+     "label": "Gross issuance",
+     "amount": 0
+    }
+   ],
+   "reconciles": true,
+   "reconciliationDifference": 0,
+   "issuance": [
+    {
+     "key": "sbc",
+     "label": "Stock-based compensation",
+     "shares": null,
+     "value": 97655
+    }
+   ],
+   "quality": "full",
+   "splitSuspect": false,
+   "splitLabel": null,
+   "buybackClass": "equity_comp",
+   "sharesSource": "fq_series",
+   "secSnapshotShares": 108438984,
+   "matchesSecSnapshot": true
+  },
+  {
+   "quarter": "q4_2024",
+   "periodEnd": "2024-12-31",
+   "sharesBegin": 108438984,
+   "sharesEnd": 112951317,
+   "netChange": 4512333,
+   "qoqPct": 4.1612,
+   "yoyPct": 4.9272,
+   "cumulativePct": 97.59,
+   "grossIssued": 4512333,
+   "retired": 0,
+   "treasuryDelta": 0,
+   "residual": 0,
+   "withheldShares": 0,
+   "buybackShares": 0,
+   "steps": [
+    {
+     "kind": "issuance",
+     "label": "Gross issuance",
+     "amount": 4512333
+    }
+   ],
+   "reconciles": true,
+   "reconciliationDifference": 0,
+   "issuance": [
+    {
+     "key": "sbc",
+     "label": "Stock-based compensation",
+     "shares": null,
+     "value": 58844
+    },
+    {
+     "key": "offering",
+     "label": "ATM / public offering",
+     "shares": 2204000,
+     "value": null
+    }
+   ],
+   "quality": "full",
+   "splitSuspect": false,
+   "splitLabel": null,
+   "buybackClass": "equity_comp",
+   "sharesSource": "fq_series",
+   "secSnapshotShares": 112951317,
+   "matchesSecSnapshot": true
+  },
+  {
+   "quarter": "q1_2025",
+   "periodEnd": "2025-03-31",
+   "sharesBegin": 112951317,
+   "sharesEnd": 116109221,
+   "netChange": 3157904,
+   "qoqPct": 2.7958,
+   "yoyPct": 7.0733,
+   "cumulativePct": 103.1142,
+   "grossIssued": 3157904,
+   "retired": 0,
+   "treasuryDelta": 0,
+   "residual": 0,
+   "withheldShares": 0,
+   "buybackShares": 0,
+   "steps": [
+    {
+     "kind": "issuance",
+     "label": "Gross issuance",
+     "amount": 3157904
+    }
+   ],
+   "reconciles": true,
+   "reconciliationDifference": 0,
+   "issuance": [
+    {
+     "key": "sbc",
+     "label": "Stock-based compensation",
+     "shares": 1101231,
+     "value": 245384
+    },
+    {
+     "key": "offering",
+     "label": "ATM / public offering",
+     "shares": 1101231,
+     "value": 2392317
+    },
+    {
+     "key": "warrants",
+     "label": "Warrants / options",
+     "shares": null,
+     "value": 806438
+    }
+   ],
+   "quality": "full",
+   "splitSuspect": false,
+   "splitLabel": null,
+   "buybackClass": "equity_comp",
+   "sharesSource": "fq_series",
+   "secSnapshotShares": 116109221,
+   "matchesSecSnapshot": true
+  },
+  {
+   "quarter": "q2_2025",
+   "periodEnd": "2025-06-30",
+   "sharesBegin": 116109221,
+   "sharesEnd": 119200980,
+   "netChange": 3091759,
+   "qoqPct": 2.6628,
+   "yoyPct": 9.9245,
+   "cumulativePct": 108.5228,
+   "grossIssued": 3091759,
+   "retired": 0,
+   "treasuryDelta": 0,
+   "residual": 0,
+   "withheldShares": 0,
+   "buybackShares": 0,
+   "steps": [
+    {
+     "kind": "issuance",
+     "label": "Gross issuance",
+     "amount": 3091759
+    }
+   ],
+   "reconciles": true,
+   "reconciliationDifference": 0,
+   "issuance": [
+    {
+     "key": "sbc",
+     "label": "Stock-based compensation",
+     "shares": 370866,
+     "value": 55000
+    },
+    {
+     "key": "offering",
+     "label": "ATM / public offering",
+     "shares": 370866,
+     "value": 2672166
+    },
+    {
+     "key": "warrants",
+     "label": "Warrants / options",
+     "shares": null,
+     "value": 1418973
+    }
+   ],
+   "quality": "full",
+   "splitSuspect": false,
+   "splitLabel": null,
+   "buybackClass": "equity_comp",
+   "sharesSource": "fq_series",
+   "secSnapshotShares": 119200980,
+   "matchesSecSnapshot": true
+  },
+  {
+   "quarter": "q3_2025",
+   "periodEnd": "2025-09-30",
+   "sharesBegin": 119200980,
+   "sharesEnd": 130197336,
+   "netChange": 10996356,
+   "qoqPct": 9.2251,
+   "yoyPct": 20.0651,
+   "cumulativePct": 127.7591,
+   "grossIssued": 11137216,
+   "retired": 0,
+   "treasuryDelta": 0,
+   "residual": -140860,
+   "withheldShares": 0,
+   "buybackShares": 0,
+   "steps": [
+    {
+     "kind": "issuance",
+     "label": "Gross issuance",
+     "amount": 11137216
+    },
+    {
+     "kind": "residual",
+     "label": "Residual",
+     "amount": -140860
+    }
+   ],
+   "reconciles": true,
+   "reconciliationDifference": 0,
+   "issuance": [
+    {
+     "key": "offering",
+     "label": "ATM / public offering",
+     "shares": 628602,
+     "value": null
+    }
+   ],
+   "quality": "full",
+   "splitSuspect": false,
+   "splitLabel": null,
+   "buybackClass": "equity_comp",
+   "sharesSource": "fq_series",
+   "secSnapshotShares": 130197336,
+   "matchesSecSnapshot": true
+  },
+  {
+   "quarter": "q4_2025",
+   "periodEnd": "2025-12-31",
+   "sharesBegin": 130197336,
+   "sharesEnd": 140042270,
+   "netChange": 9844934,
+   "qoqPct": 7.5615,
+   "yoyPct": 23.9846,
+   "cumulativePct": 144.9812,
+   "grossIssued": 9704074,
+   "retired": 0,
+   "treasuryDelta": 8779,
+   "residual": 149639,
+   "withheldShares": 0,
+   "buybackShares": 0,
+   "steps": [
+    {
+     "kind": "issuance",
+     "label": "Gross issuance",
+     "amount": 9704074
+    },
+    {
+     "kind": "treasury",
+     "label": "Treasury shares added",
+     "amount": -8779
+    },
+    {
+     "kind": "residual",
+     "label": "Residual",
+     "amount": 149639
+    }
+   ],
+   "reconciles": true,
+   "reconciliationDifference": 0,
+   "issuance": [
+    {
+     "key": "warrants",
+     "label": "Warrants / options",
+     "shares": null,
+     "value": 62667
+    }
+   ],
+   "quality": "full",
+   "splitSuspect": false,
+   "splitLabel": null,
+   "buybackClass": "equity_comp",
+   "sharesSource": "fq_series",
+   "secSnapshotShares": 140042270,
+   "matchesSecSnapshot": true
+  },
+  {
+   "quarter": "q1_2026",
+   "periodEnd": "2026-03-31",
+   "sharesBegin": 140042270,
+   "sharesEnd": 143039365,
+   "netChange": 2997095,
+   "qoqPct": 2.1401,
+   "yoyPct": 23.1938,
+   "cumulativePct": 150.2242,
+   "grossIssued": 3696700,
+   "retired": 0,
+   "treasuryDelta": 549966,
+   "residual": -149639,
+   "withheldShares": 0,
+   "buybackShares": 0,
+   "steps": [
+    {
+     "kind": "issuance",
+     "label": "Gross issuance",
+     "amount": 3696700
+    },
+    {
+     "kind": "treasury",
+     "label": "Treasury shares added",
+     "amount": -549966
+    },
+    {
+     "kind": "residual",
+     "label": "Residual",
+     "amount": -149639
+    }
+   ],
+   "reconciles": true,
+   "reconciliationDifference": 0,
+   "issuance": [
+    {
+     "key": "sbc",
+     "label": "Stock-based compensation",
+     "shares": 2006621,
+     "value": null
+    },
+    {
+     "key": "offering",
+     "label": "ATM / public offering",
+     "shares": null,
+     "value": 1339446
+    },
+    {
+     "key": "warrants",
+     "label": "Warrants / options",
+     "shares": null,
+     "value": 48624
+    }
+   ],
+   "quality": "full",
+   "splitSuspect": false,
+   "splitLabel": null,
+   "buybackClass": "equity_comp",
+   "sharesSource": "fq_series",
+   "secSnapshotShares": 143039365,
+   "matchesSecSnapshot": true
+  },
+  {
+   "quarter": "q2_2026",
+   "periodEnd": "2026-06-30",
+   "sharesBegin": 143039365,
+   "sharesEnd": 149471369,
+   "netChange": 6432004,
+   "qoqPct": 4.4967,
+   "yoyPct": 25.3944,
+   "cumulativePct": 161.4759,
+   "grossIssued": 6782585,
+   "retired": 0,
+   "treasuryDelta": 350581,
+   "residual": 0,
+   "withheldShares": 0,
+   "buybackShares": 0,
+   "steps": [
+    {
+     "kind": "issuance",
+     "label": "Gross issuance",
+     "amount": 6782585
+    },
+    {
+     "kind": "treasury",
+     "label": "Treasury shares added",
+     "amount": -350581
+    }
+   ],
+   "reconciles": true,
+   "reconciliationDifference": 0,
+   "issuance": [
+    {
+     "key": "sbc",
+     "label": "Stock-based compensation",
+     "shares": 1442588,
+     "value": null
+    },
+    {
+     "key": "offering",
+     "label": "ATM / public offering",
+     "shares": null,
+     "value": 47731392
+    },
+    {
+     "key": "warrants",
+     "label": "Warrants / options",
+     "shares": null,
+     "value": 210877
+    }
+   ],
+   "quality": "full",
+   "splitSuspect": false,
+   "splitLabel": null,
+   "buybackClass": "equity_comp",
+   "sharesSource": "fq_series",
+   "secSnapshotShares": 149471369,
+   "matchesSecSnapshot": true
+  }
+ ]
+}

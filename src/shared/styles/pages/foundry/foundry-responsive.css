@@ -1,0 +1,150 @@
+/* ---- Opening: a veil until a complete frame is on screen, then a short reveal ---- */
+.foundry-veil { position: absolute; inset: 0; z-index: 8; background: #000; }
+/* As the veil lifts the light comes up and a thin haze clears: about 0.6 s, once, never on later redraws. */
+.foundry-scene::after { content: ""; position: absolute; inset: 0; pointer-events: none; opacity: 0;
+  background: radial-gradient(ellipse 70% 62% at 50% 48%, rgba(196, 206, 192, 0.05), rgba(150, 166, 152, 0.26) 70%, rgba(120, 136, 124, 0.38)); }
+.foundry-page[data-ready] .foundry-scene { animation: foundry-light 640ms cubic-bezier(0.2, 0.7, 0.2, 1) backwards; }
+.foundry-page[data-ready] .foundry-scene::after { animation: foundry-haze 900ms cubic-bezier(0.3, 0.6, 0.3, 1); }
+.foundry-page[data-ready] .foundry-top { animation: foundry-ui-down 420ms 180ms cubic-bezier(0.2, 0.7, 0.2, 1) backwards; }
+.foundry-page[data-ready] .foundry-dock { animation: foundry-ui-up 420ms 240ms cubic-bezier(0.2, 0.7, 0.2, 1) backwards; }
+@keyframes foundry-light { from { filter: brightness(0.74) saturate(0.8) contrast(0.95); } to { filter: none; } }
+@keyframes foundry-haze { from { opacity: 1; } to { opacity: 0; } }
+@keyframes foundry-ui-down { from { opacity: 0; transform: translateY(-5px); } }
+@keyframes foundry-ui-up { from { opacity: 0; transform: translateY(6px); } }
+
+/* ---- Why the hall changed: pinned above it while the commissioning notice is up ---- */
+.foundry-callout {
+  position: absolute; z-index: 2; transform: translate(-50%, -100%); display: flex; flex-direction: column; align-items: center; gap: 2px;
+  max-width: 300px; padding: 7px 12px 8px; text-align: center; pointer-events: none;
+  background: rgba(8, 13, 10, 0.86); border: 1px solid rgba(214, 222, 210, 0.22); box-shadow: 0 10px 28px rgba(0, 0, 0, 0.35);
+}
+.foundry-callout span { font-size: 8.5px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--f-faint); }
+.foundry-callout strong { font-size: 12px; font-weight: 600; letter-spacing: 0.03em; }
+.foundry-callout small { font-size: 9.5px; line-height: 1.45; color: var(--f-dim); }
+
+
+/* The card itself comes from `.foundry-status > *`; this only sets its type. */
+.foundry-construction-note { text-align: left; color: var(--f-ink); }
+.foundry-construction-note:hover { border-color: rgba(220, 230, 215, 0.38); }
+.foundry-construction-note span { font-size: 8.5px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--f-faint); white-space: nowrap; }
+.foundry-construction-note strong { font-size: 13.5px; font-weight: 600; letter-spacing: 0.01em; white-space: nowrap; }
+
+
+/* Below the wide desktop composition, the bottom band owns both surfaces.
+   Intrinsic status width reserves real space; the dock responds to what is left. */
+@container foundry (width < 1600px) {
+  .foundry-bottom { position: absolute; z-index: 4; left: 16px; right: 16px; bottom: var(--dock-bottom); display: flex; align-items: flex-end; gap: 10px; pointer-events: none; }
+  .foundry-bottom .foundry-dock { position: static; flex: 1 1 0; min-width: 0; width: auto; margin: 0; }
+  .foundry-bottom .foundry-status { position: static; order: 2; flex: 0 0 auto; height: 62px; max-width: 40%; }
+  .foundry-bottom .foundry-status > * { min-width: 0; padding-inline: 12px; }
+  .foundry-bottom .foundry-dock.is-minimized { flex: 0 1 auto; width: max-content; margin-left: auto; }
+  .foundry-nav { display: none; }
+}
+
+@container foundry (width < 820px) {
+  .foundry-top { align-items: center; }
+  .foundry-bottom { left: 12px; right: 12px; }
+  .foundry-bottom .foundry-status > * { padding-inline: 9px; }
+  .foundry-construction-note strong { font-size: 12px; }
+}
+
+/* Phone: status sits above either dock size in normal flex flow. */
+@container foundry (width < 700px) {
+  .foundry-bottom { flex-direction: column; align-items: stretch; gap: 6px; }
+  .foundry-bottom .foundry-status { order: 0; flex: none; height: 30px; max-width: 100%; overflow-x: auto; scrollbar-width: thin; }
+  .foundry-bottom .foundry-status > * { flex: 0 0 auto; flex-direction: row; align-items: center; gap: 8px; padding-inline: 10px; white-space: nowrap; }
+  .foundry-bottom .foundry-dock { flex: none; width: 100%; }
+  .foundry-bottom .foundry-dock.is-minimized { align-self: flex-end; max-width: 100%; }
+}
+
+/* Size playback by its actual allocation, including space given to status. */
+@container foundry-dock (width < 780px) {
+  .foundry-controls { padding-inline: 10px; }
+  .foundry-playbar { column-gap: 6px; }
+  .foundry-date { min-width: max-content; }
+  .foundry-date strong { font-size: 14px; }
+  .foundry-transport { gap: 2px; }
+  .foundry-transport button { width: 30px; height: 30px; }
+  .foundry-speed button { padding-inline: 5px; }
+}
+
+@container foundry-dock (width < 780px) {
+  .foundry-controls { height: auto; min-height: var(--dock-h); padding: 8px 10px; }
+  .foundry-playbar { grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); grid-template-areas: "date transport minimize" "timeline timeline speed"; row-gap: 6px; }
+  .foundry-playbar:has(.foundry-dock-status) { grid-template-areas: "date transport minimize" "status status status" "timeline timeline speed"; }
+  .foundry-rule { display: none; }
+  .foundry-transport { grid-area: transport; }
+  .foundry-date { grid-area: date; }
+  .foundry-restart { grid-area: minimize; justify-self: end; margin-right: 28px; }
+  .foundry-minimize { grid-area: minimize; justify-self: end; }
+  .foundry-timeline { grid-area: timeline; }
+  .foundry-speed { grid-area: speed; justify-self: end; }
+  .foundry-dock-status { grid-area: status; min-width: 0; }
+}
+
+/* Very narrow: the single status instance moves inside both playback modes.
+   The scrubber is the last row; its range input retains the full track. */
+@container foundry (width < 480px) {
+  .foundry-top { gap: 4px; }
+  .foundry-top .foundry-tool { width: 28px; }
+  .foundry-top .foundry-route { padding-inline: 4px; gap: 3px; font-size: 9px; letter-spacing: 0; }
+  .foundry-top .foundry-glyph { display: none; }
+  .foundry-bottom .foundry-dock-status .foundry-status { height: auto; min-height: 22px; max-width: 100%; }
+  .foundry-bottom .foundry-dock-status .foundry-status > * { min-width: 0; padding: 0; border: 0; border-radius: 0; background: none; box-shadow: none; backdrop-filter: none; }
+  .foundry-dock-status .foundry-construction-note strong { font-size: 11px; }
+  .foundry-dock-status .foundry-deliveries strong { font-size: 12px; }
+  .foundry-months, .foundry-markers, .foundry-date small:not(.is-forecast) { display: none; }
+  .foundry-timeline { height: 22px; }
+  .foundry-track { top: 4px; }
+  .foundry-forecast-zone { top: 4px; bottom: 4px; }
+  .foundry-bottom .foundry-mini { height: auto; min-height: 62px; display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 2px 8px; padding: 6px 10px; }
+  .foundry-mini .foundry-transport { grid-column: 1; grid-row: 1 / 3; }
+  .foundry-mini > strong { grid-column: 2; grid-row: 1; min-width: 0; font-size: 12px; }
+  .foundry-mini-forecast { grid-column: 2; grid-row: 2; }
+  .foundry-mini-restore { grid-column: 3; grid-row: 1 / 3; }
+  .foundry-mini .foundry-dock-status { grid-column: 1 / -1; grid-row: 3; }
+}
+
+/* Let both strips use their own row on the narrowest panels. */
+@container foundry (width < 340px) {
+  .foundry-top { grid-template-columns: minmax(0, 1fr); }
+  .foundry-top-end { grid-column: 1; grid-row: 2; }
+  .foundry-routes { max-width: 100%; }
+  .foundry-inspector { top: 90px; }
+}
+
+/* Phone (last, so it wins over the wider rules above): two tight rows. Skip/play/skip beside the date with the build stage under it, one
+   speed button and the fold; the scrubber spans the second row. No restart, rules or labels. */
+@container foundry-dock (width < 420px) {
+  .foundry-controls { padding: 7px 8px 5px 6px; }
+  .foundry-playbar, .foundry-playbar:has(.foundry-dock-status) {
+    grid-template-columns: auto minmax(0, 1fr) auto auto;
+    grid-template-areas: "transport date speed minimize" "transport status speed minimize" "timeline timeline timeline timeline";
+    column-gap: 6px; row-gap: 0;
+  }
+  .foundry-transport { gap: 0; }
+  .foundry-transport button { width: 28px; height: 28px; }
+  .foundry-transport .foundry-play { width: 36px !important; height: 36px !important; margin: 0 1px; }
+  .foundry-skip-icon { width: 21px; height: 21px; }
+  .foundry-date { align-self: end; flex-direction: row; align-items: baseline; gap: 6px; min-width: 0; }
+  .foundry-date strong { min-width: 0; font-size: 13.5px; overflow: hidden; text-overflow: ellipsis; }
+  /* With no build stage to show, the date centres on the transport. */
+  .foundry-playbar:not(:has(.foundry-status > *)) .foundry-date { grid-row: 1 / 3; align-self: center; }
+  .foundry-dock-status { align-self: start; overflow: hidden; }
+  .foundry-restart, .foundry-speed { display: none; }
+  .foundry-speed-cycle { display: grid; grid-area: speed; }
+  .foundry-minimize { width: 24px; margin-right: -2px; }
+  .foundry-timeline { margin-top: 5px; }
+  /* The build stage reads as a quiet second line under the date: values only. */
+  .foundry-bottom .foundry-dock-status .foundry-status { display: flex; flex-direction: row; align-items: baseline; gap: 8px; min-height: 0; height: auto; overflow: hidden; }
+  .foundry-dock-status .foundry-status > * { flex: 0 1 auto; display: block; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .foundry-dock-status .foundry-construction-note span, .foundry-dock-status .foundry-deliveries > span, .foundry-dock-status .foundry-deliveries small { display: none; }
+  .foundry-dock-status .foundry-construction-note strong, .foundry-dock-status .foundry-deliveries strong { font-size: 11px; font-weight: 500; letter-spacing: 0.01em; color: var(--f-dim); }
+  .foundry-dock-status .foundry-deliveries p { display: inline; }
+}
+
+/* An expanded rail on a narrow phone can leave less than 300px: play alone keeps the row. */
+@container foundry-dock (width < 300px) {
+  .foundry-transport .foundry-step { display: none; }
+  .foundry-date strong { font-size: 12.5px; }
+}

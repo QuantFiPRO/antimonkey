@@ -1,0 +1,714 @@
+{
+ "schemaVersion": 1,
+ "edition": 2026,
+ "cutoff": "2026-10-14",
+ "window": {
+  "start": "2023-01-01",
+  "end": "2026-10-14"
+ },
+ "unit": "USD per pound",
+ "conversion": "USD per metric ton ÷ 2,204.62262",
+ "source": {
+  "publisher": "QuantFiPRO critical-metals pipeline",
+  "files": {
+   "census": {
+    "path": "scripts/data-pipeline/critical-metals/census-import-unit-values-2024-2026.csv",
+    "sha256": "1ed3a093699e2ff66e2d48f968f0ca2fea6bb19676ce6c94435dbcd09ebbe309"
+   },
+   "mcs": {
+    "path": "scripts/data-pipeline/critical-metals/mcs-recent-seed.json",
+    "sha256": "f573afe9935c81e3129033a344992b6b423ac95bb4ae647d03306ca4c8c5978c"
+   },
+   "observations": {
+    "path": "scripts/data-pipeline/critical-metals/primary-market-observations-2019-2026.json",
+    "sha256": "e733c3745454c7e67cb12ca1f0da4d6c6c15193642ad3e608ec05c041370d595"
+   }
+  }
+ },
+ "methodology": {
+  "summary": "No continuous, single-product antimony spot-price series is available in the sources for 2023–2026. The chart therefore shows each indicator as what it is: annual averages as steps, published monthly assessments and dated price disclosures as separate marks, and a customs proxy as a subordinate line.",
+  "annual": "USGS Mineral Commodity Summaries annual average price, antimony metal minimum 99.65%, CIF; USGS cites Argus Media, Argus Non-Ferrous Markets. The latest year is a USGS estimate. Earlier editions printed 2023 as $5.60e and 2024 as $9.50e; MCS 2026 revised them to $5.49 and $10.24.",
+  "monthly": "Average monthly Argus prices for minimum 99.65% metal, CIF, as republished in USGS MCS 2025 and 2026. The two editions cite different months; they are discrete points, never joined.",
+  "rotterdam": "Dated Rotterdam or \"U.S. & Rotterdam\" metal prices cited in SEC and company documents. Point-in-time disclosures, not an assessment series.",
+  "proxy": "U.S. Census Bureau imports for consumption, HTS 8110.10.0000 (unwrought antimony and powders): monthly customs value divided by reported quantity. Customs value excludes duties, freight and insurance; it is not a spot price. Months under 50 tonnes are marked as thin. No 2023 months were retrieved, and months after the last retrieval are not shown.",
+  "excludedSeries": "Not used: a spliced annual/monthly/proxy line, the presentation's annual bars (no named source), and uncited narrative figures."
+ },
+ "annual": [
+  {
+   "year": 2021,
+   "usdPerLb": 5.31,
+   "estimate": false
+  },
+  {
+   "year": 2022,
+   "usdPerLb": 6.18,
+   "estimate": false
+  },
+  {
+   "year": 2023,
+   "usdPerLb": 5.49,
+   "estimate": false
+  },
+  {
+   "year": 2024,
+   "usdPerLb": 10.24,
+   "estimate": false
+  },
+  {
+   "year": 2025,
+   "usdPerLb": 25,
+   "estimate": true
+  }
+ ],
+ "discrete": [
+  {
+   "date": "2024-07-31",
+   "precision": "month",
+   "usdPerLb": 8.91,
+   "kind": "argus-month",
+   "product": "Antimony metal, minimum 99.65% Sb",
+   "basis": "CIF; Argus Non-Ferrous Markets average monthly price, as published by USGS",
+   "publisher": "USGS Mineral Commodity Summaries 2025",
+   "sourceUrl": "https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-antimony.pdf",
+   "note": null
+  },
+  {
+   "date": "2024-08-31",
+   "precision": "month",
+   "usdPerLb": 9.8,
+   "kind": "argus-month",
+   "product": "Antimony metal, minimum 99.65% Sb",
+   "basis": "CIF; Argus Non-Ferrous Markets average monthly price, as published by USGS",
+   "publisher": "USGS Mineral Commodity Summaries 2026",
+   "sourceUrl": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-antimony.pdf",
+   "note": null
+  },
+  {
+   "date": "2024-11-30",
+   "precision": "month",
+   "usdPerLb": 17.5,
+   "kind": "argus-month",
+   "product": "Antimony metal, minimum 99.65% Sb",
+   "basis": "CIF; Argus Non-Ferrous Markets average monthly price, as published by USGS",
+   "publisher": "USGS Mineral Commodity Summaries 2025",
+   "sourceUrl": "https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-antimony.pdf",
+   "note": null
+  },
+  {
+   "date": "2024-12-31",
+   "precision": "month",
+   "usdPerLb": 18.1,
+   "kind": "argus-month",
+   "product": "Antimony metal, minimum 99.65% Sb",
+   "basis": "CIF; Argus Non-Ferrous Markets average monthly price, as published by USGS",
+   "publisher": "USGS Mineral Commodity Summaries 2026",
+   "sourceUrl": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-antimony.pdf",
+   "note": null
+  },
+  {
+   "date": "2025-02-07",
+   "precision": "day",
+   "usdPerLb": 21,
+   "kind": "rotterdam-point",
+   "product": "Antimony metal",
+   "basis": "Rotterdam, as of the stated date; company-cited price",
+   "publisher": "Perpetua Resources SEC annual report",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1526243/000110465925030812/tm252465d3_ars.pdf",
+   "note": null
+  },
+  {
+   "date": "2025-06-30",
+   "precision": "month",
+   "usdPerLb": 27.5,
+   "kind": "argus-month",
+   "product": "Antimony metal, minimum 99.65% Sb",
+   "basis": "CIF; Argus Non-Ferrous Markets average monthly price, as published by USGS",
+   "publisher": "USGS Mineral Commodity Summaries 2026",
+   "sourceUrl": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-antimony.pdf",
+   "note": null
+  },
+  {
+   "date": "2025-11-30",
+   "precision": "month",
+   "usdPerLb": 20.3,
+   "kind": "argus-month",
+   "product": "Antimony metal, minimum 99.65% Sb",
+   "basis": "CIF; Argus Non-Ferrous Markets average monthly price, as published by USGS",
+   "publisher": "USGS Mineral Commodity Summaries 2026",
+   "sourceUrl": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-antimony.pdf",
+   "note": null
+  },
+  {
+   "date": "2026-05-26",
+   "precision": "day",
+   "usdPerLb": 18.5,
+   "kind": "rotterdam-point",
+   "product": "Antimony metal (presentation: \"includes metal only\")",
+   "basis": "\"U.S. & Rotterdam\" spot price as of May 26, 2026, cited from S&P Global Market Intelligence",
+   "publisher": "United States Antimony investor presentation, August 12, 2026, slide 10",
+   "sourceUrl": "https://usantimony.com/wp-content/uploads/gravity_forms/5-bb2404d2e0871868d6eaff6d8ea5afba/2026/08/UAMY-Investor-Presentation_2026-0812.pdf",
+   "note": "Slide footnote: S&P Global Market Intelligence — Spot Prices as of May 26, 2026. Antimony (Sb): $37,000/ton ($18.50/lb)."
+  }
+ ],
+ "customsProxy": [
+  {
+   "month": "2024-01",
+   "usdPerLb": 5.1083,
+   "customsValueUsd": 6059965,
+   "quantityKg": 538091,
+   "lineItems": 43,
+   "thin": false,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2024/Merch/im_m/IMDB2401.ZIP",
+   "retrieved": "2026-07-18"
+  },
+  {
+   "month": "2024-02",
+   "usdPerLb": 5.1694,
+   "customsValueUsd": 3649397,
+   "quantityKg": 320217,
+   "lineItems": 36,
+   "thin": false,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2024/Merch/im_m/IMDB2402.ZIP",
+   "retrieved": "2026-07-18"
+  },
+  {
+   "month": "2024-03",
+   "usdPerLb": 5.4521,
+   "customsValueUsd": 3343672,
+   "quantityKg": 278181,
+   "lineItems": 35,
+   "thin": false,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2024/Merch/im_m/IMDB2403.ZIP",
+   "retrieved": "2026-07-18"
+  },
+  {
+   "month": "2024-04",
+   "usdPerLb": 5.8494,
+   "customsValueUsd": 4723075,
+   "quantityKg": 366252,
+   "lineItems": 44,
+   "thin": false,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2024/Merch/im_m/IMDB2404.ZIP",
+   "retrieved": "2026-07-18"
+  },
+  {
+   "month": "2024-05",
+   "usdPerLb": 6.1443,
+   "customsValueUsd": 4644217,
+   "quantityKg": 342851,
+   "lineItems": 53,
+   "thin": false,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2024/Merch/im_m/IMDB2405.ZIP",
+   "retrieved": "2026-07-18"
+  },
+  {
+   "month": "2024-06",
+   "usdPerLb": 7.3931,
+   "customsValueUsd": 3110452,
+   "quantityKg": 190838,
+   "lineItems": 35,
+   "thin": false,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2024/Merch/im_m/IMDB2406.ZIP",
+   "retrieved": "2026-07-18"
+  },
+  {
+   "month": "2024-07",
+   "usdPerLb": 6.3381,
+   "customsValueUsd": 4008193,
+   "quantityKg": 286850,
+   "lineItems": 47,
+   "thin": false,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2024/Merch/im_m/IMDB2407.ZIP",
+   "retrieved": "2026-07-18"
+  },
+  {
+   "month": "2024-08",
+   "usdPerLb": 8.3971,
+   "customsValueUsd": 7699791,
+   "quantityKg": 415927,
+   "lineItems": 54,
+   "thin": false,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2024/Merch/im_m/IMDB2408.ZIP",
+   "retrieved": "2026-07-18"
+  },
+  {
+   "month": "2024-09",
+   "usdPerLb": 9.947,
+   "customsValueUsd": 6947337,
+   "quantityKg": 316805,
+   "lineItems": 50,
+   "thin": false,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2024/Merch/im_m/IMDB2409.ZIP",
+   "retrieved": "2026-07-18"
+  },
+  {
+   "month": "2024-10",
+   "usdPerLb": 9.9778,
+   "customsValueUsd": 10767502,
+   "quantityKg": 489490,
+   "lineItems": 46,
+   "thin": false,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2024/Merch/im_m/IMDB2410.ZIP",
+   "retrieved": "2026-07-18"
+  },
+  {
+   "month": "2024-11",
+   "usdPerLb": 9.9424,
+   "customsValueUsd": 17576410,
+   "quantityKg": 801874,
+   "lineItems": 61,
+   "thin": false,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2024/Merch/im_m/IMDB2411.ZIP",
+   "retrieved": "2026-07-18"
+  },
+  {
+   "month": "2024-12",
+   "usdPerLb": 12.6215,
+   "customsValueUsd": 15877812,
+   "quantityKg": 570616,
+   "lineItems": 58,
+   "thin": false,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2024/Merch/im_m/IMDB2412.ZIP",
+   "retrieved": "2026-07-18"
+  },
+  {
+   "month": "2025-01",
+   "usdPerLb": 13.1565,
+   "customsValueUsd": 7703084,
+   "quantityKg": 265576,
+   "lineItems": 31,
+   "thin": false,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2025/Merch/im_m/IMDB2501.ZIP",
+   "retrieved": "2026-07-18"
+  },
+  {
+   "month": "2025-02",
+   "usdPerLb": 16.7107,
+   "customsValueUsd": 12326691,
+   "quantityKg": 334594,
+   "lineItems": 38,
+   "thin": false,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2025/Merch/im_m/IMDB2502.ZIP",
+   "retrieved": "2026-07-18"
+  },
+  {
+   "month": "2025-03",
+   "usdPerLb": 16.6962,
+   "customsValueUsd": 16968796,
+   "quantityKg": 460997,
+   "lineItems": 53,
+   "thin": false,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2025/Merch/im_m/IMDB2503.ZIP",
+   "retrieved": "2026-07-18"
+  },
+  {
+   "month": "2025-04",
+   "usdPerLb": 17.6647,
+   "customsValueUsd": 13254260,
+   "quantityKg": 340342,
+   "lineItems": 49,
+   "thin": false,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2025/Merch/im_m/IMDB2504.ZIP",
+   "retrieved": "2026-07-18"
+  },
+  {
+   "month": "2025-05",
+   "usdPerLb": 20.396,
+   "customsValueUsd": 20975389,
+   "quantityKg": 466477,
+   "lineItems": 50,
+   "thin": false,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2025/Merch/im_m/IMDB2505.ZIP",
+   "retrieved": "2026-07-18"
+  },
+  {
+   "month": "2025-06",
+   "usdPerLb": 20.5921,
+   "customsValueUsd": 8587226,
+   "quantityKg": 189155,
+   "lineItems": 55,
+   "thin": false,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2025/Merch/im_m/IMDB2506.ZIP",
+   "retrieved": "2026-07-18"
+  },
+  {
+   "month": "2025-07",
+   "usdPerLb": 23.3478,
+   "customsValueUsd": 19974359,
+   "quantityKg": 388055,
+   "lineItems": 64,
+   "thin": false,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2025/Merch/im_m/IMDB2507.ZIP",
+   "retrieved": "2026-07-18"
+  },
+  {
+   "month": "2025-08",
+   "usdPerLb": 24.1648,
+   "customsValueUsd": 29471577,
+   "quantityKg": 553205,
+   "lineItems": 64,
+   "thin": false,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2025/Merch/im_m/IMDB2508.ZIP",
+   "retrieved": "2026-07-18"
+  },
+  {
+   "month": "2025-09",
+   "usdPerLb": 23.7556,
+   "customsValueUsd": 10923286,
+   "quantityKg": 208571,
+   "lineItems": 48,
+   "thin": false,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2025/Merch/im_m/IMDB2509.ZIP",
+   "retrieved": "2026-07-18"
+  },
+  {
+   "month": "2025-10",
+   "usdPerLb": 22.5388,
+   "customsValueUsd": 7509392,
+   "quantityKg": 151126,
+   "lineItems": 28,
+   "thin": false,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2025/Merch/im_m/IMDB2510.ZIP",
+   "retrieved": "2026-07-18"
+  },
+  {
+   "month": "2025-11",
+   "usdPerLb": 23.5952,
+   "customsValueUsd": 6240762,
+   "quantityKg": 119972,
+   "lineItems": 15,
+   "thin": false,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2025/Merch/im_m/IMDB2511.ZIP",
+   "retrieved": "2026-07-18"
+  },
+  {
+   "month": "2025-12",
+   "usdPerLb": 19.894,
+   "customsValueUsd": 1548786,
+   "quantityKg": 35313,
+   "lineItems": 49,
+   "thin": true,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2025/Merch/im_m/IMDB2512.ZIP",
+   "retrieved": "2026-07-18"
+  },
+  {
+   "month": "2026-01",
+   "usdPerLb": 17.1119,
+   "customsValueUsd": 1779237,
+   "quantityKg": 47163,
+   "lineItems": 10,
+   "thin": true,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2026/Merch/im_m/IMDB2601.ZIP",
+   "retrieved": "2026-07-18"
+  },
+  {
+   "month": "2026-02",
+   "usdPerLb": 11.7767,
+   "customsValueUsd": 4121562,
+   "quantityKg": 158746,
+   "lineItems": 17,
+   "thin": false,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2026/Merch/im_m/IMDB2602.ZIP",
+   "retrieved": "2026-07-18"
+  },
+  {
+   "month": "2026-03",
+   "usdPerLb": 12.7878,
+   "customsValueUsd": 4479256,
+   "quantityKg": 158882,
+   "lineItems": 21,
+   "thin": false,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2026/Merch/im_m/IMDB2603.ZIP",
+   "retrieved": "2026-07-18"
+  },
+  {
+   "month": "2026-04",
+   "usdPerLb": 11.025,
+   "customsValueUsd": 4260105,
+   "quantityKg": 175270,
+   "lineItems": 16,
+   "thin": false,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2026/Merch/im_m/IMDB2604.ZIP",
+   "retrieved": "2026-07-18"
+  },
+  {
+   "month": "2026-05",
+   "usdPerLb": 11.2159,
+   "customsValueUsd": 4299093,
+   "quantityKg": 173864,
+   "lineItems": 28,
+   "thin": false,
+   "sourceUrl": "https://www.census.gov/trade/downloads/2026/Merch/im_m/IMDB2605.ZIP",
+   "retrieved": "2026-07-18"
+  }
+ ],
+ "excluded": [
+  {
+   "date": "2026-02-05",
+   "usdPerLb": 18.94,
+   "source": "United States Antimony SEC investor presentation",
+   "reason": "The investor-presentation figure stored for February 5, 2026 ($18.94) is the presentation's 2024 column; the dated spot value cannot be confirmed from the filing text. Excluded."
+  }
+ ],
+ "trade": {
+  "importSourcesByForm": {
+   "period": "2021–2024",
+   "source": {
+    "title": "USGS Mineral Commodity Summaries 2026, Antimony",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-antimony.pdf",
+    "publicationDate": "2026-02"
+   },
+   "forms": [
+    {
+     "form": "Ores and concentrates",
+     "hts": "2617.10.0000",
+     "shares": [
+      {
+       "country": "Mexico",
+       "percent": 86
+      },
+      {
+       "country": "Italy",
+       "percent": 9
+      },
+      {
+       "country": "Other",
+       "percent": 5
+      }
+     ]
+    },
+    {
+     "form": "Antimony oxide",
+     "hts": "2825.80.0000",
+     "shares": [
+      {
+       "country": "China",
+       "percent": 66
+      },
+      {
+       "country": "Belgium",
+       "percent": 16
+      },
+      {
+       "country": "Bolivia",
+       "percent": 6
+      },
+      {
+       "country": "France",
+       "percent": 5
+      },
+      {
+       "country": "Other",
+       "percent": 7
+      }
+     ]
+    },
+    {
+     "form": "Unwrought metal and powder",
+     "hts": "8110.10.0000",
+     "shares": [
+      {
+       "country": "China",
+       "percent": 22
+      },
+      {
+       "country": "India",
+       "percent": 22
+      },
+      {
+       "country": "Thailand",
+       "percent": 20
+      },
+      {
+       "country": "Vietnam",
+       "percent": 13
+      },
+      {
+       "country": "Other",
+       "percent": 23
+      }
+     ]
+    }
+   ]
+  },
+  "exportControls": [
+   {
+    "date": "2024-08",
+    "label": "China announces export licensing",
+    "short": "China licensing",
+    "text": "China announced export restrictions on antimony (licensing of ores, metals, oxides and related items).",
+    "source": {
+     "title": "USGS Mineral Commodity Summaries 2026, Antimony",
+     "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-antimony.pdf"
+    }
+   },
+   {
+    "date": "2024-12-03",
+    "label": "Exports to the U.S. banned",
+    "short": "U.S. export ban",
+    "text": "MOFCOM Announcement No. 46 (2024): exports of antimony to the United States not permitted in principle.",
+    "source": {
+     "title": "MOFCOM Announcement No. 46 (2024)",
+     "url": "https://exportcontrol.mofcom.gov.cn/article/zcfg/gnzcfg/zcfggzqd/202412/1072.html"
+    }
+   },
+   {
+    "date": "2025-11-09",
+    "label": "Ban suspended; licences still required",
+    "short": "Ban suspended",
+    "text": "MOFCOM Announcement No. 72 (2025) suspends paragraph 2 of Announcement No. 46 from November 9, 2025 to November 27, 2026. Export licensing remains.",
+    "source": {
+     "title": "MOFCOM Announcement No. 72 (2025)",
+     "url": "https://www.mofcom.gov.cn/zfxxgk/gkml/art/2025/art_43489ca6f2094b70954c25249702b4cc.html"
+    }
+   }
+  ],
+  "monthlyUnwroughtImports": [
+   {
+    "month": "2024-01",
+    "tonnes": 538.1,
+    "thin": false
+   },
+   {
+    "month": "2024-02",
+    "tonnes": 320.2,
+    "thin": false
+   },
+   {
+    "month": "2024-03",
+    "tonnes": 278.2,
+    "thin": false
+   },
+   {
+    "month": "2024-04",
+    "tonnes": 366.3,
+    "thin": false
+   },
+   {
+    "month": "2024-05",
+    "tonnes": 342.9,
+    "thin": false
+   },
+   {
+    "month": "2024-06",
+    "tonnes": 190.8,
+    "thin": false
+   },
+   {
+    "month": "2024-07",
+    "tonnes": 286.9,
+    "thin": false
+   },
+   {
+    "month": "2024-08",
+    "tonnes": 415.9,
+    "thin": false
+   },
+   {
+    "month": "2024-09",
+    "tonnes": 316.8,
+    "thin": false
+   },
+   {
+    "month": "2024-10",
+    "tonnes": 489.5,
+    "thin": false
+   },
+   {
+    "month": "2024-11",
+    "tonnes": 801.9,
+    "thin": false
+   },
+   {
+    "month": "2024-12",
+    "tonnes": 570.6,
+    "thin": false
+   },
+   {
+    "month": "2025-01",
+    "tonnes": 265.6,
+    "thin": false
+   },
+   {
+    "month": "2025-02",
+    "tonnes": 334.6,
+    "thin": false
+   },
+   {
+    "month": "2025-03",
+    "tonnes": 461,
+    "thin": false
+   },
+   {
+    "month": "2025-04",
+    "tonnes": 340.3,
+    "thin": false
+   },
+   {
+    "month": "2025-05",
+    "tonnes": 466.5,
+    "thin": false
+   },
+   {
+    "month": "2025-06",
+    "tonnes": 189.2,
+    "thin": false
+   },
+   {
+    "month": "2025-07",
+    "tonnes": 388.1,
+    "thin": false
+   },
+   {
+    "month": "2025-08",
+    "tonnes": 553.2,
+    "thin": false
+   },
+   {
+    "month": "2025-09",
+    "tonnes": 208.6,
+    "thin": false
+   },
+   {
+    "month": "2025-10",
+    "tonnes": 151.1,
+    "thin": false
+   },
+   {
+    "month": "2025-11",
+    "tonnes": 120,
+    "thin": false
+   },
+   {
+    "month": "2025-12",
+    "tonnes": 35.3,
+    "thin": true
+   },
+   {
+    "month": "2026-01",
+    "tonnes": 47.2,
+    "thin": true
+   },
+   {
+    "month": "2026-02",
+    "tonnes": 158.7,
+    "thin": false
+   },
+   {
+    "month": "2026-03",
+    "tonnes": 158.9,
+    "thin": false
+   },
+   {
+    "month": "2026-04",
+    "tonnes": 175.3,
+    "thin": false
+   },
+   {
+    "month": "2026-05",
+    "tonnes": 173.9,
+    "thin": false
+   }
+  ]
+ }
+}

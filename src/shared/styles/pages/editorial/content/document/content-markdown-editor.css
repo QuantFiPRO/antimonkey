@@ -1,0 +1,216 @@
+/* ─── Markdown editor ───────────────────────────────────────── */
+
+.content-md-editor {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-height: 0;
+  min-width: 0;
+  overflow: hidden;
+}
+
+.content-md-editor-fill {
+  flex: 1 1 0;
+}
+
+.content-md-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 2px;
+}
+
+/* Formatting actions: quiet glyph buttons that take a wash on hover. */
+.content-md-tool {
+  min-width: var(--ctl-h);
+  height: var(--ctl-h);
+  padding: 0 6px;
+  border: 1px solid transparent;
+  border-radius: 0;
+  background: transparent;
+  color: var(--text-tertiary);
+  font-family: inherit;
+  font-size: var(--fs-dense);
+  font-weight: 600;
+  line-height: 1;
+  cursor: pointer;
+  transition: border-color 0.12s ease, color 0.12s ease, background-color 0.12s ease;
+}
+
+.content-md-tool:hover:not(:disabled) {
+  color: var(--text-primary);
+  background: var(--wash-hover);
+}
+
+.content-md-tool:disabled {
+  opacity: 0.35;
+  cursor: default;
+}
+
+/* Edit / Preview is a mode rather than a formatting action: it keeps a hairline, and
+   while previewing it holds the neutral selected wash. */
+.content-md-preview-toggle {
+  margin-left: 4px;
+  border-color: var(--line);
+  color: var(--text-secondary);
+}
+
+.content-md-preview-toggle:hover:not(:disabled) {
+  border-color: var(--line-strong);
+}
+
+.content-md-tool.content-md-preview-toggle.active {
+  border-color: var(--line-strong);
+  background: var(--wash-selected);
+  color: var(--text-primary);
+}
+
+.content-md-trailing {
+  margin-left: auto;
+  color: var(--text-muted);
+  font-size: var(--fs-meta);
+  font-variant-numeric: tabular-nums;
+}
+
+.content-md-preview {
+  min-height: 110px;
+  flex: 1;
+  overflow-y: auto;
+  border: 1px solid var(--border-color);
+  border-radius: 0;
+  background: rgba(0, 0, 0, 0.2);
+}
+
+/* the rendered preview starts where the typed text sat, so flipping Edit / Preview
+   does not shift the note */
+.content-md-preview > .content-markdown {
+  padding: 8px 10px;
+  font-size: var(--fs-title);
+  line-height: 1.55;
+}
+
+.content-md-editor-fill .content-modal-textarea {
+  height: 100%;
+  min-height: 120px;
+}
+
+.content-editor-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  flex-shrink: 0;
+}
+
+.content-public-toggle {
+  align-self: flex-start;
+  color: var(--text-secondary);
+}
+
+.content-md-image {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 0.4em 0;
+}
+
+
+/* MDXEditor toolbar uses Radix variables. Pin them to the app's dark tokens
+   so the bar is not a light island on the note dialog. */
+.content-mdx.dark-theme {
+  --basePageBg: #111111;
+  --baseBase: #0a0a0a;
+  --baseBgSubtle: #111111;
+  --baseBg: #161616;
+  --baseBgHover: #1e1e1e;
+  --baseBgActive: #222222;
+  --baseLine: #1e1e1e;
+  --baseBorder: #2a2a2a;
+  --baseBorderHover: #444444;
+  --baseSolid: #3a3a3a;
+  --baseSolidHover: #4a4a4a;
+  --baseText: #9a9a9a;
+  --baseTextContrast: #e8e8e8;
+  --accentBase: #1a0505;
+  --accentBgSubtle: #2a0a0a;
+  --accentBg: #3a1010;
+  --accentBgHover: #4a1414;
+  --accentBgActive: #5a1818;
+  --accentLine: #6a1c1c;
+  --accentBorder: #c80000;
+  --accentBorderHover: #a00000;
+  --accentSolid: #c80000;
+  --accentSolidHover: #a00000;
+  --accentText: #ffb4b4;
+  --accentTextContrast: #fff5f5;
+  border: 1px solid var(--border-color);
+  border-radius: 0;
+  background: var(--bg-input);
+  color: var(--text-primary);
+  font-family: inherit;
+}
+
+.mdxeditor.content-mdx {
+  flex: 1 1 auto;
+  min-width: 0;
+  min-height: 0;
+  overflow: hidden;
+}
+
+.content-mdx .mdxeditor-toolbar {
+  border-radius: 0;
+  background: #111111;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.content-mdx-body {
+  min-width: 0;
+  overflow-wrap: break-word;
+  font-size: var(--fs-body);
+  line-height: 1.65;
+}
+
+.content-mdx-body img,
+.content-mdx-body table,
+.content-mdx-body pre {
+  max-width: 100%;
+}
+
+.content-mdx-body img {
+  height: auto;
+}
+
+.content-mdx-body pre {
+  overflow-x: auto;
+}
+
+.mdxeditor-popup-container {
+  --basePageBg: #111111;
+  --baseBase: #0f0f0f;
+  --baseBg: #161616;
+  --baseBgSubtle: #111111;
+  --baseText: #c7c7c7;
+  --baseTextContrast: #e8e8e8;
+  --baseBorder: #2a2a2a;
+  --accentSolid: #c80000;
+  --accentText: #ffb4b4;
+}
+
+/* Editor overlays are portalled to body, above the note dialog's 1000 layer. */
+.mdxeditor-popup-container.content-mdx {
+  position: relative;
+  z-index: 1100;
+  min-height: 0;
+  border: 0;
+  background: transparent;
+}
+.mdxeditor-select-content {
+  border: 1px solid #333;
+  border-radius: 0;
+  color: #e8e8e8;
+  background: #111;
+}
+.content-mdx [data-toolbar-item][role="combobox"] {
+  color: #c7c7c7;
+  border-radius: 0;
+}

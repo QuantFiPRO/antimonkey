@@ -1,0 +1,61 @@
+{
+  "source": "Yahoo Finance daily chart snapshot, src/shared/data/market/uamyChartSeed.json",
+  "method": "Last available session close on or before quarter end. No UAMY split in this window; period-end share count is paired with this close.",
+  "closes": [
+    {
+      "periodEnd": "2023-12-31",
+      "session": "2023-12-29",
+      "close": 0.25
+    },
+    {
+      "periodEnd": "2024-03-31",
+      "session": "2024-03-28",
+      "close": 0.25
+    },
+    {
+      "periodEnd": "2024-06-30",
+      "session": "2024-06-28",
+      "close": 0.34
+    },
+    {
+      "periodEnd": "2024-09-30",
+      "session": "2024-09-30",
+      "close": 0.76
+    },
+    {
+      "periodEnd": "2024-12-31",
+      "session": "2024-12-31",
+      "close": 1.77
+    },
+    {
+      "periodEnd": "2025-03-31",
+      "session": "2025-03-31",
+      "close": 2.2
+    },
+    {
+      "periodEnd": "2025-06-30",
+      "session": "2025-06-30",
+      "close": 2.18
+    },
+    {
+      "periodEnd": "2025-09-30",
+      "session": "2025-09-30",
+      "close": 6.2
+    },
+    {
+      "periodEnd": "2025-12-31",
+      "session": "2025-12-31",
+      "close": 5.02
+    },
+    {
+      "periodEnd": "2026-03-31",
+      "session": "2026-03-31",
+      "close": 8.73
+    },
+    {
+      "periodEnd": "2026-06-30",
+      "session": "2026-06-30",
+      "close": 7.26
+    }
+  ]
+}

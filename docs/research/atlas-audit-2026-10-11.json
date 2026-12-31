@@ -1,0 +1,1761 @@
+{
+  "checked": "2026-10-11",
+  "baselineCommit": "b9e6109",
+  "supersedes": "Nothing: the 2026-10-05 and 2026-10-10 audits remain historical artifacts. Layers changed here are checked against this file instead.",
+  "scope": "Every default (strategic) node reviewed for antimony relevance: mining, processing, smelting/refining, documented development projects and strategic supply. Feed-compatibility classifications revised only where a disclosed route or statement supports them.",
+  "reviewedDefaultNodes": 78,
+  "siteCount": 4044,
+  "defaultSiteCount": 76,
+  "adjacentSiteCount": 13,
+  "archiveSiteCount": 3955,
+  "deleted": [],
+  "movedOutOfDefault": [
+    {
+      "id": "grant-mine",
+      "from": "strategic",
+      "to": "adjacent",
+      "reason": "Gold-primary project; the record states no Sb-specific drilling and only district-level antimony context."
+    },
+    {
+      "id": "red-mountain",
+      "from": "strategic",
+      "to": "adjacent",
+      "reason": "Zinc-silver VMS project; antimony is a trace by-product (peak 0.623% Sb in selected intervals) with no antimony development plan."
+    }
+  ],
+  "revisedNodes": [
+    "grant-mine",
+    "red-mountain",
+    "thompson-falls",
+    "madero",
+    "radersburg-mill",
+    "antimony-jv",
+    "american-antimony-project"
+  ],
+  "links": {
+    "revised": [
+      "radersburg-mill>thompson-falls",
+      "radersburg-mill>madero",
+      "bolivia-hydromet>thompson-falls",
+      "galena>teck-trail"
+    ],
+    "chemistryAfter": {
+      "radersburg-mill>thompson-falls": {
+        "material": "concentrate",
+        "compatibility": "direct-smelter",
+        "compatibilityFor": [
+          "thompson-falls"
+        ],
+        "arsenic": {
+          "level": "unknown"
+        },
+        "lead": {
+          "level": "unknown"
+        },
+        "iron": {
+          "level": "unknown"
+        },
+        "source": "uamy-august-slide-6",
+        "asOf": "2026-08-12",
+        "note": "Flotation concentrate (the slide prints \"-60% Sb\"; on Apr 1 management said the furnaces need \"about 60%\") is the smelters' stage in UAMY's route. No concentrate assays disclosed."
+      },
+      "radersburg-mill>madero": {
+        "material": "concentrate",
+        "compatibility": "direct-smelter",
+        "compatibilityFor": [
+          "madero"
+        ],
+        "arsenic": {
+          "level": "unknown"
+        },
+        "lead": {
+          "level": "unknown"
+        },
+        "iron": {
+          "level": "unknown"
+        },
+        "source": "uamy-august-slide-6",
+        "asOf": "2026-08-12",
+        "note": "Same disclosed route as Thompson Falls; volume split not stated. No concentrate assays disclosed."
+      },
+      "bolivia-hydromet>thompson-falls": {
+        "material": "metal-flake",
+        "compatibility": "direct-smelter",
+        "compatibilityFor": [
+          "thompson-falls"
+        ],
+        "arsenic": {
+          "level": "unknown"
+        },
+        "lead": {
+          "level": "unknown"
+        },
+        "iron": {
+          "level": "unknown"
+        },
+        "source": "uamy-q3-update-2026",
+        "asOf": "2026-09-30",
+        "note": "Flake landed at the smelter without a flotation step; about 99% purity per the company. No impurity assays disclosed."
+      },
+      "galena>teck-trail": {
+        "material": "concentrate",
+        "compatibility": "direct-smelter",
+        "compatibilityFor": [
+          "teck-trail"
+        ],
+        "lead": {
+          "level": "unknown"
+        },
+        "arsenic": {
+          "level": "unknown"
+        },
+        "source": "usas-offtake-2025",
+        "asOf": "2026-05-14",
+        "note": "Offtake covers treatment of up to 100% of Galena concentrates at Trail, a polymetallic smelter. Not evidence that this concentrate suits a primary stibnite smelter."
+      }
+    }
+  },
+  "statedSpecs": {
+    "thompson-falls": [
+      {
+        "text": ">10% Sb · <0.2% Pb, As, S",
+        "basis": "Raw antimony ore entering UAMY's traditional three-stage route (mining, flotation, smelting); elemental Sb, not stibnite content",
+        "statedBy": "UAMY management",
+        "source": "uamy-august-slide-6",
+        "asOf": "2026-08-12",
+        "note": "UAMY's own process specification, printed with \"limited acceptable feedstock\". Not an industry threshold or an assay of any supplier: ore below it is not worthless and may suit other plants or the planned hydromet route."
+      },
+      {
+        "text": "At least 10% stibnite · no more than 0.2% of deleterious elements",
+        "basis": "Spoken floor for ore UAMY can accept today; lead, arsenic and sulfur named as examples, with no per-element limits",
+        "statedBy": "Jonathan Miller, UAMY",
+        "source": "uamy-lytham-industrials-2026",
+        "asOf": "2026-04-01",
+        "note": "Stibnite content and elemental Sb grade are different measures (pure stibnite is about 72% Sb); this and the deck's >10% Sb are kept as stated, not reconciled. Machine transcript, not checked against the audio."
+      }
+    ],
+    "madero": [
+      {
+        "text": ">10% Sb · <0.2% Pb, As, S",
+        "basis": "Raw antimony ore entering UAMY's traditional three-stage route (mining, flotation, smelting); elemental Sb, not stibnite content",
+        "statedBy": "UAMY management",
+        "source": "uamy-august-slide-6",
+        "asOf": "2026-08-12",
+        "note": "UAMY's own process specification, printed with \"limited acceptable feedstock\". Not an industry threshold or an assay of any supplier: ore below it is not worthless and may suit other plants or the planned hydromet route."
+      },
+      {
+        "text": "At least 10% stibnite · no more than 0.2% of deleterious elements",
+        "basis": "Spoken floor for ore UAMY can accept today; lead, arsenic and sulfur named as examples, with no per-element limits",
+        "statedBy": "Jonathan Miller, UAMY",
+        "source": "uamy-lytham-industrials-2026",
+        "asOf": "2026-04-01",
+        "note": "Stibnite content and elemental Sb grade are different measures (pure stibnite is about 72% Sb); this and the deck's >10% Sb are kept as stated, not reconciled. Machine transcript, not checked against the audio."
+      }
+    ],
+    "radersburg-mill": [
+      {
+        "text": ">10% Sb · <0.2% Pb, As, S",
+        "basis": "Raw antimony ore entering UAMY's traditional three-stage route (mining, flotation, smelting); elemental Sb, not stibnite content",
+        "statedBy": "UAMY management",
+        "source": "uamy-august-slide-6",
+        "asOf": "2026-08-12",
+        "note": "UAMY's own process specification, printed with \"limited acceptable feedstock\". Not an industry threshold or an assay of any supplier: ore below it is not worthless and may suit other plants or the planned hydromet route."
+      },
+      {
+        "text": "At least 10% stibnite · no more than 0.2% of deleterious elements",
+        "basis": "Spoken floor for ore UAMY can accept today; lead, arsenic and sulfur named as examples, with no per-element limits",
+        "statedBy": "Jonathan Miller, UAMY",
+        "source": "uamy-lytham-industrials-2026",
+        "asOf": "2026-04-01",
+        "note": "Stibnite content and elemental Sb grade are different measures (pure stibnite is about 72% Sb); this and the deck's >10% Sb are kept as stated, not reconciled. Machine transcript, not checked against the audio."
+      }
+    ],
+    "antimony-jv": [
+      {
+        "text": "Wider range of antimony-bearing material · design claim",
+        "basis": "Planned hydromet route, said to include most domestic and global material that misses the traditional spec",
+        "statedBy": "UAMY management",
+        "source": "uamy-august-slide-6",
+        "asOf": "2026-08-12",
+        "note": "Proposed benefit of an unbuilt plant, not demonstrated acceptance of any named feed."
+      },
+      {
+        "text": "Material under 10% stibnite · stated intent",
+        "basis": "Planned hydromet route; said to take subpar material and concentrate it",
+        "statedBy": "Jonathan Miller, UAMY",
+        "source": "uamy-lytham-industrials-2026",
+        "asOf": "2026-04-01",
+        "note": "Intent for an unbuilt plant, not demonstrated performance."
+      }
+    ]
+  },
+  "rules": [
+    "UAMY's stated limits (>10% Sb and <0.2% Pb, As, S on the Aug 12, 2026 deck; at least 10% stibnite and no more than 0.2% of deleterious elements, spoken Apr 1, 2026) are company process specifications for UAMY's own conventional route. They are not industry thresholds and are never applied to any deposit.",
+    "Stibnite content and elemental Sb grade are different measures; the two statements are stored as stated and not reconciled.",
+    "No node is reclassified, hidden or marked incompatible because its grade is below 10%.",
+    "An unmeasured impurity reads 'not measured'; a value measured in nearby geology reads as context, not as the feed's chemistry.",
+    "No capacity figure was changed or combined."
+  ],
+  "nodes": [
+    {
+      "id": "thompson-falls",
+      "name": "Thompson Falls Smelter",
+      "operator": "United States Antimony Corp.",
+      "country": "US",
+      "kind": "smelter",
+      "relevance": "smelting/refining",
+      "strategicSupply": true,
+      "operatingState": "ramp-up",
+      "status": "Operating / expansion ramp-up",
+      "antimonyEvidence": {
+        "basis": "not-applicable",
+        "text": "N/A · facility",
+        "amountBasis": "not-applicable"
+      },
+      "layerBefore": "strategic",
+      "layerAfter": "strategic",
+      "action": "KEEP",
+      "rationale": "Antimony role and evidence match its classification."
+    },
+    {
+      "id": "stibnite-hill",
+      "name": "Stibnite Hill",
+      "operator": "United States Antimony Corp.",
+      "country": "US",
+      "kind": "mine",
+      "relevance": "mining",
+      "strategicSupply": false,
+      "operatingState": "operating",
+      "status": "Active seasonal mining",
+      "antimonyEvidence": {
+        "basis": "shipment",
+        "text": "≈10% Sb · hauled ore",
+        "amountBasis": "not-reported"
+      },
+      "layerBefore": "strategic",
+      "layerAfter": "strategic",
+      "action": "KEEP",
+      "rationale": "Antimony role and evidence match its classification."
+    },
+    {
+      "id": "madero",
+      "name": "Madero Smelter",
+      "operator": "United States Antimony Corp.",
+      "country": "MX",
+      "kind": "smelter",
+      "relevance": "smelting/refining",
+      "strategicSupply": true,
+      "operatingState": "operating",
+      "status": "Operating",
+      "antimonyEvidence": {
+        "basis": "not-applicable",
+        "text": "N/A · facility",
+        "amountBasis": "not-applicable"
+      },
+      "layerBefore": "strategic",
+      "layerAfter": "strategic",
+      "action": "KEEP",
+      "rationale": "Antimony role and evidence match its classification."
+    },
+    {
+      "id": "stibnite-creek",
+      "name": "Stibnite Creek Claims",
+      "operator": "United States Antimony Corp.",
+      "country": "US",
+      "kind": "project",
+      "relevance": "exploration project",
+      "strategicSupply": false,
+      "operatingState": "exploration",
+      "status": "Claims",
+      "antimonyEvidence": {
+        "basis": "not-reported",
+        "text": "Grade not reported",
+        "amountBasis": "not-reported"
+      },
+      "layerBefore": "strategic",
+      "layerAfter": "strategic",
+      "action": "KEEP-SPECULATIVE",
+      "rationale": "Antimony-targeted exploration ground with no verified Sb figure; its status already reads exploration and it draws at the smallest project size."
+    },
+    {
+      "id": "galena",
+      "name": "Galena Complex",
+      "operator": "Americas Gold & Silver",
+      "country": "US",
+      "kind": "mine",
+      "relevance": "mining",
+      "strategicSupply": false,
+      "operatingState": "operating",
+      "status": "Operating / payable antimony byproduct",
+      "antimonyEvidence": {
+        "basis": "not-reported",
+        "text": "Grade not reported",
+        "amountBasis": "not-reported"
+      },
+      "layerBefore": "strategic",
+      "layerAfter": "strategic",
+      "action": "KEEP",
+      "rationale": "Antimony role and evidence match its classification."
+    },
+    {
+      "id": "stibnite-gold",
+      "name": "Stibnite Gold Project",
+      "operator": "Perpetua Resources",
+      "country": "US",
+      "kind": "project",
+      "relevance": "development project",
+      "strategicSupply": false,
+      "operatingState": "construction",
+      "status": "Construction / early works",
+      "antimonyEvidence": {
+        "basis": "reserve",
+        "text": "0.06% Sb · reserve",
+        "amountBasis": "reserve"
+      },
+      "layerBefore": "strategic",
+      "layerAfter": "strategic",
+      "action": "KEEP",
+      "rationale": "Antimony role and evidence match its classification."
+    },
+    {
+      "id": "limo-butte",
+      "name": "Limo Butte",
+      "operator": "NevGold",
+      "country": "US",
+      "kind": "project",
+      "relevance": "development project",
+      "strategicSupply": false,
+      "operatingState": "exploration",
+      "status": "Explorer",
+      "antimonyEvidence": {
+        "basis": "resource",
+        "text": "0.21% M&I · 0.09% Inferred",
+        "amountBasis": "resource"
+      },
+      "layerBefore": "strategic",
+      "layerAfter": "strategic",
+      "action": "KEEP",
+      "rationale": "Antimony role and evidence match its classification."
+    },
+    {
+      "id": "antimony-canyon",
+      "name": "Antimony Canyon",
+      "operator": "American Tungsten & Antimony (formerly Trigg Minerals)",
+      "country": "US",
+      "kind": "project",
+      "relevance": "exploration project",
+      "strategicSupply": false,
+      "operatingState": "exploration",
+      "status": "Explorer",
+      "antimonyEvidence": {
+        "basis": "sample",
+        "text": "33.2% Sb · selected samples",
+        "amountBasis": "not-reported"
+      },
+      "layerBefore": "strategic",
+      "layerAfter": "strategic",
+      "action": "KEEP",
+      "rationale": "Antimony role and evidence match its classification."
+    },
+    {
+      "id": "central-idaho",
+      "name": "Central Idaho Antimony",
+      "operator": "American Tungsten & Antimony (formerly Trigg Minerals)",
+      "country": "US",
+      "kind": "project",
+      "relevance": "exploration project",
+      "strategicSupply": false,
+      "operatingState": "exploration",
+      "status": "Explorer",
+      "antimonyEvidence": {
+        "basis": "not-reported",
+        "text": "Grade not reported",
+        "amountBasis": "not-reported"
+      },
+      "layerBefore": "strategic",
+      "layerAfter": "strategic",
+      "action": "KEEP-SPECULATIVE",
+      "rationale": "Antimony-targeted exploration ground with no verified Sb figure; its status already reads exploration and it draws at the smallest project size."
+    },
+    {
+      "id": "silver-dollar",
+      "name": "Silver Dollar Mine",
+      "operator": "Red Mountain Mining",
+      "country": "US",
+      "kind": "project",
+      "relevance": "exploration project",
+      "strategicSupply": false,
+      "operatingState": "exploration",
+      "status": "Explorer",
+      "antimonyEvidence": {
+        "basis": "historic-grade",
+        "text": "17.7% Sb · historic mined ore",
+        "amountBasis": "not-reported"
+      },
+      "layerBefore": "strategic",
+      "layerAfter": "strategic",
+      "action": "KEEP",
+      "rationale": "Antimony role and evidence match its classification."
+    },
+    {
+      "id": "horse-heaven",
+      "name": "Horse Heaven Project",
+      "operator": "Resolution Minerals",
+      "country": "US",
+      "kind": "project",
+      "relevance": "exploration project",
+      "strategicSupply": false,
+      "operatingState": "exploration",
+      "status": "Exploration / metallurgy and drilling",
+      "antimonyEvidence": {
+        "basis": "sample",
+        "text": "48.7% Sb · grab sample 732005",
+        "amountBasis": "not-reported"
+      },
+      "layerBefore": "strategic",
+      "layerAfter": "strategic",
+      "action": "KEEP",
+      "rationale": "Antimony role and evidence match its classification."
+    },
+    {
+      "id": "treasure-creek",
+      "name": "Treasure Creek / NW Array",
+      "operator": "Felix Gold",
+      "country": "US",
+      "kind": "project",
+      "relevance": "exploration project",
+      "strategicSupply": false,
+      "operatingState": "exploration",
+      "status": "Bulk-sample extraction under permit · mine permit pending",
+      "antimonyEvidence": {
+        "basis": "intercept",
+        "text": "50.26% Sb over 3 m · trench",
+        "amountBasis": "not-reported"
+      },
+      "layerBefore": "strategic",
+      "layerAfter": "strategic",
+      "action": "KEEP",
+      "rationale": "Antimony role and evidence match its classification."
+    },
+    {
+      "id": "grant-mine",
+      "name": "Grant Mine",
+      "operator": "Felix Gold",
+      "country": "US",
+      "kind": "project",
+      "relevance": "exploration project",
+      "strategicSupply": false,
+      "operatingState": "exploration",
+      "status": "Explorer",
+      "antimonyEvidence": {
+        "basis": "not-reported",
+        "text": "Grade not reported",
+        "amountBasis": "not-reported"
+      },
+      "layerBefore": "strategic",
+      "layerAfter": "adjacent",
+      "action": "RECLASSIFY",
+      "rationale": "Gold-primary project; the record states no Sb-specific drilling and only district-level antimony context."
+    },
+    {
+      "id": "estelle",
+      "name": "Estelle Gold & Antimony",
+      "operator": "Nova Minerals Corp.",
+      "country": "US",
+      "kind": "project",
+      "relevance": "exploration project",
+      "strategicSupply": false,
+      "operatingState": "exploration",
+      "status": "Exploration / antimony chain development",
+      "antimonyEvidence": {
+        "basis": "sample",
+        "text": "Up to 56.7% Sb · rock samples",
+        "amountBasis": "not-reported"
+      },
+      "layerBefore": "strategic",
+      "layerAfter": "strategic",
+      "action": "KEEP",
+      "rationale": "Antimony role and evidence match its classification."
+    },
+    {
+      "id": "red-mountain",
+      "name": "Red Mountain VMS-SEDEX",
+      "operator": "Silver47 Exploration",
+      "country": "US",
+      "kind": "project",
+      "relevance": "exploration project",
+      "strategicSupply": false,
+      "operatingState": "exploration",
+      "status": "Exploration / 2026 drilling",
+      "antimonyEvidence": {
+        "basis": "sample",
+        "text": "Up to 0.623% Sb · selected samples",
+        "amountBasis": "not-reported"
+      },
+      "layerBefore": "strategic",
+      "layerAfter": "adjacent",
+      "action": "RECLASSIFY",
+      "rationale": "Zinc-silver VMS project; antimony is a trace by-product (peak 0.623% Sb in selected intervals) with no antimony development plan."
+    },
+    {
+      "id": "maxus",
+      "name": "Alturas Antimony Project",
+      "operator": "Maxus Mining",
+      "country": "CA",
+      "kind": "project",
+      "relevance": "exploration project",
+      "strategicSupply": false,
+      "operatingState": "exploration",
+      "status": "Exploration",
+      "antimonyEvidence": {
+        "basis": "sample",
+        "text": "Up to 69.98% Sb · selected sample",
+        "amountBasis": "not-reported"
+      },
+      "layerBefore": "strategic",
+      "layerAfter": "strategic",
+      "action": "KEEP",
+      "rationale": "Antimony role and evidence match its classification."
+    },
+    {
+      "id": "antimony-resources",
+      "name": "Bald Hill Antimony Project",
+      "operator": "Antimony Resources",
+      "country": "CA",
+      "kind": "project",
+      "relevance": "exploration project",
+      "strategicSupply": false,
+      "operatingState": "exploration",
+      "status": "Exploration",
+      "antimonyEvidence": {
+        "basis": "exploration-target",
+        "text": "3–4% Sb · conceptual target",
+        "amountBasis": "exploration-target"
+      },
+      "layerBefore": "strategic",
+      "layerAfter": "strategic",
+      "action": "KEEP",
+      "rationale": "Antimony role and evidence match its classification."
+    },
+    {
+      "id": "churchill",
+      "name": "Black Raven / Frost Cove",
+      "operator": "Churchill Resources",
+      "country": "CA",
+      "kind": "project",
+      "relevance": "exploration project",
+      "strategicSupply": false,
+      "operatingState": "exploration",
+      "status": "Exploration",
+      "antimonyEvidence": {
+        "basis": "sample",
+        "text": "35.1% Sb · selected sample",
+        "amountBasis": "not-reported"
+      },
+      "layerBefore": "strategic",
+      "layerAfter": "strategic",
+      "action": "KEEP",
+      "rationale": "Antimony role and evidence match its classification."
+    },
+    {
+      "id": "new-age-metals",
+      "name": "Antimony Ridge / Golden Grit",
+      "operator": "New Age Metals",
+      "country": "CA",
+      "kind": "project",
+      "relevance": "exploration project",
+      "strategicSupply": false,
+      "operatingState": "exploration",
+      "status": "Exploration",
+      "antimonyEvidence": {
+        "basis": "sample",
+        "text": "51.9% Sb · float sample 445127",
+        "amountBasis": "not-reported"
+      },
+      "layerBefore": "strategic",
+      "layerAfter": "strategic",
+      "action": "KEEP",
+      "rationale": "Antimony role and evidence match its classification."
+    },
+    {
+      "id": "west-gore",
+      "name": "West Gore Antimony Project",
+      "operator": "Military Metals Corp.",
+      "country": "CA",
+      "kind": "project",
+      "relevance": "exploration project",
+      "strategicSupply": false,
+      "operatingState": "exploration",
+      "status": "Exploration",
+      "antimonyEvidence": {
+        "basis": "historic-grade",
+        "text": "46% Sb · historic concentrate",
+        "amountBasis": "not-reported"
+      },
+      "layerBefore": "strategic",
+      "layerAfter": "strategic",
+      "action": "KEEP",
+      "rationale": "Antimony role and evidence match its classification."
+    },
+    {
+      "id": "hillgrove",
+      "name": "Hillgrove",
+      "operator": "Larvotto Resources Limited",
+      "country": "AU",
+      "kind": "mine",
+      "relevance": "mining",
+      "strategicSupply": true,
+      "operatingState": "ramp-up",
+      "status": "Operating / concentrate ramp-up",
+      "antimonyEvidence": {
+        "basis": "resource",
+        "text": "1.1% Sb · total resource",
+        "amountBasis": "resource"
+      },
+      "layerBefore": "strategic",
+      "layerAfter": "strategic",
+      "action": "KEEP",
+      "rationale": "Antimony role and evidence match its classification."
+    },
+    {
+      "id": "wild-cattle-creek",
+      "name": "Wild Cattle Creek",
+      "operator": "American Tungsten & Antimony (formerly Trigg Minerals)",
+      "country": "AU",
+      "kind": "project",
+      "relevance": "development project",
+      "strategicSupply": false,
+      "operatingState": "exploration",
+      "status": "Developer",
+      "antimonyEvidence": {
+        "basis": "resource",
+        "text": "1.97% Sb",
+        "amountBasis": "resource"
+      },
+      "layerBefore": "strategic",
+      "layerAfter": "strategic",
+      "action": "KEEP",
+      "rationale": "Antimony role and evidence match its classification."
+    },
+    {
+      "id": "bukkulla",
+      "name": "Bukkulla",
+      "operator": "American Tungsten & Antimony (formerly Trigg Minerals)",
+      "country": "AU",
+      "kind": "project",
+      "relevance": "exploration project",
+      "strategicSupply": false,
+      "operatingState": "exploration",
+      "status": "Exploration",
+      "antimonyEvidence": {
+        "basis": "sample",
+        "text": "22.9% Sb · historic dump sample",
+        "amountBasis": "not-reported"
+      },
+      "layerBefore": "strategic",
+      "layerAfter": "strategic",
+      "action": "KEEP",
+      "rationale": "Antimony role and evidence match its classification."
+    },
+    {
+      "id": "bolivia-hydromet",
+      "name": "Bolivia Hydromet Facility",
+      "operator": "United States Antimony Corp.",
+      "country": "BO",
+      "kind": "processing",
+      "relevance": "processing",
+      "strategicSupply": true,
+      "operatingState": "ramp-up",
+      "status": "Commissioned / ramp-up",
+      "antimonyEvidence": {
+        "basis": "not-applicable",
+        "text": "N/A · facility",
+        "amountBasis": "not-applicable"
+      },
+      "layerBefore": "strategic",
+      "layerAfter": "strategic",
+      "action": "KEEP",
+      "rationale": "Antimony role and evidence match its classification."
+    },
+    {
+      "id": "radersburg-mill",
+      "name": "Radersburg Critical Minerals Mill",
+      "operator": "United States Antimony Corp.",
+      "country": "US",
+      "kind": "processing",
+      "relevance": "processing",
+      "strategicSupply": true,
+      "operatingState": "operating",
+      "status": "Operating / daily ore feed",
+      "antimonyEvidence": {
+        "basis": "not-applicable",
+        "text": "N/A · facility",
+        "amountBasis": "not-applicable"
+      },
+      "layerBefore": "strategic",
+      "layerAfter": "strategic",
+      "action": "KEEP",
+      "rationale": "Antimony role and evidence match its classification."
+    },
+    {
+      "id": "nolan-creek",
+      "name": "Nolan Creek",
+      "operator": "United States Antimony Corp.",
+      "country": "US",
+      "kind": "project",
+      "relevance": "exploration project",
+      "strategicSupply": false,
+      "operatingState": "exploration",
+      "status": "Exploration",
+      "antimonyEvidence": {
+        "basis": "not-reported",
+        "text": "Grade not reported",
+        "amountBasis": "not-reported"
+      },
+      "layerBefore": "strategic",
+      "layerAfter": "strategic",
+      "action": "KEEP-SPECULATIVE",
+      "rationale": "Antimony-targeted exploration ground with no verified Sb figure; its status already reads exploration and it draws at the smallest project size."
+    },
+    {
+      "id": "puerto-blanco",
+      "name": "Puerto Blanco Mill",
+      "operator": "United States Antimony Corp.",
+      "country": "MX",
+      "kind": "processing",
+      "relevance": "processing",
+      "strategicSupply": false,
+      "operatingState": "dormant",
+      "status": "Dormant",
+      "antimonyEvidence": {
+        "basis": "not-applicable",
+        "text": "N/A · facility",
+        "amountBasis": "not-applicable"
+      },
+      "layerBefore": "strategic",
+      "layerAfter": "strategic",
+      "action": "KEEP",
+      "rationale": "Antimony role and evidence match its classification."
+    },
+    {
+      "id": "antimony-jv",
+      "name": "Antimony JV Facility",
+      "operator": "United States Antimony Corp.",
+      "country": "US",
+      "kind": "smelter",
+      "relevance": "smelting/refining",
+      "strategicSupply": true,
+      "operatingState": "planned",
+      "status": "Planned hydromet refinery · design phase; 2028 target",
+      "antimonyEvidence": {
+        "basis": "not-applicable",
+        "text": "N/A · facility",
+        "amountBasis": "not-applicable"
+      },
+      "layerBefore": "strategic",
+      "layerAfter": "strategic",
+      "action": "KEEP",
+      "rationale": "Antimony role and evidence match its classification."
+    },
+    {
+      "id": "costerfield",
+      "name": "Costerfield Mine",
+      "operator": "Alkane Resources",
+      "country": "AU",
+      "kind": "mine",
+      "relevance": "mining",
+      "strategicSupply": false,
+      "operatingState": "operating",
+      "status": "Operating",
+      "antimonyEvidence": {
+        "basis": "resource",
+        "text": "2.1% M&I · 1.3% Inferred",
+        "amountBasis": "resource"
+      },
+      "layerBefore": "strategic",
+      "layerAfter": "strategic",
+      "action": "KEEP",
+      "rationale": "Antimony role and evidence match its classification."
+    },
+    {
+      "id": "taylors-arm",
+      "name": "Taylors Arm Antimony",
+      "operator": "American Tungsten & Antimony (formerly Trigg Minerals)",
+      "country": "AU",
+      "kind": "project",
+      "relevance": "exploration project",
+      "strategicSupply": false,
+      "operatingState": "exploration",
+      "status": "Exploration · 2025 tenure snapshot",
+      "antimonyEvidence": {
+        "basis": "not-reported",
+        "text": "Grade not reported",
+        "amountBasis": "not-reported"
+      },
+      "layerBefore": "strategic",
+      "layerAfter": "strategic",
+      "action": "KEEP-SPECULATIVE",
+      "rationale": "Antimony-targeted exploration ground with no verified Sb figure; its status already reads exploration and it draws at the smallest project size."
+    },
+    {
+      "id": "spartan",
+      "name": "Spartan Antimony Project",
+      "operator": "American Tungsten & Antimony (formerly Trigg Minerals)",
+      "country": "AU",
+      "kind": "project",
+      "relevance": "exploration project",
+      "strategicSupply": false,
+      "operatingState": "exploration",
+      "status": "Exploration · 2025 tenure snapshot",
+      "antimonyEvidence": {
+        "basis": "not-reported",
+        "text": "Grade not reported",
+        "amountBasis": "not-reported"
+      },
+      "layerBefore": "strategic",
+      "layerAfter": "strategic",
+      "action": "KEEP-SPECULATIVE",
+      "rationale": "Antimony-targeted exploration ground with no verified Sb figure; its status already reads exploration and it draws at the smallest project size."
+    },
+    {
+      "id": "nundle-north",
+      "name": "Nundle North Antimony Project",
+      "operator": "American Tungsten & Antimony (formerly Trigg Minerals)",
+      "country": "AU",
+      "kind": "project",
+      "relevance": "exploration project",
+      "strategicSupply": false,
+      "operatingState": "exploration",
+      "status": "Exploration · 2025 tenure snapshot",
+      "antimonyEvidence": {
+        "basis": "not-reported",
+        "text": "Grade not reported",
+        "amountBasis": "not-reported"
+      },
+      "layerBefore": "strategic",
+      "layerAfter": "strategic",
+      "action": "KEEP-SPECULATIVE",
+      "rationale": "Antimony-targeted exploration ground with no verified Sb figure; its status already reads exploration and it draws at the smallest project size."
+    },
+    {
+      "id": "tia",
+      "name": "Tia Antimony Project",
+      "operator": "American Tungsten & Antimony (formerly Trigg Minerals)",
+      "country": "AU",
+      "kind": "project",
+      "relevance": "exploration project",
+      "strategicSupply": false,
+      "operatingState": "exploration",
+      "status": "Exploration · 2025 tenure snapshot",
+      "antimonyEvidence": {
+        "basis": "not-reported",
+        "text": "Grade not reported",
+        "amountBasis": "not-reported"
+      },
+      "layerBefore": "strategic",
+      "layerAfter": "strategic",
+      "action": "KEEP-SPECULATIVE",
+      "rationale": "Antimony-targeted exploration ground with no verified Sb figure; its status already reads exploration and it draws at the smallest project size."
+    },
+    {
+      "id": "armidale",
+      "name": "Armidale Antimony-Gold",
+      "operator": "Red Mountain Mining",
+      "country": "AU",
+      "kind": "project",
+      "relevance": "exploration project",
+      "strategicSupply": false,
+      "operatingState": "exploration",
+      "status": "Exploration",
+      "antimonyEvidence": {
+        "basis": "sample",
+        "text": "19.5% Sb · historic rock sample",
+        "amountBasis": "not-reported"
+      },
+      "layerBefore": "strategic",
+      "layerAfter": "strategic",
+      "action": "KEEP",
+      "rationale": "Antimony role and evidence match its classification."
+    },
+    {
+      "id": "hurley",
+      "name": "Hurley Antimony Project",
+      "operator": "Maxus Mining",
+      "country": "CA",
+      "kind": "project",
+      "relevance": "exploration project",
+      "strategicSupply": false,
+      "operatingState": "exploration",
+      "status": "Exploration",
+      "antimonyEvidence": {
+        "basis": "not-reported",
+        "text": "Grade not reported",
+        "amountBasis": "not-reported"
+      },
+      "layerBefore": "strategic",
+      "layerAfter": "strategic",
+      "action": "KEEP-SPECULATIVE",
+      "rationale": "Antimony-targeted exploration ground with no verified Sb figure; its status already reads exploration and it draws at the smallest project size."
+    },
+    {
+      "id": "quarry",
+      "name": "Quarry Antimony Project",
+      "operator": "Maxus Mining",
+      "country": "CA",
+      "kind": "project",
+      "relevance": "exploration project",
+      "strategicSupply": false,
+      "operatingState": "exploration",
+      "status": "Exploration",
+      "antimonyEvidence": {
+        "basis": "sample",
+        "text": "20% Sb · historic selected sample",
+        "amountBasis": "not-reported"
+      },
+      "layerBefore": "strategic",
+      "layerAfter": "strategic",
+      "action": "KEEP",
+      "rationale": "Antimony role and evidence match its classification."
+    },
+    {
+      "id": "new-polaris",
+      "name": "New Polaris Gold-Antimony",
+      "operator": "Canagold Resources",
+      "country": "CA",
+      "kind": "project",
+      "relevance": "development project",
+      "strategicSupply": false,
+      "operatingState": "exploration",
+      "status": "Development / Permitting",
+      "antimonyEvidence": {
+        "basis": "resource",
+        "text": "0.65% Indicated · 1.2% Inferred",
+        "amountBasis": "resource"
+      },
+      "layerBefore": "strategic",
+      "layerAfter": "strategic",
+      "action": "KEEP",
+      "rationale": "Antimony role and evidence match its classification."
+    },
+    {
+      "id": "beaver-brook",
+      "name": "Beaver Brook Antimony Mine",
+      "operator": "Beaver Brook Antimony Mine Inc.",
+      "country": "CA",
+      "kind": "mine",
+      "relevance": "mining",
+      "strategicSupply": false,
+      "operatingState": "dormant",
+      "status": "Idled · Fall 2025 government snapshot",
+      "antimonyEvidence": {
+        "basis": "historic-resource",
+        "text": "3.99% Sb · historic resource",
+        "amountBasis": "historic-resource"
+      },
+      "layerBefore": "strategic",
+      "layerAfter": "strategic",
+      "action": "KEEP",
+      "rationale": "Antimony role and evidence match its classification."
+    },
+    {
+      "id": "nam-sentinel",
+      "name": "Sentinel / Beaver Brook Corridor",
+      "operator": "New Age Metals",
+      "country": "CA",
+      "kind": "project",
+      "relevance": "exploration project",
+      "strategicSupply": false,
+      "operatingState": "exploration",
+      "status": "Exploration",
+      "antimonyEvidence": {
+        "basis": "not-reported",
+        "text": "Grade not reported",
+        "amountBasis": "not-reported"
+      },
+      "layerBefore": "strategic",
+      "layerAfter": "strategic",
+      "action": "KEEP-SPECULATIVE",
+      "rationale": "Antimony-targeted exploration ground with no verified Sb figure; its status already reads exploration and it draws at the smallest project size."
+    },
+    {
+      "id": "last-chance",
+      "name": "Last Chance Antimony Project",
+      "operator": "Military Metals Corp.",
+      "country": "US",
+      "kind": "project",
+      "relevance": "exploration project",
+      "strategicSupply": false,
+      "operatingState": "exploration",
+      "status": "Exploration",
+      "antimonyEvidence": {
+        "basis": "historic-grade",
+        "text": "29% Sb · historic sorted ore",
+        "amountBasis": "not-reported"
+      },
+      "layerBefore": "strategic",
+      "layerAfter": "strategic",
+      "action": "KEEP",
+      "rationale": "Antimony role and evidence match its classification."
+    },
+    {
+      "id": "rmx-thompson-falls",
+      "name": "Thompson Falls Antimony Project",
+      "operator": "Red Mountain Mining",
+      "country": "US",
+      "kind": "project",
+      "relevance": "exploration project",
+      "strategicSupply": false,
+      "operatingState": "exploration",
+      "status": "Exploration",
+      "antimonyEvidence": {
+        "basis": "sample",
+        "text": "Up to 36.5% Sb · rock samples",
+        "amountBasis": "not-reported"
+      },
+      "layerBefore": "strategic",
+      "layerAfter": "strategic",
+      "action": "KEEP",
+      "rationale": "Antimony role and evidence match its classification."
+    },
+    {
+      "id": "yellow-pine",
+      "name": "Yellow Pine Antimony Project",
+      "operator": "Red Mountain Mining",
+      "country": "US",
+      "kind": "project",
+      "relevance": "exploration project",
+      "strategicSupply": false,
+      "operatingState": "exploration",
+      "status": "Exploration",
+      "antimonyEvidence": {
+        "basis": "not-reported",
+        "text": "Grade not reported",
+        "amountBasis": "not-reported"
+      },
+      "layerBefore": "strategic",
+      "layerAfter": "strategic",
+      "action": "KEEP-SPECULATIVE",
+      "rationale": "Antimony-targeted exploration ground with no verified Sb figure; its status already reads exploration and it draws at the smallest project size."
+    },
+    {
+      "id": "trojarova",
+      "name": "Trojarová Antimony-Gold",
+      "operator": "Military Metals Corp.",
+      "country": "SK",
+      "kind": "project",
+      "relevance": "development project",
+      "strategicSupply": false,
+      "operatingState": "exploration",
+      "status": "Inferred resource / exploration",
+      "antimonyEvidence": {
+        "basis": "resource",
+        "text": "1.02% Sb · Inferred",
+        "amountBasis": "resource"
+      },
+      "layerBefore": "strategic",
+      "layerAfter": "strategic",
+      "action": "KEEP",
+      "rationale": "Antimony role and evidence match its classification."
+    },
+    {
+      "id": "tiennesgrund",
+      "name": "Tiennesgrund Antimony-Gold",
+      "operator": "Military Metals Corp.",
+      "country": "SK",
+      "kind": "project",
+      "relevance": "exploration project",
+      "strategicSupply": false,
+      "operatingState": "exploration",
+      "status": "Exploration",
+      "antimonyEvidence": {
+        "basis": "not-reported",
+        "text": "Grade not reported",
+        "amountBasis": "not-reported"
+      },
+      "layerBefore": "strategic",
+      "layerAfter": "strategic",
+      "action": "KEEP-SPECULATIVE",
+      "rationale": "Antimony-targeted exploration ground with no verified Sb figure; its status already reads exploration and it draws at the smallest project size."
+    },
+    {
+      "id": "sohar-antimony",
+      "name": "Sohar Antimony Roaster",
+      "operator": "Strategic & Precious Metals Processing (SPMP)",
+      "country": "OM",
+      "kind": "smelter",
+      "relevance": "smelting/refining",
+      "strategicSupply": true,
+      "operatingState": "dormant",
+      "status": "Idle · production suspended early 2024; no restart reported",
+      "antimonyEvidence": {
+        "basis": "not-applicable",
+        "text": "N/A · facility",
+        "amountBasis": "not-applicable"
+      },
+      "layerBefore": "strategic",
+      "layerAfter": "strategic",
+      "action": "KEEP",
+      "rationale": "Antimony role and evidence match its classification."
+    },
+    {
+      "id": "halikoy-emirli",
+      "name": "Halıköy / Emirli Antimony",
+      "operator": "Eti Bakır / Cengiz Holding",
+      "country": "TR",
+      "kind": "mine",
+      "relevance": "mining",
+      "strategicSupply": false,
+      "operatingState": "operating",
+      "status": "Operating",
+      "antimonyEvidence": {
+        "basis": "not-reported",
+        "text": "Grade not reported",
+        "amountBasis": "not-reported"
+      },
+      "layerBefore": "strategic",
+      "layerAfter": "strategic",
+      "action": "KEEP",
+      "rationale": "Antimony role and evidence match its classification."
+    },
+    {
+      "id": "jijikrut-anzob",
+      "name": "Jijikrut / Anzob Complex",
+      "operator": "Anzob LLC / Comsup Commodities",
+      "country": "TJ",
+      "kind": "mine",
+      "relevance": "mining",
+      "strategicSupply": true,
+      "operatingState": "operating",
+      "status": "Producer · USGS 2024 snapshot",
+      "antimonyEvidence": {
+        "basis": "not-reported",
+        "text": "Grade not reported",
+        "amountBasis": "not-reported"
+      },
+      "layerBefore": "strategic",
+      "layerAfter": "strategic",
+      "action": "KEEP",
+      "rationale": "Antimony role and evidence match its classification."
+    },
+    {
+      "id": "konchoch",
+      "name": "TALCO Gold · Konchoch mine and metal plant",
+      "operator": "TALCO / Konchoch complex",
+      "country": "TJ",
+      "kind": "smelter",
+      "relevance": "smelting/refining",
+      "strategicSupply": true,
+      "operatingState": "operating",
+      "status": "Metal plant commissioned July 2026",
+      "antimonyEvidence": {
+        "basis": "not-applicable",
+        "text": "N/A · facility",
+        "amountBasis": "not-applicable"
+      },
+      "layerBefore": "strategic",
+      "layerAfter": "strategic",
+      "action": "KEEP",
+      "rationale": "Antimony role and evidence match its classification."
+    },
+    {
+      "id": "cons-murch",
+      "name": "Consolidated Murchison / Stibium",
+      "operator": "Stibium Mining",
+      "country": "ZA",
+      "kind": "mine",
+      "relevance": "mining",
+      "strategicSupply": false,
+      "operatingState": "dormant",
+      "status": "Antimony production ceased (2024 directory)",
+      "antimonyEvidence": {
+        "basis": "not-reported",
+        "text": "Grade not reported",
+        "amountBasis": "not-reported"
+      },
+      "layerBefore": "strategic",
+      "layerAfter": "strategic",
+      "action": "KEEP",
+      "rationale": "Antimony role and evidence match its classification."
+    },
+    {
+      "id": "campine-beerse",
+      "name": "Campine Beerse Plant",
+      "operator": "Campine NV",
+      "country": "BE",
+      "kind": "processing",
+      "relevance": "processing",
+      "strategicSupply": true,
+      "operatingState": "operating",
+      "status": "Operating / expansion planned",
+      "antimonyEvidence": {
+        "basis": "not-applicable",
+        "text": "N/A · facility",
+        "amountBasis": "not-applicable"
+      },
+      "layerBefore": "strategic",
+      "layerAfter": "strategic",
+      "action": "KEEP",
+      "rationale": "Antimony role and evidence match its classification."
+    },
+    {
+      "id": "kadamzhay",
+      "name": "Kadamzhay Antimony Complex",
+      "operator": "Kadamzhay Antimony Plant / Duvatash LLC (2024 USGS operator)",
+      "country": "KG",
+      "kind": "smelter",
+      "relevance": "smelting/refining",
+      "strategicSupply": true,
+      "operatingState": "operating",
+      "status": "Restarted / modernization (April 2026 report)",
+      "antimonyEvidence": {
+        "basis": "not-applicable",
+        "text": "N/A · facility",
+        "amountBasis": "not-applicable"
+      },
+      "layerBefore": "strategic",
+      "layerAfter": "strategic",
+      "action": "KEEP",
+      "rationale": "Antimony role and evidence match its classification."
+    },
+    {
+      "id": "sica-chauny",
+      "name": "SICA Chauny Antimony Plant",
+      "operator": "AMG Antimony",
+      "country": "FR",
+      "kind": "processing",
+      "relevance": "processing",
+      "strategicSupply": true,
+      "operatingState": "operating",
+      "status": "AMG current antimony operation",
+      "antimonyEvidence": {
+        "basis": "not-applicable",
+        "text": "N/A · facility",
+        "amountBasis": "not-applicable"
+      },
+      "layerBefore": "strategic",
+      "layerAfter": "strategic",
+      "action": "KEEP",
+      "rationale": "Antimony role and evidence match its classification."
+    },
+    {
+      "id": "nagambie",
+      "name": "Nagambie Antimony-Gold",
+      "operator": "Nagambie Resources / Alkane earn-in",
+      "country": "AU",
+      "kind": "project",
+      "relevance": "development project",
+      "strategicSupply": false,
+      "operatingState": "exploration",
+      "status": "Resource / Alkane earn-in",
+      "antimonyEvidence": {
+        "basis": "resource",
+        "text": "3.9% Sb · Inferred",
+        "amountBasis": "resource"
+      },
+      "layerBefore": "strategic",
+      "layerAfter": "strategic",
+      "action": "KEEP",
+      "rationale": "Antimony role and evidence match its classification."
+    },
+    {
+      "id": "ricciardo",
+      "name": "Ricciardo / Golden Range",
+      "operator": "Capricorn Metals (acquired Warriedar)",
+      "country": "AU",
+      "kind": "project",
+      "relevance": "development project",
+      "strategicSupply": false,
+      "operatingState": "exploration",
+      "status": "Resource / Development",
+      "antimonyEvidence": {
+        "basis": "resource",
+        "text": "0.5% Sb · total resource",
+        "amountBasis": "resource"
+      },
+      "layerBefore": "strategic",
+      "layerAfter": "strategic",
+      "action": "KEEP",
+      "rationale": "Antimony role and evidence match its classification."
+    },
+    {
+      "id": "crucero",
+      "name": "Crucero Gold-Antimony",
+      "operator": "GoldMining Inc.",
+      "country": "PE",
+      "kind": "project",
+      "relevance": "development project",
+      "strategicSupply": false,
+      "operatingState": "exploration",
+      "status": "Resource",
+      "antimonyEvidence": {
+        "basis": "resource",
+        "text": "0.12% Indicated · 0.11% Inferred",
+        "amountBasis": "resource"
+      },
+      "layerBefore": "strategic",
+      "layerAfter": "strategic",
+      "action": "KEEP",
+      "rationale": "Antimony role and evidence match its classification."
+    },
+    {
+      "id": "zopkhito",
+      "name": "Zopkhito Antimony-Gold",
+      "operator": "Krakatoa Resources",
+      "country": "GE",
+      "kind": "project",
+      "relevance": "exploration project",
+      "strategicSupply": false,
+      "operatingState": "exploration",
+      "status": "Drilling / Foreign-estimate conversion",
+      "antimonyEvidence": {
+        "basis": "historic-resource",
+        "text": "11.6% Sb · foreign estimate",
+        "amountBasis": "historic-resource"
+      },
+      "layerBefore": "strategic",
+      "layerAfter": "strategic",
+      "action": "KEEP",
+      "rationale": "Antimony role and evidence match its classification."
+    },
+    {
+      "id": "maverick-springs",
+      "name": "Maverick Springs",
+      "operator": "Sun Silver",
+      "country": "US",
+      "kind": "project",
+      "relevance": "exploration project",
+      "strategicSupply": false,
+      "operatingState": "exploration",
+      "status": "Exploration / Sb resource not yet reported",
+      "antimonyEvidence": {
+        "basis": "intercept",
+        "text": "0.10% Sb over 86.9 m · intercept",
+        "amountBasis": "not-reported"
+      },
+      "layerBefore": "strategic",
+      "layerAfter": "strategic",
+      "action": "KEEP",
+      "rationale": "Antimony role and evidence match its classification."
+    },
+    {
+      "id": "port-pirie-antimony",
+      "name": "Port Pirie Antimony Plant",
+      "operator": "Nyrstar / Trafigura",
+      "country": "AU",
+      "kind": "smelter",
+      "relevance": "smelting/refining",
+      "strategicSupply": true,
+      "operatingState": "ramp-up",
+      "status": "Operating / antimony ramp-up",
+      "antimonyEvidence": {
+        "basis": "not-applicable",
+        "text": "N/A · facility",
+        "amountBasis": "not-applicable"
+      },
+      "layerBefore": "strategic",
+      "layerAfter": "strategic",
+      "action": "KEEP",
+      "rationale": "Antimony role and evidence match its classification."
+    },
+    {
+      "id": "sunday-creek",
+      "name": "Sunday Creek Gold-Antimony",
+      "operator": "Southern Cross Gold Consolidated",
+      "country": "AU",
+      "kind": "project",
+      "relevance": "exploration project",
+      "strategicSupply": false,
+      "operatingState": "exploration",
+      "status": "Exploration target / Drilling",
+      "antimonyEvidence": {
+        "basis": "exploration-target",
+        "text": "0.6–0.8% Sb · conceptual target",
+        "amountBasis": "exploration-target"
+      },
+      "layerBefore": "strategic",
+      "layerAfter": "strategic",
+      "action": "KEEP",
+      "rationale": "Antimony role and evidence match its classification."
+    },
+    {
+      "id": "reliance",
+      "name": "Reliance Gold-Antimony",
+      "operator": "Endurance Gold",
+      "country": "CA",
+      "kind": "project",
+      "relevance": "exploration project",
+      "strategicSupply": false,
+      "operatingState": "exploration",
+      "status": "Gold resource / Sb evaluation",
+      "antimonyEvidence": {
+        "basis": "intercept",
+        "text": "5.12% Sb over 3.3 m · intercept",
+        "amountBasis": "not-reported"
+      },
+      "layerBefore": "strategic",
+      "layerAfter": "strategic",
+      "action": "KEEP",
+      "rationale": "Antimony role and evidence match its classification."
+    },
+    {
+      "id": "hsikwangshan-mine",
+      "name": "Hsikwangshan / Xikuangshan mine",
+      "operator": "Hsikwangshan Twinkling Star Antimony",
+      "country": "CN",
+      "kind": "mine",
+      "relevance": "mining",
+      "strategicSupply": true,
+      "operatingState": "operating",
+      "status": "Operating mine (USGS facility snapshot)",
+      "antimonyEvidence": {
+        "basis": "not-reported",
+        "text": "Grade not reported",
+        "amountBasis": "not-reported"
+      },
+      "layerBefore": "strategic",
+      "layerAfter": "strategic",
+      "action": "KEEP",
+      "rationale": "Antimony role and evidence match its classification."
+    },
+    {
+      "id": "hsikwangshan-plant",
+      "name": "Hsikwangshan Twinkling Star antimony plant",
+      "operator": "Hsikwangshan Twinkling Star Antimony",
+      "country": "CN",
+      "kind": "smelter",
+      "relevance": "smelting/refining",
+      "strategicSupply": true,
+      "operatingState": "operating",
+      "status": "Operating plant (USGS facility snapshot)",
+      "antimonyEvidence": {
+        "basis": "not-applicable",
+        "text": "N/A · facility",
+        "amountBasis": "not-applicable"
+      },
+      "layerBefore": "strategic",
+      "layerAfter": "strategic",
+      "action": "KEEP",
+      "rationale": "Antimony role and evidence match its classification."
+    },
+    {
+      "id": "hunan-gold-chenzhou",
+      "name": "Hunan Gold / Chenzhou integrated mine and refining",
+      "operator": "Hunan Gold / Chenzhou Mining",
+      "country": "CN",
+      "kind": "smelter",
+      "relevance": "smelting/refining",
+      "strategicSupply": true,
+      "operatingState": "operating",
+      "status": "Operating integrated antimony business",
+      "antimonyEvidence": {
+        "basis": "not-applicable",
+        "text": "N/A · facility",
+        "amountBasis": "not-applicable"
+      },
+      "layerBefore": "strategic",
+      "layerAfter": "strategic",
+      "action": "KEEP",
+      "rationale": "Antimony role and evidence match its classification."
+    },
+    {
+      "id": "zhaxikang",
+      "name": "Zhaxikang mine",
+      "operator": "Tibet Huayu Mining",
+      "country": "CN",
+      "kind": "mine",
+      "relevance": "mining",
+      "strategicSupply": true,
+      "operatingState": "operating",
+      "status": "Operating mine (USGS facility snapshot)",
+      "antimonyEvidence": {
+        "basis": "not-reported",
+        "text": "Grade not reported",
+        "amountBasis": "not-reported"
+      },
+      "layerBefore": "strategic",
+      "layerAfter": "strategic",
+      "action": "KEEP",
+      "rationale": "Antimony role and evidence match its classification."
+    },
+    {
+      "id": "sentachan",
+      "name": "Sentachan gold-antimony mine",
+      "operator": "Gornorudny Mining (formerly GeoProMining Yakutia)",
+      "country": "RU",
+      "kind": "mine",
+      "relevance": "mining",
+      "strategicSupply": true,
+      "operatingState": "operating",
+      "status": "Operating",
+      "antimonyEvidence": {
+        "basis": "not-reported",
+        "text": "Grade not reported",
+        "amountBasis": "not-reported"
+      },
+      "layerBefore": "strategic",
+      "layerAfter": "strategic",
+      "action": "KEEP",
+      "rationale": "Antimony role and evidence match its classification."
+    },
+    {
+      "id": "sarylakh",
+      "name": "Sarylakh gold-antimony mine",
+      "operator": "Gornorudny Mining (formerly GeoProMining Yakutia)",
+      "country": "RU",
+      "kind": "mine",
+      "relevance": "mining",
+      "strategicSupply": true,
+      "operatingState": "operating",
+      "status": "Operating",
+      "antimonyEvidence": {
+        "basis": "not-reported",
+        "text": "Grade not reported",
+        "amountBasis": "not-reported"
+      },
+      "layerBefore": "strategic",
+      "layerAfter": "strategic",
+      "action": "KEEP",
+      "rationale": "Antimony role and evidence match its classification."
+    },
+    {
+      "id": "sunshine-antimony",
+      "name": "Sunshine Antimony Plant (proposed) · Sunshine Complex",
+      "operator": "Sunshine Silver Mining & Refining Co.",
+      "country": "US",
+      "kind": "smelter",
+      "relevance": "smelting/refining",
+      "strategicSupply": true,
+      "operatingState": "planned",
+      "status": "Proposed · under evaluation; feasibility targeted early 2027",
+      "antimonyEvidence": {
+        "basis": "not-applicable",
+        "text": "N/A · facility",
+        "amountBasis": "not-applicable"
+      },
+      "layerBefore": "strategic",
+      "layerAfter": "strategic",
+      "action": "KEEP",
+      "rationale": "Antimony role and evidence match its classification."
+    },
+    {
+      "id": "umicore-hoboken",
+      "name": "Umicore Hoboken",
+      "operator": "Umicore",
+      "country": "BE",
+      "kind": "smelter",
+      "relevance": "smelting/refining",
+      "strategicSupply": true,
+      "operatingState": "operating",
+      "status": "Operating secondary polymetallic refinery",
+      "antimonyEvidence": {
+        "basis": "not-applicable",
+        "text": "N/A · facility",
+        "amountBasis": "not-applicable"
+      },
+      "layerBefore": "strategic",
+      "layerAfter": "strategic",
+      "action": "KEEP",
+      "rationale": "Antimony role and evidence match its classification."
+    },
+    {
+      "id": "teck-trail",
+      "name": "Teck Trail Operations",
+      "operator": "Teck Resources",
+      "country": "CA",
+      "kind": "smelter",
+      "relevance": "smelting/refining",
+      "strategicSupply": true,
+      "operatingState": "operating",
+      "status": "Operating / strategic metals expansion proposed",
+      "antimonyEvidence": {
+        "basis": "not-applicable",
+        "text": "N/A · facility",
+        "amountBasis": "not-applicable"
+      },
+      "layerBefore": "strategic",
+      "layerAfter": "strategic",
+      "action": "KEEP",
+      "rationale": "Antimony role and evidence match its classification."
+    },
+    {
+      "id": "nihon-seiko-nakase",
+      "name": "Nihon Seiko · Nakase refinery",
+      "operator": "Nihon Seiko",
+      "country": "JP",
+      "kind": "smelter",
+      "relevance": "smelting/refining",
+      "strategicSupply": true,
+      "operatingState": "operating",
+      "status": "Operating antimony-products refinery",
+      "antimonyEvidence": {
+        "basis": "not-applicable",
+        "text": "N/A · facility",
+        "amountBasis": "not-applicable"
+      },
+      "layerBefore": "strategic",
+      "layerAfter": "strategic",
+      "action": "KEEP",
+      "rationale": "Antimony role and evidence match its classification."
+    },
+    {
+      "id": "turhal-antimony",
+      "name": "Özdemir Turhal antimony mine and flotation",
+      "operator": "Özdemir Antimuan / Türk Altın Holding",
+      "country": "TR",
+      "kind": "mine",
+      "relevance": "mining",
+      "strategicSupply": false,
+      "operatingState": "operating",
+      "status": "Operating mine / flotation",
+      "antimonyEvidence": {
+        "basis": "not-reported",
+        "text": "Grade not reported",
+        "amountBasis": "not-reported"
+      },
+      "layerBefore": "strategic",
+      "layerAfter": "strategic",
+      "action": "KEEP",
+      "rationale": "Antimony role and evidence match its classification."
+    },
+    {
+      "id": "odas-suda",
+      "name": "Suda Maden / ODAŞ antimony operations",
+      "operator": "Suda Maden / ODAŞ",
+      "country": "TR",
+      "kind": "smelter",
+      "relevance": "smelting/refining",
+      "strategicSupply": false,
+      "operatingState": "operating",
+      "status": "Active antimony products (company statement)",
+      "antimonyEvidence": {
+        "basis": "not-applicable",
+        "text": "N/A · facility",
+        "amountBasis": "not-applicable"
+      },
+      "layerBefore": "strategic",
+      "layerAfter": "strategic",
+      "action": "KEEP",
+      "rationale": "Antimony role and evidence match its classification."
+    },
+    {
+      "id": "anadolu-antimon",
+      "name": "Anadolu Antimon · Adana",
+      "operator": "Anadolu Antimon Maden Sanayi ve Ticaret",
+      "country": "TR",
+      "kind": "smelter",
+      "relevance": "smelting/refining",
+      "strategicSupply": false,
+      "operatingState": "unverified",
+      "status": "Producer per company; expansion permit unconfirmed",
+      "antimonyEvidence": {
+        "basis": "not-applicable",
+        "text": "N/A · facility",
+        "amountBasis": "not-applicable"
+      },
+      "layerBefore": "strategic",
+      "layerAfter": "strategic",
+      "action": "KEEP",
+      "rationale": "Antimony role and evidence match its classification."
+    },
+    {
+      "id": "kayah-antimony-cluster",
+      "name": "Kayah antimony mining cluster",
+      "operator": "Kayah artisanal operators (not individually established)",
+      "country": "MM",
+      "kind": "mine",
+      "relevance": "mining",
+      "strategicSupply": false,
+      "operatingState": "unverified",
+      "status": "Artisanal mining region (USGS 2024 snapshot)",
+      "antimonyEvidence": {
+        "basis": "not-reported",
+        "text": "Grade not reported",
+        "amountBasis": "not-reported"
+      },
+      "layerBefore": "strategic",
+      "layerAfter": "strategic",
+      "action": "KEEP",
+      "rationale": "Antimony role and evidence match its classification."
+    },
+    {
+      "id": "american-antimony-project",
+      "name": "American Antimony Project · Bernice Canyon",
+      "operator": "Xtra Energy Corp. (American Antimony)",
+      "country": "US",
+      "kind": "project",
+      "relevance": "exploration project",
+      "strategicSupply": false,
+      "operatingState": "exploration",
+      "status": "Exploration · 2025 drilling; small-mine permitting initiated",
+      "antimonyEvidence": {
+        "basis": "intercept",
+        "text": "1.46% Sb over 87 m · drill interval",
+        "amountBasis": "not-reported"
+      },
+      "layerBefore": "strategic",
+      "layerAfter": "strategic",
+      "action": "KEEP",
+      "rationale": "Antimony role and evidence match its classification."
+    },
+    {
+      "id": "stibium-creek",
+      "name": "Stibium Creek Project",
+      "operator": "Xtra Energy Corp. (American Antimony)",
+      "country": "US",
+      "kind": "project",
+      "relevance": "exploration project",
+      "strategicSupply": false,
+      "operatingState": "exploration",
+      "status": "Claims acquired 2025 · no work reported",
+      "antimonyEvidence": {
+        "basis": "not-reported",
+        "text": "Grade not reported",
+        "amountBasis": "not-reported"
+      },
+      "layerBefore": "strategic",
+      "layerAfter": "strategic",
+      "action": "KEEP-SPECULATIVE",
+      "rationale": "Antimony-targeted exploration ground with no verified Sb figure; its status already reads exploration and it draws at the smallest project size."
+    },
+    {
+      "id": "reelement-marion",
+      "name": "ReElement Marion · proposed antimony circuit",
+      "operator": "ReElement Technologies (American Resources affiliate)",
+      "country": "US",
+      "kind": "processing",
+      "relevance": "processing",
+      "strategicSupply": false,
+      "operatingState": "planned",
+      "status": "Antimony circuit proposed (2025) · pilot-scale only to date",
+      "antimonyEvidence": {
+        "basis": "not-applicable",
+        "text": "N/A · facility",
+        "amountBasis": "not-applicable"
+      },
+      "layerBefore": "strategic",
+      "layerAfter": "strategic",
+      "action": "KEEP",
+      "rationale": "Antimony role and evidence match its classification."
+    },
+    {
+      "id": "frontier-antimony-refinery",
+      "name": "Frontier Antimony Refinery (proposed · site not selected)",
+      "operator": "Felix Gold",
+      "country": "US",
+      "kind": "smelter",
+      "relevance": "smelting/refining",
+      "strategicSupply": false,
+      "operatingState": "planned",
+      "status": "Proposed · U.S. site selection pending; H1 2028 target",
+      "antimonyEvidence": {
+        "basis": "not-applicable",
+        "text": "N/A · facility",
+        "amountBasis": "not-applicable"
+      },
+      "layerBefore": "strategic",
+      "layerAfter": "strategic",
+      "action": "KEEP",
+      "rationale": "Antimony role and evidence match its classification."
+    }
+  ]
+}

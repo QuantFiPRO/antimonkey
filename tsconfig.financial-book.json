@@ -1,0 +1,11 @@
+{
+  "extends": "./tsconfig.json",
+  "include": [
+    "src/financial-book/**/*.ts",
+    "src/financial-book/**/*.tsx",
+    "src/shared/data/financial-book/**/*.ts",
+    "src/shared/support/model/vite-env.d.ts"
+  ],
+  "exclude": ["src/**/*.test.ts", "src/**/*.test.tsx"],
+  "references": []
+}

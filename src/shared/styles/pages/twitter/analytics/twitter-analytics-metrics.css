@@ -1,0 +1,100 @@
+/* Eight figures in one ruled strip, a hairline between each. */
+.tw-an-metrics {
+  display: grid;
+  grid-template-columns: repeat(8, minmax(0, 1fr));
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+
+.tw-kpi {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  min-width: 0;
+  padding: 8px 10px 9px;
+}
+
+.tw-kpi + .tw-kpi {
+  border-left: 1px solid var(--line-soft);
+}
+
+.tw-kpi-label {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  font-size: var(--fs-caption);
+  font-weight: 700;
+  letter-spacing: var(--tracking-caps);
+  line-height: 1.2;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  white-space: nowrap;
+}
+
+.tw-kpi-value {
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.15;
+  color: var(--text-primary);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.tw-kpi-delta {
+  font-size: var(--fs-meta);
+  color: var(--text-muted);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.tw-an-performance {
+  min-width: 0;
+}
+
+.tw-table td:first-child {
+  color: var(--text-primary);
+}
+
+.tw-table th:not(:first-child),
+.tw-table td:not(:first-child) {
+  text-align: right;
+}
+
+/* Mix: the share as a short bar and its percentage, right-aligned with the
+   other figures. */
+.tw-table-mix {
+  white-space: nowrap;
+}
+
+.tw-table-mix > span {
+  display: inline-block;
+  width: 72px;
+  height: 4px;
+  margin-right: 8px;
+  overflow: hidden;
+  vertical-align: middle;
+  background: rgba(255, 255, 255, 0.06);
+}
+
+.tw-table-mix i {
+  display: block;
+  height: 100%;
+  background: rgba(56, 189, 248, 0.65);
+}
+
+.tw-table-mix b {
+  display: inline-block;
+  min-width: 30px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  text-align: right;
+}
+
+/* ─── Tone ───────────────────────────────────────────────────────────────
+   Last on purpose: each must beat the single-class colour of the figure it
+   tints (.tw-metric-v, .tw-kpi-delta, .tw-hover-v). */
+/* The calendar family's up/down pair (calendar.css `.cal-zoom-pct-*`, the PNG
+   export): the app's own green, and a red lighter than blood red so a 10-11px
+   figure still reads, the same on the day cells, the hover card and the modals. */
+.tw-up { color: var(--accent-green); }
+.tw-down { color: #f87171; }
+.tw-muted { color: var(--text-muted); }

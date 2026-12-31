@@ -1,0 +1,103 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-public
+dist-ssr
+*.tsbuildinfo
+*.local
+
+# Local secrets and credentials
+.env.*
+!.env.example
+!.env.sample
+!.env.template
+.npmrc
+.pypirc
+.netrc
+*.pem
+*.key
+*.p12
+*.pfx
+*credentials*.json
+*secrets*.json
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.env
+
+# Local agent, browser, and machine state
+/.agents/
+/.claude/*
+# Project skills (e.g. /deploy) are shared; everything else under .claude stays local.
+!/.claude/skills/
+/.codex/
+/.cursor/
+/.playwright-cli/
+/.superpowers/
+
+# Local databases and runtime state
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+
+# Language and tool caches
+__pycache__/
+*.py[cod]
+.cache/
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+.turbo/
+.vite/
+.pnpm-store/
+coverage/
+.nyc_output/
+
+# Rust / Tauri build output
+/src-tauri/target
+/src-tauri/gen/schemas
+
+# Other build and packaging outputs
+/build/
+/out/
+/release/
+
+# Local scratch / debug artifacts
+/st_test.json
+/temp_*.json
+/temp/
+/tmp/
+/.tmp/
+/.tmp-*
+/output/playwright/master-dash-index/
+/output/slop/
+/fintel_names.txt
+*.stackdump
+nul
+
+# Cloudflare Wrangler local state
+.wrangler/
+
+# Licensed third-party research (watermarked to the owner). Never commit.
+references/analysts/

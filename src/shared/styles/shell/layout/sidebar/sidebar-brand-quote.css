@@ -1,0 +1,256 @@
+/* Shared desktop/web chrome: display only, with no private page rules. */
+/* Market status: the dot carries the state colour, the words stay neutral. */
+.market-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.market-dot.open {
+  background-color: var(--accent-green);
+  box-shadow: 0 0 6px var(--accent-green-dim);
+  animation: pulse-green 2s ease-in-out infinite;
+}
+
+.market-dot.closed {
+  background-color: var(--accent-red);
+}
+
+@keyframes pulse-green {
+  0%, 100% { opacity: 1; box-shadow: 0 0 4px var(--accent-green-dim); }
+  50% { opacity: 0.65; box-shadow: 0 0 9px var(--accent-green-dim); }
+}
+
+.market-label {
+  font-size: var(--fs-meta);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  line-height: 1;
+}
+
+.market-label.open {
+  color: var(--text-secondary);
+}
+
+.market-label.closed {
+  color: var(--text-muted);
+}
+
+/* ========== LEFT RAIL ========== */
+/* The rail is the shell's frame: it sits on the charcoal surface with no edge
+   of its own — the content panel's rounded edge is what divides them. */
+.sidebar {
+  width: var(--sidebar-width);
+  min-width: var(--sidebar-width);
+  height: 100%;
+  background-color: var(--surface-shell);
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  overflow: hidden;
+  position: relative;
+  /* Let the header's controls stay above the moving page independently. */
+  z-index: auto;
+  /* Layout changes once per toggle. sidebarTransition.ts moves the page on
+     the compositor instead of resizing maps and WebGL on every frame. */
+}
+
+.sidebar.collapsed {
+  width: 48px;
+  min-width: 48px;
+}
+
+/* ---- Brand header ----
+   As tall as the panel's top gutter plus its toolbar, with the gutter as top
+   padding, so the brand sits on the same centre line as a page's toolbar. It
+   is the window's grab handle too, as the old top bar was. */
+.sidebar-header {
+  position: relative;
+  z-index: 11;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  height: calc(var(--panel-gutter) + var(--toolbar-h));
+  padding: var(--panel-gutter) 8px 0 14px;
+  background-color: var(--surface-shell);
+  -webkit-app-region: drag;
+}
+
+/* Collapsed: the mascot keeps the brand on the 48px rail, the expand control
+   under it, both centred. */
+.sidebar.collapsed .sidebar-header {
+  flex-direction: column;
+  justify-content: flex-start;
+  gap: 10px;
+  height: auto;
+  padding: calc(var(--panel-gutter) + 8px) 0 6px;
+}
+
+.sidebar.collapsed .app-brand-wordmark {
+  display: none;
+}
+
+.sidebar-toggle {
+  flex-shrink: 0;
+  width: 22px;
+  height: 22px;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-muted);
+  background: transparent;
+  border: 1px solid transparent;
+  border-radius: 0;
+  cursor: pointer;
+  transition: color 0.12s ease, background-color 0.12s ease;
+}
+
+.sidebar-toggle:hover {
+  color: var(--text-primary);
+  background: var(--wash-hover);
+}
+
+.sidebar-toggle svg {
+  width: 13px;
+  height: 13px;
+}
+
+.sidebar-header .sidebar-toggle {
+  -webkit-app-region: no-drag;
+}
+
+/* ---- Quote block ---- */
+.price-card {
+  flex: none;
+  max-height: max(0px, calc(100% - 180px));
+  overflow-y: auto;
+  /* Keep long quote values inside the rail. */
+  overflow-x: hidden;
+  scrollbar-width: thin;
+  scrollbar-color: #444 transparent;
+  padding: 4px 14px 10px;
+  border-bottom: 1px solid var(--line-soft);
+}
+
+/* The 48px rail has no room for a quote; the header above holds the brand. */
+.sidebar.collapsed .price-card {
+  display: none;
+}
+
+.price-card-price-row {
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: center;
+  gap: 8px;
+  white-space: nowrap;
+  margin-bottom: 9px;
+}
+
+.price-card-price {
+  flex: none;
+  font-size: 26px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  font-variant-numeric: tabular-nums;
+  line-height: 1;
+}
+
+.price-card-price.up { color: var(--accent-green); }
+.price-card-price.down { color: var(--accent-red); }
+
+/* Keep the brand's header geometry; bring only the public quote and navigation
+   closer to it. */
+.sidebar[data-edition="web"]:not(.collapsed) .price-card { margin-top: -4px; padding-block: 0 6px; }
+.sidebar[data-edition="web"] .price-card-price-row { margin-bottom: 6px; }
+.sidebar[data-edition="web"] .price-card-price { display: inline-flex; align-items: flex-start; }
+.sidebar[data-edition="web"]:not(.collapsed) .sidebar-nav { padding-top: 4px; }
+
+.price-card-pct {
+  font-size: var(--fs-body);
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+/* The two spot-change badges are capsules; every other quote tag keeps its own shape. */
+.sidebar .price-card-pct {
+  border-radius: 999px;
+}
+
+.price-card-pct.up { color: var(--accent-green); }
+.price-card-pct.down { color: var(--accent-red); }
+
+/* Session figures as a two-column key/value grid, so every value lines up
+   under the one above it. */
+.price-card-stats {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  column-gap: 12px;
+  row-gap: 5px;
+}
+
+.price-card-stats .am-kv-value {
+  color: var(--text-secondary);
+}
+
+.earnings-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto auto;
+  align-items: baseline;
+  gap: 6px;
+  margin-top: 8px;
+  padding-top: 7px;
+  border-top: 1px solid var(--line-soft);
+}
+
+.earnings-label {
+  font-size: var(--fs-caption);
+  font-weight: 700;
+  letter-spacing: var(--tracking-caps);
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+.earnings-t {
+  margin-left: auto;
+  font-size: var(--fs-dense);
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: var(--accent-red);
+  font-variant-numeric: tabular-nums;
+}
+
+.earnings-date {
+  font-size: var(--fs-body);
+  font-weight: 600;
+  color: var(--text-secondary);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.sidebar .quote-volume-stats { gap: 5px 12px; margin-top: 8px; padding-top: 7px; }
+
+.price-card-loading {
+  padding: 0;
+  text-align: left;
+}
+
+.loading-pulse {
+  color: var(--text-muted);
+  font-size: var(--fs-dense);
+  animation: pulse-opacity 1.5s ease-in-out infinite;
+}
+
+@keyframes pulse-opacity {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.4; }
+}
+
+.fetch-error {
+  color: #ff6b6b;
+  font-size: var(--fs-dense);
+}

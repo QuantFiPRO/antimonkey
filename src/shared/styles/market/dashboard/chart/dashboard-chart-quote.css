@@ -1,0 +1,161 @@
+.chart-header-price {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  white-space: nowrap;
+}
+
+.chart-header-value {
+  font-size: 20px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+}
+
+.chart-header-value.up { color: var(--accent-green); }
+.chart-header-value.down { color: var(--accent-red); }
+
+.chart-header-change {
+  font-size: var(--fs-body);
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+.chart-header-change.up { color: var(--accent-green); }
+.chart-header-change.down { color: var(--accent-red); }
+
+.chart-live-marker { position: absolute; pointer-events: none; width: 6px; border-radius: 50%; background: currentColor; transform: translate(-50%, -50%); }
+.chart-live-marker::before, .chart-live-marker::after { content: ""; position: absolute; inset: -2px; border: 1px solid currentColor; border-radius: 50%; animation: chart-live-ripple 2.4s ease-out infinite; }
+.chart-live-marker::after { animation-delay: 1.2s; }
+@keyframes chart-live-ripple { 0% { transform: scale(1); opacity: .65; } 100% { transform: scale(3.4); opacity: 0; } }
+.chart-live-marker.is-candle { width: 5px; min-height: 3px; border-radius: 1px; transform: translateX(-50%); overflow: hidden; background: transparent; }
+.chart-live-marker.is-candle::before { inset: 0; border: 0; border-radius: 0; background: linear-gradient(transparent, currentColor, transparent); animation: chart-candle-live 2.2s ease-in-out infinite alternate; }
+.chart-live-marker.is-candle::after { display: none; }
+@keyframes chart-candle-live { from { transform: translateY(-65%); opacity: .3; } to { transform: translateY(65%); opacity: .8; } }
+@media (prefers-reduced-motion: reduce) { .chart-live-marker::before, .chart-live-marker::after { animation: none; opacity: .3; } }
+
+.quote-change-pill.price-card-pct,
+.quote-change-pill.chart-header-change { border-radius: 999px; padding-inline: 8px; }
+
+/* Reference badge: neutral black bevel, dark coloured edge, saturated type. */
+.quote-change-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 23px;
+  padding: 0 3px;
+  border: 1px solid var(--line-strong);
+  border-radius: 0;
+  font-size: var(--fs-dense);
+  font-weight: 700;
+  letter-spacing: 0.01em;
+  line-height: 1;
+  background: linear-gradient(to bottom, #222325 0 1px, #171719 1px 2px, #0e0f11 2px, #050607 100%);
+  flex-shrink: 0;
+}
+
+.quote-change-pill.up { color: var(--accent-green); border-color: #154132; border-top-color: #0d392a; }
+.quote-change-pill.down { color: var(--accent-red); border-color: #481918; border-top-color: #401110; }
+
+.quote-volume-stats {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 6px 12px;
+  margin-top: 10px;
+  padding-top: 9px;
+  border-top: 1px solid var(--line-soft);
+}
+
+.quote-volume-stats .am-kv { gap: 4px; }
+.quote-volume-stats .am-kv-value { color: var(--text-secondary); }
+
+/* Session volume as caption/value pairs — figures, not boxes. */
+.chart-volume-pills {
+  display: flex;
+  align-items: baseline;
+  gap: 14px;
+  min-width: 0;
+  padding-left: 18px;
+  border-left: 1px solid var(--line);
+}
+
+.chart-volume-pill {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 6px;
+  white-space: nowrap;
+}
+
+.chart-volume-pill-label {
+  font-size: var(--fs-caption);
+  font-weight: 700;
+  letter-spacing: var(--tracking-caps);
+  color: var(--text-muted);
+}
+
+.chart-volume-pill-value {
+  font-size: var(--fs-body);
+  font-weight: 600;
+  color: var(--text-secondary);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Ranges are tabs: the active one takes the red rule along its foot. */
+.chart-range-btns {
+  margin-left: auto;
+  flex-shrink: 0;
+  gap: 0;
+  min-width: 0;
+}
+
+.chart-range-btn {
+  padding: 0 6px;
+  font-variant-numeric: tabular-nums;
+}
+
+.chart-range-divider {
+  margin: 0 4px;
+}
+
+/* ---- Deck row 2: overlays · panes · view ---- */
+.chart-toolbar {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  align-items: center;
+  gap: 2px 6px;
+  min-height: 32px;
+  padding: 2px 10px 2px 7px;
+  border-bottom: 1px solid var(--line-soft);
+  flex-shrink: 0;
+}
+
+.chart-toolbar-left {
+  grid-column: 1;
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  overflow: hidden;
+}
+
+.chart-overlay-btns {
+  display: flex;
+  align-items: center;
+  gap: 1px;
+}
+.chart-overlay-btns > span { display: inline-flex; align-items: center; line-height: 1; }
+
+.chart-style-menu { width: 94px; flex-shrink: 0; }
+
+/* View options and the export sit at the far end, away from the series. */
+.chart-view-btns {
+  grid-column: 3;
+  min-width: 0;
+  justify-self: end;
+  gap: 1px;
+}
+
+.chart-view-btns .am-vr {
+  margin: 0 5px;
+}

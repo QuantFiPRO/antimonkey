@@ -1,0 +1,185 @@
+/* ─── Day CRUD modal ───
+   The am-modal chrome: the date as the head, the day's events as rows under
+   it, the form with the live preview beside it, then the actions. */
+.cal-day-modal {
+  width: 880px;
+  max-width: 100%;
+}
+
+/* A file dragged over the dialog: the panel marks itself as the drop target. */
+.cal-day-modal-drop {
+  border-color: var(--accent-red);
+  outline: 1px dashed var(--accent-red);
+  outline-offset: -6px;
+}
+
+.cal-event-list {
+  flex-shrink: 0;
+  max-height: 168px; /* six rows */
+  overflow-y: auto;
+  border-bottom: 1px solid var(--line);
+}
+
+.cal-event-list-details {
+  max-height: min(36vh, 360px);
+}
+
+.cal-day-reader .cal-event-list-details {
+  flex: 1;
+  min-height: 0;
+  max-height: none;
+}
+
+.cal-day-reader .cal-event-open {
+  cursor: default;
+}
+
+.cal-day-reader .cal-event-label {
+  white-space: normal;
+  overflow: visible;
+}
+
+.cal-day-event {
+  border-bottom: 1px solid var(--line-soft);
+}
+
+.cal-day-event:last-child {
+  border-bottom: 0;
+}
+
+.cal-event-list-details .cal-event-row {
+  min-height: var(--ctl-h-lg);
+  padding-top: 6px;
+  padding-bottom: 6px;
+  border-bottom: 0;
+}
+
+.cal-event-list-details .cal-event-label {
+  font-size: var(--fs-title);
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.cal-event-body {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 0 16px 14px;
+}
+
+.cal-event-detail-image {
+  align-self: flex-start;
+  max-width: 100%;
+  max-height: 240px;
+  object-fit: contain;
+}
+
+.cal-day-reader .cal-event-detail-image {
+  max-height: 420px;
+}
+
+.cal-event-body-text {
+  margin: 0;
+  color: var(--text-primary);
+  font-size: var(--fs-body);
+  line-height: 1.5;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.cal-event-body-notes {
+  font-size: var(--fs-dense);
+  color: var(--text-tertiary);
+}
+
+.cal-event-body-details { color: var(--text-secondary); }
+
+.cal-event-body-text a {
+  color: var(--accent-link);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.cal-event-row {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  min-height: var(--row-h);
+  padding: 0 8px 0 16px;
+  border-bottom: 1px solid var(--line-soft);
+  transition: background-color 0.1s ease;
+}
+
+.cal-event-row:last-child {
+  border-bottom: 0;
+}
+
+.cal-event-row:hover {
+  background: var(--wash-hover);
+}
+
+.cal-event-row-active,
+.cal-event-row-active:hover {
+  background: var(--wash-selected);
+}
+
+.cal-event-open {
+  flex: 1;
+  min-width: 0;
+  align-self: stretch;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 0;
+  font-size: var(--fs-body);
+  text-align: left;
+  color: var(--text-secondary);
+  background: transparent;
+  border: 0;
+  cursor: pointer;
+}
+
+.cal-event-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.cal-event-label {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  transition: color 0.1s ease;
+}
+
+.cal-event-row:hover .cal-event-label,
+.cal-event-row-active .cal-event-label {
+  color: var(--text-primary);
+}
+
+.cal-event-label em {
+  color: var(--text-muted);
+}
+
+.cal-event-flag {
+  flex-shrink: 0;
+}
+
+.cal-modal-delete {
+  flex-shrink: 0;
+}
+
+.cal-modal-delete:hover {
+  color: #ff6b6b;
+  background: var(--wash-accent);
+}
+
+.cal-modal-confirm {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  flex-shrink: 0;
+}

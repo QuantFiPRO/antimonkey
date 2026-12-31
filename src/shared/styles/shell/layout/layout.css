@@ -1,0 +1,88 @@
+/* ========== DESKTOP SHELL ==========
+   The shared inset layout — frame, content panel, page toolbar row — lives in
+   shell.css (AppShell). This sheet holds only what the desktop adds to it: the
+   Daily Checklist rail on the trailing edge, part of the same charcoal frame
+   as the left rail. */
+
+/* ========== RIGHT RAIL — DAILY CHECKLIST ========== */
+.checklist-sidebar {
+  width: 292px;
+  min-width: 292px;
+  background-color: var(--surface-shell);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  position: relative;
+  z-index: 10;
+  transition: width 0.2s ease, min-width 0.2s ease;
+}
+
+.checklist-sidebar.collapsed {
+  width: 24px;
+  min-width: 24px;
+}
+
+/* Expanded: sits inline in the checklist header row. Collapsed: centered on the
+   rail, on the same centre line as the page toolbar and the brand. */
+.checklist-sidebar-toggle {
+  flex-shrink: 0;
+  width: 22px;
+  height: 22px;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-muted);
+  background: transparent;
+  border: 1px solid transparent;
+  border-radius: 0;
+  cursor: pointer;
+  transition: color 0.12s ease, background-color 0.12s ease;
+}
+
+.checklist-sidebar-toggle:hover {
+  color: var(--text-primary);
+  background: var(--wash-hover);
+}
+
+.checklist-sidebar-toggle svg {
+  width: 13px;
+  height: 13px;
+}
+
+.checklist-sidebar.collapsed .checklist-sidebar-toggle {
+  align-self: center;
+  margin: calc(var(--panel-gutter) + (var(--toolbar-h) - 22px) / 2) 0 0;
+}
+
+/* Vertical spine label shown while collapsed */
+.checklist-sidebar-rail-label {
+  writing-mode: vertical-rl;
+  text-orientation: mixed;
+  align-self: center;
+  margin-top: 12px;
+  font-size: var(--fs-caption);
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  user-select: none;
+}
+
+/* The checklist renders flush in the rail: no page padding, no container. */
+.checklist-sidebar .checklist-page {
+  min-height: 0;
+  padding: 0;
+}
+
+.checklist-sidebar .checklist-container {
+  padding: 0;
+}
+
+/* Its header row spans the panel's top gutter and toolbar, so the rule under
+   it lines up with the foot of a page's toolbar across the window. */
+.checklist-sidebar .checklist-header {
+  height: calc(var(--panel-gutter) + var(--toolbar-h));
+  min-height: calc(var(--panel-gutter) + var(--toolbar-h));
+  padding-top: var(--panel-gutter);
+}

@@ -1,0 +1,200 @@
+/* ---- Reader ----------------------------------------------------------------
+   One surface, no pane inside it: the header, a single hairline under it, then
+   the text straight on the reader in a centred column. Header and text share
+   that column — the header is three tracks (leading action · title · trailing
+   action) and the body pads itself to the same middle track — so the title
+   and the first line of text start on one edge. Only the body scrolls, and
+   its scrollbar rides the reader's edge rather than the text's. Shared by the
+   Transcripts page and the Timeline's modal. */
+.transcript-expanded {
+  --reader-measure: 660px;
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  font-size: 16px;
+  animation: transcript-arrive 240ms ease both;
+}
+
+.transcript-expanded-header {
+  flex: none;
+  display: grid;
+  grid-template-columns: minmax(max-content, 1fr) minmax(0, var(--reader-measure)) minmax(max-content, 1fr);
+  align-items: center;
+  column-gap: 16px;
+  min-height: 28px;
+  padding: 0 0 14px;
+  border-bottom: 1px solid var(--line);
+}
+
+.transcript-expanded-header > .transcript-heading { grid-column: 2; }
+.transcript-expanded-header > .transcript-back-btn { grid-column: 1; justify-self: start; }
+.transcript-expanded-header > .transcript-match-badge,
+.transcript-expanded-header > .transcript-modal-close { grid-column: 3; justify-self: end; }
+
+/* Keep the page title on the reader's centre, independent of action widths.
+   The Timeline modal retains its existing header and reading measure. */
+.transcript-page-reader {
+  --reader-measure: 820px;
+}
+
+.transcript-page-reader .transcript-expanded-header {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.6fr) minmax(0, 1fr);
+}
+
+.transcript-reader-leading,
+.transcript-reader-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+}
+
+.transcript-reader-leading {
+  flex-wrap: wrap;
+  gap: 6px 12px;
+}
+
+.transcript-reader-leading .transcript-heading-meta {
+  flex-wrap: wrap;
+  gap: 4px 10px;
+}
+
+.transcript-page-reader .transcript-expanded-title {
+  text-align: center;
+}
+
+.transcript-reader-actions {
+  justify-content: flex-end;
+  gap: 8px;
+}
+
+.transcript-reader-search {
+  flex: 1 1 300px;
+  min-width: 0;
+}
+
+.transcript-reader-match-status {
+  flex: none;
+  font-size: var(--fs-meta);
+  font-variant-numeric: tabular-nums;
+  color: var(--text-muted);
+  white-space: nowrap;
+}
+
+.transcript-reader-match-status:empty { display: none; }
+.transcript-match-navigation { display: flex; flex: none; }
+
+.transcript-reader-search .am-search {
+  width: 100%;
+}
+
+.transcript-search-toggle {
+  flex: none;
+}
+
+/* The Timeline's modal: the same reader in a flat panel, wider than the text
+   so the column has air either side. The header takes the panel's padding;
+   the hairline runs edge to edge. */
+.transcript-modal {
+  width: min(880px, calc(100vw - 48px));
+  height: min(860px, calc(100vh - 64px));
+  background: #080808;
+  border: 1px solid #2a2a2a;
+  box-shadow: 0 24px 64px rgba(0, 0, 0, 0.7);
+}
+
+.transcript-modal .transcript-expanded-header {
+  padding: 18px 14px 16px;
+}
+
+.transcript-heading {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 4px 12px;
+  min-width: 0;
+}
+
+.transcript-heading-meta {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* `am-btn`, with the chevron pulled in so its ink — not its box — balances
+   the padding after "Back". */
+.transcript-back-btn {
+  flex: none;
+  gap: 2px;
+  padding: 0 10px 0 5px;
+}
+
+.transcript-expanded-title {
+  flex: 0 1 auto;
+  min-width: 0;
+  margin: 0;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  font-size: 20px;
+  line-height: 1.35;
+  font-weight: 650;
+  letter-spacing: -0.015em;
+}
+
+.transcript-match-badge {
+  flex: none;
+  margin-left: auto;
+  display: flex;
+  align-items: baseline;
+  gap: 4px;
+  font-size: var(--fs-meta);
+  color: var(--text-muted);
+  white-space: nowrap;
+}
+
+.transcript-meta-item {
+  flex: none;
+  font-size: var(--fs-dense);
+  color: var(--text-tertiary);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+/* One hairline between items, the `am-vr` rule at text height. */
+.transcript-meta-item + .transcript-meta-item::before {
+  content: "";
+  display: inline-block;
+  width: 1px;
+  height: 10px;
+  margin-right: 10px;
+  vertical-align: -1px;
+  background: var(--line-strong);
+}
+
+.transcript-reader-summary {
+  width: 100%;
+  margin: 0 0 20px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--line-soft);
+  font-size: 13px;
+  line-height: 1.6;
+  color: var(--text-secondary);
+}
+
+/* The scroller. It spans the reader, so its bar sits on the reader's edge;
+   the inline padding narrows its content to the header's middle track (both
+   resolve against the reader's width, and the gutter is one-sided so the
+   centre does not move). Never narrower than a 20px inset. */
+.transcript-expanded-body {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  scrollbar-gutter: stable;
+  padding: 28px max(20px, calc((100% - var(--reader-measure)) / 2)) 56px;
+  /* On the page the bar runs out to the panel edge; the extra right inset
+     keeps the text column centred under the header. */
+  --edge-scroll-inset: max(20px, calc((100% - var(--reader-measure)) / 2));
+}

@@ -1,0 +1,207 @@
+/* ==========================================================================
+   Antimonkey primitives
+   --------------------------------------------------------------------------
+   The shared vocabulary every page draws from, so a caption, a button, a tab,
+   a toggle, a tag, a row or a modal looks the same wherever it appears.
+
+   Imported after base.css and before every page stylesheet. Unlayered, so it
+   beats antd; a page rule of equal specificity still wins, which is how a
+   surface specialises a primitive without redefining it.
+
+   Square everywhere (squareContract.test.ts). Dense on purpose: this is a
+   market terminal, so nothing here is taller than it needs to be.
+   ========================================================================== */
+
+/* ---- Type roles ----------------------------------------------------------- */
+
+/* Uppercase micro label: column heads, stat labels, key/value keys. */
+.am-caption {
+  font-size: var(--fs-caption);
+  font-weight: 700;
+  letter-spacing: var(--tracking-caps);
+  line-height: 1.2;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  white-space: nowrap;
+}
+
+/* The heading of a section inside a page or pane. */
+.am-section-title {
+  font-size: var(--fs-meta);
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  line-height: 1.2;
+  text-transform: uppercase;
+  color: var(--text-tertiary);
+  white-space: nowrap;
+}
+
+/* Metadata that sits beside a title: counts, sources, timestamps. */
+.am-meta {
+  font-size: var(--fs-dense);
+  color: var(--text-muted);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+/* ---- Page head -------------------------------------------------------------
+   Title, its metadata, then the page's controls pushed right. One row, one
+   hairline under it, nothing boxed around it. Text is inset 8px, the same as
+   every list row, so a page's title and its rows share one left edge. */
+.am-page-head {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 28px;
+  padding: 0 8px 10px;
+  border-bottom: 1px solid var(--line-soft);
+  flex-shrink: 0;
+}
+
+.am-page-title {
+  font-size: var(--fs-page);
+  font-weight: 600;
+  letter-spacing: 0.1px;
+  color: var(--text-primary);
+  white-space: nowrap;
+}
+
+.am-page-controls {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+/* ---- Buttons ---------------------------------------------------------------
+   One height, one type size, one hover. `am-btn` is the bordered default,
+   `-primary` the single committing action in a form, `-danger` destructive,
+   `-quiet` a borderless text action and `am-icon-btn` a square glyph. */
+.am-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  height: var(--ctl-h);
+  padding: 0 10px;
+  font-size: var(--fs-dense);
+  font-weight: 600;
+  letter-spacing: 0.2px;
+  line-height: 1;
+  white-space: nowrap;
+  color: var(--text-secondary);
+  background: transparent;
+  border: 1px solid var(--line);
+  border-radius: 0;
+  cursor: pointer;
+  transition: color 0.12s ease, background-color 0.12s ease, border-color 0.12s ease;
+}
+
+.am-btn:hover {
+  color: var(--text-primary);
+  background: var(--wash-hover);
+  border-color: var(--line-strong);
+}
+
+.am-btn:active {
+  background: var(--wash-press);
+}
+
+.am-btn:disabled,
+.am-btn[aria-disabled="true"] {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.am-btn:disabled:hover {
+  color: var(--text-secondary);
+  background: transparent;
+  border-color: var(--line);
+}
+
+.am-btn-lg {
+  height: var(--ctl-h-lg);
+  padding: 0 14px;
+  font-size: var(--fs-body);
+}
+
+/* The committing action is a light fill, not red or green: in this app red
+   means down or destructive and green means up or done, so the button that
+   saves must not borrow either. */
+.am-btn-primary {
+  color: #0a0a0a;
+  background: var(--text-primary);
+  border-color: var(--text-primary);
+}
+
+.am-btn-primary:hover {
+  color: #000000;
+  background: #ffffff;
+  border-color: #ffffff;
+}
+
+.am-btn-primary:disabled:hover {
+  color: #0a0a0a;
+  background: var(--text-primary);
+  border-color: var(--text-primary);
+}
+
+.am-btn-danger {
+  color: #ff6b6b;
+  border-color: rgba(200, 0, 0, 0.4);
+}
+
+.am-btn-danger:hover {
+  color: #ff6b6b;
+  background: var(--wash-accent);
+  border-color: rgba(200, 0, 0, 0.75);
+}
+
+.am-btn-quiet {
+  border-color: transparent;
+  color: var(--text-muted);
+}
+
+.am-btn-quiet:hover {
+  color: var(--text-primary);
+  border-color: transparent;
+}
+
+.am-btn svg {
+  width: 13px;
+  height: 13px;
+}
+
+.am-icon-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: var(--ctl-h);
+  height: var(--ctl-h);
+  padding: 0;
+  color: var(--text-muted);
+  background: transparent;
+  border: 1px solid transparent;
+  border-radius: 0;
+  cursor: pointer;
+  transition: color 0.12s ease, background-color 0.12s ease, border-color 0.12s ease;
+}
+
+.am-icon-btn:hover {
+  color: var(--text-primary);
+  background: var(--wash-hover);
+}
+
+.am-icon-btn:active {
+  background: var(--wash-press);
+}
+
+.am-icon-btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.am-icon-btn svg {
+  width: 14px;
+  height: 14px;
+}

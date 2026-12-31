@@ -1,0 +1,120 @@
+/* ========== LOADING ORB ==========
+   One loading state for every page: the thinking orb alone, just above the
+   centre of the page area. */
+
+.loading-orb { position: relative; display: inline-flex; flex: none; }
+.loading-orb > canvas { display: block; }
+
+/* Only page-level loaders opt in. Hit target and growth share the fixed orb
+   centre; its anchored parent never scales or moves. The hit target reaches
+   well past the 42px orb so a thumb can grab and spin it; dragging it never
+   scrolls the page. */
+.loading-orb-button {
+  position: absolute;
+  inset: -36px;
+  display: grid;
+  place-items: center;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  pointer-events: auto;
+  cursor: grab;
+  touch-action: none;
+  -webkit-tap-highlight-color: transparent;
+  -webkit-user-select: none;
+  user-select: none;
+}
+.loading-orb-button[data-touched="true"] { cursor: grabbing; }
+/* Hover and boost are one compositor transform on one curve: the canvas has
+   its own layer (will-change), nothing about layout changes, and the scale
+   retargets mid-flight instead of restarting. On the worker path the button
+   also holds a one-frame placeholder canvas; every canvas shares one cell. */
+.loading-orb-button > canvas {
+  display: block;
+  grid-area: 1 / 1;
+  transform: scale(1);
+  transform-origin: center;
+  transition: transform 230ms cubic-bezier(.22, 1, .36, 1);
+  will-change: transform;
+  backface-visibility: hidden;
+  pointer-events: none;
+}
+@media (hover: hover) {
+  .loading-orb-button:hover > canvas { transform: scale(1.15); }
+}
+.loading-orb-button[data-boosted="true"] > canvas { transform: scale(1.3); }
+/* Held, it grows to the 64px design's own size (ORB_PEAK_SCALE). */
+.loading-orb-button[data-touched="true"] > canvas { transform: scale(1.55); }
+.loading-orb-button:focus-visible { outline: 2px solid #ddd; outline-offset: 4px; }
+@media (prefers-reduced-motion: reduce) {
+  .loading-orb-button > canvas { transition: none; }
+  .loading-orb-button:hover > canvas,
+  .loading-orb-button[data-boosted="true"] > canvas,
+  .loading-orb-button[data-touched="true"] > canvas { transform: scale(1); }
+}
+
+/* The status text is read, not shown. */
+.loading-orb-label {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* The loader's cover fills the page area — the panel body, or the page's own
+   positioned frame. It never takes pointer events, so nothing it overlays
+   stops working. */
+.page-loader {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+}
+
+/* The orb's own layer. Outside a shell it sits in the cover, just above the
+   centre; in a shell it is drawn in the panel's orb slot instead. */
+.page-loader-orb {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  transition: opacity 500ms cubic-bezier(.4, 0, .2, 1);
+}
+
+.page-loader-orb.is-fading { opacity: 0; }
+.page-loader-orb.is-fading .loading-orb-button { pointer-events: none; }
+
+.page-loader-orb > .loading-orb {
+  position: absolute;
+  top: 48%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+/* The shell's orb slot covers the whole panel, so one rule places every
+   page's orb on the same pixel: horizontally centred, and 48% down the area
+   under the toolbar row — where the Projects page always drew it (owner's
+   pick, 2026-10-15), whether or not a page has a toolbar. */
+.app-panel-orb {
+  position: absolute;
+  inset: 0;
+  z-index: 4;
+  pointer-events: none;
+}
+
+.app-panel-orb > .page-loader-orb > .loading-orb {
+  top: calc(var(--toolbar-h) + (100% - var(--toolbar-h)) * 0.48);
+}
+
+/* Foundry's cold load keeps one orb above the page (and its black veil) until the first complete
+   frame; it fades with the veil. */
+.foundry-boot { position: absolute; inset: 0; z-index: 20; pointer-events: none; transition: opacity 500ms cubic-bezier(.4, 0, .2, 1); }
+.foundry-boot .loading-orb-button { pointer-events: auto; }
+.foundry-boot.is-fading { opacity: 0; }
+.foundry-boot.is-fading .loading-orb-button { pointer-events: none; }
+@media (prefers-reduced-motion: reduce) { .foundry-boot, .page-loader-orb { transition: none; } }

@@ -1,0 +1,32 @@
+/* ========== PAGE BACKGROUNDS ==========
+   What sits behind a page inside the content panel (see pageBackgrounds.tsx).
+   Every one is a `.page-background`: filling the panel, clipped by its
+   rounded corner, under the toolbar and the page (z-index 0 against their 1
+   and 2), and never hit-testable, so no background can take a click, a
+   scroll or a key from the page in front of it. */
+
+.app-panel > .page-background {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.page-background .bg-canvas {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+/* ---- Projects: the dot field ---- */
+.bg-dot-field .bg-canvas { opacity: 0.9; }
+
+/* Without WebGL: the same lattice, still, in CSS. */
+.bg-dot-field-still {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(rgba(255, 255, 255, 0.09) 1px, transparent 1.3px) 0 0 / 11px 11px;
+}

@@ -1,0 +1,224 @@
+/* ==========================================================================
+   Ant Design bridge
+   --------------------------------------------------------------------------
+   Everything here lives in `@layer antd-bridge`, which sits directly above
+   `@layer antd` and below Antimonkey's own unlayered stylesheets. So these
+   rules correct antd's defaults, and any app rule still overrides them — a
+   surface's own class keeps the last word on how it looks.
+
+   Cross-cutting corrections only. Anything that belongs to one surface stays
+   in that surface's stylesheet.
+   ========================================================================== */
+
+@layer antd-bridge {
+  /* ------------------------------------------------------------------------
+     Square, everywhere
+     ------------------------------------------------------------------------
+     The theme pins every radius token to zero, which squares almost all of
+     antd. This catches the rest: internals that size a corner from their own
+     height instead of a token (a switch handle, a badge count, a progress
+     line) and any component added later. Layered, so an app rule could still
+     override it — squareContract.test.ts is what stops one from doing so.
+     ------------------------------------------------------------------------ */
+  [class^="ant-"],
+  [class*=" ant-"],
+  [class^="ant-"]::before,
+  [class*=" ant-"]::before,
+  [class^="ant-"]::after,
+  [class*=" ant-"]::after {
+    border-radius: 0;
+  }
+
+  /* rc-virtual-list paints its scrollbar thumb's radius as an inline style,
+     which only !important can reach. */
+  .rc-virtual-list-scrollbar-thumb {
+    border-radius: 0 !important;
+  }
+
+  /* ------------------------------------------------------------------------
+     Buttons that carry their own geometry
+     ------------------------------------------------------------------------
+     Most of the app's buttons are sized by their own padding and line-height,
+     not by a control height. `am-btn-bare` releases antd's box model so the
+     surface's class supplies all of it; what antd keeps is the behaviour —
+     focus, disabled, loading, keyboard activation.
+     ------------------------------------------------------------------------ */
+  .ant-btn.am-btn-bare {
+    /* Back to the browser's own button box and type size, so a class that
+       sets neither lands exactly where it did before. */
+    display: revert;
+    font-size: revert;
+    height: auto;
+    /* Keep the flex default. Forcing `min-width: 0` would let a crowded
+       toolbar shrink a button below its own contents, which is how the app's
+       plain buttons already behaved. */
+    min-width: auto;
+    /* antd centres a button's contents; the app's buttons flow from the start
+       unless their own rule says otherwise (the nav rail, for one, puts the
+       icon hard against the left edge). */
+    justify-content: normal;
+    padding: 0;
+    border-radius: 0;
+    background: transparent;
+    border: 0 solid transparent;
+    color: inherit;
+    /* antd gives every button 600 weight, an 8px icon gap, `nowrap` and
+       `position: relative`. The app's buttons had the browser defaults unless
+       their own class said otherwise, so hand those back. */
+    font-weight: normal;
+    gap: normal;
+    /* `white-space` is inherited, so `normal` would cut a button off from a
+       `nowrap` toolbar around it; reverting hands it back to the browser. */
+    white-space: revert;
+    position: static;
+    /* The app's buttons were laid out against the browser's default
+       `line-height: normal`; antd's 1.5 would make some of them a pixel
+       taller. */
+    line-height: inherit;
+    box-shadow: none;
+    transition: none;
+  }
+
+  /* antd puts icon-only buttons on a square aspect ratio at the control size;
+     these are sized by their own rule. */
+  .ant-btn.am-btn-bare.ant-btn-icon-only {
+    width: auto;
+    aspect-ratio: auto;
+  }
+
+  /* The icon wrapper antd adds carries no box of its own; the app's
+     `.thing svg` rules still reach the icon through it. */
+  .ant-btn.am-btn-bare > .ant-btn-icon {
+    display: inline-flex;
+    align-items: center;
+    line-height: 0;
+  }
+
+  /* Disabled is the surface's own treatment — usually an opacity dim — so
+     antd must not recolour the text or border. Left to inherit from the
+     enabled rule the surface already wrote. */
+  .ant-btn.am-btn-bare:disabled,
+  .ant-btn.am-btn-bare.ant-btn-disabled {
+    background: transparent;
+    border-color: inherit;
+    color: inherit;
+  }
+
+  /* ------------------------------------------------------------------------
+     Inputs that carry their own geometry
+     ------------------------------------------------------------------------ */
+  /* The app's inputs were laid out against the browser's default line-height;
+     antd's 1.5 makes each of them a couple of pixels taller. */
+  .ant-input,
+  .ant-input-affix-wrapper {
+    line-height: normal;
+  }
+
+  .ant-input.am-input-bare,
+  .ant-input-affix-wrapper.am-input-bare,
+  .ant-input-outlined.am-input-bare {
+    height: auto;
+    min-height: 0;
+    padding: 0;
+    border: 0 solid transparent;
+    border-radius: 0;
+    background: transparent;
+    box-shadow: none;
+    line-height: inherit;
+  }
+
+  /* ------------------------------------------------------------------------
+     Popup surfaces
+     ------------------------------------------------------------------------
+     The app's floating panels are flat and dark with a hairline border. Antd's
+     arrow reads as a different design language, so it is removed globally.
+     ------------------------------------------------------------------------ */
+  .ant-tooltip .ant-tooltip-arrow,
+  .ant-popover .ant-popover-arrow {
+    display: none;
+  }
+
+  /* Every floating surface is the same raised panel: one hairline a step
+     brighter than the page's rules, a deep soft shadow, square. */
+  .ant-tooltip .ant-tooltip-inner {
+    padding: 5px 8px;
+    border: 1px solid var(--line-strong);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.6);
+    color: var(--text-secondary);
+    font-size: var(--fs-dense);
+    font-weight: 400;
+    line-height: 1.4;
+    min-height: 0;
+    min-width: 0;
+  }
+
+  .ant-popover .ant-popover-inner {
+    border: 1px solid var(--line-strong);
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.62);
+  }
+
+  .ant-dropdown .ant-dropdown-menu {
+    padding: 4px;
+    border: 1px solid var(--line-strong);
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.62);
+  }
+
+  /* Menu rows read like list rows: regular weight, one dense height, a
+     neutral hover, and red only for a destructive item. */
+  .ant-dropdown .ant-dropdown-menu-item,
+  .ant-dropdown .ant-dropdown-menu-submenu-title {
+    min-height: 26px;
+    padding: 4px 10px;
+    font-size: var(--fs-body);
+    font-weight: 400;
+    line-height: 18px;
+    color: var(--text-secondary);
+    cursor: pointer;
+  }
+
+  .ant-dropdown .ant-dropdown-menu-item:hover,
+  .ant-dropdown .ant-dropdown-menu-item-active,
+  .ant-dropdown .ant-dropdown-menu-submenu-title:hover {
+    color: var(--text-primary);
+  }
+
+  .ant-dropdown .ant-dropdown-menu-item-danger {
+    color: #ff6b6b;
+  }
+
+  .ant-dropdown .ant-dropdown-menu-item-danger:hover,
+  .ant-dropdown .ant-dropdown-menu-item-danger.ant-dropdown-menu-item-active {
+    color: #ff6b6b;
+    background: var(--wash-accent);
+  }
+
+  .ant-dropdown .ant-dropdown-menu-item-divider {
+    margin: 4px 0;
+    background: var(--line);
+  }
+
+  .ant-dropdown .ant-dropdown-menu-item-group-title {
+    padding: 6px 10px 3px;
+    font-size: var(--fs-caption);
+    font-weight: 700;
+    letter-spacing: var(--tracking-caps);
+    text-transform: uppercase;
+    color: var(--text-muted);
+  }
+
+  .ant-select-dropdown {
+    padding: 4px;
+    border: 1px solid var(--line-strong);
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.62);
+  }
+
+  .ant-select-dropdown .ant-select-item {
+    color: var(--text-secondary);
+    cursor: pointer;
+  }
+
+  .ant-select-dropdown .ant-select-item-option-selected {
+    color: var(--text-primary);
+    font-weight: 600;
+  }
+}

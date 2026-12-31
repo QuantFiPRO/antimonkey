@@ -1,0 +1,30 @@
+/* Admin-only deploy status in the desktop rail, between the quote card and the
+   navigation. Reuses the rail's own dots and type tokens; desktop build only. */
+.sidebar-status-slot:not(:empty) { flex-shrink: 0; padding: 0 14px 8px; }
+.sidebar.collapsed .sidebar-status-slot:not(:empty) { padding: 0 0 8px; }
+
+.deploy-status {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+  padding-top: 8px;
+  border-top: 1px solid var(--line-soft);
+  cursor: default;
+}
+
+.deploy-status-label {
+  min-width: 0;
+  font-size: var(--fs-body);
+  font-weight: 600;
+  color: var(--text-secondary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.deploy-status[data-tone="failed"] .deploy-status-label,
+.deploy-status[data-tone="stale"] .deploy-status-label { color: var(--accent-red); }
+
+.sidebar.collapsed .deploy-status { justify-content: center; padding-top: 8px; }
+.sidebar.collapsed .deploy-status-tip { display: grid; gap: 2px; font-variant-numeric: tabular-nums; }

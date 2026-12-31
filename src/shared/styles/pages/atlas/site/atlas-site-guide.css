@@ -1,0 +1,122 @@
+/* Compact the single control row as its available pane narrows. */
+@container atlas (width < 1200px) {
+  .atlas-head { gap: 6px; }
+  .atlas-head-center { flex: 0 0 auto; justify-content: flex-start; flex-wrap: nowrap; }
+  .atlas-head-regions { gap: 4px; }
+  .atlas-head-start .am-toggle { padding-inline: 5px; gap: 4px; }
+}
+
+@container atlas (width < 960px) {
+  .atlas-head-start .atlas-glyph-icon, .atlas-head-start .am-toggle::before { display: none; }
+  .atlas-head-start .atlas-label-extra { display: none; }
+}
+
+@container atlas (width < 580px) {
+  .atlas-head-start { gap: 1px; }
+  .atlas-head-start .am-toggle { padding-inline: 4px; letter-spacing: 0.02em; font-size: 10px; }
+  .atlas-head-actions { gap: 2px; padding-right: 4px; }
+  .atlas-head-regions .am-tab { padding-inline: 4px; letter-spacing: 0; }
+}
+
+@container atlas (width < 400px) {
+  .atlas-head-start .am-toggle { padding-inline: 2px; font-size: 9px; letter-spacing: 0; }
+  .atlas-head-regions .am-tab { flex: 0 0 auto; }
+}
+
+/* No bottom inspector, collapsed strip or reserved height on phones/tablets.
+   The matching render guard also unmounts the inspector and its effects. */
+@container atlas (width < 760px) {
+  .atlas-inspector, .atlas-inspector-restore { display: none; }
+  .atlas-map { flex: 1 1 auto; }
+}
+
+/* ---- Reading guide: the book button in the control row opens it ---------- */
+.atlas-guide {
+  width: min(460px, calc(100vw - 32px));
+}
+
+.atlas-guide-head {
+  border-bottom: 0;
+}
+
+.atlas-guide-title {
+  font-family: "Black Ops One", var(--font-ui);
+  font-size: 18px;
+  font-weight: 400;
+  letter-spacing: 0.06em;
+}
+
+.atlas-guide-body {
+  padding: 0 16px 16px;
+  font-size: var(--fs-body);
+  line-height: 1.45;
+  color: var(--text-secondary);
+  outline: none;
+}
+
+.atlas-guide-body:focus-visible {
+  outline: 1px solid var(--line-strong);
+  outline-offset: -1px;
+}
+
+.atlas-guide-section + .atlas-guide-section {
+  margin-top: 14px;
+}
+
+.atlas-guide-section p,
+.atlas-guide-section dl,
+.atlas-guide-section ul {
+  margin: 0;
+}
+
+.atlas-guide-section .am-section-title {
+  margin: 0 0 6px;
+}
+
+.atlas-guide-term {
+  display: grid;
+  grid-template-columns: 116px minmax(0, 1fr);
+  gap: 10px;
+  padding: 2px 0;
+}
+
+.atlas-guide-term dt {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--text-primary);
+  font-weight: 600;
+}
+
+.atlas-guide-term dd {
+  margin: 0;
+}
+
+.atlas-guide-swatch {
+  flex: none;
+  width: 8px;
+  height: 8px;
+  background: var(--swatch);
+}
+
+.atlas-guide-aside {
+  margin-top: 4px;
+  font-size: var(--fs-dense);
+  color: var(--text-muted);
+}
+
+.atlas-guide-section ul {
+  padding-left: 16px;
+}
+
+.atlas-guide-section li + li {
+  margin-top: 3px;
+}
+
+@media (max-width: 480px) {
+  .atlas-guide-term {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0;
+    padding: 3px 0;
+  }
+}

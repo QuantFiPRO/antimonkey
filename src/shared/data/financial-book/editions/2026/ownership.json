@@ -1,0 +1,7371 @@
+{
+ "schemaVersion": 1,
+ "edition": 2026,
+ "symbol": "UAMY",
+ "cusip": "911549103",
+ "cutoff": "2026-10-14",
+ "generatedAt": "2026-10-14T07:07:07.569Z",
+ "source": {
+  "publisher": "QuantFiPRO",
+  "collections": [
+   "ownership_summary",
+   "institutional_holdings",
+   "stocks"
+  ],
+  "readAt": "2026-10-14T07:07:07.569Z",
+  "qfpModules": {
+   "src/shared/lib/ownership-contract.ts": "72728f130d9357dd05684de5c05c2e073b60dccb7c7614273b7ba8f7f09edf85",
+   "src/shared/components/stock-page/institutional-ownership-history.ts": "c772c1432123debbb548b99de7fc9f0d040903a9989c3e5837b3130fdfd5a1c6",
+   "src/shared/components/stock-page/ownership-basis.ts": "7d9883682d8a824d506bd90eae53c5af406d6567d766519f5199d825ea6b95fa",
+   "src/shared/components/stock-page/ownership-dates.ts": "5b1ef0443875d4e9eb57908f58cd1ffd857c0657a676f9a15dae46967295d6da",
+   "src/shared/components/stock-page/ownership-partial.ts": "7a2db8ab52e2b0c7fafde9f137fd47c3ae39bc8a66cc8cea478cc1b20219bc93",
+   "src/shared/components/stock-page/institution-name.ts": "5bc6e474481530d3c79fda9511c7f4b24c47134348af309de64c035d5ab61dc8",
+   "src/shared/components/stock-page/institution-filer-family.ts": "00f34ff4af2be158b0d1454a27a8fff2a954e2c889c98322b7a124f8256e65f6",
+   "src/shared/components/stock-page/share-bridge/share-bridge-model.ts": "6d907823deb63a900b3ae50bd8873d6c78f5311b2f995ac02d60fa6d9cff6ec0"
+  },
+  "summaryUpdated": {
+   "Q2_2026": "2026-10-10 11:05:59.740Z",
+   "Q2_2025": "2026-09-12 01:23:47.498Z"
+  },
+  "secCensus": {
+   "path": "docs/audits/ownership-2026-09-12/sec-13f-census.csv",
+   "sha256": "d79f46aa437b9e3a84039ab9685c8931408f399e84372eaa2a42e6170a1f2aae",
+   "cutoff": "2026-09-12"
+  },
+  "primary": "SEC Form 13F-HR and 13F-HR/A information tables, CUSIP 911549103"
+ },
+ "methodology": {
+  "basis": "13F filers only",
+  "managers": "Reported long share positions by distinct 13F filer CIKs for the stated quarter. Options are excluded.",
+  "combined": "The N-PORT add-on uses registrant-name groups and older or unknown fund report dates. Adviser overlap and unique ownership are not verified.",
+  "denominator": "Quarter-end shares outstanding implied by the stored Q2_2026 figures (149,471,484); the June 30, 2026 Form 10-Q balance sheet reports 149,471,369.",
+  "positions": "Positions are as of the quarter end, reported up to 45 days later. They are not current holdings.",
+  "changes": "Change is against the same filer's prior-quarter 13F. New means no prior-quarter position was reported. A filer without a later report is not treated as an exit.",
+  "exclusions": "Options and other non-share rows are excluded. Overlapping reports can still duplicate economic exposure."
+ },
+ "latest": {
+  "quarter": "Q2_2026",
+  "periodEnd": "2026-06-30",
+  "filingDeadline": "2026-08-14",
+  "managers": 240,
+  "shares": 89983926,
+  "pct": 60.2014,
+  "sharesOutstanding": 149471484,
+  "dealers": {
+   "managers": 16,
+   "shares": 6949419,
+   "pct": 4.6493
+  },
+  "legacyDealerExclusion": false,
+  "combined": {
+   "institutions": 278,
+   "shares": 92445983,
+   "pct": 61.8486,
+   "fundSeries": 152,
+   "estimatedFundGroups": 38,
+   "label": "13F + funds estimate",
+   "description": "240 13F managers + 38 estimated fund groups"
+  },
+  "positions": {
+   "new": 55,
+   "increased": 79,
+   "decreased": 57
+  }
+ },
+ "yearAgo": {
+  "quarter": "Q2_2025",
+  "managers": 118,
+  "shares": 32324704,
+  "pct": 27.1405,
+  "combined": {
+   "institutions": 137,
+   "pct": 27.8231
+  }
+ },
+ "history": [
+  {
+   "quarter": "Q2_2013",
+   "periodEnd": "2013-06-30",
+   "filingDeadline": "2013-08-14",
+   "managers": 46,
+   "shares": 8341556,
+   "pct": 13.3206,
+   "combined": null,
+   "sharesOutstanding": 62621474,
+   "positions": {
+    "new": 46,
+    "increased": 0,
+    "decreased": 0
+   }
+  },
+  {
+   "quarter": "Q3_2013",
+   "periodEnd": "2013-09-30",
+   "filingDeadline": "2013-11-14",
+   "managers": 28,
+   "shares": 6612027,
+   "pct": 10.5587,
+   "combined": null,
+   "sharesOutstanding": 62621601,
+   "positions": {
+    "new": 1,
+    "increased": 6,
+    "decreased": 15
+   }
+  },
+  {
+   "quarter": "Q4_2013",
+   "periodEnd": "2013-12-31",
+   "filingDeadline": "2014-02-14",
+   "managers": 29,
+   "shares": 7717347,
+   "pct": 12.2194,
+   "combined": null,
+   "sharesOutstanding": 63156513,
+   "positions": {
+    "new": 2,
+    "increased": 10,
+    "decreased": 9
+   }
+  },
+  {
+   "quarter": "Q1_2014",
+   "periodEnd": "2014-03-31",
+   "filingDeadline": "2014-05-15",
+   "managers": 26,
+   "shares": 9396241,
+   "pct": 14.8484,
+   "combined": null,
+   "sharesOutstanding": 63281168,
+   "positions": {
+    "new": 2,
+    "increased": 10,
+    "decreased": 7
+   }
+  },
+  {
+   "quarter": "Q2_2014",
+   "periodEnd": "2014-06-30",
+   "filingDeadline": "2014-08-14",
+   "managers": 31,
+   "shares": 9659856,
+   "pct": 14.8578,
+   "combined": null,
+   "sharesOutstanding": 65015386,
+   "positions": {
+    "new": 7,
+    "increased": 7,
+    "decreased": 6
+   }
+  },
+  {
+   "quarter": "Q3_2014",
+   "periodEnd": "2014-09-30",
+   "filingDeadline": "2014-11-14",
+   "managers": 31,
+   "shares": 11227728,
+   "pct": 17.0047,
+   "combined": null,
+   "sharesOutstanding": 66027204,
+   "positions": {
+    "new": 4,
+    "increased": 12,
+    "decreased": 8
+   }
+  },
+  {
+   "quarter": "Q4_2014",
+   "periodEnd": "2014-12-31",
+   "filingDeadline": "2015-02-14",
+   "managers": 28,
+   "shares": 10804541,
+   "pct": 16.3637,
+   "combined": null,
+   "sharesOutstanding": 66027494,
+   "positions": {
+    "new": 5,
+    "increased": 3,
+    "decreased": 9
+   }
+  },
+  {
+   "quarter": "Q1_2015",
+   "periodEnd": "2015-03-31",
+   "filingDeadline": "2015-05-15",
+   "managers": 24,
+   "shares": 10067146,
+   "pct": 15.2034,
+   "combined": null,
+   "sharesOutstanding": 66216412,
+   "positions": {
+    "new": 2,
+    "increased": 2,
+    "decreased": 8
+   }
+  },
+  {
+   "quarter": "Q2_2015",
+   "periodEnd": "2015-06-30",
+   "filingDeadline": "2015-08-14",
+   "managers": 23,
+   "shares": 8461387,
+   "pct": 12.7784,
+   "combined": null,
+   "sharesOutstanding": 66216326,
+   "positions": {
+    "new": 2,
+    "increased": 5,
+    "decreased": 7
+   }
+  },
+  {
+   "quarter": "Q3_2015",
+   "periodEnd": "2015-09-30",
+   "filingDeadline": "2015-11-14",
+   "managers": 22,
+   "shares": 9258764,
+   "pct": 13.9615,
+   "combined": null,
+   "sharesOutstanding": 66316399,
+   "positions": {
+    "new": 0,
+    "increased": 8,
+    "decreased": 5
+   }
+  },
+  {
+   "quarter": "Q4_2015",
+   "periodEnd": "2015-12-31",
+   "filingDeadline": "2016-02-14",
+   "managers": 22,
+   "shares": 8549127,
+   "pct": 12.8915,
+   "combined": null,
+   "sharesOutstanding": 66315999,
+   "positions": {
+    "new": 3,
+    "increased": 4,
+    "decreased": 7
+   }
+  },
+  {
+   "quarter": "Q1_2016",
+   "periodEnd": "2016-03-31",
+   "filingDeadline": "2016-05-15",
+   "managers": 22,
+   "shares": 4442388,
+   "pct": 6.6988,
+   "combined": null,
+   "sharesOutstanding": 66316176,
+   "positions": {
+    "new": 3,
+    "increased": 2,
+    "decreased": 4
+   }
+  },
+  {
+   "quarter": "Q2_2016",
+   "periodEnd": "2016-06-30",
+   "filingDeadline": "2016-08-14",
+   "managers": 21,
+   "shares": 2327757,
+   "pct": 3.4812,
+   "combined": null,
+   "sharesOutstanding": 66866512,
+   "positions": {
+    "new": 2,
+    "increased": 0,
+    "decreased": 8
+   }
+  },
+  {
+   "quarter": "Q3_2016",
+   "periodEnd": "2016-09-30",
+   "filingDeadline": "2016-11-14",
+   "managers": 23,
+   "shares": 1436502,
+   "pct": 2.1484,
+   "combined": null,
+   "sharesOutstanding": 66863806,
+   "positions": {
+    "new": 5,
+    "increased": 2,
+    "decreased": 3
+   }
+  },
+  {
+   "quarter": "Q4_2016",
+   "periodEnd": "2016-12-31",
+   "filingDeadline": "2017-02-14",
+   "managers": 20,
+   "shares": 1223788,
+   "pct": 1.8302,
+   "combined": null,
+   "sharesOutstanding": 66866353,
+   "positions": {
+    "new": 1,
+    "increased": 2,
+    "decreased": 6
+   }
+  },
+  {
+   "quarter": "Q1_2017",
+   "periodEnd": "2017-03-31",
+   "filingDeadline": "2017-05-15",
+   "managers": 20,
+   "shares": 1361221,
+   "pct": 2.017,
+   "combined": null,
+   "sharesOutstanding": 67487407,
+   "positions": {
+    "new": 4,
+    "increased": 1,
+    "decreased": 4
+   }
+  },
+  {
+   "quarter": "Q2_2017",
+   "periodEnd": "2017-06-30",
+   "filingDeadline": "2017-08-14",
+   "managers": 21,
+   "shares": 1173583,
+   "pct": 1.7468,
+   "combined": null,
+   "sharesOutstanding": 67184738,
+   "positions": {
+    "new": 3,
+    "increased": 2,
+    "decreased": 6
+   }
+  },
+  {
+   "quarter": "Q3_2017",
+   "periodEnd": "2017-09-30",
+   "filingDeadline": "2017-11-14",
+   "managers": 19,
+   "shares": 1211172,
+   "pct": 1.7947,
+   "combined": null,
+   "sharesOutstanding": 67486042,
+   "positions": {
+    "new": 3,
+    "increased": 5,
+    "decreased": 2
+   }
+  },
+  {
+   "quarter": "Q4_2017",
+   "periodEnd": "2017-12-31",
+   "filingDeadline": "2018-02-14",
+   "managers": 25,
+   "shares": 9638107,
+   "pct": 14.2811,
+   "combined": null,
+   "sharesOutstanding": 67488548,
+   "positions": {
+    "new": 7,
+    "increased": 6,
+    "decreased": 3
+   }
+  },
+  {
+   "quarter": "Q1_2018",
+   "periodEnd": "2018-03-31",
+   "filingDeadline": "2018-05-15",
+   "managers": 26,
+   "shares": 9493275,
+   "pct": 14.0666,
+   "combined": null,
+   "sharesOutstanding": 67488057,
+   "positions": {
+    "new": 2,
+    "increased": 4,
+    "decreased": 8
+   }
+  },
+  {
+   "quarter": "Q2_2018",
+   "periodEnd": "2018-06-30",
+   "filingDeadline": "2018-08-14",
+   "managers": 25,
+   "shares": 9474081,
+   "pct": 14.0381,
+   "combined": null,
+   "sharesOutstanding": 67488342,
+   "positions": {
+    "new": 3,
+    "increased": 4,
+    "decreased": 2
+   }
+  },
+  {
+   "quarter": "Q3_2018",
+   "periodEnd": "2018-09-30",
+   "filingDeadline": "2018-11-14",
+   "managers": 26,
+   "shares": 9556364,
+   "pct": 14.16,
+   "combined": null,
+   "sharesOutstanding": 67488446,
+   "positions": {
+    "new": 3,
+    "increased": 6,
+    "decreased": 7
+   }
+  },
+  {
+   "quarter": "Q4_2018",
+   "periodEnd": "2018-12-31",
+   "filingDeadline": "2019-02-14",
+   "managers": 26,
+   "shares": 9850023,
+   "pct": 14.4371,
+   "combined": null,
+   "sharesOutstanding": 68227158,
+   "positions": {
+    "new": 1,
+    "increased": 4,
+    "decreased": 4
+   }
+  },
+  {
+   "quarter": "Q1_2019",
+   "periodEnd": "2019-03-31",
+   "filingDeadline": "2019-05-15",
+   "managers": 25,
+   "shares": 9930984,
+   "pct": 14.5557,
+   "combined": null,
+   "sharesOutstanding": 68227457,
+   "positions": {
+    "new": 3,
+    "increased": 4,
+    "decreased": 3
+   }
+  },
+  {
+   "quarter": "Q2_2019",
+   "periodEnd": "2019-06-30",
+   "filingDeadline": "2019-08-14",
+   "managers": 21,
+   "shares": 9806449,
+   "pct": 14.3312,
+   "combined": null,
+   "sharesOutstanding": 68427271,
+   "positions": {
+    "new": 2,
+    "increased": 3,
+    "decreased": 2
+   }
+  },
+  {
+   "quarter": "Q3_2019",
+   "periodEnd": "2019-09-30",
+   "filingDeadline": "2019-11-14",
+   "managers": 26,
+   "shares": 9424197,
+   "pct": 13.7064,
+   "combined": {
+    "institutions": 26,
+    "shares": 9424197,
+    "pct": 13.7064,
+    "fundSeries": 5
+   },
+   "sharesOutstanding": 68757639,
+   "positions": {
+    "new": 6,
+    "increased": 5,
+    "decreased": 1
+   }
+  },
+  {
+   "quarter": "Q4_2019",
+   "periodEnd": "2019-12-31",
+   "filingDeadline": "2020-02-14",
+   "managers": 26,
+   "shares": 9810340,
+   "pct": 14.1289,
+   "combined": {
+    "institutions": 27,
+    "shares": 9974340,
+    "pct": 14.365,
+    "fundSeries": 7
+   },
+   "sharesOutstanding": 69434563,
+   "positions": {
+    "new": 2,
+    "increased": 8,
+    "decreased": 3
+   }
+  },
+  {
+   "quarter": "Q1_2020",
+   "periodEnd": "2020-03-31",
+   "filingDeadline": "2020-05-15",
+   "managers": 25,
+   "shares": 2252487,
+   "pct": 3.2335,
+   "combined": {
+    "institutions": 26,
+    "shares": 2416487,
+    "pct": 3.4689,
+    "fundSeries": 8
+   },
+   "sharesOutstanding": 69660956,
+   "positions": {
+    "new": 2,
+    "increased": 2,
+    "decreased": 6
+   }
+  },
+  {
+   "quarter": "Q2_2020",
+   "periodEnd": "2020-06-30",
+   "filingDeadline": "2020-08-14",
+   "managers": 27,
+   "shares": 2366109,
+   "pct": 3.3844,
+   "combined": {
+    "institutions": 30,
+    "shares": 2547896,
+    "pct": 3.6445,
+    "fundSeries": 9
+   },
+   "sharesOutstanding": 69912215,
+   "positions": {
+    "new": 4,
+    "increased": 3,
+    "decreased": 3
+   }
+  },
+  {
+   "quarter": "Q3_2020",
+   "periodEnd": "2020-09-30",
+   "filingDeadline": "2020-11-14",
+   "managers": 33,
+   "shares": 3332778,
+   "pct": 4.4003,
+   "combined": {
+    "institutions": 35,
+    "shares": 3505278,
+    "pct": 4.628,
+    "fundSeries": 9
+   },
+   "sharesOutstanding": 75739790,
+   "positions": {
+    "new": 9,
+    "increased": 5,
+    "decreased": 3
+   }
+  },
+  {
+   "quarter": "Q4_2020",
+   "periodEnd": "2020-12-31",
+   "filingDeadline": "2021-02-14",
+   "managers": 33,
+   "shares": 3586228,
+   "pct": 4.7348,
+   "combined": {
+    "institutions": 35,
+    "shares": 3758728,
+    "pct": 4.9627,
+    "fundSeries": 9
+   },
+   "sharesOutstanding": 75741911,
+   "positions": {
+    "new": 5,
+    "increased": 10,
+    "decreased": 3
+   }
+  },
+  {
+   "quarter": "Q1_2021",
+   "periodEnd": "2021-03-31",
+   "filingDeadline": "2021-05-15",
+   "managers": 41,
+   "shares": 8755535,
+   "pct": 8.2628,
+   "combined": {
+    "institutions": 43,
+    "shares": 9140320,
+    "pct": 8.6259,
+    "fundSeries": 12
+   },
+   "sharesOutstanding": 105963293,
+   "positions": {
+    "new": 16,
+    "increased": 9,
+    "decreased": 6
+   }
+  },
+  {
+   "quarter": "Q2_2021",
+   "periodEnd": "2021-06-30",
+   "filingDeadline": "2021-08-14",
+   "managers": 38,
+   "shares": 9623318,
+   "pct": 9.057,
+   "combined": {
+    "institutions": 38,
+    "shares": 9623318,
+    "pct": 9.057,
+    "fundSeries": 10
+   },
+   "sharesOutstanding": 106252821,
+   "positions": {
+    "new": 6,
+    "increased": 9,
+    "decreased": 6
+   }
+  },
+  {
+   "quarter": "Q3_2021",
+   "periodEnd": "2021-09-30",
+   "filingDeadline": "2021-11-14",
+   "managers": 44,
+   "shares": 10410308,
+   "pct": 9.8206,
+   "combined": {
+    "institutions": 45,
+    "shares": 10956853,
+    "pct": 10.3362,
+    "fundSeries": 11
+   },
+   "sharesOutstanding": 106004806,
+   "positions": {
+    "new": 9,
+    "increased": 13,
+    "decreased": 5
+   }
+  },
+  {
+   "quarter": "Q4_2021",
+   "periodEnd": "2021-12-31",
+   "filingDeadline": "2022-02-14",
+   "managers": 46,
+   "shares": 11746416,
+   "pct": 11.0692,
+   "combined": {
+    "institutions": 47,
+    "shares": 12291920,
+    "pct": 11.5833,
+    "fundSeries": 11
+   },
+   "sharesOutstanding": 106118021,
+   "positions": {
+    "new": 10,
+    "increased": 6,
+    "decreased": 8
+   }
+  },
+  {
+   "quarter": "Q1_2022",
+   "periodEnd": "2022-03-31",
+   "filingDeadline": "2022-05-15",
+   "managers": 42,
+   "shares": 10722352,
+   "pct": 10.1042,
+   "combined": {
+    "institutions": 43,
+    "shares": 11267856,
+    "pct": 10.6182,
+    "fundSeries": 10
+   },
+   "sharesOutstanding": 106117773,
+   "positions": {
+    "new": 4,
+    "increased": 11,
+    "decreased": 9
+   }
+  },
+  {
+   "quarter": "Q2_2022",
+   "periodEnd": "2022-06-30",
+   "filingDeadline": "2022-08-14",
+   "managers": 45,
+   "shares": 10330524,
+   "pct": 9.7225,
+   "combined": {
+    "institutions": 46,
+    "shares": 10876028,
+    "pct": 10.236,
+    "fundSeries": 10
+   },
+   "sharesOutstanding": 106253782,
+   "positions": {
+    "new": 9,
+    "increased": 11,
+    "decreased": 6
+   }
+  },
+  {
+   "quarter": "Q3_2022",
+   "periodEnd": "2022-09-30",
+   "filingDeadline": "2022-11-14",
+   "managers": 48,
+   "shares": 10019869,
+   "pct": 9.4313,
+   "combined": {
+    "institutions": 49,
+    "shares": 10573269,
+    "pct": 9.9522,
+    "fundSeries": 10
+   },
+   "sharesOutstanding": 106240592,
+   "positions": {
+    "new": 7,
+    "increased": 4,
+    "decreased": 13
+   }
+  },
+  {
+   "quarter": "Q4_2022",
+   "periodEnd": "2022-12-31",
+   "filingDeadline": "2023-02-14",
+   "managers": 48,
+   "shares": 10438932,
+   "pct": 9.8135,
+   "combined": {
+    "institutions": 48,
+    "shares": 10438932,
+    "pct": 9.8135,
+    "fundSeries": 10
+   },
+   "sharesOutstanding": 106373180,
+   "positions": {
+    "new": 6,
+    "increased": 9,
+    "decreased": 8
+   }
+  },
+  {
+   "quarter": "Q1_2023",
+   "periodEnd": "2023-03-31",
+   "filingDeadline": "2023-05-15",
+   "managers": 44,
+   "shares": 10319683,
+   "pct": 9.4789,
+   "combined": {
+    "institutions": 46,
+    "shares": 10888096,
+    "pct": 10.001,
+    "fundSeries": 10
+   },
+   "sharesOutstanding": 108870048,
+   "positions": {
+    "new": 7,
+    "increased": 7,
+    "decreased": 6
+   }
+  },
+  {
+   "quarter": "Q2_2023",
+   "periodEnd": "2023-06-30",
+   "filingDeadline": "2023-08-14",
+   "managers": 37,
+   "shares": 9571731,
+   "pct": 8.9982,
+   "combined": {
+    "institutions": 39,
+    "shares": 10133522,
+    "pct": 9.5264,
+    "fundSeries": 10
+   },
+   "sharesOutstanding": 106373841,
+   "positions": {
+    "new": 2,
+    "increased": 6,
+    "decreased": 5
+   }
+  },
+  {
+   "quarter": "Q3_2023",
+   "periodEnd": "2023-09-30",
+   "filingDeadline": "2023-11-14",
+   "managers": 42,
+   "shares": 10133481,
+   "pct": 9.4136,
+   "combined": {
+    "institutions": 43,
+    "shares": 10686537,
+    "pct": 9.9274,
+    "fundSeries": 8
+   },
+   "sharesOutstanding": 107647244,
+   "positions": {
+    "new": 6,
+    "increased": 10,
+    "decreased": 3
+   }
+  },
+  {
+   "quarter": "Q4_2023",
+   "periodEnd": "2023-12-31",
+   "filingDeadline": "2024-02-14",
+   "managers": 46,
+   "shares": 10225719,
+   "pct": 9.4993,
+   "combined": {
+    "institutions": 47,
+    "shares": 10907769,
+    "pct": 10.1329,
+    "fundSeries": 8
+   },
+   "sharesOutstanding": 107647079,
+   "positions": {
+    "new": 6,
+    "increased": 5,
+    "decreased": 4
+   }
+  },
+  {
+   "quarter": "Q1_2024",
+   "periodEnd": "2024-03-31",
+   "filingDeadline": "2024-05-15",
+   "managers": 40,
+   "shares": 9906137,
+   "pct": 9.2024,
+   "combined": {
+    "institutions": 41,
+    "shares": 10584385,
+    "pct": 9.8325,
+    "fundSeries": 7
+   },
+   "sharesOutstanding": 107647320,
+   "positions": {
+    "new": 4,
+    "increased": 5,
+    "decreased": 10
+   }
+  },
+  {
+   "quarter": "Q2_2024",
+   "periodEnd": "2024-06-30",
+   "filingDeadline": "2024-08-14",
+   "managers": 42,
+   "shares": 10425179,
+   "pct": 9.6139,
+   "combined": {
+    "institutions": 43,
+    "shares": 11097361,
+    "pct": 10.2337,
+    "fundSeries": 6
+   },
+   "sharesOutstanding": 108438605,
+   "positions": {
+    "new": 9,
+    "increased": 9,
+    "decreased": 4
+   }
+  },
+  {
+   "quarter": "Q3_2024",
+   "periodEnd": "2024-09-30",
+   "filingDeadline": "2024-11-14",
+   "managers": 47,
+   "shares": 12080148,
+   "pct": 11.14,
+   "combined": {
+    "institutions": 48,
+    "shares": 12781395,
+    "pct": 11.7867,
+    "fundSeries": 6
+   },
+   "sharesOutstanding": 108439390,
+   "positions": {
+    "new": 8,
+    "increased": 9,
+    "decreased": 7
+   }
+  },
+  {
+   "quarter": "Q4_2024",
+   "periodEnd": "2024-12-31",
+   "filingDeadline": "2025-02-14",
+   "managers": 66,
+   "shares": 14634619,
+   "pct": 12.9566,
+   "combined": {
+    "institutions": 68,
+    "shares": 15311480,
+    "pct": 13.5558,
+    "fundSeries": 9
+   },
+   "sharesOutstanding": 112951075,
+   "positions": {
+    "new": 24,
+    "increased": 18,
+    "decreased": 10
+   }
+  },
+  {
+   "quarter": "Q1_2025",
+   "periodEnd": "2025-03-31",
+   "filingDeadline": "2025-05-15",
+   "managers": 87,
+   "shares": 18898867,
+   "pct": 16.4866,
+   "combined": {
+    "institutions": 91,
+    "shares": 19014638,
+    "pct": 16.5875,
+    "fundSeries": 18
+   },
+   "sharesOutstanding": 114631683,
+   "positions": {
+    "new": 34,
+    "increased": 17,
+    "decreased": 16
+   }
+  },
+  {
+   "quarter": "Q2_2025",
+   "periodEnd": "2025-06-30",
+   "filingDeadline": "2025-08-14",
+   "managers": 118,
+   "shares": 32324704,
+   "pct": 27.1405,
+   "combined": {
+    "institutions": 137,
+    "shares": 33137586,
+    "pct": 27.8231,
+    "fundSeries": 70
+   },
+   "sharesOutstanding": 119101358,
+   "positions": {
+    "new": 56,
+    "increased": 30,
+    "decreased": 15
+   }
+  },
+  {
+   "quarter": "Q3_2025",
+   "periodEnd": "2025-09-30",
+   "filingDeadline": "2025-11-14",
+   "managers": 166,
+   "shares": 50796299,
+   "pct": 39.0148,
+   "combined": {
+    "institutions": 195,
+    "shares": 52437915,
+    "pct": 40.2757,
+    "fundSeries": 101
+   },
+   "sharesOutstanding": 130197512,
+   "positions": {
+    "new": 68,
+    "increased": 50,
+    "decreased": 31
+   }
+  },
+  {
+   "quarter": "Q4_2025",
+   "periodEnd": "2025-12-31",
+   "filingDeadline": "2026-02-14",
+   "managers": 213,
+   "shares": 63185173,
+   "pct": 45.1208,
+   "combined": {
+    "institutions": 249,
+    "shares": 66387369,
+    "pct": 47.4052,
+    "fundSeries": 122
+   },
+   "sharesOutstanding": 140035578,
+   "positions": {
+    "new": 92,
+    "increased": 64,
+    "decreased": 38
+   }
+  },
+  {
+   "quarter": "Q1_2026",
+   "periodEnd": "2026-03-31",
+   "filingDeadline": "2026-05-15",
+   "managers": 234,
+   "shares": 72713224,
+   "pct": 50.8344,
+   "combined": {
+    "institutions": 272,
+    "shares": 76727663,
+    "pct": 53.6409,
+    "fundSeries": 142
+   },
+   "sharesOutstanding": 143039406,
+   "positions": {
+    "new": 73,
+    "increased": 73,
+    "decreased": 43
+   }
+  },
+  {
+   "quarter": "Q2_2026",
+   "periodEnd": "2026-06-30",
+   "filingDeadline": "2026-08-14",
+   "managers": 240,
+   "shares": 89983926,
+   "pct": 60.2014,
+   "combined": {
+    "institutions": 278,
+    "shares": 92445983,
+    "pct": 61.8486,
+    "fundSeries": 152
+   },
+   "sharesOutstanding": 149471484,
+   "positions": {
+    "new": 55,
+    "increased": 79,
+    "decreased": 57
+   }
+  }
+ ],
+ "register": {
+  "quarter": "Q2_2026",
+  "periodEnd": "2026-06-30",
+  "basisShares": 149471484,
+  "complete": true,
+  "reconciliation": {
+   "summaryManagers": 240,
+   "registerManagers": 240,
+   "summaryShares": 89983926,
+   "registerShares": 89983926,
+   "managersReconcile": true,
+   "sharesReconcile": true,
+   "secCensus": {
+    "path": "docs/audits/ownership-2026-09-12/sec-13f-census.csv",
+    "sha256": "d79f46aa437b9e3a84039ab9685c8931408f399e84372eaa2a42e6170a1f2aae",
+    "cutoff": "2026-09-12",
+    "positiveCiks": 240,
+    "declaredChainShares": 90297302,
+    "registerCiksMissingFromCensus": [],
+    "censusCiksMissingFromRegister": [],
+    "shareDifferences": [
+     {
+      "cik": "0001419186",
+      "register": 313376,
+      "census": 626752,
+      "explained": true
+     }
+    ]
+   },
+   "positionChanges": {
+    "new": 55,
+    "increased": 79,
+    "decreased": 57,
+    "unchanged": 49,
+    "summaryNew": 55,
+    "summaryIncreased": 79,
+    "summaryDecreased": 57,
+    "priorQuarter": "Q1_2026",
+    "priorQuarterRows": 233,
+    "changeDisagreements": []
+   },
+   "treatments": [
+    {
+     "cik": "0001419186",
+     "storedShares": 626752,
+     "quarter": "Q2_2026",
+     "treatment": "replacement",
+     "shares": 313376,
+     "declaredChainShares": 626752,
+     "accessions": [
+      "0001419186-26-000005",
+      "0001419186-26-000006"
+     ],
+     "note": "The July 30 13F-HR/A (NEW HOLDINGS) repeats the July 27 original's UAMY position. The register follows the replacement treatment of the stored ownership summary; the declared amendment chain would add the position twice. A filer clarification is required to certify economic shares."
+    }
+   ],
+   "findings": [
+    {
+     "kind": "duplicate-cik-row",
+     "quarter": "Q2_2026",
+     "cik": "0001520354",
+     "shares": 1801,
+     "storedCik": "1520354",
+     "kept": "0001520354",
+     "note": "The same filer is stored under an unpadded and a padded CIK; one row is kept."
+    },
+    {
+     "kind": "duplicate-cik-row",
+     "quarter": "Q1_2026",
+     "cik": "0001520354",
+     "shares": 1855,
+     "storedCik": "1520354",
+     "kept": "0001520354",
+     "note": "The same filer is stored under an unpadded and a padded CIK; one row is kept."
+    }
+   ]
+  },
+  "rows": [
+   {
+    "rank": 1,
+    "cik": "0002012383",
+    "name": "BlackRock, Inc.",
+    "filerName": "BlackRock, Inc.",
+    "institutionType": "index_fund",
+    "shares": 11345023,
+    "pctOutstanding": 7.59009,
+    "change": {
+     "shares": 1461985,
+     "status": "increased",
+     "priorShares": 9883038
+    },
+    "filingDate": "2026-08-07",
+    "filing": {
+     "accessions": [
+      "0002012383-26-003238"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F COMBINATION REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/2012383/000201238326003238/0002012383-26-003238.txt"
+    }
+   },
+   {
+    "rank": 2,
+    "cik": "0000093751",
+    "name": "State Street Corp.",
+    "filerName": "STATE STREET CORP",
+    "institutionType": "index_fund",
+    "shares": 11339710,
+    "pctOutstanding": 7.58654,
+    "change": {
+     "shares": 3292633,
+     "status": "increased",
+     "priorShares": 8047077
+    },
+    "filingDate": "2026-08-07",
+    "filing": {
+     "accessions": [
+      "0000093751-26-000507"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/93751/000009375126000507/0000093751-26-000507.txt"
+    }
+   },
+   {
+    "rank": 3,
+    "cik": "0000080255",
+    "name": "T. Rowe Price Associates, Inc.",
+    "filerName": "PRICE T ROWE ASSOCIATES INC /MD/",
+    "institutionType": "13f_filer",
+    "shares": 10031734,
+    "pctOutstanding": 6.71147,
+    "change": {
+     "shares": 9947422,
+     "status": "increased",
+     "priorShares": 84312
+    },
+    "filingDate": "2026-08-14",
+    "filing": {
+     "accessions": [
+      "0000080255-26-000519"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F COMBINATION REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/80255/000008025526000519/0000080255-26-000519.txt"
+    }
+   },
+   {
+    "rank": 4,
+    "cik": "0000869178",
+    "name": "Van Eck Associates Corp.",
+    "filerName": "VAN ECK ASSOCIATES CORP",
+    "institutionType": "index_fund",
+    "shares": 8559868,
+    "pctOutstanding": 5.72676,
+    "change": {
+     "shares": -1809827,
+     "status": "decreased",
+     "priorShares": 10369695
+    },
+    "filingDate": "2026-08-14",
+    "filing": {
+     "accessions": [
+      "0000869178-26-000093"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/869178/000086917826000093/0000869178-26-000093.txt"
+    }
+   },
+   {
+    "rank": 5,
+    "cik": "0002100119",
+    "name": "Vanguard Capital Management LLC",
+    "filerName": "VANGUARD CAPITAL MANAGEMENT LLC",
+    "institutionType": "index_fund",
+    "shares": 5524344,
+    "pctOutstanding": 3.69592,
+    "change": {
+     "shares": 323858,
+     "status": "increased",
+     "priorShares": 5200486
+    },
+    "filingDate": "2026-08-13",
+    "filing": {
+     "accessions": [
+      "0002100119-26-001527"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/2100119/000210011926001527/0002100119-26-001527.txt"
+    }
+   },
+   {
+    "rank": 6,
+    "cik": "0000351173",
+    "name": "Frontier Capital Management Co. LLC",
+    "filerName": "FRONTIER CAPITAL MANAGEMENT CO LLC",
+    "institutionType": "hedge_fund",
+    "shares": 4297224,
+    "pctOutstanding": 2.87495,
+    "change": {
+     "shares": 4297224,
+     "status": "new",
+     "priorShares": 0
+    },
+    "filingDate": "2026-08-14",
+    "filing": {
+     "accessions": [
+      "0001172661-26-003509"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/351173/000117266126003509/0001172661-26-003509.txt"
+    }
+   },
+   {
+    "rank": 7,
+    "cik": "0001214717",
+    "name": "Geode Capital Management, LLC",
+    "filerName": "GEODE CAPITAL MANAGEMENT, LLC",
+    "institutionType": "index_fund",
+    "shares": 3275674,
+    "pctOutstanding": 2.1915,
+    "change": {
+     "shares": 558798,
+     "status": "increased",
+     "priorShares": 2716876
+    },
+    "filingDate": "2026-08-12",
+    "filing": {
+     "accessions": [
+      "0001214717-26-000008"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1214717/000121471726000008/0001214717-26-000008.txt"
+    }
+   },
+   {
+    "rank": 8,
+    "cik": "0001595082",
+    "name": "Davidson Kempner Capital Management LP",
+    "filerName": "Davidson Kempner Capital Management LP",
+    "institutionType": "hedge_fund",
+    "shares": 2529250,
+    "pctOutstanding": 1.69213,
+    "change": {
+     "shares": 2529250,
+     "status": "new",
+     "priorShares": 0
+    },
+    "filingDate": "2026-08-14",
+    "filing": {
+     "accessions": [
+      "0001595082-26-000069"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1595082/000159508226000069/0001595082-26-000069.txt"
+    }
+   },
+   {
+    "rank": 9,
+    "cik": "0000092230",
+    "name": "Truist Financial Corp.",
+    "filerName": "TRUIST FINANCIAL CORP",
+    "institutionType": "13f_filer",
+    "shares": 2150903,
+    "pctOutstanding": 1.43901,
+    "change": {
+     "shares": 422085,
+     "status": "increased",
+     "priorShares": 1728818
+    },
+    "filingDate": "2026-07-28",
+    "filing": {
+     "accessions": [
+      "0000092230-26-000097"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/92230/000009223026000097/0000092230-26-000097.txt"
+    }
+   },
+   {
+    "rank": 10,
+    "cik": "0001068837",
+    "name": "Voya Investment Management LLC",
+    "filerName": "VOYA INVESTMENT MANAGEMENT LLC",
+    "institutionType": "13f_filer",
+    "shares": 2037181,
+    "pctOutstanding": 1.36292,
+    "change": {
+     "shares": 783653,
+     "status": "increased",
+     "priorShares": 1253528
+    },
+    "filingDate": "2026-08-12",
+    "filing": {
+     "accessions": [
+      "0001068837-26-000004"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1068837/000106883726000004/0001068837-26-000004.txt"
+    }
+   },
+   {
+    "rank": 11,
+    "cik": "0000820027",
+    "name": "Ameriprise Financial Inc.",
+    "filerName": "AMERIPRISE FINANCIAL INC",
+    "institutionType": "13f_filer",
+    "shares": 1845563,
+    "pctOutstanding": 1.23473,
+    "change": {
+     "shares": -394238,
+     "status": "decreased",
+     "priorShares": 2239801
+    },
+    "filingDate": "2026-08-14",
+    "filing": {
+     "accessions": [
+      "0001193125-26-351426"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F COMBINATION REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/820027/000119312526351426/0001193125-26-351426.txt"
+    }
+   },
+   {
+    "rank": 12,
+    "cik": "0000938206",
+    "name": "Driehaus Capital Management LLC",
+    "filerName": "Driehaus Capital Management LLC",
+    "institutionType": "hedge_fund",
+    "shares": 1607017,
+    "pctOutstanding": 1.07513,
+    "change": {
+     "shares": -3738693,
+     "status": "decreased",
+     "priorShares": 5345710
+    },
+    "filingDate": "2026-08-14",
+    "filing": {
+     "accessions": [
+      "0000938206-26-000048"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/938206/000093820626000048/0000938206-26-000048.txt"
+    }
+   },
+   {
+    "rank": 13,
+    "cik": "0001423053",
+    "name": "Citadel Advisors LLC",
+    "filerName": "CITADEL ADVISORS LLC",
+    "institutionType": "hedge_fund",
+    "shares": 1597364,
+    "pctOutstanding": 1.06867,
+    "change": {
+     "shares": 1193119,
+     "status": "increased",
+     "priorShares": 404245
+    },
+    "filingDate": "2026-08-14",
+    "filing": {
+     "accessions": [
+      "0001104659-26-104387"
+     ],
+     "forms": [
+      "13F-HR/A"
+     ],
+     "amendmentTypes": [
+      "RESTATEMENT"
+     ],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1423053/000110465926104387/0001104659-26-104387.txt"
+    }
+   },
+   {
+    "rank": 14,
+    "cik": "0002100121",
+    "name": "Vanguard Portfolio Management LLC",
+    "filerName": "VANGUARD PORTFOLIO MANAGEMENT LLC",
+    "institutionType": "index_fund",
+    "shares": 1558005,
+    "pctOutstanding": 1.04234,
+    "change": {
+     "shares": 325317,
+     "status": "increased",
+     "priorShares": 1232688
+    },
+    "filingDate": "2026-08-13",
+    "filing": {
+     "accessions": [
+      "0002100121-26-001018"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/2100121/000210012126001018/0002100121-26-001018.txt"
+    }
+   },
+   {
+    "rank": 15,
+    "cik": "0001610520",
+    "name": "UBS Group AG",
+    "filerName": "UBS Group AG",
+    "institutionType": "broker_dealer",
+    "shares": 1508467,
+    "pctOutstanding": 1.0092,
+    "change": {
+     "shares": -504109,
+     "status": "decreased",
+     "priorShares": 2012576
+    },
+    "filingDate": "2026-08-13",
+    "filing": {
+     "accessions": [
+      "0001610520-26-000103"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F COMBINATION REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052026000103/0001610520-26-000103.txt"
+    }
+   },
+   {
+    "rank": 16,
+    "cik": "0000886982",
+    "name": "Goldman Sachs Group Inc.",
+    "filerName": "GOLDMAN SACHS GROUP INC",
+    "institutionType": "broker_dealer",
+    "shares": 1341292,
+    "pctOutstanding": 0.897356,
+    "change": {
+     "shares": 667420,
+     "status": "increased",
+     "priorShares": 673872
+    },
+    "filingDate": "2026-08-14",
+    "filing": {
+     "accessions": [
+      "0000886982-26-000519"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/886982/000088698226000519/0000886982-26-000519.txt"
+    }
+   },
+   {
+    "rank": 17,
+    "cik": "0001568939",
+    "name": "HITE Hedge Asset Management LLC",
+    "filerName": "HITE Hedge Asset Management LLC",
+    "institutionType": "hedge_fund",
+    "shares": 1206849,
+    "pctOutstanding": 0.807411,
+    "change": {
+     "shares": 873141,
+     "status": "increased",
+     "priorShares": 333708
+    },
+    "filingDate": "2026-08-14",
+    "filing": {
+     "accessions": [
+      "0001062993-26-004371"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1568939/000106299326004371/0001062993-26-004371.txt"
+    }
+   },
+   {
+    "rank": 18,
+    "cik": "0001318757",
+    "name": "Marshall Wace, LLP",
+    "filerName": "MARSHALL WACE, LLP",
+    "institutionType": "hedge_fund",
+    "shares": 1205386,
+    "pctOutstanding": 0.806432,
+    "change": {
+     "shares": 1141865,
+     "status": "increased",
+     "priorShares": 63521
+    },
+    "filingDate": "2026-08-13",
+    "filing": {
+     "accessions": [
+      "0001318757-26-000010"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1318757/000131875726000010/0001318757-26-000010.txt"
+    }
+   },
+   {
+    "rank": 19,
+    "cik": "0000073124",
+    "name": "Northern Trust Corp.",
+    "filerName": "NORTHERN TRUST CORP",
+    "institutionType": "index_fund",
+    "shares": 1132675,
+    "pctOutstanding": 0.757787,
+    "change": {
+     "shares": 149202,
+     "status": "increased",
+     "priorShares": 983473
+    },
+    "filingDate": "2026-08-13",
+    "filing": {
+     "accessions": [
+      "0000073124-26-000053"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F COMBINATION REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/73124/000007312426000053/0000073124-26-000053.txt"
+    }
+   },
+   {
+    "rank": 20,
+    "cik": "0000933478",
+    "name": "Vanguard Fiduciary Trust Co.",
+    "filerName": "VANGUARD FIDUCIARY TRUST CO",
+    "institutionType": "index_fund",
+    "shares": 905985,
+    "pctOutstanding": 0.606126,
+    "change": {
+     "shares": 74821,
+     "status": "increased",
+     "priorShares": 831164
+    },
+    "filingDate": "2026-08-13",
+    "filing": {
+     "accessions": [
+      "0000933478-26-000015"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/933478/000093347826000015/0000933478-26-000015.txt"
+    }
+   },
+   {
+    "rank": 21,
+    "cik": "0000895421",
+    "name": "Morgan Stanley",
+    "filerName": "MORGAN STANLEY",
+    "institutionType": "broker_dealer",
+    "shares": 839204,
+    "pctOutstanding": 0.561448,
+    "change": {
+     "shares": -364016,
+     "status": "decreased",
+     "priorShares": 1203220
+    },
+    "filingDate": "2026-08-13",
+    "filing": {
+     "accessions": [
+      "0000895421-26-000243"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F COMBINATION REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/895421/000089542126000243/0000895421-26-000243.txt"
+    }
+   },
+   {
+    "rank": 22,
+    "cik": "0001871926",
+    "name": "Nuveen, LLC",
+    "filerName": "Nuveen, LLC",
+    "institutionType": "index_fund",
+    "shares": 813910,
+    "pctOutstanding": 0.544525,
+    "change": {
+     "shares": 478501,
+     "status": "increased",
+     "priorShares": 335409
+    },
+    "filingDate": "2026-08-11",
+    "filing": {
+     "accessions": [
+      "0000930413-26-002447"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1871926/000093041326002447/0000930413-26-002447.txt"
+    }
+   },
+   {
+    "rank": 23,
+    "cik": "0000019617",
+    "name": "JPMorgan Chase & Co.",
+    "filerName": "JPMORGAN CHASE & CO",
+    "institutionType": "broker_dealer",
+    "shares": 754827,
+    "pctOutstanding": 0.504997,
+    "change": {
+     "shares": 530358,
+     "status": "increased",
+     "priorShares": 224469
+    },
+    "filingDate": "2026-08-12",
+    "filing": {
+     "accessions": [
+      "0000019617-26-000325"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/19617/000001961726000325/0000019617-26-000325.txt"
+    }
+   },
+   {
+    "rank": 24,
+    "cik": "0001446194",
+    "name": "Susquehanna International Group, LLP",
+    "filerName": "SUSQUEHANNA INTERNATIONAL GROUP, LLP",
+    "institutionType": "market_maker",
+    "shares": 660226,
+    "pctOutstanding": 0.441707,
+    "change": {
+     "shares": -148479,
+     "status": "decreased",
+     "priorShares": 808705
+    },
+    "filingDate": "2026-08-14",
+    "filing": {
+     "accessions": [
+      "0001446194-26-000008"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1446194/000144619426000008/0001446194-26-000008.txt"
+    }
+   },
+   {
+    "rank": 25,
+    "cik": "0000070858",
+    "name": "Bank of America Corp.",
+    "filerName": "BANK OF AMERICA CORP /DE/",
+    "institutionType": "broker_dealer",
+    "shares": 579677,
+    "pctOutstanding": 0.387818,
+    "change": {
+     "shares": 385138,
+     "status": "increased",
+     "priorShares": 194539
+    },
+    "filingDate": "2026-08-14",
+    "filing": {
+     "accessions": [
+      "0000070858-26-000442"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/70858/000007085826000442/0000070858-26-000442.txt"
+    }
+   },
+   {
+    "rank": 26,
+    "cik": "0001633227",
+    "name": "McGowan Group Asset Management, Inc.",
+    "filerName": "McGowan Group Asset Management, Inc.",
+    "institutionType": "13f_filer",
+    "shares": 444849,
+    "pctOutstanding": 0.297615,
+    "change": {
+     "shares": 576,
+     "status": "increased",
+     "priorShares": 444273
+    },
+    "filingDate": "2026-08-12",
+    "filing": {
+     "accessions": [
+      "0001765380-26-000349"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1633227/000176538026000349/0001765380-26-000349.txt"
+    }
+   },
+   {
+    "rank": 27,
+    "cik": "0000035527",
+    "name": "Fifth Third Bancorp",
+    "filerName": "FIFTH THIRD BANCORP",
+    "institutionType": "bank",
+    "shares": 399780,
+    "pctOutstanding": 0.267462,
+    "change": {
+     "shares": 364380,
+     "status": "increased",
+     "priorShares": 35400
+    },
+    "filingDate": "2026-08-05",
+    "filing": {
+     "accessions": [
+      "0001193125-26-334233"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F COMBINATION REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/35527/000119312526334233/0001193125-26-334233.txt"
+    }
+   },
+   {
+    "rank": 28,
+    "cik": "0000884546",
+    "name": "Charles Schwab Investment Management Inc.",
+    "filerName": "CHARLES SCHWAB INVESTMENT MANAGEMENT INC",
+    "institutionType": "index_fund",
+    "shares": 395769,
+    "pctOutstanding": 0.264779,
+    "change": {
+     "shares": 59036,
+     "status": "increased",
+     "priorShares": 336733
+    },
+    "filingDate": "2026-08-14",
+    "filing": {
+     "accessions": [
+      "0001752724-26-000057"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F COMBINATION REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/884546/000175272426000057/0001752724-26-000057.txt"
+    }
+   },
+   {
+    "rank": 29,
+    "cik": "0001390777",
+    "name": "Bank of New York Mellon Corp",
+    "filerName": "Bank of New York Mellon Corp",
+    "institutionType": "broker_dealer",
+    "shares": 395398,
+    "pctOutstanding": 0.264531,
+    "change": {
+     "shares": 82393,
+     "status": "increased",
+     "priorShares": 313005
+    },
+    "filingDate": "2026-08-06",
+    "filing": {
+     "accessions": [
+      "0001390777-26-000087"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F COMBINATION REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1390777/000139077726000087/0001390777-26-000087.txt"
+    }
+   },
+   {
+    "rank": 30,
+    "cik": "0001403438",
+    "name": "LPL Financial LLC",
+    "filerName": "LPL Financial LLC",
+    "institutionType": "13f_filer",
+    "shares": 364987,
+    "pctOutstanding": 0.244185,
+    "change": {
+     "shares": 77967,
+     "status": "increased",
+     "priorShares": 287020
+    },
+    "filingDate": "2026-08-07",
+    "filing": {
+     "accessions": [
+      "0001403438-26-000004"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1403438/000140343826000004/0001403438-26-000004.txt"
+    }
+   },
+   {
+    "rank": 31,
+    "cik": "0001642575",
+    "name": "Squarepoint Ops LLC",
+    "filerName": "Squarepoint Ops LLC",
+    "institutionType": "13f_filer",
+    "shares": 330278,
+    "pctOutstanding": 0.220964,
+    "change": {
+     "shares": 41695,
+     "status": "increased",
+     "priorShares": 288583
+    },
+    "filingDate": "2026-08-14",
+    "filing": {
+     "accessions": [
+      "0001642575-26-000009"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1642575/000164257526000009/0001642575-26-000009.txt"
+    }
+   },
+   {
+    "rank": 32,
+    "cik": "0001419186",
+    "name": "Cambridge Investment Research Advisors, Inc.",
+    "filerName": "Cambridge Investment Research Advisors, Inc.",
+    "institutionType": "financial_advisor",
+    "shares": 313376,
+    "pctOutstanding": 0.209656,
+    "change": {
+     "shares": 3596,
+     "status": "increased",
+     "priorShares": 309780
+    },
+    "filingDate": "2026-07-30",
+    "filing": {
+     "accessions": [
+      "0001419186-26-000005",
+      "0001419186-26-000006"
+     ],
+     "forms": [
+      "13F-HR",
+      "13F-HR/A"
+     ],
+     "amendmentTypes": [
+      "NEW HOLDINGS"
+     ],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1419186/000141918626000006/0001419186-26-000006.txt"
+    },
+    "treatment": {
+     "kind": "replacement",
+     "declaredChainShares": 626752,
+     "note": "The July 30 13F-HR/A (NEW HOLDINGS) repeats the July 27 original's UAMY position. The register follows the replacement treatment of the stored ownership summary; the declared amendment chain would add the position twice. A filer clarification is required to certify economic shares."
+    }
+   },
+   {
+    "rank": 33,
+    "cik": "0001858319",
+    "name": "Orchard Capital Management, LLC",
+    "filerName": "Orchard Capital Management, LLC",
+    "institutionType": "hedge_fund",
+    "shares": 307174,
+    "pctOutstanding": 0.205507,
+    "change": {
+     "shares": 2551,
+     "status": "increased",
+     "priorShares": 304623
+    },
+    "filingDate": "2026-08-12",
+    "filing": {
+     "accessions": [
+      "0001104659-26-094664"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1858319/000110465926094664/0001104659-26-094664.txt"
+    }
+   },
+   {
+    "rank": 34,
+    "cik": "0001692234",
+    "name": "Russell Investments Group, Ltd.",
+    "filerName": "Russell Investments Group, Ltd.",
+    "institutionType": "13f_filer",
+    "shares": 264660,
+    "pctOutstanding": 0.177064,
+    "change": {
+     "shares": -161890,
+     "status": "decreased",
+     "priorShares": 426550
+    },
+    "filingDate": "2026-08-06",
+    "filing": {
+     "accessions": [
+      "0001193125-26-336961"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1692234/000119312526336961/0001193125-26-336961.txt"
+    }
+   },
+   {
+    "rank": 35,
+    "cik": "0001695078",
+    "name": "Faithward Advisors, LLC",
+    "filerName": "Faithward Advisors, LLC",
+    "institutionType": "financial_advisor",
+    "shares": 263606,
+    "pctOutstanding": 0.176359,
+    "change": {
+     "shares": -112112,
+     "status": "decreased",
+     "priorShares": 375718
+    },
+    "filingDate": "2026-08-12",
+    "filing": {
+     "accessions": [
+      "0001398344-26-014139"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1695078/000139834426014139/0001398344-26-014139.txt"
+    }
+   },
+   {
+    "rank": 36,
+    "cik": "0001582202",
+    "name": "Swiss National Bank",
+    "filerName": "Swiss National Bank",
+    "institutionType": "bank",
+    "shares": 244100,
+    "pctOutstanding": 0.163309,
+    "change": {
+     "shares": 11300,
+     "status": "increased",
+     "priorShares": 232800
+    },
+    "filingDate": "2026-08-11",
+    "filing": {
+     "accessions": [
+      "0001582202-26-000007"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1582202/000158220226000007/0001582202-26-000007.txt"
+    }
+   },
+   {
+    "rank": 37,
+    "cik": "0001026710",
+    "name": "Granahan Investment Management, LLC",
+    "filerName": "Granahan Investment Management, LLC",
+    "institutionType": "13f_filer",
+    "shares": 229474,
+    "pctOutstanding": 0.153524,
+    "change": {
+     "shares": 11290,
+     "status": "increased",
+     "priorShares": 218184
+    },
+    "filingDate": "2026-08-14",
+    "filing": {
+     "accessions": [
+      "0001398344-26-014483"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1026710/000139834426014483/0001398344-26-014483.txt"
+    }
+   },
+   {
+    "rank": 38,
+    "cik": "0001179392",
+    "name": "Two Sigma Investments, LP",
+    "filerName": "TWO SIGMA INVESTMENTS, LP",
+    "institutionType": "hedge_fund",
+    "shares": 228607,
+    "pctOutstanding": 0.152944,
+    "change": {
+     "shares": -710982,
+     "status": "decreased",
+     "priorShares": 939589
+    },
+    "filingDate": "2026-08-14",
+    "filing": {
+     "accessions": [
+      "0000899140-26-000855"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1179392/000089914026000855/0000899140-26-000855.txt"
+    }
+   },
+   {
+    "rank": 39,
+    "cik": "0001936953",
+    "name": "Bleakley Financial Group, LLC",
+    "filerName": "Bleakley Financial Group, LLC",
+    "institutionType": "financial_advisor",
+    "shares": 209426,
+    "pctOutstanding": 0.140111,
+    "change": {
+     "shares": 209426,
+     "status": "new",
+     "priorShares": 0
+    },
+    "filingDate": "2026-08-05",
+    "filing": {
+     "accessions": [
+      "0001936953-26-000004"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1936953/000193695326000004/0001936953-26-000004.txt"
+    }
+   },
+   {
+    "rank": 40,
+    "cik": "0001677044",
+    "name": "Osaic Holdings, Inc.",
+    "filerName": "OSAIC HOLDINGS, INC.",
+    "institutionType": "13f_filer",
+    "shares": 203355,
+    "pctOutstanding": 0.136049,
+    "change": {
+     "shares": -577,
+     "status": "decreased",
+     "priorShares": 203932
+    },
+    "filingDate": "2026-08-14",
+    "filing": {
+     "accessions": [
+      "0001677044-26-000006"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1677044/000167704426000006/0001677044-26-000006.txt"
+    }
+   },
+   {
+    "rank": 41,
+    "cik": "0000948046",
+    "name": "Deutsche Bank AG",
+    "filerName": "DEUTSCHE BANK AG\\",
+    "institutionType": "broker_dealer",
+    "shares": 192769,
+    "pctOutstanding": 0.128967,
+    "change": {
+     "shares": 92582,
+     "status": "increased",
+     "priorShares": 100187
+    },
+    "filingDate": "2026-08-07",
+    "filing": {
+     "accessions": [
+      "0000948046-26-000042"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F COMBINATION REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/948046/000094804626000042/0000948046-26-000042.txt"
+    }
+   },
+   {
+    "rank": 42,
+    "cik": "0001452861",
+    "name": "IMC-Chicago, LLC",
+    "filerName": "IMC-Chicago, LLC",
+    "institutionType": "13f_filer",
+    "shares": 186344,
+    "pctOutstanding": 0.124669,
+    "change": {
+     "shares": 186344,
+     "status": "new",
+     "priorShares": 0
+    },
+    "filingDate": "2026-08-06",
+    "filing": {
+     "accessions": [
+      "0001452861-26-000006"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1452861/000145286126000006/0001452861-26-000006.txt"
+    }
+   },
+   {
+    "rank": 43,
+    "cik": "0000861177",
+    "name": "UBS AM, a distinct business unit of UBS ASSET MANAGEMENT AMERICAS LLC",
+    "filerName": "UBS AM, a distinct business unit of UBS ASSET MANAGEMENT AMERICAS LLC",
+    "institutionType": "13f_filer",
+    "shares": 185760,
+    "pctOutstanding": 0.124278,
+    "change": {
+     "shares": 7947,
+     "status": "increased",
+     "priorShares": 177813
+    },
+    "filingDate": "2026-08-13",
+    "filing": {
+     "accessions": [
+      "0000861177-26-000004"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F COMBINATION REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/861177/000086117726000004/0000861177-26-000004.txt"
+    }
+   },
+   {
+    "rank": 44,
+    "cik": "0001481045",
+    "name": "Daiwa Securities Group Inc.",
+    "filerName": "Daiwa Securities Group Inc.",
+    "institutionType": "13f_filer",
+    "shares": 185100,
+    "pctOutstanding": 0.123836,
+    "change": {
+     "shares": 0,
+     "status": "unchanged",
+     "priorShares": 185100
+    },
+    "filingDate": "2026-07-31",
+    "filing": {
+     "accessions": [
+      "0001481045-26-000011"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1481045/000148104526000011/0001481045-26-000011.txt"
+    }
+   },
+   {
+    "rank": 45,
+    "cik": "0002099097",
+    "name": "Miller Global Investments, LLC",
+    "filerName": "Miller Global Investments, LLC",
+    "institutionType": "13f_filer",
+    "shares": 174827,
+    "pctOutstanding": 0.116963,
+    "change": {
+     "shares": 4885,
+     "status": "increased",
+     "priorShares": 169942
+    },
+    "filingDate": "2026-07-01",
+    "filing": {
+     "accessions": [
+      "0002099097-26-000003"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/2099097/000209909726000003/0002099097-26-000003.txt"
+    }
+   },
+   {
+    "rank": 46,
+    "cik": "0000072971",
+    "name": "Wells Fargo & Company",
+    "filerName": "WELLS FARGO & COMPANY/MN",
+    "institutionType": "broker_dealer",
+    "shares": 171317,
+    "pctOutstanding": 0.114615,
+    "change": {
+     "shares": 67971,
+     "status": "increased",
+     "priorShares": 103346
+    },
+    "filingDate": "2026-08-14",
+    "filing": {
+     "accessions": [
+      "0000072971-26-000304"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/72971/000007297126000304/0000072971-26-000304.txt"
+    }
+   },
+   {
+    "rank": 47,
+    "cik": "0002057170",
+    "name": "Universal- Beteiligungs- und Servicegesellschaft mbH",
+    "filerName": "Universal- Beteiligungs- und Servicegesellschaft mbH",
+    "institutionType": "13f_filer",
+    "shares": 164318,
+    "pctOutstanding": 0.109933,
+    "change": {
+     "shares": -234361,
+     "status": "decreased",
+     "priorShares": 398679
+    },
+    "filingDate": "2026-08-06",
+    "filing": {
+     "accessions": [
+      "0002057170-26-000021"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/2057170/000205717026000021/0002057170-26-000021.txt"
+    }
+   },
+   {
+    "rank": 48,
+    "cik": "0001115418",
+    "name": "Rhumbline Advisers",
+    "filerName": "RHUMBLINE ADVISERS",
+    "institutionType": "13f_filer",
+    "shares": 161692,
+    "pctOutstanding": 0.108176,
+    "change": {
+     "shares": 27628,
+     "status": "increased",
+     "priorShares": 134064
+    },
+    "filingDate": "2026-08-12",
+    "filing": {
+     "accessions": [
+      "0001115418-26-000005"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1115418/000111541826000005/0001115418-26-000005.txt"
+    }
+   },
+   {
+    "rank": 49,
+    "cik": "0001040197",
+    "name": "MAI Capital Management",
+    "filerName": "MAI Capital Management",
+    "institutionType": "hedge_fund",
+    "shares": 149545,
+    "pctOutstanding": 0.100049,
+    "change": {
+     "shares": 148581,
+     "status": "increased",
+     "priorShares": 964
+    },
+    "filingDate": "2026-08-14",
+    "filing": {
+     "accessions": [
+      "0001172661-26-003680"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F COMBINATION REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1040197/000117266126003680/0001172661-26-003680.txt"
+    }
+   },
+   {
+    "rank": 50,
+    "cik": "0001636948",
+    "name": "Covea Finance",
+    "filerName": "Covea Finance",
+    "institutionType": "13f_filer",
+    "shares": 140900,
+    "pctOutstanding": 0.0942655,
+    "change": {
+     "shares": 140900,
+     "status": "new",
+     "priorShares": 0
+    },
+    "filingDate": "2026-07-13",
+    "filing": {
+     "accessions": [
+      "0001636948-26-000004"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1636948/000163694826000004/0001636948-26-000004.txt"
+    }
+   },
+   {
+    "rank": 51,
+    "cik": "0001000275",
+    "name": "Royal Bank of Canada",
+    "filerName": "ROYAL BANK OF CANADA",
+    "institutionType": "broker_dealer",
+    "shares": 137710,
+    "pctOutstanding": 0.0921313,
+    "change": {
+     "shares": -10502,
+     "status": "decreased",
+     "priorShares": 148212
+    },
+    "filingDate": "2026-08-14",
+    "filing": {
+     "accessions": [
+      "0001140361-26-033080"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1000275/000114036126033080/0001140361-26-033080.txt"
+    }
+   },
+   {
+    "rank": 52,
+    "cik": "0000927971",
+    "name": "Bank of Montreal",
+    "filerName": "BANK OF MONTREAL /CAN/",
+    "institutionType": "broker_dealer",
+    "shares": 137075,
+    "pctOutstanding": 0.0917065,
+    "change": {
+     "shares": 17690,
+     "status": "increased",
+     "priorShares": 119385
+    },
+    "filingDate": "2026-08-12",
+    "filing": {
+     "accessions": [
+      "0000927971-26-000090"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/927971/000092797126000090/0000927971-26-000090.txt"
+    }
+   },
+   {
+    "rank": 53,
+    "cik": "0001081019",
+    "name": "California State Teachers Retirement System",
+    "filerName": "CALIFORNIA STATE TEACHERS RETIREMENT SYSTEM",
+    "institutionType": "pension",
+    "shares": 136703,
+    "pctOutstanding": 0.0914576,
+    "change": {
+     "shares": 24410,
+     "status": "increased",
+     "priorShares": 112293
+    },
+    "filingDate": "2026-08-24",
+    "filing": {
+     "accessions": [
+      "0001081019-26-000020"
+     ],
+     "forms": [
+      "13F-HR/A"
+     ],
+     "amendmentTypes": [
+      "RESTATEMENT"
+     ],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1081019/000108101926000020/0001081019-26-000020.txt"
+    }
+   },
+   {
+    "rank": 54,
+    "cik": "0001817652",
+    "name": "Himension Capital (Singapore) Pte. Ltd.",
+    "filerName": "HIMENSION CAPITAL (SINGAPORE) PTE. LTD.",
+    "institutionType": "13f_filer",
+    "shares": 129396,
+    "pctOutstanding": 0.086569,
+    "change": {
+     "shares": 75257,
+     "status": "increased",
+     "priorShares": 54139
+    },
+    "filingDate": "2026-08-13",
+    "filing": {
+     "accessions": [
+      "0001817652-26-000005"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1817652/000181765226000005/0001817652-26-000005.txt"
+    }
+   },
+   {
+    "rank": 55,
+    "cik": "0001666741",
+    "name": "Cetera Investment Advisers",
+    "filerName": "Cetera Investment Advisers",
+    "institutionType": "13f_filer",
+    "shares": 122596,
+    "pctOutstanding": 0.0820197,
+    "change": {
+     "shares": -12762,
+     "status": "decreased",
+     "priorShares": 135358
+    },
+    "filingDate": "2026-08-12",
+    "filing": {
+     "accessions": [
+      "0001666741-26-000004"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1666741/000166674126000004/0001666741-26-000004.txt"
+    }
+   },
+   {
+    "rank": 56,
+    "cik": "0001612063",
+    "name": "Winton Group Ltd.",
+    "filerName": "WINTON GROUP Ltd",
+    "institutionType": "13f_filer",
+    "shares": 121831,
+    "pctOutstanding": 0.0815079,
+    "change": {
+     "shares": 121831,
+     "status": "new",
+     "priorShares": 0
+    },
+    "filingDate": "2026-08-07",
+    "filing": {
+     "accessions": [
+      "0001612063-26-000008"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1612063/000161206326000008/0001612063-26-000008.txt"
+    }
+   },
+   {
+    "rank": 57,
+    "cik": "0001121330",
+    "name": "Logan Capital Management Inc.",
+    "filerName": "LOGAN CAPITAL MANAGEMENT INC",
+    "institutionType": "hedge_fund",
+    "shares": 120200,
+    "pctOutstanding": 0.0804167,
+    "change": {
+     "shares": 120200,
+     "status": "new",
+     "priorShares": 0
+    },
+    "filingDate": "2026-08-14",
+    "filing": {
+     "accessions": [
+      "0001121330-26-000003"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F COMBINATION REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1121330/000112133026000003/0001121330-26-000003.txt"
+    }
+   },
+   {
+    "rank": 58,
+    "cik": "0001163648",
+    "name": "Ci Investments Inc.",
+    "filerName": "CI INVESTMENTS INC.",
+    "institutionType": "13f_filer",
+    "shares": 117483,
+    "pctOutstanding": 0.0785989,
+    "change": {
+     "shares": 117483,
+     "status": "new",
+     "priorShares": 0
+    },
+    "filingDate": "2026-08-13",
+    "filing": {
+     "accessions": [
+      "0001163648-26-000011"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F COMBINATION REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1163648/000116364826000011/0001163648-26-000011.txt"
+    }
+   },
+   {
+    "rank": 59,
+    "cik": "0001109448",
+    "name": "Alliancebernstein L.P.",
+    "filerName": "ALLIANCEBERNSTEIN L.P.",
+    "institutionType": "13f_filer",
+    "shares": 115200,
+    "pctOutstanding": 0.0770716,
+    "change": {
+     "shares": 0,
+     "status": "unchanged",
+     "priorShares": 115200
+    },
+    "filingDate": "2026-08-14",
+    "filing": {
+     "accessions": [
+      "0001109448-26-000261"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1109448/000110944826000261/0001109448-26-000261.txt"
+    }
+   },
+   {
+    "rank": 60,
+    "cik": "0000831001",
+    "name": "Citigroup Inc.",
+    "filerName": "CITIGROUP INC",
+    "institutionType": "broker_dealer",
+    "shares": 107749,
+    "pctOutstanding": 0.0720867,
+    "change": {
+     "shares": 95007,
+     "status": "increased",
+     "priorShares": 12742
+    },
+    "filingDate": "2026-08-03",
+    "filing": {
+     "accessions": [
+      "0000831001-26-000040"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/831001/000083100126000040/0000831001-26-000040.txt"
+    }
+   },
+   {
+    "rank": 61,
+    "cik": "0000720005",
+    "name": "Raymond James Financial Inc.",
+    "filerName": "RAYMOND JAMES FINANCIAL INC",
+    "institutionType": "13f_filer",
+    "shares": 105590,
+    "pctOutstanding": 0.0706422,
+    "change": {
+     "shares": -32790,
+     "status": "decreased",
+     "priorShares": 138380
+    },
+    "filingDate": "2026-08-14",
+    "filing": {
+     "accessions": [
+      "0000720005-26-000071"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/720005/000072000526000071/0000720005-26-000071.txt"
+    }
+   },
+   {
+    "rank": 62,
+    "cik": "0001828301",
+    "name": "XTX Topco Ltd",
+    "filerName": "XTX Topco Ltd",
+    "institutionType": "13f_filer",
+    "shares": 87830,
+    "pctOutstanding": 0.0587604,
+    "change": {
+     "shares": 87830,
+     "status": "new",
+     "priorShares": 0
+    },
+    "filingDate": "2026-08-14",
+    "filing": {
+     "accessions": [
+      "0001828301-26-000005"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1828301/000182830126000005/0001828301-26-000005.txt"
+    }
+   },
+   {
+    "rank": 63,
+    "cik": "0001529735",
+    "name": "MetLife Investment Management, LLC",
+    "filerName": "MetLife Investment Management, LLC",
+    "institutionType": "13f_filer",
+    "shares": 78490,
+    "pctOutstanding": 0.0525117,
+    "change": {
+     "shares": 17208,
+     "status": "increased",
+     "priorShares": 61282
+    },
+    "filingDate": "2026-08-14",
+    "filing": {
+     "accessions": [
+      "0001628280-26-056855"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1529735/000162828026056855/0001628280-26-056855.txt"
+    }
+   },
+   {
+    "rank": 64,
+    "cik": "0001680208",
+    "name": "Vanguard Asset Management, Ltd.",
+    "filerName": "VANGUARD ASSET MANAGEMENT, Ltd",
+    "institutionType": "index_fund",
+    "shares": 77994,
+    "pctOutstanding": 0.0521799,
+    "change": {
+     "shares": 0,
+     "status": "unchanged",
+     "priorShares": 77994
+    },
+    "filingDate": "2026-08-13",
+    "filing": {
+     "accessions": [
+      "0001680208-26-000016"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1680208/000168020826000016/0001680208-26-000016.txt"
+    }
+   },
+   {
+    "rank": 65,
+    "cik": "0001811242",
+    "name": "Vanguard Global Advisers, LLC",
+    "filerName": "Vanguard Global Advisers, LLC",
+    "institutionType": "index_fund",
+    "shares": 75236,
+    "pctOutstanding": 0.0503347,
+    "change": {
+     "shares": 0,
+     "status": "unchanged",
+     "priorShares": 75236
+    },
+    "filingDate": "2026-08-13",
+    "filing": {
+     "accessions": [
+      "0001811242-26-000015"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1811242/000181124226000015/0001811242-26-000015.txt"
+    }
+   },
+   {
+    "rank": 66,
+    "cik": "0001008322",
+    "name": "Thompson Siegel & Walmsley LLC",
+    "filerName": "THOMPSON SIEGEL & WALMSLEY LLC",
+    "institutionType": "13f_filer",
+    "shares": 75000,
+    "pctOutstanding": 0.0501768,
+    "change": {
+     "shares": 75000,
+     "status": "new",
+     "priorShares": 0
+    },
+    "filingDate": "2026-08-11",
+    "filing": {
+     "accessions": [
+      "0001008322-26-000009"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1008322/000100832226000009/0001008322-26-000009.txt"
+    }
+   },
+   {
+    "rank": 67,
+    "cik": "0000914208",
+    "name": "Invesco Ltd.",
+    "filerName": "Invesco Ltd.",
+    "institutionType": "index_fund",
+    "shares": 74178,
+    "pctOutstanding": 0.0496269,
+    "change": {
+     "shares": -20025,
+     "status": "decreased",
+     "priorShares": 94203
+    },
+    "filingDate": "2026-08-14",
+    "filing": {
+     "accessions": [
+      "0000914208-26-000343"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/914208/000091420826000343/0000914208-26-000343.txt"
+    }
+   },
+   {
+    "rank": 68,
+    "cik": "0000854157",
+    "name": "State of Wisconsin Investment Board",
+    "filerName": "STATE OF WISCONSIN INVESTMENT BOARD",
+    "institutionType": "13f_filer",
+    "shares": 72737,
+    "pctOutstanding": 0.0486628,
+    "change": {
+     "shares": -532,
+     "status": "decreased",
+     "priorShares": 73269
+    },
+    "filingDate": "2026-08-14",
+    "filing": {
+     "accessions": [
+      "0001062993-26-004375"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/854157/000106299326004375/0001062993-26-004375.txt"
+    }
+   },
+   {
+    "rank": 69,
+    "cik": "0000764068",
+    "name": "Legal & General Group Plc",
+    "filerName": "Legal & General Group Plc",
+    "institutionType": "13f_filer",
+    "shares": 72642,
+    "pctOutstanding": 0.0485992,
+    "change": {
+     "shares": -34320,
+     "status": "decreased",
+     "priorShares": 106962
+    },
+    "filingDate": "2026-08-14",
+    "filing": {
+     "accessions": [
+      "0001495115-26-000017"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/764068/000149511526000017/0001495115-26-000017.txt"
+    }
+   },
+   {
+    "rank": 70,
+    "cik": "0001692507",
+    "name": "Centiva Capital, LP",
+    "filerName": "Centiva Capital, LP",
+    "institutionType": "13f_filer",
+    "shares": 68528,
+    "pctOutstanding": 0.0458469,
+    "change": {
+     "shares": 68528,
+     "status": "new",
+     "priorShares": 0
+    },
+    "filingDate": "2026-08-13",
+    "filing": {
+     "accessions": [
+      "0001172661-26-003399"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1692507/000117266126003399/0001172661-26-003399.txt"
+    }
+   },
+   {
+    "rank": 71,
+    "cik": "0000312272",
+    "name": "Commonwealth Equity Services, LLC",
+    "filerName": "COMMONWEALTH EQUITY SERVICES, LLC",
+    "institutionType": "13f_filer",
+    "shares": 67738,
+    "pctOutstanding": 0.0453183,
+    "change": {
+     "shares": -169,
+     "status": "decreased",
+     "priorShares": 67907
+    },
+    "filingDate": "2026-07-29",
+    "filing": {
+     "accessions": [
+      "0000312272-26-000020"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/312272/000031227226000020/0000312272-26-000020.txt"
+    }
+   },
+   {
+    "rank": 72,
+    "cik": "0001540235",
+    "name": "Creative Planning",
+    "filerName": "Creative Planning",
+    "institutionType": "13f_filer",
+    "shares": 66523,
+    "pctOutstanding": 0.0445055,
+    "change": {
+     "shares": 0,
+     "status": "unchanged",
+     "priorShares": 66523
+    },
+    "filingDate": "2026-08-13",
+    "filing": {
+     "accessions": [
+      "0001540235-26-000004"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1540235/000154023526000004/0001540235-26-000004.txt"
+    }
+   },
+   {
+    "rank": 73,
+    "cik": "0001570271",
+    "name": "Headlands Technologies LLC",
+    "filerName": "Headlands Technologies LLC",
+    "institutionType": "13f_filer",
+    "shares": 66314,
+    "pctOutstanding": 0.0443657,
+    "change": {
+     "shares": 43639,
+     "status": "increased",
+     "priorShares": 22675
+    },
+    "filingDate": "2026-08-13",
+    "filing": {
+     "accessions": [
+      "0001570271-26-000005"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1570271/000157027126000005/0001570271-26-000005.txt"
+    }
+   },
+   {
+    "rank": 74,
+    "cik": "0001512857",
+    "name": "Brevan Howard Capital Management LP",
+    "filerName": "Brevan Howard Capital Management LP",
+    "institutionType": "hedge_fund",
+    "shares": 64123,
+    "pctOutstanding": 0.0428998,
+    "change": {
+     "shares": -57629,
+     "status": "decreased",
+     "priorShares": 121752
+    },
+    "filingDate": "2026-08-14",
+    "filing": {
+     "accessions": [
+      "0000905148-26-003711"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1512857/000090514826003711/0000905148-26-003711.txt"
+    }
+   },
+   {
+    "rank": 75,
+    "cik": "0001705339",
+    "name": "Mirae Asset Global Etfs Holdings Ltd.",
+    "filerName": "MIRAE ASSET GLOBAL ETFS HOLDINGS Ltd.",
+    "institutionType": "13f_filer",
+    "shares": 61390,
+    "pctOutstanding": 0.0410714,
+    "change": {
+     "shares": 5655,
+     "status": "increased",
+     "priorShares": 55735
+    },
+    "filingDate": "2026-08-14",
+    "filing": {
+     "accessions": [
+      "0000905148-26-003698"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1705339/000090514826003698/0000905148-26-003698.txt"
+    }
+   },
+   {
+    "rank": 76,
+    "cik": "0001316507",
+    "name": "Calamos Advisors LLC",
+    "filerName": "Calamos Advisors LLC",
+    "institutionType": "hedge_fund",
+    "shares": 61310,
+    "pctOutstanding": 0.0410179,
+    "change": {
+     "shares": -73162,
+     "status": "decreased",
+     "priorShares": 134472
+    },
+    "filingDate": "2026-07-31",
+    "filing": {
+     "accessions": [
+      "0001316507-26-000003"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F COMBINATION REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1316507/000131650726000003/0001316507-26-000003.txt"
+    }
+   },
+   {
+    "rank": 77,
+    "cik": "0001739728",
+    "name": "CreativeOne Wealth, LLC",
+    "filerName": "CreativeOne Wealth, LLC",
+    "institutionType": "13f_filer",
+    "shares": 61118,
+    "pctOutstanding": 0.0408894,
+    "change": {
+     "shares": 61118,
+     "status": "new",
+     "priorShares": 0
+    },
+    "filingDate": "2026-08-13",
+    "filing": {
+     "accessions": [
+      "0001739728-26-000004"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1739728/000173972826000004/0001739728-26-000004.txt"
+    }
+   },
+   {
+    "rank": 78,
+    "cik": "0002051613",
+    "name": "Kieckhefer Group LLC",
+    "filerName": "KIECKHEFER GROUP LLC",
+    "institutionType": "13f_filer",
+    "shares": 61000,
+    "pctOutstanding": 0.0408105,
+    "change": {
+     "shares": -5000,
+     "status": "decreased",
+     "priorShares": 66000
+    },
+    "filingDate": "2026-07-21",
+    "filing": {
+     "accessions": [
+      "0002051613-26-000004"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/2051613/000205161326000004/0002051613-26-000004.txt"
+    }
+   },
+   {
+    "rank": 79,
+    "cik": "0001370102",
+    "name": "State of Alaska, Department of Revenue",
+    "filerName": "State of Alaska, Department of Revenue",
+    "institutionType": "13f_filer",
+    "shares": 60075,
+    "pctOutstanding": 0.0401916,
+    "change": {
+     "shares": 0,
+     "status": "unchanged",
+     "priorShares": 60075
+    },
+    "filingDate": "2026-07-20",
+    "filing": {
+     "accessions": [
+      "0001370102-26-000007"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1370102/000137010226000007/0001370102-26-000007.txt"
+    }
+   },
+   {
+    "rank": 80,
+    "cik": "0001575239",
+    "name": "Perigon Wealth Management, LLC",
+    "filerName": "Perigon Wealth Management, LLC",
+    "institutionType": "financial_advisor",
+    "shares": 59000,
+    "pctOutstanding": 0.0394724,
+    "change": {
+     "shares": 8019,
+     "status": "increased",
+     "priorShares": 50981
+    },
+    "filingDate": "2026-08-07",
+    "filing": {
+     "accessions": [
+      "0001951757-26-001189"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1575239/000195175726001189/0001951757-26-001189.txt"
+    }
+   },
+   {
+    "rank": 81,
+    "cik": "0000932540",
+    "name": "Group One Trading LLC",
+    "filerName": "GROUP ONE TRADING LLC",
+    "institutionType": "market_maker",
+    "shares": 55206,
+    "pctOutstanding": 0.0369341,
+    "change": {
+     "shares": -665524,
+     "status": "decreased",
+     "priorShares": 720730
+    },
+    "filingDate": "2026-08-14",
+    "filing": {
+     "accessions": [
+      "0000932540-26-000011"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/932540/000093254026000011/0000932540-26-000011.txt"
+    }
+   },
+   {
+    "rank": 82,
+    "cik": "0002146052",
+    "name": "Jupiter Topco LLC",
+    "filerName": "Jupiter Topco LLC",
+    "institutionType": "13f_filer",
+    "shares": 54900,
+    "pctOutstanding": 0.0367294,
+    "change": {
+     "shares": 54900,
+     "status": "new",
+     "priorShares": 0
+    },
+    "filingDate": "2026-08-14",
+    "filing": {
+     "accessions": [
+      "0001085146-26-000611"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/2146052/000108514626000611/0001085146-26-000611.txt"
+    }
+   },
+   {
+    "rank": 83,
+    "cik": "0001870012",
+    "name": "Tucker Asset Management LLC",
+    "filerName": "TUCKER ASSET MANAGEMENT LLC",
+    "institutionType": "13f_filer",
+    "shares": 52668,
+    "pctOutstanding": 0.0352362,
+    "change": {
+     "shares": 52668,
+     "status": "new",
+     "priorShares": 0
+    },
+    "filingDate": "2026-08-27",
+    "filing": {
+     "accessions": [
+      "0001398344-26-015711"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1870012/000139834426015711/0001398344-26-015711.txt"
+    }
+   },
+   {
+    "rank": 84,
+    "cik": "0001389958",
+    "name": "Peak6 LLC",
+    "filerName": "PEAK6 LLC",
+    "institutionType": "13f_filer",
+    "shares": 52224,
+    "pctOutstanding": 0.0349391,
+    "change": {
+     "shares": 20112,
+     "status": "increased",
+     "priorShares": 32112
+    },
+    "filingDate": "2026-08-13",
+    "filing": {
+     "accessions": [
+      "0001389958-26-000014"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1389958/000138995826000014/0001389958-26-000014.txt"
+    }
+   },
+   {
+    "rank": 85,
+    "cik": "0001470876",
+    "name": "Freestone Capital Holdings, LLC",
+    "filerName": "Freestone Capital Holdings, LLC",
+    "institutionType": "13f_filer",
+    "shares": 51000,
+    "pctOutstanding": 0.0341202,
+    "change": {
+     "shares": 1000,
+     "status": "increased",
+     "priorShares": 50000
+    },
+    "filingDate": "2026-07-31",
+    "filing": {
+     "accessions": [
+      "0001172661-26-002975"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F COMBINATION REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1470876/000117266126002975/0001172661-26-002975.txt"
+    }
+   },
+   {
+    "rank": 86,
+    "cik": "0001768130",
+    "name": "Howard Financial Services, Ltd.",
+    "filerName": "HOWARD FINANCIAL SERVICES, LTD.",
+    "institutionType": "13f_filer",
+    "shares": 50711,
+    "pctOutstanding": 0.0339269,
+    "change": {
+     "shares": -197320,
+     "status": "decreased",
+     "priorShares": 248031
+    },
+    "filingDate": "2026-07-07",
+    "filing": {
+     "accessions": [
+      "0001768130-26-000003"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1768130/000176813026000003/0001768130-26-000003.txt"
+    }
+   },
+   {
+    "rank": 87,
+    "cik": "0001107261",
+    "name": "Bridgeway Capital Management, LLC",
+    "filerName": "BRIDGEWAY CAPITAL MANAGEMENT, LLC",
+    "institutionType": "hedge_fund",
+    "shares": 50000,
+    "pctOutstanding": 0.0334512,
+    "change": {
+     "shares": 0,
+     "status": "unchanged",
+     "priorShares": 50000
+    },
+    "filingDate": "2026-08-14",
+    "filing": {
+     "accessions": [
+      "0001107261-26-000006"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F COMBINATION REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1107261/000110726126000006/0001107261-26-000006.txt"
+    }
+   },
+   {
+    "rank": 88,
+    "cik": "0001721242",
+    "name": "Belpointe Asset Management LLC",
+    "filerName": "Belpointe Asset Management LLC",
+    "institutionType": "13f_filer",
+    "shares": 49835,
+    "pctOutstanding": 0.0333408,
+    "change": {
+     "shares": -24197,
+     "status": "decreased",
+     "priorShares": 74032
+    },
+    "filingDate": "2026-07-31",
+    "filing": {
+     "accessions": [
+      "0001721242-26-000005"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1721242/000172124226000005/0001721242-26-000005.txt"
+    }
+   },
+   {
+    "rank": 89,
+    "cik": "0001273087",
+    "name": "Millennium Management LLC",
+    "filerName": "MILLENNIUM MANAGEMENT LLC",
+    "institutionType": "hedge_fund",
+    "shares": 49795,
+    "pctOutstanding": 0.033314,
+    "change": {
+     "shares": 49795,
+     "status": "new",
+     "priorShares": 0
+    },
+    "filingDate": "2026-08-14",
+    "filing": {
+     "accessions": [
+      "0001273087-26-000007"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F COMBINATION REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1273087/000127308726000007/0001273087-26-000007.txt"
+    }
+   },
+   {
+    "rank": 90,
+    "cik": "0001697303",
+    "name": "Beirne Wealth Consulting Services, LLC",
+    "filerName": "Beirne Wealth Consulting Services, LLC",
+    "institutionType": "13f_filer",
+    "shares": 49000,
+    "pctOutstanding": 0.0327822,
+    "change": {
+     "shares": 0,
+     "status": "unchanged",
+     "priorShares": 49000
+    },
+    "filingDate": "2026-07-15",
+    "filing": {
+     "accessions": [
+      "0001697303-26-000004"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1697303/000169730326000004/0001697303-26-000004.txt"
+    }
+   },
+   {
+    "rank": 91,
+    "cik": "0000312069",
+    "name": "Barclays PLC",
+    "filerName": "BARCLAYS PLC",
+    "institutionType": "broker_dealer",
+    "shares": 47149,
+    "pctOutstanding": 0.0315438,
+    "change": {
+     "shares": -115334,
+     "status": "decreased",
+     "priorShares": 162483
+    },
+    "filingDate": "2026-08-14",
+    "filing": {
+     "accessions": [
+      "0000312069-26-000223"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/312069/000031206926000223/0000312069-26-000223.txt"
+    }
+   },
+   {
+    "rank": 92,
+    "cik": "0000036104",
+    "name": "US Bancorp",
+    "filerName": "US BANCORP \\DE\\",
+    "institutionType": "bank",
+    "shares": 42966,
+    "pctOutstanding": 0.0287453,
+    "change": {
+     "shares": 3571,
+     "status": "increased",
+     "priorShares": 39395
+    },
+    "filingDate": "2026-08-12",
+    "filing": {
+     "accessions": [
+      "0000036104-26-000049"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/36104/000003610426000049/0000036104-26-000049.txt"
+    }
+   },
+   {
+    "rank": 93,
+    "cik": "0001803386",
+    "name": "Wealth Quarterback LLC",
+    "filerName": "Wealth Quarterback LLC",
+    "institutionType": "13f_filer",
+    "shares": 40205,
+    "pctOutstanding": 0.0268981,
+    "change": {
+     "shares": 613,
+     "status": "increased",
+     "priorShares": 39592
+    },
+    "filingDate": "2026-07-27",
+    "filing": {
+     "accessions": [
+      "0001803386-26-000004"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1803386/000180338626000004/0001803386-26-000004.txt"
+    }
+   },
+   {
+    "rank": 94,
+    "cik": "0001039128",
+    "name": "Harbor Capital Advisors, Inc.",
+    "filerName": "HARBOR CAPITAL ADVISORS, INC.",
+    "institutionType": "index_fund",
+    "shares": 40089,
+    "pctOutstanding": 0.0268205,
+    "change": {
+     "shares": -4206,
+     "status": "decreased",
+     "priorShares": 44295
+    },
+    "filingDate": "2026-08-07",
+    "filing": {
+     "accessions": [
+      "0001039128-26-000003"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1039128/000103912826000003/0001039128-26-000003.txt"
+    }
+   },
+   {
+    "rank": 95,
+    "cik": "0002040686",
+    "name": "Police & Firemen's Retirement System of New Jersey",
+    "filerName": "Police & Firemen's Retirement System of New Jersey",
+    "institutionType": "pension",
+    "shares": 39525,
+    "pctOutstanding": 0.0264432,
+    "change": {
+     "shares": 6819,
+     "status": "increased",
+     "priorShares": 32706
+    },
+    "filingDate": "2026-07-23",
+    "filing": {
+     "accessions": [
+      "0002040686-26-000003"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/2040686/000204068626000003/0002040686-26-000003.txt"
+    }
+   },
+   {
+    "rank": 96,
+    "cik": "0000105495",
+    "name": "Welch & Forbes LLC",
+    "filerName": "Welch & Forbes LLC",
+    "institutionType": "13f_filer",
+    "shares": 38850,
+    "pctOutstanding": 0.0259916,
+    "change": {
+     "shares": 38850,
+     "status": "new",
+     "priorShares": 0
+    },
+    "filingDate": "2026-07-30",
+    "filing": {
+     "accessions": [
+      "0000105495-26-000003"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/105495/000010549526000003/0000105495-26-000003.txt"
+    }
+   },
+   {
+    "rank": 97,
+    "cik": "0001807060",
+    "name": "SHP Wealth Management",
+    "filerName": "SHP Wealth Management",
+    "institutionType": "financial_advisor",
+    "shares": 38271,
+    "pctOutstanding": 0.0256042,
+    "change": {
+     "shares": 0,
+     "status": "unchanged",
+     "priorShares": 38271
+    },
+    "filingDate": "2026-08-11",
+    "filing": {
+     "accessions": [
+      "0001807060-26-000005"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1807060/000180706026000005/0001807060-26-000005.txt"
+    }
+   },
+   {
+    "rank": 98,
+    "cik": "0000928047",
+    "name": "Manufacturers Life Insurance Company, the",
+    "filerName": "MANUFACTURERS LIFE INSURANCE COMPANY, THE",
+    "institutionType": "insurance",
+    "shares": 34858,
+    "pctOutstanding": 0.0233208,
+    "change": {
+     "shares": 2643,
+     "status": "increased",
+     "priorShares": 32215
+    },
+    "filingDate": "2026-08-14",
+    "filing": {
+     "accessions": [
+      "0001145443-26-000103"
+     ],
+     "forms": [
+      "13F-HR/A"
+     ],
+     "amendmentTypes": [
+      "RESTATEMENT"
+     ],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/928047/000114544326000103/0001145443-26-000103.txt"
+    }
+   },
+   {
+    "rank": 99,
+    "cik": "0001717443",
+    "name": "Klp Kapitalforvaltning As",
+    "filerName": "KLP KAPITALFORVALTNING AS",
+    "institutionType": "13f_filer",
+    "shares": 34800,
+    "pctOutstanding": 0.023282,
+    "change": {
+     "shares": 0,
+     "status": "unchanged",
+     "priorShares": 34800
+    },
+    "filingDate": "2026-08-12",
+    "filing": {
+     "accessions": [
+      "0001717443-26-000006"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1717443/000171744326000006/0001717443-26-000006.txt"
+    }
+   },
+   {
+    "rank": 100,
+    "cik": "0001715593",
+    "name": "Csenge Advisory Group",
+    "filerName": "Csenge Advisory Group",
+    "institutionType": "financial_advisor",
+    "shares": 34438,
+    "pctOutstanding": 0.0230398,
+    "change": {
+     "shares": 13830,
+     "status": "increased",
+     "priorShares": 20608
+    },
+    "filingDate": "2026-08-10",
+    "filing": {
+     "accessions": [
+      "0001715593-26-000003"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1715593/000171559326000003/0001715593-26-000003.txt"
+    }
+   },
+   {
+    "rank": 101,
+    "cik": "0001086318",
+    "name": "Intech Investment Management LLC",
+    "filerName": "INTECH INVESTMENT MANAGEMENT LLC",
+    "institutionType": "13f_filer",
+    "shares": 34353,
+    "pctOutstanding": 0.022983,
+    "change": {
+     "shares": 4273,
+     "status": "increased",
+     "priorShares": 30080
+    },
+    "filingDate": "2026-08-10",
+    "filing": {
+     "accessions": [
+      "0001086318-26-000004"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1086318/000108631826000004/0001086318-26-000004.txt"
+    }
+   },
+   {
+    "rank": 102,
+    "cik": "0001558481",
+    "name": "Arizona State Retirement System",
+    "filerName": "ARIZONA STATE RETIREMENT SYSTEM",
+    "institutionType": "pension",
+    "shares": 33558,
+    "pctOutstanding": 0.0224511,
+    "change": {
+     "shares": 1061,
+     "status": "increased",
+     "priorShares": 32497
+    },
+    "filingDate": "2026-08-07",
+    "filing": {
+     "accessions": [
+      "0000897069-26-001594"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1558481/000089706926001594/0000897069-26-001594.txt"
+    }
+   },
+   {
+    "rank": 103,
+    "cik": "0001830819",
+    "name": "Kestra Advisory Services, LLC",
+    "filerName": "Kestra Advisory Services, LLC",
+    "institutionType": "financial_advisor",
+    "shares": 33150,
+    "pctOutstanding": 0.0221781,
+    "change": {
+     "shares": -1809,
+     "status": "decreased",
+     "priorShares": 34959
+    },
+    "filingDate": "2026-07-28",
+    "filing": {
+     "accessions": [
+      "0001830819-26-000007"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1830819/000183081926000007/0001830819-26-000007.txt"
+    }
+   },
+   {
+    "rank": 104,
+    "cik": "0000810265",
+    "name": "New York State Common Retirement Fund",
+    "filerName": "NEW YORK STATE COMMON RETIREMENT FUND",
+    "institutionType": "pension",
+    "shares": 32600,
+    "pctOutstanding": 0.0218102,
+    "change": {
+     "shares": 3100,
+     "status": "increased",
+     "priorShares": 29500
+    },
+    "filingDate": "2026-07-29",
+    "filing": {
+     "accessions": [
+      "0000810265-26-000004"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/810265/000081026526000004/0000810265-26-000004.txt"
+    }
+   },
+   {
+    "rank": 105,
+    "cik": "0001853401",
+    "name": "Advocate Group LLC",
+    "filerName": "ADVOCATE GROUP LLC",
+    "institutionType": "13f_filer",
+    "shares": 31950,
+    "pctOutstanding": 0.0213753,
+    "change": {
+     "shares": 0,
+     "status": "unchanged",
+     "priorShares": 31950
+    },
+    "filingDate": "2026-07-17",
+    "filing": {
+     "accessions": [
+      "0001853401-26-000003"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1853401/000185340126000003/0001853401-26-000003.txt"
+    }
+   },
+   {
+    "rank": 106,
+    "cik": "0000815917",
+    "name": "Jones Financial Companies Lllp",
+    "filerName": "JONES FINANCIAL COMPANIES LLLP",
+    "institutionType": "13f_filer",
+    "shares": 31539,
+    "pctOutstanding": 0.0211003,
+    "change": {
+     "shares": 5829,
+     "status": "increased",
+     "priorShares": 25710
+    },
+    "filingDate": "2026-08-14",
+    "filing": {
+     "accessions": [
+      "0001193125-26-351494"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/815917/000119312526351494/0001193125-26-351494.txt"
+    }
+   },
+   {
+    "rank": 107,
+    "cik": "0001362033",
+    "name": "Gsa Capital Partners LLP",
+    "filerName": "GSA CAPITAL PARTNERS LLP",
+    "institutionType": "13f_filer",
+    "shares": 30248,
+    "pctOutstanding": 0.0202366,
+    "change": {
+     "shares": 30248,
+     "status": "new",
+     "priorShares": 0
+    },
+    "filingDate": "2026-08-06",
+    "filing": {
+     "accessions": [
+      "0001362033-26-000006"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1362033/000136203326000006/0001362033-26-000006.txt"
+    }
+   },
+   {
+    "rank": 108,
+    "cik": "0001550100",
+    "name": "Vanguard Investments Australia, Ltd.",
+    "filerName": "Vanguard Investments Australia, Ltd.",
+    "institutionType": "index_fund",
+    "shares": 29977,
+    "pctOutstanding": 0.0200553,
+    "change": {
+     "shares": 0,
+     "status": "unchanged",
+     "priorShares": 29977
+    },
+    "filingDate": "2026-08-13",
+    "filing": {
+     "accessions": [
+      "0001550100-26-000015"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1550100/000155010026000015/0001550100-26-000015.txt"
+    }
+   },
+   {
+    "rank": 109,
+    "cik": "0001667146",
+    "name": "Ausdal Financial Partners, Inc.",
+    "filerName": "Ausdal Financial Partners, Inc.",
+    "institutionType": "13f_filer",
+    "shares": 28507,
+    "pctOutstanding": 0.0190719,
+    "change": {
+     "shares": 9126,
+     "status": "increased",
+     "priorShares": 19381
+    },
+    "filingDate": "2026-08-14",
+    "filing": {
+     "accessions": [
+      "0001172661-26-003683"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F COMBINATION REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1667146/000117266126003683/0001172661-26-003683.txt"
+    }
+   },
+   {
+    "rank": 110,
+    "cik": "0001512024",
+    "name": "Captrust Financial Advisors",
+    "filerName": "CAPTRUST FINANCIAL ADVISORS",
+    "institutionType": "financial_advisor",
+    "shares": 28273,
+    "pctOutstanding": 0.0189153,
+    "change": {
+     "shares": 28273,
+     "status": "new",
+     "priorShares": 0
+    },
+    "filingDate": "2026-08-13",
+    "filing": {
+     "accessions": [
+      "0001062993-26-004295"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1512024/000106299326004295/0001062993-26-004295.txt"
+    }
+   },
+   {
+    "rank": 111,
+    "cik": "0001736225",
+    "name": "ExodusPoint Capital Management, LP",
+    "filerName": "ExodusPoint Capital Management, LP",
+    "institutionType": "hedge_fund",
+    "shares": 26403,
+    "pctOutstanding": 0.0176642,
+    "change": {
+     "shares": -3444,
+     "status": "decreased",
+     "priorShares": 29847
+    },
+    "filingDate": "2026-08-14",
+    "filing": {
+     "accessions": [
+      "0001736225-26-000010"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1736225/000173622526000010/0001736225-26-000010.txt"
+    }
+   },
+   {
+    "rank": 112,
+    "cik": "0001759654",
+    "name": "Quantinno Capital Management LP",
+    "filerName": "Quantinno Capital Management LP",
+    "institutionType": "hedge_fund",
+    "shares": 26328,
+    "pctOutstanding": 0.0176141,
+    "change": {
+     "shares": -97218,
+     "status": "decreased",
+     "priorShares": 123546
+    },
+    "filingDate": "2026-08-13",
+    "filing": {
+     "accessions": [
+      "0001759654-26-000006"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1759654/000175965426000006/0001759654-26-000006.txt"
+    }
+   },
+   {
+    "rank": 113,
+    "cik": "0001368163",
+    "name": "Zurcher Kantonalbank (Zurich Cantonalbank)",
+    "filerName": "Zurcher Kantonalbank (Zurich Cantonalbank)",
+    "institutionType": "bank",
+    "shares": 26283,
+    "pctOutstanding": 0.017584,
+    "change": {
+     "shares": -25733,
+     "status": "decreased",
+     "priorShares": 52016
+    },
+    "filingDate": "2026-08-12",
+    "filing": {
+     "accessions": [
+      "0001368163-26-000004"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1368163/000136816326000004/0001368163-26-000004.txt"
+    }
+   },
+   {
+    "rank": 114,
+    "cik": "0001799284",
+    "name": "Modus Advisors, LLC",
+    "filerName": "Modus Advisors, LLC",
+    "institutionType": "financial_advisor",
+    "shares": 25000,
+    "pctOutstanding": 0.0167256,
+    "change": {
+     "shares": 0,
+     "status": "unchanged",
+     "priorShares": 25000
+    },
+    "filingDate": "2026-08-03",
+    "filing": {
+     "accessions": [
+      "0001799284-26-000003"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1799284/000179928426000003/0001799284-26-000003.txt"
+    }
+   },
+   {
+    "rank": 115,
+    "cik": "0001166588",
+    "name": "Bnp Paribas Financial Markets",
+    "filerName": "BNP PARIBAS FINANCIAL MARKETS",
+    "institutionType": "13f_filer",
+    "shares": 24793,
+    "pctOutstanding": 0.0165871,
+    "change": {
+     "shares": -1316,
+     "status": "decreased",
+     "priorShares": 26109
+    },
+    "filingDate": "2026-08-13",
+    "filing": {
+     "accessions": [
+      "0001166588-26-000008"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1166588/000116658826000008/0001166588-26-000008.txt"
+    }
+   },
+   {
+    "rank": 116,
+    "cik": "0002107886",
+    "name": "Royal Palms Capital LLC",
+    "filerName": "Royal Palms Capital LLC",
+    "institutionType": "13f_filer",
+    "shares": 24700,
+    "pctOutstanding": 0.0165249,
+    "change": {
+     "shares": 0,
+     "status": "unchanged",
+     "priorShares": 24700
+    },
+    "filingDate": "2026-08-07",
+    "filing": {
+     "accessions": [
+      "0002107886-26-000003"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/2107886/000210788626000003/0002107886-26-000003.txt"
+    }
+   },
+   {
+    "rank": 117,
+    "cik": "0001575581",
+    "name": "Segment Wealth Management, LLC",
+    "filerName": "Segment Wealth Management, LLC",
+    "institutionType": "financial_advisor",
+    "shares": 24300,
+    "pctOutstanding": 0.0162573,
+    "change": {
+     "shares": 0,
+     "status": "unchanged",
+     "priorShares": 24300
+    },
+    "filingDate": "2026-07-16",
+    "filing": {
+     "accessions": [
+      "0001575581-26-000003"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1575581/000157558126000003/0001575581-26-000003.txt"
+    }
+   },
+   {
+    "rank": 118,
+    "cik": "0000928052",
+    "name": "Hm Payson & Co.",
+    "filerName": "HM PAYSON & CO",
+    "institutionType": "13f_filer",
+    "shares": 23700,
+    "pctOutstanding": 0.0158559,
+    "change": {
+     "shares": 0,
+     "status": "unchanged",
+     "priorShares": 23700
+    },
+    "filingDate": "2026-07-17",
+    "filing": {
+     "accessions": [
+      "0000928052-26-000003"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/928052/000092805226000003/0000928052-26-000003.txt"
+    }
+   },
+   {
+    "rank": 119,
+    "cik": "0001903055",
+    "name": "Snowden Capital Advisors LLC",
+    "filerName": "Snowden Capital Advisors LLC",
+    "institutionType": "hedge_fund",
+    "shares": 22407,
+    "pctOutstanding": 0.0149908,
+    "change": {
+     "shares": 22407,
+     "status": "new",
+     "priorShares": 0
+    },
+    "filingDate": "2026-08-13",
+    "filing": {
+     "accessions": [
+      "0001172661-26-003380"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1903055/000117266126003380/0001172661-26-003380.txt"
+    }
+   },
+   {
+    "rank": 120,
+    "cik": "0002069222",
+    "name": "GK Wealth Management LLC",
+    "filerName": "GK Wealth Management LLC",
+    "institutionType": "financial_advisor",
+    "shares": 22279,
+    "pctOutstanding": 0.0149052,
+    "change": {
+     "shares": 22279,
+     "status": "new",
+     "priorShares": 0
+    },
+    "filingDate": "2026-07-07",
+    "filing": {
+     "accessions": [
+      "0002069222-26-000003"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/2069222/000206922226000003/0002069222-26-000003.txt"
+    }
+   },
+   {
+    "rank": 121,
+    "cik": "0001137774",
+    "name": "Prudential Financial Inc.",
+    "filerName": "PRUDENTIAL FINANCIAL INC",
+    "institutionType": "insurance",
+    "shares": 21780,
+    "pctOutstanding": 0.0145713,
+    "change": {
+     "shares": 3490,
+     "status": "increased",
+     "priorShares": 18290
+    },
+    "filingDate": "2026-08-12",
+    "filing": {
+     "accessions": [
+      "0001137774-26-000183"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F COMBINATION REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1137774/000113777426000183/0001137774-26-000183.txt"
+    }
+   },
+   {
+    "rank": 122,
+    "cik": "0001802984",
+    "name": "Visionary Wealth Advisors",
+    "filerName": "Visionary Wealth Advisors",
+    "institutionType": "financial_advisor",
+    "shares": 21611,
+    "pctOutstanding": 0.0144583,
+    "change": {
+     "shares": 0,
+     "status": "unchanged",
+     "priorShares": 21611
+    },
+    "filingDate": "2026-08-13",
+    "filing": {
+     "accessions": [
+      "0001802984-26-000005"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1802984/000180298426000005/0001802984-26-000005.txt"
+    }
+   },
+   {
+    "rank": 123,
+    "cik": "0001849444",
+    "name": "SOA Wealth Advisors, LLC.",
+    "filerName": "SOA Wealth Advisors, LLC.",
+    "institutionType": "financial_advisor",
+    "shares": 21604,
+    "pctOutstanding": 0.0144536,
+    "change": {
+     "shares": 0,
+     "status": "unchanged",
+     "priorShares": 21604
+    },
+    "filingDate": "2026-07-21",
+    "filing": {
+     "accessions": [
+      "0001376474-26-000503"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1849444/000137647426000503/0001376474-26-000503.txt"
+    }
+   },
+   {
+    "rank": 124,
+    "cik": "0000350894",
+    "name": "Sei Investments Co.",
+    "filerName": "SEI INVESTMENTS CO",
+    "institutionType": "13f_filer",
+    "shares": 21559,
+    "pctOutstanding": 0.0144235,
+    "change": {
+     "shares": -15449,
+     "status": "decreased",
+     "priorShares": 37008
+    },
+    "filingDate": "2026-08-14",
+    "filing": {
+     "accessions": [
+      "0002048251-26-006553"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F COMBINATION REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/350894/000204825126006553/0002048251-26-006553.txt"
+    }
+   },
+   {
+    "rank": 125,
+    "cik": "0001835751",
+    "name": "CastleKnight Management LP",
+    "filerName": "CastleKnight Management LP",
+    "institutionType": "13f_filer",
+    "shares": 20850,
+    "pctOutstanding": 0.0139491,
+    "change": {
+     "shares": -20900,
+     "status": "decreased",
+     "priorShares": 41750
+    },
+    "filingDate": "2026-08-14",
+    "filing": {
+     "accessions": [
+      "0000919574-26-005559"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1835751/000091957426005559/0000919574-26-005559.txt"
+    }
+   },
+   {
+    "rank": 126,
+    "cik": "0001418359",
+    "name": "K.J. Harrison & Partners Inc",
+    "filerName": "K.J. Harrison & Partners Inc",
+    "institutionType": "13f_filer",
+    "shares": 20000,
+    "pctOutstanding": 0.0133805,
+    "change": {
+     "shares": 20000,
+     "status": "new",
+     "priorShares": 0
+    },
+    "filingDate": "2026-08-07",
+    "filing": {
+     "accessions": [
+      "0001418359-26-000003"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1418359/000141835926000003/0001418359-26-000003.txt"
+    }
+   },
+   {
+    "rank": 127,
+    "cik": "0001080493",
+    "name": "Marco Investment Management LLC",
+    "filerName": "MARCO INVESTMENT MANAGEMENT LLC",
+    "institutionType": "13f_filer",
+    "shares": 20000,
+    "pctOutstanding": 0.0133805,
+    "change": {
+     "shares": -15000,
+     "status": "decreased",
+     "priorShares": 35000
+    },
+    "filingDate": "2026-08-03",
+    "filing": {
+     "accessions": [
+      "0001080493-26-000003"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1080493/000108049326000003/0001080493-26-000003.txt"
+    }
+   },
+   {
+    "rank": 128,
+    "cik": "0001543568",
+    "name": "Connective Capital Management, LLC",
+    "filerName": "Connective Capital Management, LLC",
+    "institutionType": "hedge_fund",
+    "shares": 19984,
+    "pctOutstanding": 0.0133698,
+    "change": {
+     "shares": 19984,
+     "status": "new",
+     "priorShares": 0
+    },
+    "filingDate": "2026-08-13",
+    "filing": {
+     "accessions": [
+      "0001543568-26-000008"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1543568/000154356826000008/0001543568-26-000008.txt"
+    }
+   },
+   {
+    "rank": 129,
+    "cik": "0001993888",
+    "name": "Pictet Asset Management Holding SA",
+    "filerName": "Pictet Asset Management Holding SA",
+    "institutionType": "13f_filer",
+    "shares": 19346,
+    "pctOutstanding": 0.0129429,
+    "change": {
+     "shares": 0,
+     "status": "unchanged",
+     "priorShares": 19346
+    },
+    "filingDate": "2026-07-30",
+    "filing": {
+     "accessions": [
+      "0001993888-26-000003"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1993888/000199388826000003/0001993888-26-000003.txt"
+    }
+   },
+   {
+    "rank": 130,
+    "cik": "0001749744",
+    "name": "Global Retirement Partners, LLC",
+    "filerName": "Global Retirement Partners, LLC",
+    "institutionType": "pension",
+    "shares": 19040,
+    "pctOutstanding": 0.0127382,
+    "change": {
+     "shares": 19040,
+     "status": "new",
+     "priorShares": 0
+    },
+    "filingDate": "2026-08-06",
+    "filing": {
+     "accessions": [
+      "0001580642-26-004976"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1749744/000158064226004976/0001580642-26-004976.txt"
+    }
+   },
+   {
+    "rank": 131,
+    "cik": "0001911322",
+    "name": "Byrne Asset Management LLC",
+    "filerName": "Byrne Asset Management LLC",
+    "institutionType": "13f_filer",
+    "shares": 18220,
+    "pctOutstanding": 0.0121896,
+    "change": {
+     "shares": 990,
+     "status": "increased",
+     "priorShares": 17230
+    },
+    "filingDate": "2026-07-07",
+    "filing": {
+     "accessions": [
+      "0001911322-26-000003"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1911322/000191132226000003/0001911322-26-000003.txt"
+    }
+   },
+   {
+    "rank": 132,
+    "cik": "0001555486",
+    "name": "Baltimore-Washington Financial Advisors, Inc.",
+    "filerName": "Baltimore-Washington Financial Advisors, Inc.",
+    "institutionType": "financial_advisor",
+    "shares": 18002,
+    "pctOutstanding": 0.0120438,
+    "change": {
+     "shares": -143,
+     "status": "decreased",
+     "priorShares": 18145
+    },
+    "filingDate": "2026-08-13",
+    "filing": {
+     "accessions": [
+      "0001172661-26-003348"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1555486/000117266126003348/0001172661-26-003348.txt"
+    }
+   },
+   {
+    "rank": 133,
+    "cik": "0000733020",
+    "name": "ARS Investment Partners, LLC",
+    "filerName": "ARS Investment Partners, LLC",
+    "institutionType": "13f_filer",
+    "shares": 17700,
+    "pctOutstanding": 0.0118417,
+    "change": {
+     "shares": 17700,
+     "status": "new",
+     "priorShares": 0
+    },
+    "filingDate": "2026-07-09",
+    "filing": {
+     "accessions": [
+      "0001172661-26-002531"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/733020/000117266126002531/0001172661-26-002531.txt"
+    }
+   },
+   {
+    "rank": 134,
+    "cik": "0001357955",
+    "name": "ProShare Advisors LLC",
+    "filerName": "ProShare Advisors LLC",
+    "institutionType": "index_fund",
+    "shares": 17531,
+    "pctOutstanding": 0.0117287,
+    "change": {
+     "shares": 280,
+     "status": "increased",
+     "priorShares": 17251
+    },
+    "filingDate": "2026-08-11",
+    "filing": {
+     "accessions": [
+      "0001357955-26-000003"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1357955/000135795526000003/0001357955-26-000003.txt"
+    }
+   },
+   {
+    "rank": 135,
+    "cik": "0001948780",
+    "name": "Corient Private Wealth LP",
+    "filerName": "Corient Private Wealth LP",
+    "institutionType": "13f_filer",
+    "shares": 17292,
+    "pctOutstanding": 0.0115688,
+    "change": {
+     "shares": -1005,
+     "status": "decreased",
+     "priorShares": 18297
+    },
+    "filingDate": "2026-08-27",
+    "filing": {
+     "accessions": [
+      "0001948780-26-000011"
+     ],
+     "forms": [
+      "13F-HR/A"
+     ],
+     "amendmentTypes": [
+      "RESTATEMENT"
+     ],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1948780/000194878026000011/0001948780-26-000011.txt"
+    }
+   },
+   {
+    "rank": 136,
+    "cik": "0001598550",
+    "name": "E&G Advisors, LLC",
+    "filerName": "E&G Advisors, LLC",
+    "institutionType": "financial_advisor",
+    "shares": 17150,
+    "pctOutstanding": 0.0114738,
+    "change": {
+     "shares": 0,
+     "status": "unchanged",
+     "priorShares": 17150
+    },
+    "filingDate": "2026-07-23",
+    "filing": {
+     "accessions": [
+      "0001754960-26-000618"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1598550/000175496026000618/0001754960-26-000618.txt"
+    }
+   },
+   {
+    "rank": 137,
+    "cik": "0001283072",
+    "name": "Guggenheim Capital LLC",
+    "filerName": "GUGGENHEIM CAPITAL LLC",
+    "institutionType": "13f_filer",
+    "shares": 16853,
+    "pctOutstanding": 0.0112751,
+    "change": {
+     "shares": 1039,
+     "status": "increased",
+     "priorShares": 15814
+    },
+    "filingDate": "2026-08-12",
+    "filing": {
+     "accessions": [
+      "0001283072-26-000004"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1283072/000128307226000004/0001283072-26-000004.txt"
+    }
+   },
+   {
+    "rank": 138,
+    "cik": "0000315066",
+    "name": "FMR LLC",
+    "filerName": "FMR LLC",
+    "institutionType": "13f_filer",
+    "shares": 16764,
+    "pctOutstanding": 0.0112155,
+    "change": {
+     "shares": -88433,
+     "status": "decreased",
+     "priorShares": 105197
+    },
+    "filingDate": "2026-08-13",
+    "filing": {
+     "accessions": [
+      "0000315066-26-002260"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/315066/000031506626002260/0000315066-26-002260.txt"
+    }
+   },
+   {
+    "rank": 139,
+    "cik": "0001777271",
+    "name": "Sanctuary Advisors, LLC",
+    "filerName": "Sanctuary Advisors, LLC",
+    "institutionType": "financial_advisor",
+    "shares": 16675,
+    "pctOutstanding": 0.011156,
+    "change": {
+     "shares": -1389,
+     "status": "decreased",
+     "priorShares": 18064
+    },
+    "filingDate": "2026-08-13",
+    "filing": {
+     "accessions": [
+      "0001777271-26-000007"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1777271/000177727126000007/0001777271-26-000007.txt"
+    }
+   },
+   {
+    "rank": 140,
+    "cik": "0001929071",
+    "name": "Finer Wealth Management, Inc.",
+    "filerName": "Finer Wealth Management, Inc.",
+    "institutionType": "financial_advisor",
+    "shares": 16668,
+    "pctOutstanding": 0.0111513,
+    "change": {
+     "shares": 510,
+     "status": "increased",
+     "priorShares": 16158
+    },
+    "filingDate": "2026-08-03",
+    "filing": {
+     "accessions": [
+      "0001929071-26-000004"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1929071/000192907126000004/0001929071-26-000004.txt"
+    }
+   },
+   {
+    "rank": 141,
+    "cik": "0001758720",
+    "name": "Walleye Capital LLC",
+    "filerName": "Walleye Capital LLC",
+    "institutionType": "market_maker",
+    "shares": 16437,
+    "pctOutstanding": 0.0109967,
+    "change": {
+     "shares": 16437,
+     "status": "new",
+     "priorShares": 0
+    },
+    "filingDate": "2026-08-03",
+    "filing": {
+     "accessions": [
+      "0001758720-26-000006"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F COMBINATION REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1758720/000175872026000006/0001758720-26-000006.txt"
+    }
+   },
+   {
+    "rank": 142,
+    "cik": "0002012674",
+    "name": "Pilgrim Partners Asia Pte Ltd",
+    "filerName": "Pilgrim Partners Asia Pte Ltd",
+    "institutionType": "13f_filer",
+    "shares": 16000,
+    "pctOutstanding": 0.0107044,
+    "change": {
+     "shares": -3600,
+     "status": "decreased",
+     "priorShares": 19600
+    },
+    "filingDate": "2026-07-30",
+    "filing": {
+     "accessions": [
+      "0002012674-26-000004"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/2012674/000201267426000004/0002012674-26-000004.txt"
+    }
+   },
+   {
+    "rank": 143,
+    "cik": "0001542153",
+    "name": "Focus Partners Wealth",
+    "filerName": "Focus Partners Wealth",
+    "institutionType": "13f_filer",
+    "shares": 15973,
+    "pctOutstanding": 0.0106863,
+    "change": {
+     "shares": 15973,
+     "status": "new",
+     "priorShares": 0
+    },
+    "filingDate": "2026-08-12",
+    "filing": {
+     "accessions": [
+      "0001542153-26-000019"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1542153/000154215326000019/0001542153-26-000019.txt"
+    }
+   },
+   {
+    "rank": 144,
+    "cik": "0001512991",
+    "name": "Quantbot Technologies LP",
+    "filerName": "Quantbot Technologies LP",
+    "institutionType": "13f_filer",
+    "shares": 15936,
+    "pctOutstanding": 0.0106616,
+    "change": {
+     "shares": 15936,
+     "status": "new",
+     "priorShares": 0
+    },
+    "filingDate": "2026-08-12",
+    "filing": {
+     "accessions": [
+      "0001512991-26-000004"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1512991/000151299126000004/0001512991-26-000004.txt"
+    }
+   },
+   {
+    "rank": 145,
+    "cik": "0001330387",
+    "name": "Amundi",
+    "filerName": "Amundi",
+    "institutionType": "13f_filer",
+    "shares": 15871,
+    "pctOutstanding": 0.0106181,
+    "change": {
+     "shares": 15871,
+     "status": "new",
+     "priorShares": 0
+    },
+    "filingDate": "2026-08-11",
+    "filing": {
+     "accessions": [
+      "0001172661-26-003278",
+      "0001172661-26-004047"
+     ],
+     "forms": [
+      "13F-HR",
+      "13F-HR/A"
+     ],
+     "amendmentTypes": [
+      "NEW HOLDINGS"
+     ],
+     "reportType": "13F COMBINATION REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1330387/000117266126004047/0001172661-26-004047.txt"
+    }
+   },
+   {
+    "rank": 146,
+    "cik": "0001040188",
+    "name": "Victory Capital Management Inc.",
+    "filerName": "VICTORY CAPITAL MANAGEMENT INC",
+    "institutionType": "hedge_fund",
+    "shares": 15366,
+    "pctOutstanding": 0.0102802,
+    "change": {
+     "shares": 1413,
+     "status": "increased",
+     "priorShares": 13953
+    },
+    "filingDate": "2026-08-07",
+    "filing": {
+     "accessions": [
+      "0001040188-26-000040"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F COMBINATION REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1040188/000104018826000040/0001040188-26-000040.txt"
+    }
+   },
+   {
+    "rank": 147,
+    "cik": "0001563525",
+    "name": "Chicago Partners Investment Group LLC",
+    "filerName": "Chicago Partners Investment Group LLC",
+    "institutionType": "13f_filer",
+    "shares": 15185,
+    "pctOutstanding": 0.0101591,
+    "change": {
+     "shares": 15185,
+     "status": "new",
+     "priorShares": 0
+    },
+    "filingDate": "2026-07-30",
+    "filing": {
+     "accessions": [
+      "0001563525-26-000003"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1563525/000156352526000003/0001563525-26-000003.txt"
+    }
+   },
+   {
+    "rank": 148,
+    "cik": "0001464790",
+    "name": "BRC Group Holdings, Inc.",
+    "filerName": "BRC Group Holdings, Inc.",
+    "institutionType": "13f_filer",
+    "shares": 15000,
+    "pctOutstanding": 0.0100354,
+    "change": {
+     "shares": 15000,
+     "status": "new",
+     "priorShares": 0
+    },
+    "filingDate": "2026-08-14",
+    "filing": {
+     "accessions": [
+      "0001213900-26-090234"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1464790/000121390026090234/0001213900-26-090234.txt"
+    }
+   },
+   {
+    "rank": 149,
+    "cik": "0001714672",
+    "name": "Fore Capital, LLC",
+    "filerName": "Fore Capital, LLC",
+    "institutionType": "13f_filer",
+    "shares": 15000,
+    "pctOutstanding": 0.0100354,
+    "change": {
+     "shares": 15000,
+     "status": "new",
+     "priorShares": 0
+    },
+    "filingDate": "2026-08-10",
+    "filing": {
+     "accessions": [
+      "0001714672-26-000003"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1714672/000171467226000003/0001714672-26-000003.txt"
+    }
+   },
+   {
+    "rank": 150,
+    "cik": "0000720672",
+    "name": "Stifel Financial Corp.",
+    "filerName": "STIFEL FINANCIAL CORP",
+    "institutionType": "13f_filer",
+    "shares": 14397,
+    "pctOutstanding": 0.00963194,
+    "change": {
+     "shares": 14397,
+     "status": "new",
+     "priorShares": 0
+    },
+    "filingDate": "2026-08-12",
+    "filing": {
+     "accessions": [
+      "0000720672-26-000012"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/720672/000072067226000012/0000720672-26-000012.txt"
+    }
+   },
+   {
+    "rank": 151,
+    "cik": "0001633862",
+    "name": "Lincoln Capital LLC",
+    "filerName": "Lincoln Capital LLC",
+    "institutionType": "13f_filer",
+    "shares": 14340,
+    "pctOutstanding": 0.0095938,
+    "change": {
+     "shares": 0,
+     "status": "unchanged",
+     "priorShares": 14340
+    },
+    "filingDate": "2026-07-07",
+    "filing": {
+     "accessions": [
+      "0001633862-26-000004"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1633862/000163386226000004/0001633862-26-000004.txt"
+    }
+   },
+   {
+    "rank": 152,
+    "cik": "0001465109",
+    "name": "Neuberger Berman Group LLC",
+    "filerName": "NEUBERGER BERMAN GROUP LLC",
+    "institutionType": "13f_filer",
+    "shares": 14226,
+    "pctOutstanding": 0.00951753,
+    "change": {
+     "shares": 14226,
+     "status": "new",
+     "priorShares": 0
+    },
+    "filingDate": "2026-08-13",
+    "filing": {
+     "accessions": [
+      "0001465109-26-000068"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1465109/000146510926000068/0001465109-26-000068.txt"
+    }
+   },
+   {
+    "rank": 153,
+    "cik": "0001559789",
+    "name": "Regal Investment Advisors LLC",
+    "filerName": "Regal Investment Advisors LLC",
+    "institutionType": "hedge_fund",
+    "shares": 14100,
+    "pctOutstanding": 0.00943324,
+    "change": {
+     "shares": 1100,
+     "status": "increased",
+     "priorShares": 13000
+    },
+    "filingDate": "2026-08-14",
+    "filing": {
+     "accessions": [
+      "0001559789-26-000004"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1559789/000155978926000004/0001559789-26-000004.txt"
+    }
+   },
+   {
+    "rank": 154,
+    "cik": "0001542266",
+    "name": "Granite Investment Partners, LLC",
+    "filerName": "Granite Investment Partners, LLC",
+    "institutionType": "13f_filer",
+    "shares": 13935,
+    "pctOutstanding": 0.00932285,
+    "change": {
+     "shares": 0,
+     "status": "unchanged",
+     "priorShares": 13935
+    },
+    "filingDate": "2026-08-07",
+    "filing": {
+     "accessions": [
+      "0001398344-26-013762"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1542266/000139834426013762/0001398344-26-013762.txt"
+    }
+   },
+   {
+    "rank": 155,
+    "cik": "0001017284",
+    "name": "Thompson Davis & Co., Inc.",
+    "filerName": "THOMPSON DAVIS & CO., INC.",
+    "institutionType": "13f_filer",
+    "shares": 13775,
+    "pctOutstanding": 0.0092158,
+    "change": {
+     "shares": -1550,
+     "status": "decreased",
+     "priorShares": 15325
+    },
+    "filingDate": "2026-07-29",
+    "filing": {
+     "accessions": [
+      "0001017284-26-000007"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1017284/000101728426000007/0001017284-26-000007.txt"
+    }
+   },
+   {
+    "rank": 156,
+    "cik": "0001821626",
+    "name": "State of Wyoming",
+    "filerName": "State of Wyoming",
+    "institutionType": "13f_filer",
+    "shares": 13693,
+    "pctOutstanding": 0.00916094,
+    "change": {
+     "shares": 13693,
+     "status": "new",
+     "priorShares": 0
+    },
+    "filingDate": "2026-08-06",
+    "filing": {
+     "accessions": [
+      "0001821626-26-000008"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1821626/000182162626000008/0001821626-26-000008.txt"
+    }
+   },
+   {
+    "rank": 157,
+    "cik": "0001887409",
+    "name": "Revisor Wealth Management LLC",
+    "filerName": "Revisor Wealth Management LLC",
+    "institutionType": "financial_advisor",
+    "shares": 13650,
+    "pctOutstanding": 0.00913218,
+    "change": {
+     "shares": 0,
+     "status": "unchanged",
+     "priorShares": 13650
+    },
+    "filingDate": "2026-07-22",
+    "filing": {
+     "accessions": [
+      "0001754960-26-000579"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1887409/000175496026000579/0001754960-26-000579.txt"
+    }
+   },
+   {
+    "rank": 158,
+    "cik": "0001450144",
+    "name": "Two Sigma Securities, LLC",
+    "filerName": "TWO SIGMA SECURITIES, LLC",
+    "institutionType": "13f_filer",
+    "shares": 13363,
+    "pctOutstanding": 0.00894017,
+    "change": {
+     "shares": -12760,
+     "status": "decreased",
+     "priorShares": 26123
+    },
+    "filingDate": "2026-08-14",
+    "filing": {
+     "accessions": [
+      "0000899140-26-000857"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1450144/000089914026000857/0000899140-26-000857.txt"
+    }
+   },
+   {
+    "rank": 159,
+    "cik": "0001791965",
+    "name": "Kingsview Wealth Management, LLC",
+    "filerName": "Kingsview Wealth Management, LLC",
+    "institutionType": "financial_advisor",
+    "shares": 12855,
+    "pctOutstanding": 0.0086003,
+    "change": {
+     "shares": 618,
+     "status": "increased",
+     "priorShares": 12237
+    },
+    "filingDate": "2026-08-19",
+    "filing": {
+     "accessions": [
+      "0001791965-26-000005"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1791965/000179196526000005/0001791965-26-000005.txt"
+    }
+   },
+   {
+    "rank": 160,
+    "cik": "0001637541",
+    "name": "Xponance LLC",
+    "filerName": "XPONANCE LLC",
+    "institutionType": "13f_filer",
+    "shares": 12832,
+    "pctOutstanding": 0.00858492,
+    "change": {
+     "shares": 2039,
+     "status": "increased",
+     "priorShares": 10793
+    },
+    "filingDate": "2026-08-10",
+    "filing": {
+     "accessions": [
+      "0001172661-26-003213"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1637541/000117266126003213/0001172661-26-003213.txt"
+    }
+   },
+   {
+    "rank": 161,
+    "cik": "0001055980",
+    "name": "Ameritas Investment Partners, Inc.",
+    "filerName": "Ameritas Investment Partners, Inc.",
+    "institutionType": "13f_filer",
+    "shares": 12151,
+    "pctOutstanding": 0.00812931,
+    "change": {
+     "shares": 2381,
+     "status": "increased",
+     "priorShares": 9770
+    },
+    "filingDate": "2026-08-13",
+    "filing": {
+     "accessions": [
+      "0001055980-26-000004"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1055980/000105598026000004/0001055980-26-000004.txt"
+    }
+   },
+   {
+    "rank": 162,
+    "cik": "0001796874",
+    "name": "Verus Capital Partners, LLC",
+    "filerName": "VERUS CAPITAL PARTNERS, LLC",
+    "institutionType": "13f_filer",
+    "shares": 12050,
+    "pctOutstanding": 0.00806174,
+    "change": {
+     "shares": -1900,
+     "status": "decreased",
+     "priorShares": 13950
+    },
+    "filingDate": "2026-08-06",
+    "filing": {
+     "accessions": [
+      "0001796874-26-000011"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F COMBINATION REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1796874/000179687426000011/0001796874-26-000011.txt"
+    }
+   },
+   {
+    "rank": 163,
+    "cik": "0001763921",
+    "name": "Wealthfront Advisers LLC",
+    "filerName": "Wealthfront Advisers LLC",
+    "institutionType": "13f_filer",
+    "shares": 11747,
+    "pctOutstanding": 0.00785902,
+    "change": {
+     "shares": 1507,
+     "status": "increased",
+     "priorShares": 10240
+    },
+    "filingDate": "2026-08-07",
+    "filing": {
+     "accessions": [
+      "0002085853-26-000956"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1763921/000208585326000956/0002085853-26-000956.txt"
+    }
+   },
+   {
+    "rank": 164,
+    "cik": "0001902501",
+    "name": "CoreCap Advisors, LLC",
+    "filerName": "CoreCap Advisors, LLC",
+    "institutionType": "financial_advisor",
+    "shares": 11546,
+    "pctOutstanding": 0.00772455,
+    "change": {
+     "shares": 324,
+     "status": "increased",
+     "priorShares": 11222
+    },
+    "filingDate": "2026-07-06",
+    "filing": {
+     "accessions": [
+      "0001902501-26-000003"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1902501/000190250126000003/0001902501-26-000003.txt"
+    }
+   },
+   {
+    "rank": 165,
+    "cik": "0000810121",
+    "name": "Harbour Investments, Inc.",
+    "filerName": "HARBOUR INVESTMENTS, INC.",
+    "institutionType": "13f_filer",
+    "shares": 11515,
+    "pctOutstanding": 0.00770381,
+    "change": {
+     "shares": 3553,
+     "status": "increased",
+     "priorShares": 7962
+    },
+    "filingDate": "2026-08-12",
+    "filing": {
+     "accessions": [
+      "0000810121-26-000005"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/810121/000081012126000005/0000810121-26-000005.txt"
+    }
+   },
+   {
+    "rank": 166,
+    "cik": "0001723397",
+    "name": "Steward Partners Investment Advisory, LLC",
+    "filerName": "Steward Partners Investment Advisory, LLC",
+    "institutionType": "financial_advisor",
+    "shares": 11328,
+    "pctOutstanding": 0.0075787,
+    "change": {
+     "shares": 1078,
+     "status": "increased",
+     "priorShares": 10250
+    },
+    "filingDate": "2026-08-13",
+    "filing": {
+     "accessions": [
+      "0001723397-26-000005"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1723397/000172339726000005/0001723397-26-000005.txt"
+    }
+   },
+   {
+    "rank": 167,
+    "cik": "0000853758",
+    "name": "Mercer Global Advisors Inc.",
+    "filerName": "MERCER GLOBAL ADVISORS INC /ADV",
+    "institutionType": "financial_advisor",
+    "shares": 10976,
+    "pctOutstanding": 0.00734321,
+    "change": {
+     "shares": -2531,
+     "status": "decreased",
+     "priorShares": 13507
+    },
+    "filingDate": "2026-08-19",
+    "filing": {
+     "accessions": [
+      "0000853758-26-000016"
+     ],
+     "forms": [
+      "13F-HR/A"
+     ],
+     "amendmentTypes": [
+      "RESTATEMENT"
+     ],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/853758/000085375826000016/0000853758-26-000016.txt"
+    }
+   },
+   {
+    "rank": 168,
+    "cik": "0001126328",
+    "name": "Principal Financial Group Inc.",
+    "filerName": "PRINCIPAL FINANCIAL GROUP INC",
+    "institutionType": "financial_advisor",
+    "shares": 10237,
+    "pctOutstanding": 0.0068488,
+    "change": {
+     "shares": 10237,
+     "status": "new",
+     "priorShares": 0
+    },
+    "filingDate": "2026-08-04",
+    "filing": {
+     "accessions": [
+      "0001126328-26-000178"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F COMBINATION REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1126328/000112632826000178/0001126328-26-000178.txt"
+    }
+   },
+   {
+    "rank": 169,
+    "cik": "0001666786",
+    "name": "Traynor Capital Management, Inc.",
+    "filerName": "Traynor Capital Management, Inc.",
+    "institutionType": "hedge_fund",
+    "shares": 10138,
+    "pctOutstanding": 0.00678256,
+    "change": {
+     "shares": -323,
+     "status": "decreased",
+     "priorShares": 10461
+    },
+    "filingDate": "2026-07-22",
+    "filing": {
+     "accessions": [
+      "0001172661-26-002733"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1666786/000117266126002733/0001172661-26-002733.txt"
+    }
+   },
+   {
+    "rank": 170,
+    "cik": "0001080107",
+    "name": "D.a. Davidson & Co.",
+    "filerName": "D.A. DAVIDSON & CO.",
+    "institutionType": "13f_filer",
+    "shares": 10070,
+    "pctOutstanding": 0.00673707,
+    "change": {
+     "shares": 0,
+     "status": "unchanged",
+     "priorShares": 10070
+    },
+    "filingDate": "2026-07-24",
+    "filing": {
+     "accessions": [
+      "0001080107-26-000004"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1080107/000108010726000004/0001080107-26-000004.txt"
+    }
+   },
+   {
+    "rank": 171,
+    "cik": "0001632972",
+    "name": "Wealth Enhancement Advisory Services, LLC",
+    "filerName": "WEALTH ENHANCEMENT ADVISORY SERVICES, LLC",
+    "institutionType": "financial_advisor",
+    "shares": 10033,
+    "pctOutstanding": 0.00671232,
+    "change": {
+     "shares": 10033,
+     "status": "new",
+     "priorShares": 0
+    },
+    "filingDate": "2026-07-15",
+    "filing": {
+     "accessions": [
+      "0001214659-26-008573"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1632972/000121465926008573/0001214659-26-008573.txt"
+    }
+   },
+   {
+    "rank": 172,
+    "cik": "0001351991",
+    "name": "Rathbones Group PLC",
+    "filerName": "Rathbones Group PLC",
+    "institutionType": "13f_filer",
+    "shares": 10000,
+    "pctOutstanding": 0.00669024,
+    "change": {
+     "shares": 0,
+     "status": "unchanged",
+     "priorShares": 10000
+    },
+    "filingDate": "2026-07-23",
+    "filing": {
+     "accessions": [
+      "0001140361-26-029386"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1351991/000114036126029386/0001140361-26-029386.txt"
+    }
+   },
+   {
+    "rank": 173,
+    "cik": "0001764754",
+    "name": "Geneos Wealth Management Inc.",
+    "filerName": "Geneos Wealth Management Inc.",
+    "institutionType": "financial_advisor",
+    "shares": 9892,
+    "pctOutstanding": 0.00661798,
+    "change": {
+     "shares": 0,
+     "status": "unchanged",
+     "priorShares": 9892
+    },
+    "filingDate": "2026-08-06",
+    "filing": {
+     "accessions": [
+      "0001764754-26-000005"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1764754/000176475426000005/0001764754-26-000005.txt"
+    }
+   },
+   {
+    "rank": 174,
+    "cik": "0001454984",
+    "name": "Ensign Peak Advisors, Inc",
+    "filerName": "Ensign Peak Advisors, Inc",
+    "institutionType": "financial_advisor",
+    "shares": 6300,
+    "pctOutstanding": 0.00421485,
+    "change": {
+     "shares": 500,
+     "status": "increased",
+     "priorShares": 5800
+    },
+    "filingDate": "2026-08-14",
+    "filing": {
+     "accessions": [
+      "0001454984-26-000004"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1454984/000145498426000004/0001454984-26-000004.txt"
+    }
+   },
+   {
+    "rank": 175,
+    "cik": "0001851815",
+    "name": "SBI Securities Co., Ltd.",
+    "filerName": "SBI Securities Co., Ltd.",
+    "institutionType": "13f_filer",
+    "shares": 5592,
+    "pctOutstanding": 0.00374118,
+    "change": {
+     "shares": 2625,
+     "status": "increased",
+     "priorShares": 2967
+    },
+    "filingDate": "2026-07-23",
+    "filing": {
+     "accessions": [
+      "0001851815-26-000003"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1851815/000185181526000003/0001851815-26-000003.txt"
+    }
+   },
+   {
+    "rank": 176,
+    "cik": "0001739439",
+    "name": "Rockefeller Capital Management L.P.",
+    "filerName": "Rockefeller Capital Management L.P.",
+    "institutionType": "hedge_fund",
+    "shares": 5338,
+    "pctOutstanding": 0.00357125,
+    "change": {
+     "shares": 696,
+     "status": "increased",
+     "priorShares": 4642
+    },
+    "filingDate": "2026-08-13",
+    "filing": {
+     "accessions": [
+      "0001739439-26-000006"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1739439/000173943926000006/0001739439-26-000006.txt"
+    }
+   },
+   {
+    "rank": 177,
+    "cik": "0001992825",
+    "name": "Farther Finance Advisors, LLC",
+    "filerName": "Farther Finance Advisors, LLC",
+    "institutionType": "financial_advisor",
+    "shares": 5173,
+    "pctOutstanding": 0.00346086,
+    "change": {
+     "shares": 1648,
+     "status": "increased",
+     "priorShares": 3525
+    },
+    "filingDate": "2026-07-17",
+    "filing": {
+     "accessions": [
+      "0001992825-26-000004"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1992825/000199282526000004/0001992825-26-000004.txt"
+    }
+   },
+   {
+    "rank": 178,
+    "cik": "0001715740",
+    "name": "Bogart Wealth, LLC",
+    "filerName": "Bogart Wealth, LLC",
+    "institutionType": "13f_filer",
+    "shares": 5015,
+    "pctOutstanding": 0.00335516,
+    "change": {
+     "shares": 5015,
+     "status": "new",
+     "priorShares": 0
+    },
+    "filingDate": "2026-07-24",
+    "filing": {
+     "accessions": [
+      "0001715740-26-000004"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1715740/000171574026000004/0001715740-26-000004.txt"
+    }
+   },
+   {
+    "rank": 179,
+    "cik": "0001533421",
+    "name": "Tower Research Capital LLC (TRC)",
+    "filerName": "Tower Research Capital LLC (TRC)",
+    "institutionType": "market_maker",
+    "shares": 4916,
+    "pctOutstanding": 0.00328892,
+    "change": {
+     "shares": -5646,
+     "status": "decreased",
+     "priorShares": 10562
+    },
+    "filingDate": "2026-08-11",
+    "filing": {
+     "accessions": [
+      "0001533421-26-000008"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1533421/000153342126000008/0001533421-26-000008.txt"
+    }
+   },
+   {
+    "rank": 180,
+    "cik": "0000713676",
+    "name": "PNC Financial Services Group, Inc.",
+    "filerName": "PNC Financial Services Group, Inc.",
+    "institutionType": "13f_filer",
+    "shares": 3969,
+    "pctOutstanding": 0.00265536,
+    "change": {
+     "shares": -5,
+     "status": "decreased",
+     "priorShares": 3974
+    },
+    "filingDate": "2026-08-07",
+    "filing": {
+     "accessions": [
+      "0001193125-26-339298"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/713676/000119312526339298/0001193125-26-339298.txt"
+    }
+   },
+   {
+    "rank": 181,
+    "cik": "0001411133",
+    "name": "KBC Group NV",
+    "filerName": "KBC Group NV",
+    "institutionType": "13f_filer",
+    "shares": 3567,
+    "pctOutstanding": 0.00238641,
+    "change": {
+     "shares": 0,
+     "status": "unchanged",
+     "priorShares": 3567
+    },
+    "filingDate": "2026-08-05",
+    "filing": {
+     "accessions": [
+      "0001193125-26-334201"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1411133/000119312526334201/0001193125-26-334201.txt"
+    }
+   },
+   {
+    "rank": 182,
+    "cik": "0001504169",
+    "name": "Tokio Marine Asset Management Co. Ltd.",
+    "filerName": "TOKIO MARINE ASSET MANAGEMENT CO LTD",
+    "institutionType": "13f_filer",
+    "shares": 3204,
+    "pctOutstanding": 0.00214355,
+    "change": {
+     "shares": 3204,
+     "status": "new",
+     "priorShares": 0
+    },
+    "filingDate": "2026-07-30",
+    "filing": {
+     "accessions": [
+      "0001172661-26-002939"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1504169/000117266126002939/0001172661-26-002939.txt"
+    }
+   },
+   {
+    "rank": 183,
+    "cik": "0002010235",
+    "name": "GAMMA Investing LLC",
+    "filerName": "GAMMA Investing LLC",
+    "institutionType": "13f_filer",
+    "shares": 3149,
+    "pctOutstanding": 0.00210676,
+    "change": {
+     "shares": 1515,
+     "status": "increased",
+     "priorShares": 1634
+    },
+    "filingDate": "2026-07-07",
+    "filing": {
+     "accessions": [
+      "0002010235-26-000005"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/2010235/000201023526000005/0002010235-26-000005.txt"
+    }
+   },
+   {
+    "rank": 184,
+    "cik": "0001818604",
+    "name": "International Assets Investment Management, LLC",
+    "filerName": "INTERNATIONAL ASSETS INVESTMENT MANAGEMENT, LLC",
+    "institutionType": "13f_filer",
+    "shares": 3000,
+    "pctOutstanding": 0.00200707,
+    "change": {
+     "shares": 0,
+     "status": "unchanged",
+     "priorShares": 3000
+    },
+    "filingDate": "2026-07-22",
+    "filing": {
+     "accessions": [
+      "0001420506-26-001267"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1818604/000142050626001267/0001420506-26-001267.txt"
+    }
+   },
+   {
+    "rank": 185,
+    "cik": "0000866780",
+    "name": "Toth Financial Advisory Corp.",
+    "filerName": "TOTH FINANCIAL ADVISORY CORP",
+    "institutionType": "financial_advisor",
+    "shares": 3000,
+    "pctOutstanding": 0.00200707,
+    "change": {
+     "shares": -105,
+     "status": "decreased",
+     "priorShares": 3105
+    },
+    "filingDate": "2026-07-14",
+    "filing": {
+     "accessions": [
+      "0000866780-26-000003"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/866780/000086678026000003/0000866780-26-000003.txt"
+    }
+   },
+   {
+    "rank": 186,
+    "cik": "0001719739",
+    "name": "Security National Bank",
+    "filerName": "Security National Bank",
+    "institutionType": "bank",
+    "shares": 2958,
+    "pctOutstanding": 0.00197897,
+    "change": {
+     "shares": 0,
+     "status": "unchanged",
+     "priorShares": 2958
+    },
+    "filingDate": "2026-07-15",
+    "filing": {
+     "accessions": [
+      "0001719739-26-000003"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1719739/000171973926000003/0001719739-26-000003.txt"
+    }
+   },
+   {
+    "rank": 187,
+    "cik": "0002022297",
+    "name": "Federation des caisses Desjardins du Quebec",
+    "filerName": "Federation des caisses Desjardins du Quebec",
+    "institutionType": "13f_filer",
+    "shares": 2825,
+    "pctOutstanding": 0.00188999,
+    "change": {
+     "shares": -2000,
+     "status": "decreased",
+     "priorShares": 4825
+    },
+    "filingDate": "2026-08-14",
+    "filing": {
+     "accessions": [
+      "0002022297-26-000007"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/2022297/000202229726000007/0002022297-26-000007.txt"
+    }
+   },
+   {
+    "rank": 188,
+    "cik": "0002051980",
+    "name": "Nova Wealth Management, Inc.",
+    "filerName": "Nova Wealth Management, Inc.",
+    "institutionType": "financial_advisor",
+    "shares": 2166,
+    "pctOutstanding": 0.00144911,
+    "change": {
+     "shares": -1138,
+     "status": "decreased",
+     "priorShares": 3304
+    },
+    "filingDate": "2026-07-13",
+    "filing": {
+     "accessions": [
+      "0001376474-26-000479"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [
+      "NEW HOLDINGS"
+     ],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/2051980/000137647426000479/0001376474-26-000479.txt"
+    }
+   },
+   {
+    "rank": 189,
+    "cik": "0002018007",
+    "name": "American Capital Advisory, LLC",
+    "filerName": "American Capital Advisory, LLC",
+    "institutionType": "financial_advisor",
+    "shares": 2000,
+    "pctOutstanding": 0.00133805,
+    "change": {
+     "shares": 0,
+     "status": "unchanged",
+     "priorShares": 2000
+    },
+    "filingDate": "2026-07-28",
+    "filing": {
+     "accessions": [
+      "0002018007-26-000003"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/2018007/000201800726000003/0002018007-26-000003.txt"
+    }
+   },
+   {
+    "rank": 190,
+    "cik": "0001533954",
+    "name": "Institute for Wealth Management, LLC.",
+    "filerName": "Institute for Wealth Management, LLC.",
+    "institutionType": "financial_advisor",
+    "shares": 2000,
+    "pctOutstanding": 0.00133805,
+    "change": {
+     "shares": 2000,
+     "status": "new",
+     "priorShares": 0
+    },
+    "filingDate": "2026-07-28",
+    "filing": {
+     "accessions": [
+      "0001754960-26-000654"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1533954/000175496026000654/0001754960-26-000654.txt"
+    }
+   },
+   {
+    "rank": 191,
+    "cik": "0001847328",
+    "name": "Nykredit A/S",
+    "filerName": "Nykredit A/S",
+    "institutionType": "13f_filer",
+    "shares": 1855,
+    "pctOutstanding": 0.00124104,
+    "change": {
+     "shares": 1855,
+     "status": "new",
+     "priorShares": 0
+    },
+    "filingDate": "2026-08-13",
+    "filing": {
+     "accessions": [
+      "0001140361-26-035863"
+     ],
+     "forms": [
+      "13F-HR/A"
+     ],
+     "amendmentTypes": [
+      "RESTATEMENT"
+     ],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1847328/000114036126035863/0001140361-26-035863.txt"
+    }
+   },
+   {
+    "rank": 192,
+    "cik": "0001520354",
+    "name": "BNP Paribas Asset Management Holding S.A.",
+    "filerName": "BNP Paribas Asset Management Holding S.A.",
+    "institutionType": "13f_filer",
+    "shares": 1801,
+    "pctOutstanding": 0.00120491,
+    "change": {
+     "shares": -54,
+     "status": "decreased",
+     "priorShares": 1855
+    },
+    "filingDate": "2026-08-13",
+    "filing": {
+     "accessions": [
+      "0001520354-26-000040"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F COMBINATION REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1520354/000152035426000040/0001520354-26-000040.txt"
+    }
+   },
+   {
+    "rank": 193,
+    "cik": "0001720777",
+    "name": "Strategic Wealth Partners, Ltd.",
+    "filerName": "Strategic Wealth Partners, Ltd.",
+    "institutionType": "13f_filer",
+    "shares": 1625,
+    "pctOutstanding": 0.00108716,
+    "change": {
+     "shares": 1625,
+     "status": "new",
+     "priorShares": 0
+    },
+    "filingDate": "2026-08-12",
+    "filing": {
+     "accessions": [
+      "0001720777-26-000003"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1720777/000172077726000003/0001720777-26-000003.txt"
+    }
+   },
+   {
+    "rank": 194,
+    "cik": "0001555170",
+    "name": "Allworth Financial LP",
+    "filerName": "Allworth Financial LP",
+    "institutionType": "13f_filer",
+    "shares": 1529,
+    "pctOutstanding": 0.00102294,
+    "change": {
+     "shares": 926,
+     "status": "increased",
+     "priorShares": 603
+    },
+    "filingDate": "2026-08-11",
+    "filing": {
+     "accessions": [
+      "0001140361-26-032279"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1555170/000114036126032279/0001140361-26-032279.txt"
+    }
+   },
+   {
+    "rank": 195,
+    "cik": "0001446114",
+    "name": "Ancora Advisors LLC",
+    "filerName": "Ancora Advisors LLC",
+    "institutionType": "hedge_fund",
+    "shares": 1501,
+    "pctOutstanding": 0.0010042,
+    "change": {
+     "shares": 0,
+     "status": "unchanged",
+     "priorShares": 1501
+    },
+    "filingDate": "2026-08-14",
+    "filing": {
+     "accessions": [
+      "0001446114-26-000012"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1446114/000144611426000012/0001446114-26-000012.txt"
+    }
+   },
+   {
+    "rank": 196,
+    "cik": "0001137881",
+    "name": "Whittier Trust Co.",
+    "filerName": "WHITTIER TRUST CO",
+    "institutionType": "bank",
+    "shares": 1500,
+    "pctOutstanding": 0.00100354,
+    "change": {
+     "shares": 0,
+     "status": "unchanged",
+     "priorShares": 1500
+    },
+    "filingDate": "2026-07-28",
+    "filing": {
+     "accessions": [
+      "0001999371-26-016070"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1137881/000199937126016070/0001999371-26-016070.txt"
+    }
+   },
+   {
+    "rank": 197,
+    "cik": "0000937615",
+    "name": "Nisa Investment Advisors, LLC",
+    "filerName": "NISA INVESTMENT ADVISORS, LLC",
+    "institutionType": "financial_advisor",
+    "shares": 1291,
+    "pctOutstanding": 0.00086371,
+    "change": {
+     "shares": 343,
+     "status": "increased",
+     "priorShares": 948
+    },
+    "filingDate": "2026-08-10",
+    "filing": {
+     "accessions": [
+      "0000937615-26-000005"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/937615/000093761526000005/0000937615-26-000005.txt"
+    }
+   },
+   {
+    "rank": 198,
+    "cik": "0001696497",
+    "name": "Stone House Investment Management, LLC",
+    "filerName": "Stone House Investment Management, LLC",
+    "institutionType": "13f_filer",
+    "shares": 1280,
+    "pctOutstanding": 0.000856351,
+    "change": {
+     "shares": 0,
+     "status": "unchanged",
+     "priorShares": 1280
+    },
+    "filingDate": "2026-08-05",
+    "filing": {
+     "accessions": [
+      "0001696497-26-000009"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1696497/000169649726000009/0001696497-26-000009.txt"
+    }
+   },
+   {
+    "rank": 199,
+    "cik": "0001760145",
+    "name": "Costello Asset Management, INC",
+    "filerName": "Costello Asset Management, INC",
+    "institutionType": "13f_filer",
+    "shares": 1100,
+    "pctOutstanding": 0.000735926,
+    "change": {
+     "shares": 0,
+     "status": "unchanged",
+     "priorShares": 1100
+    },
+    "filingDate": "2026-07-28",
+    "filing": {
+     "accessions": [
+      "0001760145-26-000004"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1760145/000176014526000004/0001760145-26-000004.txt"
+    }
+   },
+   {
+    "rank": 200,
+    "cik": "0001772715",
+    "name": "Prestige Wealth Management Group LLC",
+    "filerName": "Prestige Wealth Management Group LLC",
+    "institutionType": "financial_advisor",
+    "shares": 1000,
+    "pctOutstanding": 0.000669024,
+    "change": {
+     "shares": 1000,
+     "status": "new",
+     "priorShares": 0
+    },
+    "filingDate": "2026-08-14",
+    "filing": {
+     "accessions": [
+      "0001772715-26-000010"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1772715/000177271526000010/0001772715-26-000010.txt"
+    }
+   },
+   {
+    "rank": 201,
+    "cik": "0002010393",
+    "name": "Smartleaf Asset Management LLC",
+    "filerName": "Smartleaf Asset Management LLC",
+    "institutionType": "13f_filer",
+    "shares": 980,
+    "pctOutstanding": 0.000655643,
+    "change": {
+     "shares": 0,
+     "status": "unchanged",
+     "priorShares": 980
+    },
+    "filingDate": "2026-08-12",
+    "filing": {
+     "accessions": [
+      "0002010393-26-000004"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/2010393/000201039326000004/0002010393-26-000004.txt"
+    }
+   },
+   {
+    "rank": 202,
+    "cik": "0000791540",
+    "name": "Lanark Financial, Inc.",
+    "filerName": "LANARK FINANCIAL, INC.",
+    "institutionType": "13f_filer",
+    "shares": 860,
+    "pctOutstanding": 0.000575361,
+    "change": {
+     "shares": 560,
+     "status": "increased",
+     "priorShares": 300
+    },
+    "filingDate": "2026-07-21",
+    "filing": {
+     "accessions": [
+      "0000791540-26-000014"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/791540/000079154026000014/0000791540-26-000014.txt"
+    }
+   },
+   {
+    "rank": 203,
+    "cik": "0001632844",
+    "name": "Hurley Capital, LLC",
+    "filerName": "Hurley Capital, LLC",
+    "institutionType": "13f_filer",
+    "shares": 536,
+    "pctOutstanding": 0.000358597,
+    "change": {
+     "shares": 536,
+     "status": "new",
+     "priorShares": 0
+    },
+    "filingDate": "2026-08-10",
+    "filing": {
+     "accessions": [
+      "0001632844-26-000003"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1632844/000163284426000003/0001632844-26-000003.txt"
+    }
+   },
+   {
+    "rank": 204,
+    "cik": "0002112006",
+    "name": "Mcguire Capital Advisors Inc.",
+    "filerName": "MCGUIRE CAPITAL ADVISORS INC",
+    "institutionType": "financial_advisor",
+    "shares": 500,
+    "pctOutstanding": 0.000334512,
+    "change": {
+     "shares": 500,
+     "status": "new",
+     "priorShares": 0
+    },
+    "filingDate": "2026-08-14",
+    "filing": {
+     "accessions": [
+      "0002112006-26-000004"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/2112006/000211200626000004/0002112006-26-000004.txt"
+    }
+   },
+   {
+    "rank": 205,
+    "cik": "0000109380",
+    "name": "Zions Bancorporation, National Association",
+    "filerName": "ZIONS BANCORPORATION, NATIONAL ASSOCIATION /UT/",
+    "institutionType": "bank",
+    "shares": 500,
+    "pctOutstanding": 0.000334512,
+    "change": {
+     "shares": 0,
+     "status": "unchanged",
+     "priorShares": 500
+    },
+    "filingDate": "2026-07-31",
+    "filing": {
+     "accessions": [
+      "0000109380-26-000106"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/109380/000010938026000106/0000109380-26-000106.txt"
+    }
+   },
+   {
+    "rank": 206,
+    "cik": "0001329883",
+    "name": "Sterling Capital Management LLC",
+    "filerName": "Sterling Capital Management LLC",
+    "institutionType": "hedge_fund",
+    "shares": 470,
+    "pctOutstanding": 0.000314441,
+    "change": {
+     "shares": -303,
+     "status": "decreased",
+     "priorShares": 773
+    },
+    "filingDate": "2026-07-28",
+    "filing": {
+     "accessions": [
+      "0001398344-26-012836"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F COMBINATION REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1329883/000139834426012836/0001398344-26-012836.txt"
+    }
+   },
+   {
+    "rank": 207,
+    "cik": "0001263548",
+    "name": "Whittier Trust Co. of Nevada Inc.",
+    "filerName": "WHITTIER TRUST CO OF NEVADA INC",
+    "institutionType": "bank",
+    "shares": 445,
+    "pctOutstanding": 0.000297716,
+    "change": {
+     "shares": 0,
+     "status": "unchanged",
+     "priorShares": 445
+    },
+    "filingDate": "2026-07-28",
+    "filing": {
+     "accessions": [
+      "0001999371-26-016069"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1263548/000199937126016069/0001999371-26-016069.txt"
+    }
+   },
+   {
+    "rank": 208,
+    "cik": "0001697274",
+    "name": "Nvwm, LLC",
+    "filerName": "NVWM, LLC",
+    "institutionType": "13f_filer",
+    "shares": 300,
+    "pctOutstanding": 0.000200707,
+    "change": {
+     "shares": 0,
+     "status": "unchanged",
+     "priorShares": 300
+    },
+    "filingDate": "2026-07-29",
+    "filing": {
+     "accessions": [
+      "0001697274-26-000003"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1697274/000169727426000003/0001697274-26-000003.txt"
+    }
+   },
+   {
+    "rank": 209,
+    "cik": "0001616026",
+    "name": "Tradewinds Capital Management, LLC",
+    "filerName": "Tradewinds Capital Management, LLC",
+    "institutionType": "hedge_fund",
+    "shares": 300,
+    "pctOutstanding": 0.000200707,
+    "change": {
+     "shares": 0,
+     "status": "unchanged",
+     "priorShares": 300
+    },
+    "filingDate": "2026-07-24",
+    "filing": {
+     "accessions": [
+      "0001616026-26-000007"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1616026/000161602626000007/0001616026-26-000007.txt"
+    }
+   },
+   {
+    "rank": 210,
+    "cik": "0001633516",
+    "name": "NewEdge Advisors, LLC",
+    "filerName": "NewEdge Advisors, LLC",
+    "institutionType": "financial_advisor",
+    "shares": 291,
+    "pctOutstanding": 0.000194686,
+    "change": {
+     "shares": 291,
+     "status": "new",
+     "priorShares": 0
+    },
+    "filingDate": "2026-08-12",
+    "filing": {
+     "accessions": [
+      "0001213900-26-088240"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1633516/000121390026088240/0001213900-26-088240.txt"
+    }
+   },
+   {
+    "rank": 211,
+    "cik": "0001960212",
+    "name": "JDM Financial Group LLC",
+    "filerName": "JDM Financial Group LLC",
+    "institutionType": "financial_advisor",
+    "shares": 280,
+    "pctOutstanding": 0.000187327,
+    "change": {
+     "shares": 0,
+     "status": "unchanged",
+     "priorShares": 280
+    },
+    "filingDate": "2026-08-18",
+    "filing": {
+     "accessions": [
+      "0001960212-26-000003"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1960212/000196021226000003/0001960212-26-000003.txt"
+    }
+   },
+   {
+    "rank": 212,
+    "cik": "0001641866",
+    "name": "IFP Advisors, Inc",
+    "filerName": "IFP Advisors, Inc",
+    "institutionType": "financial_advisor",
+    "shares": 262,
+    "pctOutstanding": 0.000175284,
+    "change": {
+     "shares": 0,
+     "status": "unchanged",
+     "priorShares": 262
+    },
+    "filingDate": "2026-07-20",
+    "filing": {
+     "accessions": [
+      "0001641866-26-000004"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1641866/000164186626000004/0001641866-26-000004.txt"
+    }
+   },
+   {
+    "rank": 213,
+    "cik": "0001710537",
+    "name": "EverSource Wealth Advisors, LLC",
+    "filerName": "EverSource Wealth Advisors, LLC",
+    "institutionType": "financial_advisor",
+    "shares": 252,
+    "pctOutstanding": 0.000168594,
+    "change": {
+     "shares": 245,
+     "status": "increased",
+     "priorShares": 7
+    },
+    "filingDate": "2026-07-24",
+    "filing": {
+     "accessions": [
+      "0001710537-26-000007"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1710537/000171053726000007/0001710537-26-000007.txt"
+    }
+   },
+   {
+    "rank": 214,
+    "cik": "0001858740",
+    "name": "Spire Wealth Management",
+    "filerName": "Spire Wealth Management",
+    "institutionType": "financial_advisor",
+    "shares": 250,
+    "pctOutstanding": 0.000167256,
+    "change": {
+     "shares": -300,
+     "status": "decreased",
+     "priorShares": 550
+    },
+    "filingDate": "2026-07-15",
+    "filing": {
+     "accessions": [
+      "0001858740-26-000003"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1858740/000185874026000003/0001858740-26-000003.txt"
+    }
+   },
+   {
+    "rank": 215,
+    "cik": "0001456048",
+    "name": "Signaturefd, LLC",
+    "filerName": "SIGNATUREFD, LLC",
+    "institutionType": "13f_filer",
+    "shares": 241,
+    "pctOutstanding": 0.000161235,
+    "change": {
+     "shares": 158,
+     "status": "increased",
+     "priorShares": 83
+    },
+    "filingDate": "2026-07-24",
+    "filing": {
+     "accessions": [
+      "0001456048-26-000004"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1456048/000145604826000004/0001456048-26-000004.txt"
+    }
+   },
+   {
+    "rank": 216,
+    "cik": "0001690010",
+    "name": "Parallel Advisors, LLC",
+    "filerName": "Parallel Advisors, LLC",
+    "institutionType": "financial_advisor",
+    "shares": 223,
+    "pctOutstanding": 0.000149192,
+    "change": {
+     "shares": -235,
+     "status": "decreased",
+     "priorShares": 458
+    },
+    "filingDate": "2026-08-05",
+    "filing": {
+     "accessions": [
+      "0001690010-26-000005"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1690010/000169001026000005/0001690010-26-000005.txt"
+    }
+   },
+   {
+    "rank": 217,
+    "cik": "0001141802",
+    "name": "Northwestern Mutual Wealth Management Co.",
+    "filerName": "NORTHWESTERN MUTUAL WEALTH MANAGEMENT CO",
+    "institutionType": "financial_advisor",
+    "shares": 197,
+    "pctOutstanding": 0.000131798,
+    "change": {
+     "shares": -20,
+     "status": "decreased",
+     "priorShares": 217
+    },
+    "filingDate": "2026-08-12",
+    "filing": {
+     "accessions": [
+      "0001141802-26-000015"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F COMBINATION REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1141802/000114180226000015/0001141802-26-000015.txt"
+    }
+   },
+   {
+    "rank": 218,
+    "cik": "0001735057",
+    "name": "Versant Capital Management, Inc",
+    "filerName": "Versant Capital Management, Inc",
+    "institutionType": "hedge_fund",
+    "shares": 183,
+    "pctOutstanding": 0.000122431,
+    "change": {
+     "shares": 183,
+     "status": "new",
+     "priorShares": 0
+    },
+    "filingDate": "2026-07-02",
+    "filing": {
+     "accessions": [
+      "0001735057-26-000003"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1735057/000173505726000003/0001735057-26-000003.txt"
+    }
+   },
+   {
+    "rank": 219,
+    "cik": "0001177206",
+    "name": "Los Angeles Capital Management LLC",
+    "filerName": "LOS ANGELES CAPITAL MANAGEMENT LLC",
+    "institutionType": "hedge_fund",
+    "shares": 176,
+    "pctOutstanding": 0.000117748,
+    "change": {
+     "shares": 0,
+     "status": "unchanged",
+     "priorShares": 176
+    },
+    "filingDate": "2026-08-13",
+    "filing": {
+     "accessions": [
+      "0001177206-26-000006"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1177206/000117720626000006/0001177206-26-000006.txt"
+    }
+   },
+   {
+    "rank": 220,
+    "cik": "0002054966",
+    "name": "Rialto Wealth Management, LLC",
+    "filerName": "Rialto Wealth Management, LLC",
+    "institutionType": "financial_advisor",
+    "shares": 130,
+    "pctOutstanding": 0.0000869731,
+    "change": {
+     "shares": 130,
+     "status": "new",
+     "priorShares": 0
+    },
+    "filingDate": "2026-08-11",
+    "filing": {
+     "accessions": [
+      "0002054966-26-000003"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/2054966/000205496626000003/0002054966-26-000003.txt"
+    }
+   },
+   {
+    "rank": 221,
+    "cik": "0002079661",
+    "name": "Wilkerson Advisory Group LLC",
+    "filerName": "Wilkerson Advisory Group LLC",
+    "institutionType": "financial_advisor",
+    "shares": 125,
+    "pctOutstanding": 0.000083628,
+    "change": {
+     "shares": 24,
+     "status": "increased",
+     "priorShares": 101
+    },
+    "filingDate": "2026-07-21",
+    "filing": {
+     "accessions": [
+      "0002079661-26-000003"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/2079661/000207966126000003/0002079661-26-000003.txt"
+    }
+   },
+   {
+    "rank": 222,
+    "cik": "0002013499",
+    "name": "Accordant Advisory Group Inc",
+    "filerName": "Accordant Advisory Group Inc",
+    "institutionType": "financial_advisor",
+    "shares": 100,
+    "pctOutstanding": 0.0000669024,
+    "change": {
+     "shares": 0,
+     "status": "unchanged",
+     "priorShares": 100
+    },
+    "filingDate": "2026-07-27",
+    "filing": {
+     "accessions": [
+      "0002013499-26-000003"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/2013499/000201349926000003/0002013499-26-000003.txt"
+    }
+   },
+   {
+    "rank": 223,
+    "cik": "0002107657",
+    "name": "Clark Wealth Partners",
+    "filerName": "Clark Wealth Partners",
+    "institutionType": "13f_filer",
+    "shares": 100,
+    "pctOutstanding": 0.0000669024,
+    "change": {
+     "shares": 0,
+     "status": "unchanged",
+     "priorShares": 100
+    },
+    "filingDate": "2026-07-28",
+    "filing": {
+     "accessions": [
+      "0002107657-26-000007"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/2107657/000210765726000007/0002107657-26-000007.txt"
+    }
+   },
+   {
+    "rank": 224,
+    "cik": "0001365707",
+    "name": "Contravisory Investment Management, Inc.",
+    "filerName": "CONTRAVISORY INVESTMENT MANAGEMENT, INC.",
+    "institutionType": "13f_filer",
+    "shares": 100,
+    "pctOutstanding": 0.0000669024,
+    "change": {
+     "shares": 0,
+     "status": "unchanged",
+     "priorShares": 100
+    },
+    "filingDate": "2026-07-09",
+    "filing": {
+     "accessions": [
+      "0001580642-26-004344"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1365707/000158064226004344/0001580642-26-004344.txt"
+    }
+   },
+   {
+    "rank": 225,
+    "cik": "0001624510",
+    "name": "Financial Consulate, Inc.",
+    "filerName": "FINANCIAL CONSULATE, INC",
+    "institutionType": "13f_filer",
+    "shares": 100,
+    "pctOutstanding": 0.0000669024,
+    "change": {
+     "shares": 0,
+     "status": "unchanged",
+     "priorShares": 100
+    },
+    "filingDate": "2026-07-23",
+    "filing": {
+     "accessions": [
+      "0001624510-26-000004"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1624510/000162451026000004/0001624510-26-000004.txt"
+    }
+   },
+   {
+    "rank": 226,
+    "cik": "0001728319",
+    "name": "IFG Advisory, LLC",
+    "filerName": "IFG Advisory, LLC",
+    "institutionType": "financial_advisor",
+    "shares": 100,
+    "pctOutstanding": 0.0000669024,
+    "change": {
+     "shares": 100,
+     "status": "new",
+     "priorShares": 0
+    },
+    "filingDate": "2026-08-14",
+    "filing": {
+     "accessions": [
+      "0001728319-26-000006"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1728319/000172831926000006/0001728319-26-000006.txt"
+    }
+   },
+   {
+    "rank": 227,
+    "cik": "0001094584",
+    "name": "Pin Oak Investment Advisors Inc.",
+    "filerName": "PIN OAK INVESTMENT ADVISORS INC",
+    "institutionType": "financial_advisor",
+    "shares": 100,
+    "pctOutstanding": 0.0000669024,
+    "change": {
+     "shares": 0,
+     "status": "unchanged",
+     "priorShares": 100
+    },
+    "filingDate": "2026-08-18",
+    "filing": {
+     "accessions": [
+      "0001094584-26-000004"
+     ],
+     "forms": [
+      "13F-HR/A"
+     ],
+     "amendmentTypes": [
+      "RESTATEMENT"
+     ],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1094584/000109458426000004/0001094584-26-000004.txt"
+    }
+   },
+   {
+    "rank": 228,
+    "cik": "0001800513",
+    "name": "Tsfg, LLC",
+    "filerName": "TSFG, LLC",
+    "institutionType": "13f_filer",
+    "shares": 100,
+    "pctOutstanding": 0.0000669024,
+    "change": {
+     "shares": 0,
+     "status": "unchanged",
+     "priorShares": 100
+    },
+    "filingDate": "2026-07-23",
+    "filing": {
+     "accessions": [
+      "0001800513-26-000005"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1800513/000180051326000005/0001800513-26-000005.txt"
+    }
+   },
+   {
+    "rank": 229,
+    "cik": "0001802136",
+    "name": "Investment Research & Advisory Group, Inc.",
+    "filerName": "Investment Research & Advisory Group, Inc.",
+    "institutionType": "financial_advisor",
+    "shares": 78,
+    "pctOutstanding": 0.0000521839,
+    "change": {
+     "shares": 0,
+     "status": "unchanged",
+     "priorShares": 78
+    },
+    "filingDate": "2026-07-23",
+    "filing": {
+     "accessions": [
+      "0001802136-26-000004"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1802136/000180213626000004/0001802136-26-000004.txt"
+    }
+   },
+   {
+    "rank": 230,
+    "cik": "0002002745",
+    "name": "Frazier Financial Advisors, LLC",
+    "filerName": "Frazier Financial Advisors, LLC",
+    "institutionType": "financial_advisor",
+    "shares": 76,
+    "pctOutstanding": 0.0000508458,
+    "change": {
+     "shares": 76,
+     "status": "new",
+     "priorShares": 0
+    },
+    "filingDate": "2026-08-10",
+    "filing": {
+     "accessions": [
+      "0002002745-26-000004"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/2002745/000200274526000004/0002002745-26-000004.txt"
+    }
+   },
+   {
+    "rank": 231,
+    "cik": "0001802084",
+    "name": "CVA Family Office, LLC",
+    "filerName": "CVA Family Office, LLC",
+    "institutionType": "13f_filer",
+    "shares": 69,
+    "pctOutstanding": 0.0000461627,
+    "change": {
+     "shares": -1000,
+     "status": "decreased",
+     "priorShares": 1069
+    },
+    "filingDate": "2026-08-07",
+    "filing": {
+     "accessions": [
+      "0001802084-26-000003"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1802084/000180208426000003/0001802084-26-000003.txt"
+    }
+   },
+   {
+    "rank": 232,
+    "cik": "0001730765",
+    "name": "Triumph Capital Management",
+    "filerName": "Triumph Capital Management",
+    "institutionType": "hedge_fund",
+    "shares": 50,
+    "pctOutstanding": 0.0000334512,
+    "change": {
+     "shares": -50,
+     "status": "decreased",
+     "priorShares": 100
+    },
+    "filingDate": "2026-07-21",
+    "filing": {
+     "accessions": [
+      "0001730765-26-000006"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1730765/000173076526000006/0001730765-26-000006.txt"
+    }
+   },
+   {
+    "rank": 233,
+    "cik": "0001909846",
+    "name": "Covestor Ltd",
+    "filerName": "Covestor Ltd",
+    "institutionType": "13f_filer",
+    "shares": 47,
+    "pctOutstanding": 0.0000314441,
+    "change": {
+     "shares": 33,
+     "status": "increased",
+     "priorShares": 14
+    },
+    "filingDate": "2026-08-07",
+    "filing": {
+     "accessions": [
+      "0001909846-26-000008"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1909846/000190984626000008/0001909846-26-000008.txt"
+    }
+   },
+   {
+    "rank": 234,
+    "cik": "0001103653",
+    "name": "MassMutual Private Wealth & Trust, FSB",
+    "filerName": "MassMutual Private Wealth & Trust, FSB",
+    "institutionType": "13f_filer",
+    "shares": 38,
+    "pctOutstanding": 0.0000254229,
+    "change": {
+     "shares": 38,
+     "status": "new",
+     "priorShares": 0
+    },
+    "filingDate": "2026-07-02",
+    "filing": {
+     "accessions": [
+      "0001193125-26-293910"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1103653/000119312526293910/0001193125-26-293910.txt"
+    }
+   },
+   {
+    "rank": 235,
+    "cik": "0000085338",
+    "name": "Rothschild Investment LLC",
+    "filerName": "ROTHSCHILD INVESTMENT LLC",
+    "institutionType": "13f_filer",
+    "shares": 25,
+    "pctOutstanding": 0.0000167256,
+    "change": {
+     "shares": -70,
+     "status": "decreased",
+     "priorShares": 95
+    },
+    "filingDate": "2026-08-06",
+    "filing": {
+     "accessions": [
+      "0001104659-26-091729"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/85338/000110465926091729/0001104659-26-091729.txt"
+    }
+   },
+   {
+    "rank": 236,
+    "cik": "0001586767",
+    "name": "Arax Advisory Partners",
+    "filerName": "Arax Advisory Partners",
+    "institutionType": "financial_advisor",
+    "shares": 24,
+    "pctOutstanding": 0.0000160566,
+    "change": {
+     "shares": 24,
+     "status": "new",
+     "priorShares": 0
+    },
+    "filingDate": "2026-08-10",
+    "filing": {
+     "accessions": [
+      "0001586767-26-000006"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1586767/000158676726000006/0001586767-26-000006.txt"
+    }
+   },
+   {
+    "rank": 237,
+    "cik": "0001731061",
+    "name": "Larson Financial Group LLC",
+    "filerName": "Larson Financial Group LLC",
+    "institutionType": "financial_advisor",
+    "shares": 20,
+    "pctOutstanding": 0.0000133805,
+    "change": {
+     "shares": 20,
+     "status": "new",
+     "priorShares": 0
+    },
+    "filingDate": "2026-08-14",
+    "filing": {
+     "accessions": [
+      "0001104659-26-096672"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1731061/000110465926096672/0001104659-26-096672.txt"
+    }
+   },
+   {
+    "rank": 238,
+    "cik": "0001455267",
+    "name": "Parkside Financial Bank & Trust",
+    "filerName": "Parkside Financial Bank & Trust",
+    "institutionType": "bank",
+    "shares": 16,
+    "pctOutstanding": 0.0000107044,
+    "change": {
+     "shares": 16,
+     "status": "new",
+     "priorShares": 0
+    },
+    "filingDate": "2026-09-04",
+    "filing": {
+     "accessions": [
+      "0001398344-26-016613"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1455267/000139834426016613/0001398344-26-016613.txt"
+    }
+   },
+   {
+    "rank": 239,
+    "cik": "0001161722",
+    "name": "Hollencrest Capital Management",
+    "filerName": "HOLLENCREST CAPITAL MANAGEMENT",
+    "institutionType": "hedge_fund",
+    "shares": 15,
+    "pctOutstanding": 0.0000100354,
+    "change": {
+     "shares": 15,
+     "status": "new",
+     "priorShares": 0
+    },
+    "filingDate": "2026-08-13",
+    "filing": {
+     "accessions": [
+      "0001161722-26-000005"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1161722/000116172226000005/0001161722-26-000005.txt"
+    }
+   },
+   {
+    "rank": 240,
+    "cik": "0002054465",
+    "name": "Hughes Financial Services, LLC",
+    "filerName": "Hughes Financial Services, LLC",
+    "institutionType": "13f_filer",
+    "shares": 1,
+    "pctOutstanding": 6.69024e-7,
+    "change": {
+     "shares": 1,
+     "status": "new",
+     "priorShares": 0
+    },
+    "filingDate": "2026-07-20",
+    "filing": {
+     "accessions": [
+      "0002054465-26-000003"
+     ],
+     "forms": [
+      "13F-HR"
+     ],
+     "amendmentTypes": [],
+     "reportType": "13F HOLDINGS REPORT",
+     "url": "https://www.sec.gov/Archives/edgar/data/2054465/000205446526000003/0002054465-26-000003.txt"
+    }
+   }
+  ]
+ }
+}

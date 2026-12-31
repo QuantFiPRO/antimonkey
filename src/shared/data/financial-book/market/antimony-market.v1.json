@@ -1,0 +1,1250 @@
+{
+  "schemaVersion": 1,
+  "snapshotVersion": "usgs-antimony-mcs2026-v1-20261013",
+  "observedAt": "2026-10-13T06:43:02Z",
+  "edition": 2026,
+  "estimatedProductionYear": 2025,
+  "sources": [
+    {
+      "id": "usgs-mcs2026-antimony",
+      "title": "USGS Mineral Commodity Summaries 2026: Antimony",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-antimony.pdf",
+      "publicationDate": "2026-02-06",
+      "editionRevisionDate": "2026-05-27",
+      "pdfSha256": "18c4498ac13ecd988439d7c78fb951d18498b172eea578b36f665a991720ca0d",
+      "note": "The two-page chapter carries February 2026. Report revisions through version 1.3 do not list antimony changes. Downloaded PDF tables and footnotes were visually inspected."
+    },
+    {
+      "id": "usgs-mcs2026-edition",
+      "title": "USGS MCS 2026 publication metadata and version history",
+      "url": "https://pubs.usgs.gov/publication/mcs2026",
+      "publicationDate": "2026-02-06",
+      "editionRevisionDate": "2026-05-27",
+      "note": "Publication metadata records version 1.3, May 2026; revision history: https://pubs.usgs.gov/periodicals/mcs2026/versionHist.txt."
+    }
+  ],
+  "worldMine": {
+    "countries": [
+      {
+        "country": "United States",
+        "isoCode": "US",
+        "production2024": {
+          "value": 0,
+          "status": "published-number",
+          "estimated": false,
+          "comparison": "equal",
+          "unit": "metric-tonnes-antimony-content",
+          "printed": "-",
+          "sourceId": "usgs-mcs2026-antimony",
+          "sourcePage": 2
+        },
+        "production2025": {
+          "value": null,
+          "status": "withheld",
+          "estimated": true,
+          "comparison": "equal",
+          "unit": "metric-tonnes-antimony-content",
+          "printed": "W",
+          "sourceId": "usgs-mcs2026-antimony",
+          "sourcePage": 2,
+          "note": "USGS withholds the 2025 amount to protect company proprietary data; this is not zero."
+        },
+        "reserves": {
+          "value": 60000,
+          "status": "published-number",
+          "estimated": false,
+          "comparison": "equal",
+          "unit": "metric-tonnes-antimony-content",
+          "printed": "60,000",
+          "sourceId": "usgs-mcs2026-antimony",
+          "sourcePage": 2,
+          "note": "Company-reported probable antimony reserves for the Stibnite Gold Project in Idaho. This is not UAMY Stibnite Hill in Montana."
+        }
+      },
+      {
+        "country": "Australia",
+        "isoCode": "AU",
+        "production2024": {
+          "value": 1270,
+          "status": "published-number",
+          "estimated": false,
+          "comparison": "equal",
+          "unit": "metric-tonnes-antimony-content",
+          "printed": "1,270",
+          "sourceId": "usgs-mcs2026-antimony",
+          "sourcePage": 2
+        },
+        "production2025": {
+          "value": 1300,
+          "status": "published-number",
+          "estimated": true,
+          "comparison": "equal",
+          "unit": "metric-tonnes-antimony-content",
+          "printed": "1,300",
+          "sourceId": "usgs-mcs2026-antimony",
+          "sourcePage": 2
+        },
+        "reserves": {
+          "value": 110000,
+          "status": "published-number",
+          "estimated": false,
+          "comparison": "equal",
+          "unit": "metric-tonnes-antimony-content",
+          "printed": "110,000",
+          "sourceId": "usgs-mcs2026-antimony",
+          "sourcePage": 2,
+          "note": "USGS lists 110,000 tonnes; its footnote separately identifies 11,000 tonnes of JORC-compliant or equivalent reserves. The two classifications are not added."
+        }
+      },
+      {
+        "country": "Bolivia",
+        "isoCode": "BO",
+        "production2024": {
+          "value": 5300,
+          "status": "published-number",
+          "estimated": false,
+          "comparison": "equal",
+          "unit": "metric-tonnes-antimony-content",
+          "printed": "5,300",
+          "sourceId": "usgs-mcs2026-antimony",
+          "sourcePage": 2
+        },
+        "production2025": {
+          "value": 5000,
+          "status": "published-number",
+          "estimated": true,
+          "comparison": "equal",
+          "unit": "metric-tonnes-antimony-content",
+          "printed": "5,000",
+          "sourceId": "usgs-mcs2026-antimony",
+          "sourcePage": 2
+        },
+        "reserves": {
+          "value": 310000,
+          "status": "published-number",
+          "estimated": false,
+          "comparison": "equal",
+          "unit": "metric-tonnes-antimony-content",
+          "printed": "310,000",
+          "sourceId": "usgs-mcs2026-antimony",
+          "sourcePage": 2
+        }
+      },
+      {
+        "country": "Burma",
+        "isoCode": "MM",
+        "production2024": {
+          "value": 4500,
+          "status": "published-number",
+          "estimated": true,
+          "comparison": "equal",
+          "unit": "metric-tonnes-antimony-content",
+          "printed": "e4,500",
+          "sourceId": "usgs-mcs2026-antimony",
+          "sourcePage": 2
+        },
+        "production2025": {
+          "value": 4500,
+          "status": "published-number",
+          "estimated": true,
+          "comparison": "equal",
+          "unit": "metric-tonnes-antimony-content",
+          "printed": "4,500",
+          "sourceId": "usgs-mcs2026-antimony",
+          "sourcePage": 2
+        },
+        "reserves": {
+          "value": 140000,
+          "status": "published-number",
+          "estimated": false,
+          "comparison": "equal",
+          "unit": "metric-tonnes-antimony-content",
+          "printed": "140,000",
+          "sourceId": "usgs-mcs2026-antimony",
+          "sourcePage": 2,
+          "note": "Country name preserved as published by USGS."
+        }
+      },
+      {
+        "country": "Canada",
+        "isoCode": "CA",
+        "production2024": {
+          "value": 0,
+          "status": "published-number",
+          "estimated": false,
+          "comparison": "equal",
+          "unit": "metric-tonnes-antimony-content",
+          "printed": "-",
+          "sourceId": "usgs-mcs2026-antimony",
+          "sourcePage": 2
+        },
+        "production2025": {
+          "value": 0,
+          "status": "published-number",
+          "estimated": true,
+          "comparison": "equal",
+          "unit": "metric-tonnes-antimony-content",
+          "printed": "-",
+          "sourceId": "usgs-mcs2026-antimony",
+          "sourcePage": 2
+        },
+        "reserves": {
+          "value": 78000,
+          "status": "published-number",
+          "estimated": false,
+          "comparison": "equal",
+          "unit": "metric-tonnes-antimony-content",
+          "printed": "78,000",
+          "sourceId": "usgs-mcs2026-antimony",
+          "sourcePage": 2
+        }
+      },
+      {
+        "country": "China",
+        "isoCode": "CN",
+        "production2024": {
+          "value": 40000,
+          "status": "published-number",
+          "estimated": true,
+          "comparison": "equal",
+          "unit": "metric-tonnes-antimony-content",
+          "printed": "e40,000",
+          "sourceId": "usgs-mcs2026-antimony",
+          "sourcePage": 2
+        },
+        "production2025": {
+          "value": 40000,
+          "status": "published-number",
+          "estimated": true,
+          "comparison": "equal",
+          "unit": "metric-tonnes-antimony-content",
+          "printed": "40,000",
+          "sourceId": "usgs-mcs2026-antimony",
+          "sourcePage": 2
+        },
+        "reserves": {
+          "value": 830000,
+          "status": "published-number",
+          "estimated": false,
+          "comparison": "equal",
+          "unit": "metric-tonnes-antimony-content",
+          "printed": "830,000",
+          "sourceId": "usgs-mcs2026-antimony",
+          "sourcePage": 2
+        }
+      },
+      {
+        "country": "Guatemala",
+        "isoCode": "GT",
+        "production2024": {
+          "value": 50,
+          "status": "published-number",
+          "estimated": true,
+          "comparison": "equal",
+          "unit": "metric-tonnes-antimony-content",
+          "printed": "e50",
+          "sourceId": "usgs-mcs2026-antimony",
+          "sourcePage": 2
+        },
+        "production2025": {
+          "value": 50,
+          "status": "published-number",
+          "estimated": true,
+          "comparison": "equal",
+          "unit": "metric-tonnes-antimony-content",
+          "printed": "50",
+          "sourceId": "usgs-mcs2026-antimony",
+          "sourcePage": 2
+        },
+        "reserves": {
+          "value": null,
+          "status": "not-available",
+          "estimated": false,
+          "comparison": "equal",
+          "unit": "metric-tonnes-antimony-content",
+          "printed": "NA",
+          "sourceId": "usgs-mcs2026-antimony",
+          "sourcePage": 2
+        }
+      },
+      {
+        "country": "Iran",
+        "isoCode": "IR",
+        "production2024": {
+          "value": 90,
+          "status": "published-number",
+          "estimated": true,
+          "comparison": "equal",
+          "unit": "metric-tonnes-antimony-content",
+          "printed": "e90",
+          "sourceId": "usgs-mcs2026-antimony",
+          "sourcePage": 2
+        },
+        "production2025": {
+          "value": 90,
+          "status": "published-number",
+          "estimated": true,
+          "comparison": "equal",
+          "unit": "metric-tonnes-antimony-content",
+          "printed": "90",
+          "sourceId": "usgs-mcs2026-antimony",
+          "sourcePage": 2
+        },
+        "reserves": {
+          "value": null,
+          "status": "not-available",
+          "estimated": false,
+          "comparison": "equal",
+          "unit": "metric-tonnes-antimony-content",
+          "printed": "NA",
+          "sourceId": "usgs-mcs2026-antimony",
+          "sourcePage": 2
+        }
+      },
+      {
+        "country": "Kazakhstan",
+        "isoCode": "KZ",
+        "production2024": {
+          "value": 800,
+          "status": "published-number",
+          "estimated": true,
+          "comparison": "equal",
+          "unit": "metric-tonnes-antimony-content",
+          "printed": "e800",
+          "sourceId": "usgs-mcs2026-antimony",
+          "sourcePage": 2
+        },
+        "production2025": {
+          "value": 800,
+          "status": "published-number",
+          "estimated": true,
+          "comparison": "equal",
+          "unit": "metric-tonnes-antimony-content",
+          "printed": "800",
+          "sourceId": "usgs-mcs2026-antimony",
+          "sourcePage": 2
+        },
+        "reserves": {
+          "value": null,
+          "status": "not-available",
+          "estimated": false,
+          "comparison": "equal",
+          "unit": "metric-tonnes-antimony-content",
+          "printed": "NA",
+          "sourceId": "usgs-mcs2026-antimony",
+          "sourcePage": 2
+        }
+      },
+      {
+        "country": "Kyrgyzstan",
+        "isoCode": "KG",
+        "production2024": {
+          "value": 700,
+          "status": "published-number",
+          "estimated": true,
+          "comparison": "equal",
+          "unit": "metric-tonnes-antimony-content",
+          "printed": "e700",
+          "sourceId": "usgs-mcs2026-antimony",
+          "sourcePage": 2
+        },
+        "production2025": {
+          "value": 700,
+          "status": "published-number",
+          "estimated": true,
+          "comparison": "equal",
+          "unit": "metric-tonnes-antimony-content",
+          "printed": "700",
+          "sourceId": "usgs-mcs2026-antimony",
+          "sourcePage": 2
+        },
+        "reserves": {
+          "value": 260000,
+          "status": "published-number",
+          "estimated": false,
+          "comparison": "equal",
+          "unit": "metric-tonnes-antimony-content",
+          "printed": "260,000",
+          "sourceId": "usgs-mcs2026-antimony",
+          "sourcePage": 2
+        }
+      },
+      {
+        "country": "Laos",
+        "isoCode": "LA",
+        "production2024": {
+          "value": 200,
+          "status": "published-number",
+          "estimated": true,
+          "comparison": "equal",
+          "unit": "metric-tonnes-antimony-content",
+          "printed": "e200",
+          "sourceId": "usgs-mcs2026-antimony",
+          "sourcePage": 2
+        },
+        "production2025": {
+          "value": 200,
+          "status": "published-number",
+          "estimated": true,
+          "comparison": "equal",
+          "unit": "metric-tonnes-antimony-content",
+          "printed": "200",
+          "sourceId": "usgs-mcs2026-antimony",
+          "sourcePage": 2
+        },
+        "reserves": {
+          "value": null,
+          "status": "not-available",
+          "estimated": false,
+          "comparison": "equal",
+          "unit": "metric-tonnes-antimony-content",
+          "printed": "NA",
+          "sourceId": "usgs-mcs2026-antimony",
+          "sourcePage": 2
+        }
+      },
+      {
+        "country": "Mexico",
+        "isoCode": "MX",
+        "production2024": {
+          "value": 600,
+          "status": "published-number",
+          "estimated": false,
+          "comparison": "equal",
+          "unit": "metric-tonnes-antimony-content",
+          "printed": "600",
+          "sourceId": "usgs-mcs2026-antimony",
+          "sourcePage": 2
+        },
+        "production2025": {
+          "value": 600,
+          "status": "published-number",
+          "estimated": true,
+          "comparison": "equal",
+          "unit": "metric-tonnes-antimony-content",
+          "printed": "600",
+          "sourceId": "usgs-mcs2026-antimony",
+          "sourcePage": 2
+        },
+        "reserves": {
+          "value": 18000,
+          "status": "published-number",
+          "estimated": false,
+          "comparison": "equal",
+          "unit": "metric-tonnes-antimony-content",
+          "printed": "18,000",
+          "sourceId": "usgs-mcs2026-antimony",
+          "sourcePage": 2
+        }
+      },
+      {
+        "country": "Pakistan",
+        "isoCode": "PK",
+        "production2024": {
+          "value": 260,
+          "status": "published-number",
+          "estimated": false,
+          "comparison": "equal",
+          "unit": "metric-tonnes-antimony-content",
+          "printed": "260",
+          "sourceId": "usgs-mcs2026-antimony",
+          "sourcePage": 2
+        },
+        "production2025": {
+          "value": 260,
+          "status": "published-number",
+          "estimated": true,
+          "comparison": "equal",
+          "unit": "metric-tonnes-antimony-content",
+          "printed": "260",
+          "sourceId": "usgs-mcs2026-antimony",
+          "sourcePage": 2
+        },
+        "reserves": {
+          "value": 26000,
+          "status": "published-number",
+          "estimated": false,
+          "comparison": "equal",
+          "unit": "metric-tonnes-antimony-content",
+          "printed": "26,000",
+          "sourceId": "usgs-mcs2026-antimony",
+          "sourcePage": 2
+        }
+      },
+      {
+        "country": "Russia",
+        "isoCode": "RU",
+        "production2024": {
+          "value": 40000,
+          "status": "published-number",
+          "estimated": true,
+          "comparison": "equal",
+          "unit": "metric-tonnes-antimony-content",
+          "printed": "e40,000",
+          "sourceId": "usgs-mcs2026-antimony",
+          "sourcePage": 2
+        },
+        "production2025": {
+          "value": 32000,
+          "status": "published-number",
+          "estimated": true,
+          "comparison": "equal",
+          "unit": "metric-tonnes-antimony-content",
+          "printed": "32,000",
+          "sourceId": "usgs-mcs2026-antimony",
+          "sourcePage": 2
+        },
+        "reserves": {
+          "value": 350000,
+          "status": "published-number",
+          "estimated": false,
+          "comparison": "equal",
+          "unit": "metric-tonnes-antimony-content",
+          "printed": "350,000",
+          "sourceId": "usgs-mcs2026-antimony",
+          "sourcePage": 2
+        }
+      },
+      {
+        "country": "Tajikistan",
+        "isoCode": "TJ",
+        "production2024": {
+          "value": 22000,
+          "status": "published-number",
+          "estimated": true,
+          "comparison": "equal",
+          "unit": "metric-tonnes-antimony-content",
+          "printed": "e22,000",
+          "sourceId": "usgs-mcs2026-antimony",
+          "sourcePage": 2
+        },
+        "production2025": {
+          "value": 22000,
+          "status": "published-number",
+          "estimated": true,
+          "comparison": "equal",
+          "unit": "metric-tonnes-antimony-content",
+          "printed": "22,000",
+          "sourceId": "usgs-mcs2026-antimony",
+          "sourcePage": 2
+        },
+        "reserves": {
+          "value": 60000,
+          "status": "published-number",
+          "estimated": false,
+          "comparison": "equal",
+          "unit": "metric-tonnes-antimony-content",
+          "printed": "60,000",
+          "sourceId": "usgs-mcs2026-antimony",
+          "sourcePage": 2
+        }
+      },
+      {
+        "country": "Turkey",
+        "isoCode": "TR",
+        "production2024": {
+          "value": 3000,
+          "status": "published-number",
+          "estimated": true,
+          "comparison": "equal",
+          "unit": "metric-tonnes-antimony-content",
+          "printed": "e3,000",
+          "sourceId": "usgs-mcs2026-antimony",
+          "sourcePage": 2
+        },
+        "production2025": {
+          "value": 3000,
+          "status": "published-number",
+          "estimated": true,
+          "comparison": "equal",
+          "unit": "metric-tonnes-antimony-content",
+          "printed": "3,000",
+          "sourceId": "usgs-mcs2026-antimony",
+          "sourcePage": 2
+        },
+        "reserves": {
+          "value": 99000,
+          "status": "published-number",
+          "estimated": false,
+          "comparison": "equal",
+          "unit": "metric-tonnes-antimony-content",
+          "printed": "99,000",
+          "sourceId": "usgs-mcs2026-antimony",
+          "sourcePage": 2
+        }
+      },
+      {
+        "country": "Vietnam",
+        "isoCode": "VN",
+        "production2024": {
+          "value": 220,
+          "status": "published-number",
+          "estimated": true,
+          "comparison": "equal",
+          "unit": "metric-tonnes-antimony-content",
+          "printed": "e220",
+          "sourceId": "usgs-mcs2026-antimony",
+          "sourcePage": 2
+        },
+        "production2025": {
+          "value": 220,
+          "status": "published-number",
+          "estimated": true,
+          "comparison": "equal",
+          "unit": "metric-tonnes-antimony-content",
+          "printed": "220",
+          "sourceId": "usgs-mcs2026-antimony",
+          "sourcePage": 2
+        },
+        "reserves": {
+          "value": 54000,
+          "status": "published-number",
+          "estimated": false,
+          "comparison": "equal",
+          "unit": "metric-tonnes-antimony-content",
+          "printed": "54,000",
+          "sourceId": "usgs-mcs2026-antimony",
+          "sourcePage": 2
+        }
+      }
+    ],
+    "total2024": {
+      "value": 119000,
+      "status": "published-number",
+      "estimated": false,
+      "comparison": "equal",
+      "unit": "metric-tonnes-antimony-content",
+      "printed": "119,000",
+      "sourceId": "usgs-mcs2026-antimony",
+      "sourcePage": 2,
+      "rounded": true
+    },
+    "total2025": {
+      "value": 110000,
+      "status": "published-number",
+      "estimated": true,
+      "comparison": "equal",
+      "unit": "metric-tonnes-antimony-content",
+      "printed": "110,000",
+      "sourceId": "usgs-mcs2026-antimony",
+      "sourcePage": 2,
+      "rounded": true
+    },
+    "reserves": {
+      "value": 2000000,
+      "status": "published-number",
+      "estimated": false,
+      "comparison": "greater-than",
+      "unit": "metric-tonnes-antimony-content",
+      "printed": ">2,000,000",
+      "sourceId": "usgs-mcs2026-antimony",
+      "sourcePage": 2,
+      "rounded": true
+    },
+    "coverageNote": "USGS publishes rounded totals; these exclude United States output. Additional countries may produce antimony without sufficient evidence for an estimate. Country rows are not a precise complete world census."
+  },
+  "unitedStates": {
+    "history": [
+      {
+        "year": 2021,
+        "mineProduction": {
+          "value": 0,
+          "status": "published-number",
+          "estimated": false,
+          "comparison": "equal",
+          "unit": "metric-tonnes-antimony-content",
+          "printed": "-",
+          "sourceId": "usgs-mcs2026-antimony",
+          "sourcePage": 1
+        },
+        "primarySmelterProduction": {
+          "value": 0,
+          "status": "published-number",
+          "estimated": false,
+          "comparison": "equal",
+          "unit": "metric-tonnes-antimony-content",
+          "printed": "-",
+          "sourceId": "usgs-mcs2026-antimony",
+          "sourcePage": 1
+        },
+        "secondarySmelterProduction": {
+          "value": 4050,
+          "status": "published-number",
+          "estimated": false,
+          "comparison": "equal",
+          "unit": "metric-tonnes-antimony-content",
+          "printed": "4,050",
+          "sourceId": "usgs-mcs2026-antimony",
+          "sourcePage": 1
+        },
+        "importsOreAndConcentrates": {
+          "value": 31,
+          "status": "published-number",
+          "estimated": false,
+          "comparison": "equal",
+          "unit": "metric-tonnes-antimony-content",
+          "printed": "31",
+          "sourceId": "usgs-mcs2026-antimony",
+          "sourcePage": 1
+        },
+        "importsOxide": {
+          "value": 19100,
+          "status": "published-number",
+          "estimated": false,
+          "comparison": "equal",
+          "unit": "metric-tonnes-antimony-content",
+          "printed": "19,100",
+          "sourceId": "usgs-mcs2026-antimony",
+          "sourcePage": 1
+        },
+        "importsUnwroughtAndPowder": {
+          "value": 6970,
+          "status": "published-number",
+          "estimated": false,
+          "comparison": "equal",
+          "unit": "metric-tonnes-antimony-content",
+          "printed": "6,970",
+          "sourceId": "usgs-mcs2026-antimony",
+          "sourcePage": 1
+        },
+        "exportsOxide": {
+          "value": 1530,
+          "status": "published-number",
+          "estimated": false,
+          "comparison": "equal",
+          "unit": "metric-tonnes-antimony-content",
+          "printed": "1,530",
+          "sourceId": "usgs-mcs2026-antimony",
+          "sourcePage": 1
+        },
+        "exportsUnwroughtAndPowder": {
+          "value": 824,
+          "status": "published-number",
+          "estimated": false,
+          "comparison": "equal",
+          "unit": "metric-tonnes-antimony-content",
+          "printed": "824",
+          "sourceId": "usgs-mcs2026-antimony",
+          "sourcePage": 1
+        },
+        "apparentConsumption": {
+          "value": 27800,
+          "status": "published-number",
+          "estimated": false,
+          "comparison": "equal",
+          "unit": "metric-tonnes-antimony-content",
+          "printed": "27,800",
+          "sourceId": "usgs-mcs2026-antimony",
+          "sourcePage": 1
+        },
+        "netImportReliance": {
+          "value": 85,
+          "status": "published-number",
+          "estimated": false,
+          "comparison": "equal",
+          "unit": "percent",
+          "printed": "85",
+          "sourceId": "usgs-mcs2026-antimony",
+          "sourcePage": 1
+        }
+      },
+      {
+        "year": 2022,
+        "mineProduction": {
+          "value": 0,
+          "status": "published-number",
+          "estimated": false,
+          "comparison": "equal",
+          "unit": "metric-tonnes-antimony-content",
+          "printed": "-",
+          "sourceId": "usgs-mcs2026-antimony",
+          "sourcePage": 1
+        },
+        "primarySmelterProduction": {
+          "value": 586,
+          "status": "published-number",
+          "estimated": false,
+          "comparison": "equal",
+          "unit": "metric-tonnes-antimony-content",
+          "printed": "586",
+          "sourceId": "usgs-mcs2026-antimony",
+          "sourcePage": 1
+        },
+        "secondarySmelterProduction": {
+          "value": 4100,
+          "status": "published-number",
+          "estimated": false,
+          "comparison": "equal",
+          "unit": "metric-tonnes-antimony-content",
+          "printed": "4,100",
+          "sourceId": "usgs-mcs2026-antimony",
+          "sourcePage": 1
+        },
+        "importsOreAndConcentrates": {
+          "value": 29,
+          "status": "published-number",
+          "estimated": false,
+          "comparison": "equal",
+          "unit": "metric-tonnes-antimony-content",
+          "printed": "29",
+          "sourceId": "usgs-mcs2026-antimony",
+          "sourcePage": 1
+        },
+        "importsOxide": {
+          "value": 17000,
+          "status": "published-number",
+          "estimated": false,
+          "comparison": "equal",
+          "unit": "metric-tonnes-antimony-content",
+          "printed": "17,000",
+          "sourceId": "usgs-mcs2026-antimony",
+          "sourcePage": 1
+        },
+        "importsUnwroughtAndPowder": {
+          "value": 6510,
+          "status": "published-number",
+          "estimated": false,
+          "comparison": "equal",
+          "unit": "metric-tonnes-antimony-content",
+          "printed": "6,510",
+          "sourceId": "usgs-mcs2026-antimony",
+          "sourcePage": 1
+        },
+        "exportsOxide": {
+          "value": 2430,
+          "status": "published-number",
+          "estimated": false,
+          "comparison": "equal",
+          "unit": "metric-tonnes-antimony-content",
+          "printed": "2,430",
+          "sourceId": "usgs-mcs2026-antimony",
+          "sourcePage": 1
+        },
+        "exportsUnwroughtAndPowder": {
+          "value": 1230,
+          "status": "published-number",
+          "estimated": false,
+          "comparison": "equal",
+          "unit": "metric-tonnes-antimony-content",
+          "printed": "1,230",
+          "sourceId": "usgs-mcs2026-antimony",
+          "sourcePage": 1
+        },
+        "apparentConsumption": {
+          "value": 24500,
+          "status": "published-number",
+          "estimated": false,
+          "comparison": "equal",
+          "unit": "metric-tonnes-antimony-content",
+          "printed": "24,500",
+          "sourceId": "usgs-mcs2026-antimony",
+          "sourcePage": 1
+        },
+        "netImportReliance": {
+          "value": 81,
+          "status": "published-number",
+          "estimated": false,
+          "comparison": "equal",
+          "unit": "percent",
+          "printed": "81",
+          "sourceId": "usgs-mcs2026-antimony",
+          "sourcePage": 1
+        }
+      },
+      {
+        "year": 2023,
+        "mineProduction": {
+          "value": 0,
+          "status": "published-number",
+          "estimated": false,
+          "comparison": "equal",
+          "unit": "metric-tonnes-antimony-content",
+          "printed": "-",
+          "sourceId": "usgs-mcs2026-antimony",
+          "sourcePage": 1
+        },
+        "primarySmelterProduction": {
+          "value": 452,
+          "status": "published-number",
+          "estimated": false,
+          "comparison": "equal",
+          "unit": "metric-tonnes-antimony-content",
+          "printed": "452",
+          "sourceId": "usgs-mcs2026-antimony",
+          "sourcePage": 1
+        },
+        "secondarySmelterProduction": {
+          "value": 3490,
+          "status": "published-number",
+          "estimated": false,
+          "comparison": "equal",
+          "unit": "metric-tonnes-antimony-content",
+          "printed": "3,490",
+          "sourceId": "usgs-mcs2026-antimony",
+          "sourcePage": 1
+        },
+        "importsOreAndConcentrates": {
+          "value": 6,
+          "status": "published-number",
+          "estimated": false,
+          "comparison": "equal",
+          "unit": "metric-tonnes-antimony-content",
+          "printed": "6",
+          "sourceId": "usgs-mcs2026-antimony",
+          "sourcePage": 1
+        },
+        "importsOxide": {
+          "value": 14000,
+          "status": "published-number",
+          "estimated": false,
+          "comparison": "equal",
+          "unit": "metric-tonnes-antimony-content",
+          "printed": "14,000",
+          "sourceId": "usgs-mcs2026-antimony",
+          "sourcePage": 1
+        },
+        "importsUnwroughtAndPowder": {
+          "value": 6060,
+          "status": "published-number",
+          "estimated": false,
+          "comparison": "equal",
+          "unit": "metric-tonnes-antimony-content",
+          "printed": "6,060",
+          "sourceId": "usgs-mcs2026-antimony",
+          "sourcePage": 1
+        },
+        "exportsOxide": {
+          "value": 1740,
+          "status": "published-number",
+          "estimated": false,
+          "comparison": "equal",
+          "unit": "metric-tonnes-antimony-content",
+          "printed": "1,740",
+          "sourceId": "usgs-mcs2026-antimony",
+          "sourcePage": 1
+        },
+        "exportsUnwroughtAndPowder": {
+          "value": 1510,
+          "status": "published-number",
+          "estimated": false,
+          "comparison": "equal",
+          "unit": "metric-tonnes-antimony-content",
+          "printed": "1,510",
+          "sourceId": "usgs-mcs2026-antimony",
+          "sourcePage": 1
+        },
+        "apparentConsumption": {
+          "value": 20700,
+          "status": "published-number",
+          "estimated": false,
+          "comparison": "equal",
+          "unit": "metric-tonnes-antimony-content",
+          "printed": "20,700",
+          "sourceId": "usgs-mcs2026-antimony",
+          "sourcePage": 1
+        },
+        "netImportReliance": {
+          "value": 81,
+          "status": "published-number",
+          "estimated": false,
+          "comparison": "equal",
+          "unit": "percent",
+          "printed": "81",
+          "sourceId": "usgs-mcs2026-antimony",
+          "sourcePage": 1
+        }
+      },
+      {
+        "year": 2024,
+        "mineProduction": {
+          "value": 0,
+          "status": "published-number",
+          "estimated": false,
+          "comparison": "equal",
+          "unit": "metric-tonnes-antimony-content",
+          "printed": "-",
+          "sourceId": "usgs-mcs2026-antimony",
+          "sourcePage": 1
+        },
+        "primarySmelterProduction": {
+          "value": 588,
+          "status": "published-number",
+          "estimated": false,
+          "comparison": "equal",
+          "unit": "metric-tonnes-antimony-content",
+          "printed": "588",
+          "sourceId": "usgs-mcs2026-antimony",
+          "sourcePage": 1
+        },
+        "secondarySmelterProduction": {
+          "value": 3330,
+          "status": "published-number",
+          "estimated": false,
+          "comparison": "equal",
+          "unit": "metric-tonnes-antimony-content",
+          "printed": "3,330",
+          "sourceId": "usgs-mcs2026-antimony",
+          "sourcePage": 1
+        },
+        "importsOreAndConcentrates": {
+          "value": 430,
+          "status": "published-number",
+          "estimated": false,
+          "comparison": "equal",
+          "unit": "metric-tonnes-antimony-content",
+          "printed": "430",
+          "sourceId": "usgs-mcs2026-antimony",
+          "sourcePage": 1
+        },
+        "importsOxide": {
+          "value": 24000,
+          "status": "published-number",
+          "estimated": false,
+          "comparison": "equal",
+          "unit": "metric-tonnes-antimony-content",
+          "printed": "24,000",
+          "sourceId": "usgs-mcs2026-antimony",
+          "sourcePage": 1
+        },
+        "importsUnwroughtAndPowder": {
+          "value": 4920,
+          "status": "published-number",
+          "estimated": false,
+          "comparison": "equal",
+          "unit": "metric-tonnes-antimony-content",
+          "printed": "4,920",
+          "sourceId": "usgs-mcs2026-antimony",
+          "sourcePage": 1
+        },
+        "exportsOxide": {
+          "value": 2690,
+          "status": "published-number",
+          "estimated": false,
+          "comparison": "equal",
+          "unit": "metric-tonnes-antimony-content",
+          "printed": "2,690",
+          "sourceId": "usgs-mcs2026-antimony",
+          "sourcePage": 1
+        },
+        "exportsUnwroughtAndPowder": {
+          "value": 1570,
+          "status": "published-number",
+          "estimated": false,
+          "comparison": "equal",
+          "unit": "metric-tonnes-antimony-content",
+          "printed": "1,570",
+          "sourceId": "usgs-mcs2026-antimony",
+          "sourcePage": 1
+        },
+        "apparentConsumption": {
+          "value": 28600,
+          "status": "published-number",
+          "estimated": false,
+          "comparison": "equal",
+          "unit": "metric-tonnes-antimony-content",
+          "printed": "28,600",
+          "sourceId": "usgs-mcs2026-antimony",
+          "sourcePage": 1
+        },
+        "netImportReliance": {
+          "value": 86,
+          "status": "published-number",
+          "estimated": false,
+          "comparison": "equal",
+          "unit": "percent",
+          "printed": "86",
+          "sourceId": "usgs-mcs2026-antimony",
+          "sourcePage": 1
+        }
+      },
+      {
+        "year": 2025,
+        "mineProduction": {
+          "value": null,
+          "status": "withheld",
+          "estimated": true,
+          "comparison": "equal",
+          "unit": "metric-tonnes-antimony-content",
+          "printed": "W",
+          "sourceId": "usgs-mcs2026-antimony",
+          "sourcePage": 1
+        },
+        "primarySmelterProduction": {
+          "value": 700,
+          "status": "published-number",
+          "estimated": true,
+          "comparison": "equal",
+          "unit": "metric-tonnes-antimony-content",
+          "printed": "700",
+          "sourceId": "usgs-mcs2026-antimony",
+          "sourcePage": 1
+        },
+        "secondarySmelterProduction": {
+          "value": 3500,
+          "status": "published-number",
+          "estimated": true,
+          "comparison": "equal",
+          "unit": "metric-tonnes-antimony-content",
+          "printed": "3,500",
+          "sourceId": "usgs-mcs2026-antimony",
+          "sourcePage": 1
+        },
+        "importsOreAndConcentrates": {
+          "value": 600,
+          "status": "published-number",
+          "estimated": true,
+          "comparison": "equal",
+          "unit": "metric-tonnes-antimony-content",
+          "printed": "600",
+          "sourceId": "usgs-mcs2026-antimony",
+          "sourcePage": 1
+        },
+        "importsOxide": {
+          "value": 39000,
+          "status": "published-number",
+          "estimated": true,
+          "comparison": "equal",
+          "unit": "metric-tonnes-antimony-content",
+          "printed": "39,000",
+          "sourceId": "usgs-mcs2026-antimony",
+          "sourcePage": 1
+        },
+        "importsUnwroughtAndPowder": {
+          "value": 4500,
+          "status": "published-number",
+          "estimated": true,
+          "comparison": "equal",
+          "unit": "metric-tonnes-antimony-content",
+          "printed": "4,500",
+          "sourceId": "usgs-mcs2026-antimony",
+          "sourcePage": 1
+        },
+        "exportsOxide": {
+          "value": 2900,
+          "status": "published-number",
+          "estimated": true,
+          "comparison": "equal",
+          "unit": "metric-tonnes-antimony-content",
+          "printed": "2,900",
+          "sourceId": "usgs-mcs2026-antimony",
+          "sourcePage": 1
+        },
+        "exportsUnwroughtAndPowder": {
+          "value": 240,
+          "status": "published-number",
+          "estimated": true,
+          "comparison": "equal",
+          "unit": "metric-tonnes-antimony-content",
+          "printed": "240",
+          "sourceId": "usgs-mcs2026-antimony",
+          "sourcePage": 1
+        },
+        "apparentConsumption": {
+          "value": 45000,
+          "status": "published-number",
+          "estimated": true,
+          "comparison": "equal",
+          "unit": "metric-tonnes-antimony-content",
+          "printed": "45,000",
+          "sourceId": "usgs-mcs2026-antimony",
+          "sourcePage": 1
+        },
+        "netImportReliance": {
+          "value": 91,
+          "status": "published-number",
+          "estimated": true,
+          "comparison": "equal",
+          "unit": "percent",
+          "printed": "91",
+          "sourceId": "usgs-mcs2026-antimony",
+          "sourcePage": 1
+        }
+      }
+    ],
+    "importSources": {
+      "periodStart": "2021-01-01",
+      "periodEnd": "2024-12-31",
+      "category": "total-metal-and-oxide",
+      "unit": "percent",
+      "shares": [
+        {
+          "country": "China",
+          "percent": 55
+        },
+        {
+          "country": "Belgium",
+          "percent": 12
+        },
+        {
+          "country": "Thailand",
+          "percent": 8
+        },
+        {
+          "country": "India",
+          "percent": 6
+        },
+        {
+          "country": "Other",
+          "percent": 19
+        }
+      ],
+      "sourceId": "usgs-mcs2026-antimony",
+      "sourcePage": 1
+    },
+    "processingCapacity": {
+      "value": null,
+      "unit": "metric-tonnes-antimony-content-per-year",
+      "status": "not-available",
+      "note": "The inspected USGS chapter reports annual smelter output, not rated or available processing capacity. No capacity amount is inferred from mine production, reserves, imports, smelter output or company financials."
+    }
+  },
+  "definitions": [
+    {
+      "term": "Mine production",
+      "text": "Annual antimony content obtained from mining. It does not measure smelting throughput or installed capacity.",
+      "sourceId": "usgs-mcs2026-antimony"
+    },
+    {
+      "term": "Primary smelter production",
+      "text": "Antimony metal and oxide output from primary feedstock. The United States producer used imported feedstock in 2025; output is not a capacity rating.",
+      "sourceId": "usgs-mcs2026-antimony"
+    },
+    {
+      "term": "Secondary smelter production",
+      "text": "Recovered antimony, mainly within lead recycled from spent lead-acid batteries. It is a separate production stream.",
+      "sourceId": "usgs-mcs2026-antimony"
+    },
+    {
+      "term": "Reserves",
+      "text": "A source-defined stock of mineral material, distinct from annual mine output. National totals do not represent UAMY-owned mineral interests. Source reserve-classification footnotes remain attached.",
+      "sourceId": "usgs-mcs2026-antimony"
+    },
+    {
+      "term": "Imports for consumption",
+      "text": "Trade inflows recorded separately for ore/concentrates, oxide and unwrought metal/powder. These are not domestic mine output. All retained mass rows use contained antimony, not gross product weight.",
+      "sourceId": "usgs-mcs2026-antimony"
+    },
+    {
+      "term": "Apparent consumption",
+      "text": "USGS combines primary output, old-scrap secondary output and net trade in oxide and unwrought metal. The published rounded total is retained rather than reconstructed from other rounded cells.",
+      "sourceId": "usgs-mcs2026-antimony"
+    },
+    {
+      "term": "Net import reliance",
+      "text": "USGS net imports of oxide and unwrought metal/powder as a share of apparent consumption. This is a published trade-dependence measure; it is not computed as 100 minus recycling share.",
+      "sourceId": "usgs-mcs2026-antimony"
+    }
+  ],
+  "limitations": [
+    "2025 amounts marked estimated are USGS estimates published in 2026, not 2026 year-to-date observations.",
+    "Mine-production totals exclude withheld United States production. Do not render that cell as zero or calculate an exact worldwide country share from the rounded total.",
+    "USGS revises prior years between editions; use both 2024 and 2025 mine-output columns from this edition when comparing them.",
+    "World reserves are greater than 2,000,000 tonnes, not exactly 2,000,000. The bound is not processing capacity or future annual production.",
+    "United States reserve footnote refers to the Stibnite Gold Project in Idaho. It must not be attributed to UAMY or the Stibnite Hill Mine in Montana.",
+    "Australian reserve classifications differ: USGS headline 110,000 tonnes versus JORC-compliant or equivalent 11,000 tonnes. Do not aggregate the two.",
+    "Import-source shares describe the combined 2021-2024 period. They are not 2025 country shares or current geopolitical exposure.",
+    "Published USGS apparent consumption and net import reliance are rounded, so the retained table must not be forced to exactly reconcile from rounded component cells.",
+    "The chapter does not establish global processing capacity, company market share, product-specific UAMY margins, valuations or a current spot price.",
+    "Third-party benchmark price content referenced by USGS is not copied into this dataset; no licensed analyst report content is used."
+  ]
+}

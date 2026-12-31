@@ -1,0 +1,146 @@
+[
+ {
+  "id": "qgnnjhrh6wqtoz3",
+  "symbol": "UAMY",
+  "exec_name": "Gary C. Evans",
+  "fiscal_year": 2025,
+  "total": 5038488,
+  "source_filing_date": "2026-04-20",
+  "source_url": "https://www.sec.gov/Archives/edgar/data/101538/000114036126015650/ny20066417x2_def14a.htm"
+ },
+ {
+  "id": "zwezrgrjstt91ne",
+  "symbol": "UAMY",
+  "exec_name": "Lloyd Joseph Bardswich",
+  "fiscal_year": 2025,
+  "total": 1531377,
+  "source_filing_date": "2026-04-20",
+  "source_url": "https://www.sec.gov/Archives/edgar/data/101538/000114036126015650/ny20066417x2_def14a.htm"
+ },
+ {
+  "id": "3akstnbrh28rwe3",
+  "symbol": "UAMY",
+  "exec_name": "Richard R. Isaak",
+  "fiscal_year": 2025,
+  "total": 1475115,
+  "source_filing_date": "2026-04-20",
+  "source_url": "https://www.sec.gov/Archives/edgar/data/101538/000114036126015650/ny20066417x2_def14a.htm"
+ },
+ {
+  "id": "0cc911p19i68yvc",
+  "symbol": "UAMY",
+  "exec_name": "Gary C. Evans",
+  "fiscal_year": 2024,
+  "total": 652084,
+  "source_filing_date": "2026-04-20",
+  "source_url": "https://www.sec.gov/Archives/edgar/data/101538/000114036126015650/ny20066417x2_def14a.htm"
+ },
+ {
+  "id": "4aulr0l1u5ugao8",
+  "symbol": "UAMY",
+  "exec_name": "Lloyd Joseph Bardswich",
+  "fiscal_year": 2024,
+  "total": 391859,
+  "source_filing_date": "2026-04-20",
+  "source_url": "https://www.sec.gov/Archives/edgar/data/101538/000114036126015650/ny20066417x2_def14a.htm"
+ },
+ {
+  "id": "5jhrnxbrnzu03ng",
+  "symbol": "UAMY",
+  "exec_name": "Richard R. Isaak",
+  "fiscal_year": 2024,
+  "total": 432635,
+  "source_filing_date": "2026-04-20",
+  "source_url": "https://www.sec.gov/Archives/edgar/data/101538/000114036126015650/ny20066417x2_def14a.htm"
+ },
+ {
+  "id": "m8v1sfp6zvdc20g",
+  "symbol": "UAMY",
+  "exec_name": "John C. Gustavsen",
+  "fiscal_year": 2024,
+  "total": 428643,
+  "source_filing_date": "2025-06-12",
+  "source_url": "https://www.sec.gov/Archives/edgar/data/101538/000114036125022268/ny20049690x2_def14a.htm"
+ },
+ {
+  "id": "9d7otkh7uk3dcly",
+  "symbol": "UAMY",
+  "exec_name": "Gary C. Evans",
+  "fiscal_year": 2023,
+  "total": 150612,
+  "source_filing_date": "2025-06-12",
+  "source_url": "https://www.sec.gov/Archives/edgar/data/101538/000114036125022268/ny20049690x2_def14a.htm"
+ },
+ {
+  "id": "fmmvilz4kcgkmf7",
+  "symbol": "UAMY",
+  "exec_name": "Lloyd Joseph Bardswich",
+  "fiscal_year": 2023,
+  "total": 95460,
+  "source_filing_date": "2025-06-12",
+  "source_url": "https://www.sec.gov/Archives/edgar/data/101538/000114036125022268/ny20049690x2_def14a.htm"
+ },
+ {
+  "id": "f5ze4rpcj56get0",
+  "symbol": "UAMY",
+  "exec_name": "Richard R. Isaak",
+  "fiscal_year": 2023,
+  "total": 109650,
+  "source_filing_date": "2025-06-12",
+  "source_url": "https://www.sec.gov/Archives/edgar/data/101538/000114036125022268/ny20049690x2_def14a.htm"
+ },
+ {
+  "id": "rlgjny27eaf48e3",
+  "symbol": "UAMY",
+  "exec_name": "John C. Gustavsen",
+  "fiscal_year": 2023,
+  "total": 151636,
+  "source_filing_date": "2025-06-12",
+  "source_url": "https://www.sec.gov/Archives/edgar/data/101538/000114036125022268/ny20049690x2_def14a.htm"
+ },
+ {
+  "id": "bc72r3v41921aqg",
+  "symbol": "UAMY",
+  "exec_name": "Kelly J. Stopher",
+  "fiscal_year": 2023,
+  "total": 115080,
+  "source_filing_date": "2024-06-04",
+  "source_url": "https://www.sec.gov/Archives/edgar/data/101538/000165495424007298/uamy_def14a.htm"
+ },
+ {
+  "id": "tbz4j3myg82s9hr",
+  "symbol": "UAMY",
+  "exec_name": "John C. Gustavsen",
+  "fiscal_year": 2022,
+  "total": 122655,
+  "source_filing_date": "2024-06-04",
+  "source_url": "https://www.sec.gov/Archives/edgar/data/101538/000165495424007298/uamy_def14a.htm"
+ },
+ {
+  "id": "uq1mevojfu2cab5",
+  "symbol": "UAMY",
+  "exec_name": "Kelly J. Stopher",
+  "fiscal_year": 2022,
+  "total": 72000,
+  "source_filing_date": "2024-06-04",
+  "source_url": "https://www.sec.gov/Archives/edgar/data/101538/000165495424007298/uamy_def14a.htm"
+ },
+ {
+  "id": "nf57quowbnk8psr",
+  "symbol": "UAMY",
+  "exec_name": "John C. Gustavsen",
+  "fiscal_year": 2021,
+  "total": 110667,
+  "source_filing_date": "2024-06-04",
+  "source_url": "https://www.sec.gov/Archives/edgar/data/101538/000165495424007298/uamy_def14a.htm"
+ },
+ {
+  "id": "sr6stwxyuvqtk57",
+  "symbol": "UAMY",
+  "exec_name": "Kelly J. Stopher",
+  "fiscal_year": 2021,
+  "total": 6000,
+  "source_filing_date": "2024-06-04",
+  "source_url": "https://www.sec.gov/Archives/edgar/data/101538/000165495424007298/uamy_def14a.htm"
+ }
+]

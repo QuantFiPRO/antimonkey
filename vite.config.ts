@@ -1,5 +1,5 @@
 /// <reference types="vitest/config" />
-import { readFileSync } from "node:fs";
+import { readFileSync, realpathSync } from "node:fs";
 import { fileURLToPath, URL } from "node:url";
 import { PUBLIC_DATA_DIR, loadPublicData } from "./scripts/web/data/export-public-data.mjs";
 import { publicMarketPlugin } from "./scripts/web/feeds/market/public-market.mjs";
@@ -40,7 +40,14 @@ const PUBLIC_SOURCE_SECRETS: ReadonlyArray<{ label: string; pattern: RegExp }> =
   { label: "a local filesystem or database path", pattern: /(?:^|[\s"'(])(?:[A-Za-z]:[\\/]|\/(?:home|Users|var\/lib)\/)|file:\/\/|\.(?:sqlite3?|db)\b|\bAppData\b|\bAPP(?:DATA|CACHE)\b/i },
 ];
 
-const normaliseModuleId = (id: string) => id.split("?", 1)[0].replace(/\\/g, "/");
+const toPosix = (path: string) => path.split("?", 1)[0].replace(/\\/g, "/");
+const REPO_ROOT = toPosix(realpathSync(fileURLToPath(new URL(".", import.meta.url)))).replace(/\/$/, "");
+
+/** Repo-relative (`/src/...`), so a checkout kept inside a folder named `src` is not read as project source. */
+const normaliseModuleId = (id: string) => {
+  const path = toPosix(id);
+  return path.startsWith(`${REPO_ROOT}/`) ? path.slice(REPO_ROOT.length) : path;
+};
 
 /** One library per chunk. Each group pairs a chunk name with the module ids it owns. */
 const LIBRARY_CHUNKS: ReadonlyArray<[name: string, pattern: RegExp]> = [
